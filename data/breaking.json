@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T06:58:58.921Z",
+ "updated": "2026-11-28T16:06:37.328Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "Al Jazeera": {
    "ok": true,
@@ -15,26 +15,376 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 9
+   "n": 13
   },
   "UN News": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "NPR": {
    "ok": true,
-   "n": 0
+   "n": 2
   }
  },
  "items": [
   {
+   "id": "f27884410446",
+   "t": "Protesters against gender-based violence denounce 149 femicides in France",
+   "ko": "젠더 기반 폭력에 반대하는 시위자들, 프랑스에서 발생한 149건의 여성 살해를 비난하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
+   "at": "2026-11-28T15:35:54.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "c204966dc440",
+   "t": "US environmental agency says no rise in contamination after Iowa detonation",
+   "ko": "미국 환경청은 아이오와주 폭발 이후 오염 증가는 없다고 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+   "at": "2026-11-28T15:22:35.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "4abdabf066fe",
+   "t": "Violence erupts at anti-government protests in Albania",
+   "ko": "알바니아 반정부 시위에 폭력사태 발생",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+   "at": "2026-11-28T14:57:51.000Z",
+   "ev": [],
+   "cc": [
+    "Albania"
+   ]
+  },
+  {
+   "id": "027e6296bb4f",
+   "t": "Albania police, protesters clash as thousands rally against the government",
+   "ko": "알바니아 경찰과 시위대, 수천 명이 정부에 반대하는 집회에 충돌",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+   "at": "2026-11-28T14:50:01.000Z",
+   "ev": [],
+   "cc": [
+    "Albania"
+   ]
+  },
+  {
+   "id": "6fb0ee140367",
+   "t": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+   "ko": "가자지구 공격으로 국경없는의사회 직원 2명 사망 이스라엘과 하마스 연결",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+   "at": "2026-11-28T14:31:26.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "a7161e835424",
+   "t": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "ko": "아프가니스탄 폭발로 학생 10명 사망, 100명 이상 부상",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-28T14:10:01.000Z",
+   "ev": [],
+   "cc": [
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "ff98cc406b16",
+   "t": "France holds nationwide protests against violence towards women",
+   "ko": "프랑스, 여성 폭력 반대 전국 시위",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+   "at": "2026-11-28T14:00:25.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "2ec7b89be3ed",
+   "t": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+   "ko": "이란, 쿠웨이트 공습으로 이탈리아군 사망 후 유럽의 전쟁 역할 지적",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+   "at": "2026-11-28T13:42:53.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Kuwait",
+    "Italy"
+   ]
+  },
+  {
+   "id": "6cd00428bbe4",
+   "t": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+   "ko": "이스라엘 가자지구 공습으로 국경없는의사회 의료진 2명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
+   "at": "2026-11-28T13:32:17.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "d02544b6b8f0",
+   "t": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+   "ko": "이란에서 해적판 알코올 중독으로 수십 명이 사망하고 중상을 입었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+   "at": "2026-11-28T13:12:56.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "636a2b52035d",
+   "t": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+   "ko": "북유럽 대서양 항공편 중단 :이란 전쟁이 계속해서 항공을 타격하는 방법",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+   "at": "2026-11-28T12:56:53.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "462d706a32e9",
+   "t": "Ukraine's expertise comes in handy for international drone alliances",
+   "ko": "우크라이나의 전문성은 국제 드론 동맹에 도움이 됩니다",
+   "src": "DW",
+   "u": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-11-28T12:52:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Germany"
+   ]
+  },
+  {
+   "id": "3842ecb85184",
+   "t": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+   "ko": "아프가니스탄 동부의 한 학교에서 폭발이 발생해 10명이 사망하고 110명이 부상당했다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "at": "2026-11-28T11:32:37.000Z",
+   "ev": [],
+   "cc": [
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "f826fcf2da2b",
+   "t": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+   "ko": "블랙 프라이데이에 셀프리지스에서 보안요원들이 팔레스타인 국기를 제거하려고 시도하고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
+   "at": "2026-11-28T11:30:07.000Z",
+   "ev": [],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "24e54fd9fa0b",
+   "t": "As Spain votes, what could change for Europe?",
+   "ko": "스페인이 투표를 하면 유럽에는 어떤 변화가 생길까요?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-11-28T11:24:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Spain",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "5fde5fe6d728",
+   "t": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+   "ko": "이스라엘 공습으로 가자지구 국경없는의사회 직원 2명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+   "at": "2026-11-28T11:23:55.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "2a39c9ddd7e1",
+   "t": "More children reunited with their families amid war in Ukraine",
+   "ko": "우크라이나 전쟁 중 더 많은 어린이들이 가족과 재회했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine",
+   "at": "2026-11-28T10:53:48.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "2ec585ff1558",
+   "t": "War in the Middle East: Surge of violence in occupied West Bank",
+   "ko": "중동 전쟁: 점령된 서안지구에서 폭력사태 급증",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east-surge-of-violence-in-occupied-west-bank",
+   "at": "2026-11-28T10:51:21.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "c98f6550eee9",
+   "t": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
+   "ko": "시리아 쿠르드족, 바그다드 지도자의 중앙통제권 주장에 항의",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
+   "at": "2026-11-28T10:45:18.000Z",
+   "ev": [
+    "iran",
+    "syria"
+   ],
+   "cc": [
+    "Syria",
+    "Iraq",
+    "United States"
+   ]
+  },
+  {
+   "id": "8310d666859d",
+   "t": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "ko": "이스라엘 가자지구 의료원 공습으로 직원 2명 사망 국경없는의사회",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-28T10:34:58.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "721154925ae0",
+   "t": "World Health Organization sounds alarm as measles fight stalls",
+   "ko": "홍역 퇴치 중단에 세계보건기구(WHO)가 경고음을 울린다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/world-health-organization-sounds-alarm-as-measles-fight-stalls",
+   "at": "2026-11-28T10:34:55.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "ffbf778222ce",
+   "t": "Several students killed in blast beside Afghan school",
+   "ko": "아프가니스탄 학교 옆에서 폭발로 학생 여러 명이 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
+   "at": "2026-11-28T10:05:26.000Z",
+   "ev": [],
+   "cc": [
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "1bfeb1a1f19e",
+   "t": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
+   "ko": "케냐 기아종교 지도자, 추종자 123명 사망에 유죄 판결",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
+   "at": "2026-11-28T09:59:11.000Z",
+   "ev": [],
+   "cc": [
+    "Kenya"
+   ]
+  },
+  {
+   "id": "6f5ec3104975",
+   "t": "Gaza’s chess players survive a genocide and rebuild a community",
+   "ko": "가자지구의 체스 선수들은 대량 학살에서 살아남아 지역 사회를 재건했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
+   "at": "2026-11-28T09:41:45.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "2c7ab7feea9a",
+   "t": "What can we learn from successful peace deals? | Episode 2",
+   "ko": "성공적인 평화 협정에서 우리는 무엇을 배울 수 있습니까? | 에피소드 2",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
+   "at": "2026-11-28T08:30:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "5c5ccb0181f1",
+   "t": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
+   "ko": "라이브: 모스크바가 밤새 공격을 차단하자 우크라이나는 레이저 기술로 러시아 드론을 격추했습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
+   "at": "2026-11-28T07:12:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
    "id": "38468b355c85",
-   "t": "US military cloud platform reportedly hacked as Pentagon insists systems are secure",
-   "ko": "국방부가 시스템이 안전하다고 주장함에 따라 미군 클라우드 플랫폼이 해킹당한 것으로 알려졌습니다.",
+   "t": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
+   "ko": "미 국방부가 시스템이 안전하다고 주장함에 따라 해커들이 미 공군 클라우드 플랫폼을 침해한 것으로 알려졌습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
    "at": "2026-11-28T06:04:56.000Z",
@@ -161,6 +511,20 @@
    "cc": [
     "United States",
     "Iran"
+   ]
+  },
+  {
+   "id": "99b4359d2ec6",
+   "t": "Sudan's lost generation: War is stealing the childhood of millions",
+   "ko": "수단의 잃어버린 세대: 전쟁은 수백만 명의 어린 시절을 훔치고 있습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+   "at": "2026-11-27T22:54:53.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
    ]
   },
   {
@@ -1305,335 +1669,6 @@
    "ev": [],
    "cc": [
     "Iraq"
-   ]
-  },
-  {
-   "id": "e6cabfd228c8",
-   "t": "Spanish economist de Cos to succeed Lagarde as head of ECB",
-   "ko": "라가르드 뒤를 이어 ECB 총재에 스페인 경제학자 드 코스가 내정됐다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261126-spanish-economist-de-cos-succeed-lagarde-head-ecb",
-   "at": "2026-11-26T15:55:45.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Spain",
-    "France",
-    "Iran"
-   ]
-  },
-  {
-   "id": "dbdce4c4ddd3",
-   "t": "Across Africa: The Scars of South Africa's Soweto Uprising",
-   "ko": "아프리카 전역: 남아프리카 소웨토 봉기의 상처",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/across-africa-the-scars-of-south-africa-s-soweto-uprising-1",
-   "at": "2026-11-26T15:28:19.000Z",
-   "ev": [
-    "benin"
-   ],
-   "cc": [
-    "South Africa",
-    "Benin"
-   ]
-  },
-  {
-   "id": "89f2443fac8c",
-   "t": "Is authoritarian Vietnam ready to phase out the death penalty?",
-   "ko": "권위주의적인 베트남은 사형을 단계적으로 폐지할 준비가 되어 있습니까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/is-authoritarian-vietnam-ready-to-phase-out-the-death-penalty/a-80064271?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-26T15:19:00.000Z",
-   "ev": [],
-   "cc": [
-    "Vietnam"
-   ]
-  },
-  {
-   "id": "cabe3a95b498",
-   "t": "Moscow drone incursions: Poland to create no-fly zone at Ukraine border",
-   "ko": "모스크바 드론 침입: 폴란드, 우크라이나 국경에 비행 금지 구역 만들기",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261126-moscow-drone-incursions-poland-to-create-no-fly-zone-at-ukraine-border",
-   "at": "2026-11-26T14:19:11.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Poland",
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "46fc496c9211",
-   "t": "Can Trump continue with Iran war despite funding restrictions?",
-   "ko": "트럼프는 자금 제한에도 불구하고 이란 전쟁을 계속할 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/can-trump-continue-with-iran-war-despite-funding-restrictions?traffic_source=rss",
-   "at": "2026-11-26T14:17:21.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "64e92cc13cb0",
-   "t": "Housing crisis on the ballot: Anger boils over ahead of Spanish election",
-   "ko": "투표용지의 주택 위기: 스페인 선거를 앞두고 분노가 끓어오르다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/focus/20261126-housing-crisis-on-the-ballot-anger-boils-over-ahead-of-spanish-election",
-   "at": "2026-11-26T13:33:21.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "37a959a07906",
-   "t": "Jordan Parliament debates ‘antiterror’ law after deadly Karak church attack",
-   "ko": "요르단 의회, 카락 교회 테러 이후 '테러 방지법' 논의",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/jordan-parliament-debates-antiterror-law-after-deadly-karak-church-attack?traffic_source=rss",
-   "at": "2026-11-26T13:23:46.000Z",
-   "ev": [],
-   "cc": [
-    "Jordan"
-   ]
-  },
-  {
-   "id": "1750853b8f8d",
-   "t": "Film shows testimonies of international doctors amid Gaza genocide",
-   "ko": "영화는 가자지구 학살 속에서 국제 의사들의 증언을 보여줍니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/film-shows-testimonies-of-international-doctors-amid-gaza-genocide?traffic_source=rss",
-   "at": "2026-11-26T13:02:24.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "10aa4833139d",
-   "t": "Tributes for Duran Duran guitarist Andy Taylor after his death aged 65",
-   "ko": "듀란듀란 기타리스트 앤디 테일러가 65세의 나이로 사망한 후 추모",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmp3vk6vr44po?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T12:33:23.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "88b8be38fca5",
-   "t": "Egyptian authorities arrest motorist over tanker crash that killed 31",
-   "ko": "이집트 당국, 31명 사망한 유조선 추락사고 운전자 체포",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T12:16:06.000Z",
-   "ev": [],
-   "cc": [
-    "Egypt"
-   ]
-  },
-  {
-   "id": "e47d5a36d07a",
-   "t": "‘Symbolic’: Why did UK sanction Yemen’s Houthis amid attacks on Saudi?",
-   "ko": "'상징적': 영국이 사우디 공격 중에 예멘 후티 반군을 제재한 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/symbolic-why-did-uk-sanction-yemens-houthis-amid-attacks-on-saudi?traffic_source=rss",
-   "at": "2026-11-26T12:10:49.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "United Kingdom",
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "271723a138c7",
-   "t": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-   "ko": "DR 콩고: 이투리 전투 중 평화 유지군이 민간인 보호 강화",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-   "at": "2026-11-26T12:00:00.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo"
-   ]
-  },
-  {
-   "id": "86ad3ca1426c",
-   "t": "Egypt: 31 people killed in Cairo after fuel truck overturns",
-   "ko": "이집트: 카이로에서 연료트럭 전복으로 31명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261126-egypt-31-people-killed-in-cairo-after-fuel-truck-overturns",
-   "at": "2026-11-26T11:28:29.000Z",
-   "ev": [],
-   "cc": [
-    "Egypt"
-   ]
-  },
-  {
-   "id": "74aabae28552",
-   "t": "Iraq denies reports of troop movements towards Kurdish region",
-   "ko": "이라크, 쿠르드족 지역으로 군대 이동 보도 부인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/iraq-denies-reports-of-troop-movements-towards-kurdish-region?traffic_source=rss",
-   "at": "2026-11-26T11:23:29.000Z",
-   "ev": [],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "df39911bb601",
-   "t": "Highway explosion in Giza: How deadly are Egypt’s roads and railways?",
-   "ko": "기자의 고속도로 폭발: 이집트의 도로와 철도는 얼마나 치명적인가요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/highway-explosion-in-giza-how-deadly-are-egypts-roads-and-railways?traffic_source=rss",
-   "at": "2026-11-26T11:22:59.000Z",
-   "ev": [],
-   "cc": [
-    "Egypt"
-   ]
-  },
-  {
-   "id": "7dbc46515194",
-   "t": "US Army says controlled blast of explosives in Iowa was 'huge success'",
-   "ko": "미 육군, 아이오와주에서 통제된 폭발물 폭발이 '큰 성공'",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwg7l5ve251ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T10:38:35.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "eb134465edd5",
-   "t": "Myanmar refuses to comply with parts of ICJ genocide ruling",
-   "ko": "미얀마, ICJ 대량 학살 판결 일부 준수 거부",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T10:25:51.000Z",
-   "ev": [
-    "myanmar",
-    "rohingya"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "1fc85f46c817",
-   "t": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-   "ko": "이스라엘 가자지구 공습으로 팔레스타인인 8명 중 하마스 정치관리와 아내 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T10:14:08.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "8c9e3c49e146",
-   "t": "Ukraine drone attack kills five in Russian-occupied Zaporizhia",
-   "ko": "러시아 점령지 자포리지아에서 우크라이나 드론 공격으로 5명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/ukraine-drone-attack-kills-five-in-russian-occupied-zaporizhia?traffic_source=rss",
-   "at": "2026-11-26T10:02:09.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "41b012339c9d",
-   "t": "Explosion rocks Bangkok oil depot",
-   "ko": "폭발로 인해 방콕 석유 저장고가 무너졌습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/explosion-rocks-bangkok-oil-depot?traffic_source=rss",
-   "at": "2026-11-26T09:30:24.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "1e611b7ccc82",
-   "t": "Russia-Ukraine war extends to the Baltic and the Mediterranean",
-   "ko": "러시아-우크라이나 전쟁, 발트해와 지중해까지 확대",
-   "src": "DW",
-   "u": "https://www.dw.com/en/russia-ukraine-war-extends-to-the-baltic-and-the-mediterranean/a-80054604?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-26T09:27:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "74c9cfc45f60",
-   "t": "Deadly fire erupts near Cairo killing dozens of people",
-   "ko": "카이로 근처에서 치명적인 화재가 발생해 수십 명이 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c52e8ndplvemo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T09:09:49.000Z",
-   "ev": [],
-   "cc": [
-    "Egypt"
-   ]
-  },
-  {
-   "id": "803a3bad961c",
-   "t": "'We are not fighting culture, we fight to end FGM: It's a human rights violation of women and girls'",
-   "ko": "'우리는 문화에 맞서 싸우는 것이 아니라 FGM을 종식시키기 위해 싸웁니다. 이는 여성과 소녀에 대한 인권 침해입니다'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/we-are-not-fighting-culture-we-fight-to-end-fgm-it-s-a-human-rights-violation-of-women-and-girls",
-   "at": "2026-11-26T08:39:26.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "44fd79eff393",
-   "t": "Thirteen dead as mine disaster highlights illegal hunt for gold",
-   "ko": "광산 참사로 불법 금 채취로 13명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmde1zr0nlyro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T07:31:24.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "ac8c749c4602",
-   "t": "DR Congo demands answers over Ugandan general's threats",
-   "ko": "DR 콩고, 우간다 장군의 위협에 대한 답변 요구",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwz0k90rgpm8o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T07:24:39.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo"
    ]
   }
  ]
