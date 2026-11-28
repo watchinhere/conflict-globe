@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T16:06:37.328Z",
+ "updated": "2026-11-28T22:30:49.196Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 3
   },
   "France 24": {
    "ok": true,
-   "n": 13
+   "n": 12
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 4
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,115 @@
   }
  },
  "items": [
+  {
+   "id": "079283ee3434",
+   "t": "Afghan school rocked by deadly blast",
+   "ko": "치명적인 폭발로 흔들리는 아프가니스탄 학교",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+   "at": "2026-11-28T20:41:24.000Z",
+   "ev": [],
+   "cc": [
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "6b0cc64c5692",
+   "t": "US civil rights group challenges ICE subpoenas as attack on speech",
+   "ko": "미국 시민권 단체, ICE 소환장에 연설 공격으로 이의 제기",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+   "at": "2026-11-28T18:27:22.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "f25774a0b413",
+   "t": "Ukraine restricts reporting on impact of Russian strikes",
+   "ko": "우크라이나, 러시아 공습 영향 보도 제한",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+   "at": "2026-11-28T18:18:41.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "4332f341f942",
+   "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "ko": "러시아와 우크라이나가 에너지 인프라를 공격해 10명이 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+   "at": "2026-11-28T18:06:10.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "36226212355e",
+   "t": "Dozens reported killed in series of Myanmar air attacks",
+   "ko": "미얀마 공습으로 수십명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+   "at": "2026-11-28T17:29:28.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "2156ceea8d77",
+   "t": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "ko": "미얀마 결혼식장·학교 공습으로 수십명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-28T16:53:20.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "bf4858713455",
+   "t": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+   "ko": "NBC, 이스라엘에 대한 미국 군사 지원 중단 촉구 광고 중단",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+   "at": "2026-11-28T16:43:01.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "1982eddaed64",
+   "t": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+   "ko": "미얀마 결혼식장에서 발생한 치명적인 공습의 여파를 보여주는 영상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+   "at": "2026-11-28T15:59:08.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
   {
    "id": "f27884410446",
    "t": "Protesters against gender-based violence denounce 149 femicides in France",
@@ -191,6 +300,16 @@
     "Ukraine",
     "Germany"
    ]
+  },
+  {
+   "id": "66683e41449f",
+   "t": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+   "ko": "호르무즈 해협에서 수영하기: 전쟁으로 인해 간과된 환경 피해에 대한 루이스 퓨(Lewis Pugh)",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+   "at": "2026-11-28T12:00:00.000Z",
+   "ev": [],
+   "cc": []
   },
   {
    "id": "3842ecb85184",
@@ -974,6 +1093,38 @@
    "cc": []
   },
   {
+   "id": "b33ea9f735a0",
+   "t": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+   "ko": "홍역 사망자는 사상 최저치를 기록했지만 미국, 멕시코, 볼리비아는 퇴치 상태를 잃었습니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+   "at": "2026-11-27T12:00:00.000Z",
+   "ev": [
+    "mexico"
+   ],
+   "cc": [
+    "United States",
+    "Mexico",
+    "Bolivia"
+   ]
+  },
+  {
+   "id": "c1c9d14ac2b9",
+   "t": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+   "ko": "세계 뉴스 요약: 유엔 사무총장, 쿠웨이트 드론 공격, 기아 핫스팟, 코르도판 이주, 알바인, 코스타리카 입국 거부 비난",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+   "at": "2026-11-27T12:00:00.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Kuwait",
+    "Costa Rica",
+    "Italy"
+   ]
+  },
+  {
    "id": "54c15e57b47e",
    "t": "Ukraine: Residents brace for another difficult winter",
    "ko": "우크라이나: 주민들은 또 다른 어려운 겨울을 대비하고 있습니다",
@@ -1384,291 +1535,6 @@
    "ev": [],
    "cc": [
     "Hong Kong"
-   ]
-  },
-  {
-   "id": "f12611ab3436",
-   "t": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-   "ko": "최대 7,000톤을 싣고 있던 디젤 유조선이 이비자 인근에서 전복되어 1명이 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T22:01:22.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "d7d9a8aa2bad",
-   "t": "Nigeria faces rising election violence in run up to vote",
-   "ko": "나이지리아는 투표를 앞두고 선거 폭력 사태에 직면해 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/nigeria-faces-rising-election-violence-in-run-up-to-vote",
-   "at": "2026-11-26T21:21:46.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria",
-    "Egypt",
-    "Sierra Leone"
-   ]
-  },
-  {
-   "id": "a5a563c2a3a6",
-   "t": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-   "ko": "이란이 책임을 부인하자 쿠웨이트에서 공습으로 이탈리아인 2명이 사망했다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T21:17:53.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Kuwait",
-    "Iran",
-    "Germany"
-   ]
-  },
-  {
-   "id": "1dea00d32f91",
-   "t": "Iranian monarchists disrupt Paris event, highlighting bitter diaspora divide",
-   "ko": "이란 군주제, 파리 행사 방해, 극심한 디아스포라 분열 강조",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261126-iranian-monarchists-disrupt-paris-event-highlighting-bitter-diaspora-divide",
-   "at": "2026-11-26T21:09:22.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "France"
-   ]
-  },
-  {
-   "id": "a310de02a191",
-   "t": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
-   "ko": "이집트, 카이로 유조선 화재로 31명 사망…운전사 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31?traffic_source=rss",
-   "at": "2026-11-26T21:08:44.000Z",
-   "ev": [],
-   "cc": [
-    "Egypt"
-   ]
-  },
-  {
-   "id": "4ba519e556b7",
-   "t": "Bangladesh garment workers clash with police over low wages",
-   "ko": "방글라데시 의류노동자들, 저임금 문제로 경찰과 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/bangladesh-garment-workers-clash-with-police-over-low-wages?traffic_source=rss",
-   "at": "2026-11-26T21:04:39.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "d004e387b5f3",
-   "t": "Albania's youth are protesting in Flamingo Revolution, not leaving the country anymore",
-   "ko": "알바니아 청년들, 플라밍고 혁명에 항의하며 더 이상 나라 떠나지 않아",
-   "src": "DW",
-   "u": "https://www.dw.com/en/albania-s-youth-are-protesting-in-flamingo-revolution-not-leaving-the-country-anymore/a-80068939?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-26T20:44:00.000Z",
-   "ev": [],
-   "cc": [
-    "Albania"
-   ]
-  },
-  {
-   "id": "a3b796205dbc",
-   "t": "Albania's youth are protesting, no longer leaving the country",
-   "ko": "알바니아의 젊은이들이 시위를 벌이고 있으며 더 이상 나라를 떠나지 않습니다.",
-   "src": "DW",
-   "u": "https://www.dw.com/en/albania-s-youth-are-protesting-no-longer-leaving-the-country/a-80068939?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-26T20:44:00.000Z",
-   "ev": [],
-   "cc": [
-    "Albania"
-   ]
-  },
-  {
-   "id": "399a72f1d450",
-   "t": "Hamas weighs response after Israel kills 10 people in Gaza",
-   "ko": "하마스, 이스라엘 가자지구에서 10명 살해 후 대응 검토",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/hamas-weighs-response-after-israel-kills-10-people-in-gaza",
-   "at": "2026-11-26T20:35:23.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "dd9232b4eb99",
-   "t": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
-   "ko": "사우디 자잔(Jazan) 정유공장 공격으로 1명 사망, 운영 중단",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
-   "at": "2026-11-26T20:34:34.000Z",
-   "ev": [],
-   "cc": [
-    "Saudi Arabia",
-    "Nepal"
-   ]
-  },
-  {
-   "id": "719787b0c698",
-   "t": "Mexico seeks US talks about suspected SpaceX debris",
-   "ko": "멕시코, SpaceX 잔해 의심에 대해 미국과 대화 모색",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris?traffic_source=rss",
-   "at": "2026-11-26T20:31:50.000Z",
-   "ev": [
-    "mexico"
-   ],
-   "cc": [
-    "Mexico",
-    "United States"
-   ]
-  },
-  {
-   "id": "7cc65a12752c",
-   "t": "Trump urges Putin to end 'military aggression' in Europe",
-   "ko": "트럼프, 푸틴에 유럽 군사공격 중단 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe",
-   "at": "2026-11-26T20:10:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States",
-    "Russia",
-    "China"
-   ]
-  },
-  {
-   "id": "da65d8ebd966",
-   "t": "Why are winter rains forcing Palestinians in Gaza to flee again?",
-   "ko": "왜 겨울비로 인해 가자지구의 팔레스타인인들이 다시 도망칠 수밖에 없는 걸까요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again?traffic_source=rss",
-   "at": "2026-11-26T19:19:12.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "df38ed683bc9",
-   "t": "Judge strikes down Trump’s latest restrictions on US birthright citizenship",
-   "ko": "판사는 미국 출생 시민권에 대한 트럼프의 최근 제한을 파기했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship?traffic_source=rss",
-   "at": "2026-11-26T19:09:39.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "fcf159b69460",
-   "t": "Kushner explains the ‘good thing’ about Gaza’s destruction",
-   "ko": "쿠슈너는 가자 지구의 파괴에 대한 '좋은 점'을 설명합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/kushner-explains-the-good-thing-about-gazas-destruction?traffic_source=rss",
-   "at": "2026-11-26T18:30:36.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "ddd9768f2614",
-   "t": "Guinea-Bissau military leaders delay presidential election until 2028",
-   "ko": "기니비사우 군 지도자, 대선 2028년까지 연기",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years?traffic_source=rss",
-   "at": "2026-11-26T18:07:18.000Z",
-   "ev": [],
-   "cc": [
-    "Guinea-Bissau"
-   ]
-  },
-  {
-   "id": "db3c333a8700",
-   "t": "Syrian children continue learning amid the ruins of war in Idlib",
-   "ko": "시리아 어린이들은 이들리브의 전쟁 폐허 속에서도 계속 학습하고 있습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/syrian-children-continue-learning-amid-the-ruins-of-war-in-idlib?traffic_source=rss",
-   "at": "2026-11-26T17:32:21.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria"
-   ]
-  },
-  {
-   "id": "49e7127f5414",
-   "t": "How a teen’s death raises questions about Colombia’s security crackdown",
-   "ko": "십대의 죽음이 콜롬비아의 보안 단속에 대한 의문을 제기하는 방법",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown?traffic_source=rss",
-   "at": "2026-11-26T16:49:59.000Z",
-   "ev": [
-    "colombia"
-   ],
-   "cc": [
-    "Colombia"
-   ]
-  },
-  {
-   "id": "ad5279f11e86",
-   "t": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-   "ko": "쿠웨이트서 '드론 공격 잔해'로 이탈리아인 2명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-   "at": "2026-11-26T16:32:31.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Kuwait",
-    "Iran"
-   ]
-  },
-  {
-   "id": "184ed2e92675",
-   "t": "Nine injured, three critically, after Bangkok oil refinery explosion",
-   "ko": "방콕 정유공장 폭발로 9명 부상, 3명 중상",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T16:21:19.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "eecb98368d59",
-   "t": "Protests in Iraqi Kurdistan at plans for government in Baghdad to take over oil, border crossings",
-   "ko": "바그다드 정부가 석유를 장악하려는 계획에 반대하는 이라크 쿠르드족의 시위, 국경 통과",
-   "src": "DW",
-   "u": "https://www.dw.com/en/protests-in-iraqi-kurdistan-at-plans-for-government-in-baghdad-to-take-over-oil-border-crossings/a-80065994?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-26T16:13:00.000Z",
-   "ev": [],
-   "cc": [
-    "Iraq"
    ]
   }
  ]
