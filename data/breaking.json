@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:30:49.196Z",
+ "updated": "2026-11-29T03:15:30.264Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 10
   },
   "The Guardian": {
    "ok": false,
@@ -31,6 +31,77 @@
   }
  },
  "items": [
+  {
+   "id": "cfe289bba5c6",
+   "t": "Police officer set on fire during Albania protests",
+   "ko": "알바니아 시위 도중 경찰에 총격을 가함",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "at": "2026-11-29T01:47:57.000Z",
+   "ev": [],
+   "cc": [
+    "Albania"
+   ]
+  },
+  {
+   "id": "c06fc52607a2",
+   "t": "Men in Vienna rally against violence towards women",
+   "ko": "비엔나의 남성들은 여성에 대한 폭력에 반대하는 집회를 가졌습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+   "at": "2026-11-29T01:08:17.000Z",
+   "ev": [],
+   "cc": [
+    "Austria"
+   ]
+  },
+  {
+   "id": "e598cdefd904",
+   "t": "Can the US regain influence in the Sahel?",
+   "ko": "미국은 사헬 지역에서 영향력을 회복할 수 있을까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+   "at": "2026-11-29T00:49:29.000Z",
+   "ev": [
+    "sahel"
+   ],
+   "cc": [
+    "United States",
+    "Russia",
+    "China"
+   ]
+  },
+  {
+   "id": "06249cee5e7f",
+   "t": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+   "ko": "이란 전쟁 라이브: 예멘에서 전투가 계속되면서 호르무즈에서 유조선에 불이 붙었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+   "at": "2026-11-29T00:00:47.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Iran",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "9072a95d823b",
+   "t": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "ko": "이란, 이라크가 국경 단속 속에서 트럼프의 '도구'가 되지 말라고 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "at": "2026-11-28T23:57:47.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Iraq"
+   ]
+  },
   {
    "id": "079283ee3434",
    "t": "Afghan school rocked by deadly blast",
@@ -1409,132 +1480,6 @@
     "Russia",
     "China",
     "Iran"
-   ]
-  },
-  {
-   "id": "1cf14ec2e93b",
-   "t": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
-   "ko": "젤렌스키는 트럼프가 푸틴에게 '철수'를 촉구하자 러시아의 대규모 공격을 경고했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back?traffic_source=rss",
-   "at": "2026-11-27T02:14:25.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "656a441bf148",
-   "t": "Trump says the US has ‘close to 50%’ of world’s oil",
-   "ko": "트럼프 \"미국이 전 세계 석유 50% 가까이 보유하고 있다\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/trump-says-the-us-has-close-to-50-of-worlds-oil?traffic_source=rss",
-   "at": "2026-11-27T01:44:02.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "ca498d96b558",
-   "t": "Met Police ruined my life, says Kenyan man wrongly convicted over attack on UK couple",
-   "ko": "경찰이 내 인생을 망쳤다고 케냐 남성이 영국 부부를 폭행한 혐의로 유죄 판결을 받았다고 말했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T00:48:11.000Z",
-   "ev": [],
-   "cc": [
-    "Kenya",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "39bf977e2159",
-   "t": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-   "ko": "셰이크 하시나의 귀국 계획으로 방글라데시는 위기에 처했고 인도는 곤경에 빠졌습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T00:47:43.000Z",
-   "ev": [
-    "delhi"
-   ],
-   "cc": [
-    "Bangladesh",
-    "India"
-   ]
-  },
-  {
-   "id": "63523d7218be",
-   "t": "Inside Ukraine’s power crisis amid its war with Russia",
-   "ko": "러시아와의 전쟁으로 인한 우크라이나의 전력 위기",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/inside-ukraines-power-crisis-amid-its-war-with-russia?traffic_source=rss",
-   "at": "2026-11-27T00:46:19.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "3980a4e9d9d7",
-   "t": "Iran war live: Iran’s Araghchi calls deadly Kuwait attack ‘suspicious’",
-   "ko": "이란 전쟁 라이브: 이란 아라그치, 치명적인 쿠웨이트 공격 '의심스럽다'",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
-   "at": "2026-11-27T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Kuwait"
-   ]
-  },
-  {
-   "id": "92bd584fd1f0",
-   "t": "Georgian police clash with Turkiye’s Besiktas fans over Palestinian flag",
-   "ko": "그루지아 경찰, 팔레스타인 국기 놓고 투르키예 베식타스 팬들과 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag?traffic_source=rss",
-   "at": "2026-11-26T23:37:17.000Z",
-   "ev": [],
-   "cc": [
-    "Georgia",
-    "Turkey",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "aa11c033bf20",
-   "t": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
-   "ko": "이스라엘 정착민, 서안 지구 공격으로 팔레스타인 가족의 집 손상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss",
-   "at": "2026-11-26T23:07:36.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "17958f2a10f6",
-   "t": "My dad's watch stopped the moment he died - I found it in the ashes of Hong Kong tower fire",
-   "ko": "아버지의 시계는 돌아가시자마자 멈췄습니다. 홍콩 타워 화재의 잿더미 속에서 발견했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c6evr2y40v0jo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-26T23:03:16.000Z",
-   "ev": [],
-   "cc": [
-    "Hong Kong"
    ]
   }
  ]
