@@ -1,7 +1,62 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "news": {
   "ukraine": [
+   {
+    "date": "2026-11-28",
+    "text": "Ukraine restricts reporting on impact of Russian strikes",
+    "ko": "우크라이나, 러시아 공습 영향 보도 제한",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+    "ko": "러시아와 우크라이나가 에너지 인프라를 공격해 10명이 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Ukraine's expertise comes in handy for international drone alliances",
+    "ko": "우크라이나의 전문성은 국제 드론 동맹에 도움이 됩니다",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "More children reunited with their families amid war in Ukraine",
+    "ko": "우크라이나 전쟁 중 더 많은 어린이들이 가족과 재회했습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
+    "ko": "라이브: 모스크바가 밤새 공격을 차단하자 우크라이나는 레이저 기술로 러시아 드론을 격추했습니다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault"
+     }
+    ]
+   },
    {
     "date": "2026-11-27",
     "text": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
@@ -78,64 +133,42 @@
       "u": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "EU: Leaders fail to reach agreement on next budget after tense summit",
-    "ko": "EU: 지도자들은 긴장된 정상회담 이후 차기 예산에 대한 합의에 도달하지 못했습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261127-eu-leaders-fail-to-reach-agreement-on-next-budget-after-tense-summit"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Live: Trump calls on Putin to end all 'military aggression' against Europe",
-    "ko": "생방송: 트럼프, 푸틴에게 유럽에 대한 모든 '군사적 공격' 중단 촉구",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261127-live-trump-calls-on-putin-to-end-all-military-aggression-against-europe"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "France and Germany push for EU budget deal by year-end as far-right rise threatens Ukraine aid",
-    "ko": "프랑스와 독일, 극우파의 부상으로 우크라이나 지원 위협에 따라 연말까지 EU 예산 협상 추진",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261127-france-and-germany-push-for-eu-budget-deal-by-year-end-as-far-right-rise-threatens-ukraine-aid"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
-    "ko": "젤렌스키는 트럼프가 푸틴에게 '철수'를 촉구하자 러시아의 대규모 공격을 경고했다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Inside Ukraine’s power crisis amid its war with Russia",
-    "ko": "러시아와의 전쟁으로 인한 우크라이나의 전력 위기",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/inside-ukraines-power-crisis-amid-its-war-with-russia?traffic_source=rss"
-     }
-    ]
    }
   ],
   "sudan": [
+   {
+    "date": "2026-11-27",
+    "text": "Sudan's armed forces announces that they have recaptured the Khor Maganza area in Ad-Damazin, Blue Nile, two days after Rapid Support Forces and Sudan People's Liberation Movement–North claimed control of the area.",
+    "sources": [
+     {
+      "t": "Sudan Tribune",
+      "u": "https://sudantribune.com/article/321717"
+     }
+    ],
+    "ko": "수단군은 신속지원군(Rapid Support Forces)과 수단인민해방운동-노스(Sudan People's Liberation Movement-North)가 이 지역에 대한 통제권을 주장한 지 이틀 만에 블루나일강 아드다마진(Ad-Damazin)의 코르 마간자(Khor Maganza) 지역을 탈환했다고 발표했습니다."
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Sudan's lost generation: War is stealing the childhood of millions",
+    "ko": "수단의 잃어버린 세대: 전쟁은 수백만 명의 어린 시절을 훔치고 있습니다.",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-27",
+    "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+    "ko": "세계 뉴스 요약: 유엔 사무총장, 쿠웨이트 드론 공격, 기아 핫스팟, 코르도판 이주, 알바인, 코스타리카 입국 거부 비난",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/11/1168893"
+     }
+    ]
+   },
    {
     "date": "2026-11-25",
     "text": "Overnight RSF drone attacks kill 19 in Sudan",
@@ -234,42 +267,75 @@
       "u": "https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Displaced Darfur families face volatile winter as Sudan aid cuts bite",
-    "ko": "수단의 지원이 중단되면서 난민 다르푸르 가족들은 불안한 겨울을 맞이하고 있습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/11/22/displaced-from-darfur-sudan-families-face-volatile-winter-as-aid-cuts-loom?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-21",
-    "text": "Sudan’s elderly face hardship and heartbreak in a life of displacement",
-    "ko": "수단의 노인들은 실향민 생활 속에서 고난과 가슴 아픈 일을 겪습니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/21/sudans-elderly-face-hardship-and-heartbreak-in-a-life-of-displacement?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Sudan’s war leaves disabled children missing out on education",
-    "ko": "수단 내전으로 인해 장애 아동들이 교육 기회를 놓치게 되었습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/20/sudans-war-leaves-disabled-children-missing-out-on-education?traffic_source=rss"
-     }
-    ]
    }
   ],
   "iran": [
+   {
+    "date": "2026-11-28",
+    "text": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+    "ko": "이란, 쿠웨이트 공습으로 이탈리아군 사망 후 유럽의 전쟁 역할 지적",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+    "ko": "이란에서 해적판 알코올 중독으로 수십 명이 사망하고 중상을 입었습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+    "ko": "북유럽 대서양 항공편 중단 :이란 전쟁이 계속해서 항공을 타격하는 방법",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
+    "ko": "시리아 쿠르드족, 바그다드 지도자의 중앙통제권 주장에 항의",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
+    "ko": "이란 전쟁 라이브 : 이탈리아는 치명적인 쿠웨이트 공격의 드론이이란에서 만들어 졌다고 말합니다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-27",
+    "text": "US disables ship attempting to breach Iran blockade",
+    "ko": "미국, 이란 봉쇄 돌파 시도 선박 무력화",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-11-27",
     "text": "US military says it disabled merchant ship trying to breach Iran blockade",
@@ -335,72 +401,6 @@
       "u": "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Italians killed in Kuwait: Why is Iran denying responsibility?",
-    "ko": "쿠웨이트에서 사망한 이탈리아인: 이란은 왜 책임을 부인하는가?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Australia sanctions suspects in Iran-linked anti-Semitic attacks",
-    "ko": "호주, 이란과 연계된 반유대주의 공격 용의자 제재",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/australia-sanctions-suspects-in-iran-linked-anti-semitic-attacks?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Trump downplays Russia, China support for Iran during talks with US troops",
-    "ko": "트럼프, 미군과의 회담에서 이란에 대한 러시아·중국 지원 경시",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Iran war live: Iran’s Araghchi calls deadly Kuwait attack ‘suspicious’",
-    "ko": "이란 전쟁 라이브: 이란 아라그치, 치명적인 쿠웨이트 공격 '의심스럽다'",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "United States Central Command forces fire at and disable the Palau-flagged merchant vessel Pacific Archer in the Gulf of Oman for attempting to breach the blockade of Iranian ports.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
-     }
-    ],
-    "ko": "미국 중부사령부는 이란 항구의 봉쇄를 돌파하려던 오만 만에서 팔라우 국적 상선 퍼시픽 아처(Pacific Archer)호에 사격을 가해 무력화시켰다."
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Two Italian technicians working for Rheinmetall are killed and two other people are injured in a drone strike against a location in Kuwait. Iran has been blamed for the attack but denies responsibility.",
-    "sources": [
-     {
-      "t": "BBC News",
-      "u": "https://www.bbc.com/news/articles/c39w9y5dx4k5o"
-     }
-    ],
-    "ko": "Rheinmetall에서 근무하던 이탈리아 기술자 2명이 쿠웨이트에서 드론 공격을 받아 사망하고 2명이 부상을 입었습니다. 이란은 이번 공격의 배후로 지목됐지만 책임을 부인하고 있다."
    }
   ],
   "yemen": [
@@ -543,6 +543,109 @@
   ],
   "gaza": [
    {
+    "date": "2026-11-28",
+    "text": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as its employees.",
+    "sources": [
+     {
+      "t": "The Guardian",
+      "u": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+     },
+     {
+      "t": "The Independent",
+      "u": "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html"
+     }
+    ],
+    "ko": "국경없는의사회(MSF)는 이스라엘의 드론 공격으로 가자시티의 한 진료소에서 경비원 2명이 사망했다고 보고했습니다. 이스라엘은 이 남성들을 하마스 회원으로 식별했고 국경없는의사회는 그들을 직원으로 묘사했습니다."
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+    "ko": "가자지구 공격으로 국경없는의사회 직원 2명 사망 이스라엘과 하마스 연결",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+    "ko": "이스라엘 가자지구 공습으로 국경없는의사회 의료진 2명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "As Spain votes, what could change for Europe?",
+    "ko": "스페인이 투표를 하면 유럽에는 어떤 변화가 생길까요?",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+    "ko": "이스라엘 공습으로 가자지구 국경없는의사회 직원 2명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+    "ko": "이스라엘 가자지구 의료원 공습으로 직원 2명 사망 국경없는의사회",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Gaza’s chess players survive a genocide and rebuild a community",
+    "ko": "가자지구의 체스 선수들은 대량 학살에서 살아남아 지역 사회를 재건했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
+    "ko": "이스라엘, 국경 없는 의사회 가자 병원에 '직격탄'으로 직원 2명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Israel kills two MSF staff in targeted strike on Gaza clinic",
+    "ko": "이스라엘, 가자지구 병원 표적 공격으로 국경없는의사회 직원 2명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-11-27",
     "text": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
     "ko": "하마스 수장 마지막 아들, 이스라엘 가자지구 공습 탈출",
@@ -574,113 +677,6 @@
       "u": "https://www.aljazeera.com/news/2026/11/27/why-is-israel-celebrating-costa-ricas-ban-on-francesca-albanese?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Israeli attacks on women and girls meant ‘to destroy life’ in Gaza: Amnesty",
-    "ko": "가자지구 여성과 소녀들에 대한 이스라엘 공격, '생명 파괴' 의도: 국제앰네스티",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/israeli-attacks-on-women-and-girls-meant-to-destroy-life-in-gaza-amnesty?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Hamas weighs response after Israel kills 10 people in Gaza",
-    "ko": "하마스, 이스라엘 가자지구에서 10명 살해 후 대응 검토",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/hamas-weighs-response-after-israel-kills-10-people-in-gaza"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Why are winter rains forcing Palestinians in Gaza to flee again?",
-    "ko": "왜 겨울비로 인해 가자지구의 팔레스타인인들이 다시 도망칠 수밖에 없는 걸까요?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Kushner explains the ‘good thing’ about Gaza’s destruction",
-    "ko": "쿠슈너는 가자 지구의 파괴에 대한 '좋은 점'을 설명합니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/kushner-explains-the-good-thing-about-gazas-destruction?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Film shows testimonies of international doctors amid Gaza genocide",
-    "ko": "영화는 가자지구 학살 속에서 국제 의사들의 증언을 보여줍니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/film-shows-testimonies-of-international-doctors-amid-gaza-genocide?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-    "ko": "이스라엘 가자지구 공습으로 팔레스타인인 8명 중 하마스 정치관리와 아내 사망",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-25",
-    "text": "A Hamas security official, his wife, and two daughters, are killed in an Israeli airstrike on the Al-Shati refugee camp near Gaza City. Seven more Palestinians are also killed and several injured in other Israeli airstrikes.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/25/israeli-strike-kills-hamas-official-his-wife-and-children"
-     },
-     {
-      "t": "Al Jazeera 2",
-      "u": "https://aje.news/0x4p9q?update=5187000"
-     }
-    ],
-    "ko": "가자시티 인근 알샤티 난민 캠프에 대한 이스라엘의 공습으로 하마스 보안요원과 그의 아내, 두 딸이 사망했습니다. 이스라엘의 또 다른 공습으로 팔레스타인인 7명이 추가로 사망하고 여러 명이 부상당했습니다."
-   },
-   {
-    "date": "2026-11-25",
-    "text": "Israeli lawmakers advance October 7 inquiry opposed by Netanyahu",
-    "ko": "이스라엘 국회의원, 네타냐후 반대 10월 7일 조사 진행",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/israeli-lawmakers-advance-october-7-inquiry-opposed-by-netanyahu"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-25",
-    "text": "A Hamas security official, his wife, and two daughters, are killed in an Israeli airstrike on the Al-Shati refugee camp near Gaza City. Seven more Palestinians are also killed and several injured in more Israeli airstrikes.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/25/israeli-strike-kills-hamas-official-his-wife-and-children"
-     },
-     {
-      "t": "Al Jazeera 2",
-      "u": "https://aje.news/0x4p9q?update=5187000"
-     }
-    ],
-    "ko": "가자시티 인근 알샤티 난민 캠프에 대한 이스라엘의 공습으로 하마스 보안요원과 그의 아내, 두 딸이 사망했습니다. 이스라엘의 추가 공습으로 팔레스타인인 7명이 추가로 사망하고 여러 명이 부상당했습니다."
    }
   ],
   "delhi": [
@@ -819,6 +815,28 @@
   ],
   "westbank": [
    {
+    "date": "2026-11-28",
+    "text": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
+    "sources": [
+     {
+      "t": "AA",
+      "u": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
+     }
+    ],
+    "ko": "복면을 쓴 이스라엘 정착민 수십 명이 팔레스타인인 6명을 공격해 부상을 입히고, 다른 여러 명을 폭행하고, 가옥 3채를 탈취하고, 서안 지구의 라말라 근처 알 무가이르와 데이르 자리르에 있는 건물을 파괴했습니다. 팔레스타인인 5명이 알말하와 헤브론 인근에서 이스라엘 정착민에게 구타를 당해 병원에 입원했습니다."
+   },
+   {
+    "date": "2026-11-28",
+    "text": "War in the Middle East: Surge of violence in occupied West Bank",
+    "ko": "중동 전쟁: 점령된 서안지구에서 폭력사태 급증",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east-surge-of-violence-in-occupied-west-bank"
+     }
+    ]
+   },
+   {
     "date": "2026-11-26",
     "text": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
     "ko": "이스라엘 정착민, 서안 지구 공격으로 팔레스타인 가족의 집 손상",
@@ -925,28 +943,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/israel-investigates-west-bank-fires"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Israeli settlers attack several Palestinian villages in occupied West Bank",
-    "ko": "이스라엘 정착민들이 서안지구의 여러 팔레스타인 마을을 공격했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/22/israeli-settlers-attack-several-palestinian-villages-in-occupied-west-bank?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-21",
-    "text": "Impunity fuels surge in settler violence across occupied West Bank",
-    "ko": "불처벌로 인해 점령된 서안 지구에서 정착민 폭력이 급증",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/21/impunity-fuels-surge-in-settler-violence-across-occupied-west-bank?traffic_source=rss"
      }
     ]
    }
@@ -1144,6 +1140,50 @@
   ],
   "myanmar": [
    {
+    "date": "2026-11-28",
+    "text": "Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition National Unity Government.",
+    "sources": [
+     {
+      "t": "AFP",
+      "u": "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead"
+     }
+    ],
+    "ko": "목격자들과 야당인 국민연합정부(National Unity Government)에 따르면 미얀마군은 3일에 걸쳐 4차례의 공습을 감행해 샨 주, 라카인 주, 마그웨이 지역의 모바이에서 60명 이상의 사망자를 냈습니다."
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Dozens reported killed in series of Myanmar air attacks",
+    "ko": "미얀마 공습으로 수십명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "ko": "미얀마 결혼식장·학교 공습으로 수십명 사망",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+    "ko": "미얀마 결혼식장에서 발생한 치명적인 공습의 여파를 보여주는 영상",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-11-26",
     "text": "Myanmar refuses to comply with parts of ICJ genocide ruling",
     "ko": "미얀마, ICJ 대량 학살 판결 일부 준수 거부",
@@ -1228,50 +1268,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/video/inside-story/2026/11/20/what-are-the-implications-of-the-icj-rohingya-genocide-ruling?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Myanmar, China object to landmark ICJ ruling on Rohingya genocide",
-    "ko": "미얀마와 중국, 로힝야족 학살에 대한 ICJ 판결에 반대",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/20/myanmar-china-object-to-unfair-icj-genocide-ruling?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Myanmar genocide ruling: Rohingya say struggle for justice not over",
-    "ko": "미얀마 대량 학살 판결: 로힝야족, 정의를 위한 투쟁은 끝나지 않았다고 말함",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/myanmar-genocide-ruling-rohingya-say-struggle-for-justice-not-over/a-80003365?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling",
-    "ko": "'당신은 혼자가 아닐 것입니다': 대량학살 판결 후 로힝야 난민에게 총회 의장이 말했다",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/11/1168853"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "US reacts cautiously to Myanmar genocide ruling as EU praises ‘critical’ role of UN’s top court",
-    "ko": "EU가 유엔 최고 법원의 '중요한' 역할을 칭찬함에 따라 미국은 미얀마 대량 학살 판결에 조심스럽게 반응합니다.",
-    "sources": [
-     {
-      "t": "The Guardian",
-      "u": "https://www.theguardian.com/law/2026/nov/20/us-eu-reaction-myanmar-rohingya-genocide-icj-ruling-trump-international-law"
      }
     ]
    }
@@ -2162,6 +2158,17 @@
   ],
   "syria": [
    {
+    "date": "2026-11-28",
+    "text": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
+    "ko": "시리아 쿠르드족, 바그다드 지도자의 중앙통제권 주장에 항의",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control"
+     }
+    ]
+   },
+   {
     "date": "2026-11-26",
     "text": "Syrian children continue learning amid the ruins of war in Idlib",
     "ko": "시리아 어린이들은 이들리브의 전쟁 폐허 속에서도 계속 학습하고 있습니다",
@@ -2279,17 +2286,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/11/14/explosion-near-syrias-capital-kills-father-and-child?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-14",
-    "text": "Deadly car bomb blast kills two near Syria’s capital",
-    "ko": "시리아 수도 근처에서 치명적인 차량 폭탄 폭발로 2명이 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/14/deadly-car-bomb-blast-kills-two-near-syrias-capital?traffic_source=rss"
      }
     ]
    }
@@ -2712,6 +2708,17 @@
   "mexico": [
    {
     "date": "2026-11-27",
+    "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+    "ko": "홍역 사망자는 사상 최저치를 기록했지만 미국, 멕시코, 볼리비아는 퇴치 상태를 잃었습니다.",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-27",
     "text": "The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration to receive information about members of organized crime and officials allegedly linked to them.",
     "sources": [
      {
@@ -2830,17 +2837,6 @@
       "u": "https://www.aljazeera.com/news/2026/11/22/eleven-killed-in-burst-of-violence-during-mexican-cartel-leaders-capture?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-21",
-    "text": "Four soldiers and 16 gunmen are killed in a shootout amid a federal operation by the Mexican Army in Guasave, Sinaloa, leading to the arrest of a cartel leader.",
-    "sources": [
-     {
-      "t": "Meganoticias",
-      "u": "https://www.meganoticias.mx/cdmx/noticia/suman-20-muertos-por-enfrentamientos-en-guasave/791118"
-     }
-    ],
-    "ko": "시날로아주 구아사베에서 멕시코군이 연방군 작전을 펼치던 중 총격전이 벌어져 군인 4명과 무장괴한 16명이 사망하고 카르텔 지도자가 체포됐다."
    }
   ],
   "afpak": [
@@ -3022,13 +3018,13 @@
  "tallies": {
   "ukraine": {
    "cum": "369,028–827,000+",
-   "cur": "50,611",
+   "cur": "51,757",
    "year": "2026",
    "page": "Russo-Ukrainian war"
   },
   "sudan": {
    "cum": "1,521,000+",
-   "cur": "12,799",
+   "cur": "13,302",
    "year": "2026",
    "page": "Sudanese Civil War"
   },
@@ -3040,121 +3036,121 @@
   },
   "yemen": {
    "cum": "385,000+",
-   "cur": "11,416",
+   "cur": "12,343",
    "year": "2026",
    "page": "Yemeni civil war (2014–present)"
   },
   "myanmar": {
    "cum": "214,000+",
-   "cur": "9,832",
+   "cur": "9,946",
    "year": "2026",
    "page": "Myanmar conflict"
   },
   "drc": {
    "cum": "219,700+",
-   "cur": "4,152",
+   "cur": "4,263",
    "year": "2026",
    "page": "Congolese Civil War (disambiguation)"
   },
   "afpak": {
    "cum": "380,000–2,805,000+",
-   "cur": "6,321",
+   "cur": "6,325",
    "year": "2026",
    "page": "Afghan conflict"
   },
   "ethiopia": {
    "cum": "500,000–616,300+",
-   "cur": "6,836",
+   "cur": "7,015",
    "year": "2026",
    "page": "Ethiopian civil war (disambiguation)"
   },
   "sahel": {
    "cum": "488,500+",
-   "cur": "21,535",
+   "cur": "21,937",
    "year": "2026",
    "page": "Insurgency in the Maghreb (2002–present)"
   },
   "gaza": {
    "cum": "254,000–263,000+",
-   "cur": "12,007",
+   "cur": "12,051",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "lebanon": {
    "cum": "254,000–263,000+",
-   "cur": "12,007",
+   "cur": "12,051",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "haiti": {
    "cum": "26,300+",
-   "cur": "2,975",
+   "cur": "3,093",
    "year": "2026",
    "page": "Haitian crisis (2018–present)"
   },
   "somalia": {
    "cum": "376,200–1,000,000+",
-   "cur": "6,680",
+   "cur": "6,805",
    "year": "2026",
    "page": "Somali Civil War"
   },
   "nigeria": {
    "cum": "107,300+",
-   "cur": "3,620",
+   "cur": "3,650",
    "year": "2026",
    "page": "Communal conflicts in Nigeria"
   },
   "syria": {
    "cum": "664,800+",
-   "cur": "1,778",
+   "cur": "1,817",
    "year": "2026",
    "page": "Aftermath of the Syrian civil war"
   },
   "westbank": {
    "cum": "254,000–263,000+",
-   "cur": "12,007",
+   "cur": "12,051",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "mexico": {
    "cum": "358,000–417,000",
-   "cur": "6,593",
+   "cur": "6,734",
    "year": "2026",
    "page": "Mexican drug war"
   },
   "colombia": {
    "cum": "460,300+",
-   "cur": "1,852",
+   "cur": "1,888",
    "year": "2026",
    "page": "Colombian conflict"
   },
   "mozambique": {
    "cum": "7,800+",
-   "cur": "522",
+   "cur": "554",
    "year": "2026",
    "page": "Insurgency in Cabo Delgado"
   },
   "southsudan": {
    "cum": "1,521,000+",
-   "cur": "12,799",
+   "cur": "13,302",
    "year": "2026",
    "page": "Sudanese Civil War"
   },
   "cameroon": {
    "cum": "11,000+",
-   "cur": "1,719",
+   "cur": "1,751",
    "year": "2026",
    "page": "Cameroonian Civil War (disambiguation)"
   },
   "balochistan": {
    "cum": "23,100+",
-   "cur": "1,565",
+   "cur": "1,765",
    "year": "2026",
    "page": "Terrorism in Pakistan"
   },
   "benin": {
    "cum": "488,500+",
-   "cur": "21,535",
+   "cur": "21,937",
    "year": "2026",
    "page": "Insurgency in the Maghreb (2002–present)"
   }
