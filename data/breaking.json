@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-29T12:12:23.629Z",
+ "updated": "2026-11-29T20:41:44.378Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 4
+   "n": 6
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 9
   },
   "The Guardian": {
    "ok": false,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "France 24": {
    "ok": true,
-   "n": 10
+   "n": 5
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,229 @@
   }
  },
  "items": [
+  {
+   "id": "6d1c87995dfe",
+   "t": "Estonia - Closing the Russian Border: Fair or Folly?",
+   "ko": "에스토니아 - 러시아 국경 폐쇄: 공정한가 아니면 어리석은가?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
+   "at": "2026-11-29T20:20:21.000Z",
+   "ev": [],
+   "cc": [
+    "Estonia",
+    "Russia"
+   ]
+  },
+  {
+   "id": "a7095252d690",
+   "t": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "ko": "파키스탄 남서부서 무장괴한들, 석탄 광부 11명 사살",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "at": "2026-11-29T20:17:47.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "8f34ca054ccc",
+   "t": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+   "ko": "과테말라 내전 당시 잔혹행위 혐의로 전직 대령 체포",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+   "at": "2026-11-29T19:34:45.000Z",
+   "ev": [],
+   "cc": [
+    "Guatemala"
+   ]
+  },
+  {
+   "id": "3af807cbea55",
+   "t": "War of words: Israel’s ‘Jewish terrorism’ debate",
+   "ko": "말의 전쟁: 이스라엘의 '유대인 테러리즘' 논쟁",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+   "at": "2026-11-29T19:30:23.000Z",
+   "ev": [
+    "gaza",
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "68eb24c76ecd",
+   "t": "Saudi-led coalition urges Houthis to return to negotiations",
+   "ko": "사우디 주도 연합군, 후티 반군에 협상 복귀 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+   "at": "2026-11-29T19:14:13.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "7bb9fd971189",
+   "t": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
+   "ko": "시리아 다마스쿠스에서 전쟁 잔해를 예술과 희망의 상징으로 바꾸는 작업",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
+   "at": "2026-11-29T17:43:45.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria"
+   ]
+  },
+  {
+   "id": "1d57d035ac9b",
+   "t": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+   "ko": "구조대원들이 그리스 크레타 섬에서 1,000명이 넘는 난민과 이주민을 구출했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+   "at": "2026-11-29T17:35:01.000Z",
+   "ev": [],
+   "cc": [
+    "Greece"
+   ]
+  },
+  {
+   "id": "f6dcc51e086a",
+   "t": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
+   "ko": "파키스탄, 방어 강화 위해 사우디아라비아에 군대 파견",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+   "at": "2026-11-29T17:34:13.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "cc903cae5edf",
+   "t": "Myanmar air raids kill at least 70 civilians, including children",
+   "ko": "미얀마 공습으로 어린이 포함 민간인 최소 70명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+   "at": "2026-11-29T17:32:53.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "a655c3bd5e68",
+   "t": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+   "ko": "이스라엘 정치인, 알아크사에 유대인 사원 건립 약속",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+   "at": "2026-11-29T17:20:51.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "76369970e495",
+   "t": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
+   "ko": "이스라엘 극우 장관, 팔레스타인에 대한 '역사적' 최초의 사형 선고를 환영",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
+   "at": "2026-11-29T16:46:57.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "2374ce6bf6b2",
+   "t": "Canadian FM: We’re entering this new world in a position of strength",
+   "ko": "Canadian FM: 우리는 강력한 위치에서 이 새로운 세계에 들어서고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+   "at": "2026-11-29T16:04:53.000Z",
+   "ev": [],
+   "cc": [
+    "Canada",
+    "United States"
+   ]
+  },
+  {
+   "id": "76086d354142",
+   "t": "Israeli settlers assault Spanish journalist as troops stand by",
+   "ko": "이스라엘 정착민, 군대 대기 중 스페인 기자 폭행",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+   "at": "2026-11-29T15:58:52.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Spain"
+   ]
+  },
+  {
+   "id": "7e30d460fa6f",
+   "t": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+   "ko": "러시아는 계속해서 치명적인 공격으로 우크라이나를 공격하고 있으며 키예프는 드론 공격을 계속하고 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
+   "at": "2026-11-29T15:10:56.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "6dead00c43de",
+   "t": "Switzerland votes to ease strict arms export rules",
+   "ko": "스위스, 엄격한 무기수출 규제 완화안 표결",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-29T14:09:46.000Z",
+   "ev": [],
+   "cc": [
+    "Switzerland"
+   ]
+  },
+  {
+   "id": "878e919a6305",
+   "t": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+   "ko": "가자지구 병원 파업으로 국경없는의사회 직원 2명이 사망한 것에 유엔 구호단장이 '분노'했다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+   "at": "2026-11-29T12:00:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
   {
    "id": "1632ae82580d",
    "t": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
@@ -245,6 +468,18 @@
    "at": "2026-11-29T06:55:54.000Z",
    "ev": [],
    "cc": []
+  },
+  {
+   "id": "502b17e14001",
+   "t": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+   "ko": "본다이 비치 총격 영웅, 호주 최고 용기 영예 수상",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-29T05:44:25.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
   },
   {
    "id": "cfe289bba5c6",
@@ -1010,354 +1245,6 @@
    "cc": [
     "Ukraine",
     "Russia"
-   ]
-  },
-  {
-   "id": "0527ff8c8975",
-   "t": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-   "ko": "하마스 수장 마지막 아들, 이스라엘 가자지구 공습 탈출",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-   "at": "2026-11-27T20:18:45.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "f15707cb84bf",
-   "t": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-   "ko": "이스라엘, 하마스 수장 알 하야의 아들이 파업에서 살아남는 동안 가자지구에서 4명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-   "at": "2026-11-27T19:53:25.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "5e6bff051036",
-   "t": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "ko": "전쟁에 지쳤지만 물러날 기미가 보이지 않는 키예프는 또 다른 혹독한 겨울을 맞이하고 있습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T18:42:50.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0f2496ba9c92",
-   "t": "'From bad to catastrophic: Iran's justice system was already unfair for many decades'",
-   "ko": "'나쁜 것에서 재앙으로: 이란의 사법 제도는 이미 수십 년 동안 불공평했습니다'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/from-bad-to-catastrophic-iran-s-justice-system-was-already-unfair-for-many-decades",
-   "at": "2026-11-27T18:18:46.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Israel"
-   ]
-  },
-  {
-   "id": "15078c8b6a4a",
-   "t": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "ko": "젤렌스키, BBC 인터뷰에서 트럼프-푸틴 우정 '이상하다' 비판",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T18:00:40.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States",
-    "Russia"
-   ]
-  },
-  {
-   "id": "b79f0bbf66fc",
-   "t": "Uganda to withdraw troops from DR Congo town after army chief's threat sparks row",
-   "ko": "우간다, DR 콩고에서 군대 철수 예정",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row",
-   "at": "2026-11-27T17:56:28.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Uganda",
-    "Democratic Republic of the Congo"
-   ]
-  },
-  {
-   "id": "2e463f3bfba7",
-   "t": "Spanish rescuers treat migrants as hundreds arrive in Canary Islands",
-   "ko": "카나리아 제도에 도착한 수백 명의 이주민들을 스페인 구조대원들이 치료하고 있다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spanish-rescuers-treat-migrants-as-hundreds-arrive-in-canary-islands?traffic_source=rss",
-   "at": "2026-11-27T17:44:50.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "dcf7b64d29fc",
-   "t": "Kyiv offers Black Sea ceasefire to protect grain exports",
-   "ko": "키예프, 곡물 수출 보호를 위해 흑해 휴전 제안",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-   "at": "2026-11-27T17:44:33.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": []
-  },
-  {
-   "id": "1ec37a1640c8",
-   "t": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
-   "ko": "메카 조약 동맹국, 사우디아라비아에 대한 '가증스러운' 후티 공격 비난",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss",
-   "at": "2026-11-27T17:41:24.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Pakistan",
-    "Turkey"
-   ]
-  },
-  {
-   "id": "78806246067f",
-   "t": "Spain races to stop oil spill after ship capsizes off Ibiza",
-   "ko": "스페인, 이비자섬에서 선박 전복 후 기름 유출 막기 위해 노력",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-spain-races-to-stop-oil-spill-after-ship-capsizes-off-ibiza",
-   "at": "2026-11-27T17:35:36.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "403492eb8010",
-   "t": "French far-left candidate Mélenchon demands ‘thorough overhaul’ of Germany ties",
-   "ko": "프랑스 극좌 후보 멜랑숑, 독일 관계 '철저한 재검토' 요구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261127-french-far-left-candidate-m%C3%A9lenchon-demands-thorough-overhaul-germany-ties",
-   "at": "2026-11-27T17:31:15.000Z",
-   "ev": [],
-   "cc": [
-    "France",
-    "Germany"
-   ]
-  },
-  {
-   "id": "d27e2cb7c270",
-   "t": "OM - Levski Sofia: A night of violence disrupts Marseille match",
-   "ko": "OM - Levski Sofia: 폭력의 밤이 마르세유 경기를 방해했습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-om-levski-sofia-a-night-of-violence-disrupts-marseille-match",
-   "at": "2026-11-27T17:29:48.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "5ffdbf1d63d5",
-   "t": "Kenyan doomsday cult leader convicted over further 123 deaths",
-   "ko": "123명 추가 사망, 케냐 최후 심판 종교 지도자 유죄 판결",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T17:19:31.000Z",
-   "ev": [],
-   "cc": [
-    "Kenya"
-   ]
-  },
-  {
-   "id": "4f350440cb77",
-   "t": "‘Bear trap’: Ukraine hails new operation as Russian casualties mount",
-   "ko": "'곰 함정': 러시아 사상자가 늘어나면서 우크라이나는 새로운 작전을 환영합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory?traffic_source=rss",
-   "at": "2026-11-27T17:13:46.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "685ae7cabf77",
-   "t": "Sierra Leone: Maternal deaths fall as healthcare improves, but challenges remain",
-   "ko": "시에라리온: 의료 서비스가 개선되면서 산모 사망률이 감소했지만 여전히 어려움은 남아 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-sierra-leone-maternal-deaths-fall-as-healthcare-improves-but-challenges-remain",
-   "at": "2026-11-27T16:37:04.000Z",
-   "ev": [],
-   "cc": [
-    "Sierra Leone"
-   ]
-  },
-  {
-   "id": "979655dea0cf",
-   "t": "Nigeria: Political violence and attacks on candidates raise fears ahead of January elections",
-   "ko": "나이지리아: 1월 선거를 앞두고 정치적 폭력과 후보자에 대한 공격으로 우려 커져",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-nigeria-political-violence-and-attacks-on-candidates-raise-fears-ahead-of-january-elections",
-   "at": "2026-11-27T16:25:05.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "54f6034c0262",
-   "t": "Trump backs Iraqi PM’s oil smuggling crackdown",
-   "ko": "트럼프, 이라크 총리의 석유 밀수 단속 지지",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown?traffic_source=rss",
-   "at": "2026-11-27T16:13:07.000Z",
-   "ev": [],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "e1212864477a",
-   "t": "French student protests: A 'very bizarre' government response",
-   "ko": "프랑스 학생 시위: '아주 기괴한' 정부의 대응",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-student-movement-in-france-the-situation-has-varied-greatly-from-one-school-to-another",
-   "at": "2026-11-27T16:04:13.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "eb3496dcbe29",
-   "t": "Funeral prayers held for 31 victims of Egypt tanker crash",
-   "ko": "이집트 유조선 추락 희생자 31명 추모 기도회",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/funeral-prayers-held-for-31-victims-of-egypt-tanker-crash?traffic_source=rss",
-   "at": "2026-11-27T15:07:22.000Z",
-   "ev": [],
-   "cc": [
-    "Egypt"
-   ]
-  },
-  {
-   "id": "5a725da43c65",
-   "t": "Japan's radical past: Retracing the far-left groups of the 1970s",
-   "ko": "일본의 급진적인 과거: 1970년대 극좌파 그룹을 되돌아보며",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/revisited/20261127-japan-radical-past-retracing-far-left-groups-1970s",
-   "at": "2026-11-27T14:33:04.000Z",
-   "ev": [],
-   "cc": [
-    "Japan"
-   ]
-  },
-  {
-   "id": "b40d58cfc13f",
-   "t": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-   "ko": "노르웨이 항공 연료비 때문에 파산 신청한 노르웨이 애틀랜틱 항공사",
-   "src": "DW",
-   "u": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-27T14:20:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Norway"
-   ]
-  },
-  {
-   "id": "6130e75798de",
-   "t": "Why is Israel celebrating Costa Rica’s ban on Francesca Albanese?",
-   "ko": "이스라엘이 코스타리카의 프란체스카 알바니스 금지를 축하하는 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/why-is-israel-celebrating-costa-ricas-ban-on-francesca-albanese?traffic_source=rss",
-   "at": "2026-11-27T14:17:25.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Costa Rica",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "87e111af2998",
-   "t": "Duterte's ICC trial: What is at stake for the Philippines?",
-   "ko": "두테르테의 ICC 재판: 필리핀에는 무엇이 걸려 있는가?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/duterte-s-icc-trial-what-is-at-stake-for-the-philippines/a-80075657?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-27T13:23:00.000Z",
-   "ev": [],
-   "cc": [
-    "Philippines"
-   ]
-  },
-  {
-   "id": "f94903c06971",
-   "t": "Famine expect to rise due to global conflict, El Nino, warns UN",
-   "ko": "UN은 엘니뇨로 인해 기근이 증가할 것이라고 경고했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un?traffic_source=rss",
-   "at": "2026-11-27T13:16:28.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "8205fcb3f46b",
-   "t": "Risks of child marriage in Iran complicated by war",
-   "ko": "전쟁으로 복잡해진 이란의 조혼 위험",
-   "src": "DW",
-   "u": "https://www.dw.com/en/risks-of-child-marriage-in-iran-complicated-by-war/a-80075473?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-27T13:06:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "177559cd40ac",
-   "t": "In Iran, child marriage risks complicated by war",
-   "ko": "이란에서는 전쟁으로 인해 조혼 위험이 복잡해졌습니다.",
-   "src": "DW",
-   "u": "https://www.dw.com/en/in-iran-child-marriage-risks-complicated-by-war/a-80075473?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-27T13:06:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
    ]
   }
  ]
