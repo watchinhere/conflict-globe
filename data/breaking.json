@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-29T03:15:30.264Z",
+ "updated": "2026-11-29T12:12:23.629Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 4
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 10
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -19,18 +19,233 @@
   },
   "France 24": {
    "ok": true,
-   "n": 12
+   "n": 10
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 1
   },
   "NPR": {
    "ok": true,
-   "n": 2
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "1632ae82580d",
+   "t": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+   "ko": "파키스탄, 후티 반군 공격에 방어 강화 위해 사우디아라비아에 병력 파견",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "at": "2026-11-29T11:29:44.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "42a16d6c8545",
+   "t": "Reconstruction: How America rewrote the end of slavery",
+   "ko": "재건: 미국이 노예 제도의 종말을 어떻게 다시 썼는가",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
+   "at": "2026-11-29T11:26:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "ec1e584e669e",
+   "t": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+   "ko": "모스크바가 마을을 점령하겠다고 주장하자 러시아가 우크라이나를 공격해 3명이 사망했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+   "at": "2026-11-29T10:50:38.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "da4ea8399cff",
+   "t": "Bondi Beach attack hero receives Australia’s highest bravery award",
+   "ko": "본다이 비치 테러 영웅, 호주 최고의 용기상 수상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+   "at": "2026-11-29T10:38:29.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "3c49d5f25bb8",
+   "t": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+   "ko": "미얀마 민족주의자, 로힝야족 학살에 대한 ICJ 판결에 항의",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+   "at": "2026-11-29T10:35:29.000Z",
+   "ev": [
+    "myanmar",
+    "rohingya"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "3719d8e29c3f",
+   "t": "Israeli West Bank settler industries are strangling the Palestinian economy",
+   "ko": "이스라엘 서안지구 정착민 산업이 팔레스타인 경제를 옥죄고 있다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+   "at": "2026-11-29T10:29:24.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "03d9a7320169",
+   "t": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+   "ko": "파키스탄, 예멘 후티 반군이 홍해 항구 위협하자 사우디아라비아에 군대 파견",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+   "at": "2026-11-29T10:27:14.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "7da30ccdda05",
+   "t": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+   "ko": "파키스탄, 후티 반군 방어 강화 위해 사우디아라비아에 병력 파견",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+   "at": "2026-11-29T10:19:27.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "7288d00cb277",
+   "t": "Philippine families seek justice as Duterte’s ICC trial set to open",
+   "ko": "두테르테의 ICC 재판이 열리자 필리핀 가족들은 정의를 추구한다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+   "at": "2026-11-29T10:15:23.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "d9303cb88aa8",
+   "t": "Spaniards vote in contentious election that could see far-right gains",
+   "ko": "스페인 사람들, 극우파의 이득을 볼 수 있는 논쟁적인 선거에서 투표",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+   "at": "2026-11-29T09:38:16.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "687b3288004f",
+   "t": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
+   "ko": "사진으로 보는 한 주: 폭력에 맞서 여성들이 행진하고, EU 회담이 긴장 상태로 변하고, 후티 반군이 사우디 석유를 공격합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
+   "at": "2026-11-29T09:34:24.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia",
+    "Canada"
+   ]
+  },
+  {
+   "id": "bec6f8e9c293",
+   "t": "Saudi-led coalition strikes Houthi targets in Yemen",
+   "ko": "사우디 주도 연합군, 예멘 후티 반군 공습",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+   "at": "2026-11-29T09:05:49.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "1d5cc63f9b6d",
+   "t": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+   "ko": "젤렌스키는 러시아 선박 피격 이후 우크라이나는 리비아의 주권을 존중한다고 말했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+   "at": "2026-11-29T08:30:03.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Libya",
+    "Russia"
+   ]
+  },
+  {
+   "id": "15b2b8366b7c",
+   "t": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+   "ko": "미니애폴리스에서 공격을 받은 소말리아계 미국인 우버 운전기사가 부상으로 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+   "at": "2026-11-29T07:13:32.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia"
+   ]
+  },
+  {
+   "id": "fff2fd75fb9a",
+   "t": "Is there still hope for democracy in the Middle East?",
+   "ko": "중동에는 아직도 민주주의에 대한 희망이 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
+   "at": "2026-11-29T07:11:21.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "59da00214aac",
+   "t": "Beach Boys frontman and co-founder Mike Love dies at 85",
+   "ko": "비치 보이스(Beach Boys)의 프론트맨이자 공동 창립자인 마이크 러브(Mike Love)가 85세의 나이로 사망했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+   "at": "2026-11-29T06:55:54.000Z",
+   "ev": [],
+   "cc": []
+  },
   {
    "id": "cfe289bba5c6",
    "t": "Police officer set on fire during Albania protests",
@@ -101,6 +316,16 @@
     "Iran",
     "Iraq"
    ]
+  },
+  {
+   "id": "7186a651a466",
+   "t": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "ko": "'그들은 계속 살인했다': 폭력적인 마약 전쟁의 기억을 다시 여는 전 대통령 살인 재판",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-28T23:14:55.000Z",
+   "ev": [],
+   "cc": []
   },
   {
    "id": "079283ee3434",
@@ -1132,353 +1357,6 @@
     "iran"
    ],
    "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "a1d836995afa",
-   "t": "Saudi strike kills ’11 civilians’ in Yemen’s Taiz: Houthi media",
-   "ko": "사우디 공습으로 예멘 타이즈에서 '민간인 11명' 사망: 후티 미디어",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media?traffic_source=rss",
-   "at": "2026-11-27T12:00:22.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "2117cc9140c3",
-   "t": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-   "ko": "16일간의 활동: 유엔난민기구(UNHCR)는 중요한 보호 활동에 대한 자금을 대폭 삭감할 것을 경고합니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-   "at": "2026-11-27T12:00:00.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": []
-  },
-  {
-   "id": "b33ea9f735a0",
-   "t": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-   "ko": "홍역 사망자는 사상 최저치를 기록했지만 미국, 멕시코, 볼리비아는 퇴치 상태를 잃었습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168894",
-   "at": "2026-11-27T12:00:00.000Z",
-   "ev": [
-    "mexico"
-   ],
-   "cc": [
-    "United States",
-    "Mexico",
-    "Bolivia"
-   ]
-  },
-  {
-   "id": "c1c9d14ac2b9",
-   "t": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-   "ko": "세계 뉴스 요약: 유엔 사무총장, 쿠웨이트 드론 공격, 기아 핫스팟, 코르도판 이주, 알바인, 코스타리카 입국 거부 비난",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168893",
-   "at": "2026-11-27T12:00:00.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Kuwait",
-    "Costa Rica",
-    "Italy"
-   ]
-  },
-  {
-   "id": "54c15e57b47e",
-   "t": "Ukraine: Residents brace for another difficult winter",
-   "ko": "우크라이나: 주민들은 또 다른 어려운 겨울을 대비하고 있습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-ukraine-residents-brace-for-another-difficult-winter",
-   "at": "2026-11-27T11:54:15.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "ae655af5ec45",
-   "t": "Italians killed in Kuwait: Why is Iran denying responsibility?",
-   "ko": "쿠웨이트에서 사망한 이탈리아인: 이란은 왜 책임을 부인하는가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss",
-   "at": "2026-11-27T11:51:26.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Kuwait",
-    "Iran"
-   ]
-  },
-  {
-   "id": "0eafa25075e3",
-   "t": "Kuwait: Two Italians killed in drone attack",
-   "ko": "쿠웨이트: 드론 공격으로 이탈리아인 2명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-kuwait-two-italians-killed-in-drone-attack",
-   "at": "2026-11-27T11:45:48.000Z",
-   "ev": [],
-   "cc": [
-    "Kuwait",
-    "Italy"
-   ]
-  },
-  {
-   "id": "f960c2889409",
-   "t": "Russia’s hybrid war on Europe evolving, but failing: IISS",
-   "ko": "유럽에 대한 러시아의 하이브리드 전쟁이 진화하고 있지만 실패함: IISS",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss?traffic_source=rss",
-   "at": "2026-11-27T11:44:46.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "2b6d682a4328",
-   "t": "EU: Leaders fail to reach agreement on next budget after tense summit",
-   "ko": "EU: 지도자들은 긴장된 정상회담 이후 차기 예산에 대한 합의에 도달하지 못했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-eu-leaders-fail-to-reach-agreement-on-next-budget-after-tense-summit",
-   "at": "2026-11-27T11:42:43.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "France"
-   ]
-  },
-  {
-   "id": "8690dea523ca",
-   "t": "Old wounds reopen as Kyrgyzstan’s Osh embraces a new urban project",
-   "ko": "키르기스스탄의 오쉬(Osh)가 새로운 도시 프로젝트를 수용하면서 오래된 상처가 다시 ​​시작됩니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/11/27/old-wounds-reopen-as-kyrgyzstans-osh-embraces-a-new-urban-project?traffic_source=rss",
-   "at": "2026-11-27T11:35:34.000Z",
-   "ev": [],
-   "cc": [
-    "Kyrgyzstan"
-   ]
-  },
-  {
-   "id": "59205f400da5",
-   "t": "Israeli attacks on women and girls meant ‘to destroy life’ in Gaza: Amnesty",
-   "ko": "가자지구 여성과 소녀들에 대한 이스라엘 공격, '생명 파괴' 의도: 국제앰네스티",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/israeli-attacks-on-women-and-girls-meant-to-destroy-life-in-gaza-amnesty?traffic_source=rss",
-   "at": "2026-11-27T11:15:03.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "772b2a083c68",
-   "t": "Spain general election 2026: Could Sánchez lose power?",
-   "ko": "2026년 스페인 총선: 산체스가 권력을 잃을 수도 있을까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261127-spain-general-election-2026-could-s%C3%A1nchez-lose-power",
-   "at": "2026-11-27T10:46:41.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "4dc1a8ffe2d4",
-   "t": "Australia sanctions suspects in Iran-linked anti-Semitic attacks",
-   "ko": "호주, 이란과 연계된 반유대주의 공격 용의자 제재",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/australia-sanctions-suspects-in-iran-linked-anti-semitic-attacks?traffic_source=rss",
-   "at": "2026-11-27T10:31:20.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "bf3ef2791b06",
-   "t": "Clashes mar European games as Macron condemns violence",
-   "ko": "마크롱이 폭력을 규탄하면서 유럽 경기를 방해하는 충돌",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T10:24:24.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "83250d3e00bd",
-   "t": "Live: Trump calls on Putin to end all 'military aggression' against Europe",
-   "ko": "생방송: 트럼프, 푸틴에게 유럽에 대한 모든 '군사적 공격' 중단 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261127-live-trump-calls-on-putin-to-end-all-military-aggression-against-europe",
-   "at": "2026-11-27T10:22:42.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States",
-    "Russia"
-   ]
-  },
-  {
-   "id": "308839ce4665",
-   "t": "Why is India so afraid of Pakistan's new Netflix series?",
-   "ko": "인도는 왜 파키스탄의 새로운 Netflix 시리즈를 그토록 두려워합니까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/press-review/20261127-why-is-india-so-afraid-of-pakistan-s-new-netflix-series",
-   "at": "2026-11-27T09:56:52.000Z",
-   "ev": [],
-   "cc": [
-    "India",
-    "Pakistan",
-    "Kashmir"
-   ]
-  },
-  {
-   "id": "88e6a915ef87",
-   "t": "Five people hospitalised as Levski Sofia and Marseille fans clash ahead of Europa League game",
-   "ko": "유로파리그 경기 앞두고 레프스키 소피아와 마르세유 팬 충돌로 5명 입원",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261127-five-people-hospitalised-as-levski-sofia-and-marseille-fans-clash-ahead-of-europa-league-game",
-   "at": "2026-11-27T09:36:56.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "5a76d107d150",
-   "t": "Guinea-Bissau's military leaders delay return to civilian rule until 2028",
-   "ko": "기니비사우 군부 지도자들, 2028년까지 민간 통치 복귀 연기",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T08:58:08.000Z",
-   "ev": [],
-   "cc": [
-    "Guinea-Bissau"
-   ]
-  },
-  {
-   "id": "67e08ecea0ea",
-   "t": "France and Germany push for EU budget deal by year-end as far-right rise threatens Ukraine aid",
-   "ko": "프랑스와 독일, 극우파의 부상으로 우크라이나 지원 위협에 따라 연말까지 EU 예산 협상 추진",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261127-france-and-germany-push-for-eu-budget-deal-by-year-end-as-far-right-rise-threatens-ukraine-aid",
-   "at": "2026-11-27T08:17:02.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "France",
-    "Germany",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "a2457849fb25",
-   "t": "Italy's former police chief rejected mafia inquiry allegations before death",
-   "ko": "이탈리아 전 경찰청장, 사망 전 마피아 수사 혐의 부인",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T07:28:10.000Z",
-   "ev": [],
-   "cc": [
-    "Italy"
-   ]
-  },
-  {
-   "id": "6a2bb63a3e7c",
-   "t": "Israel's Eisenkot agrees to coalition deal with left-wing Democrats",
-   "ko": "이스라엘 아이젠코트, 좌파 민주당과 연합협상 합의",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats",
-   "at": "2026-11-27T06:46:42.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "a07a9d9c0aff",
-   "t": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-   "ko": "사우디아라비아 내부에서 후티 반군, 테스트 왕국의 보안 이미지 공격",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T06:04:51.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "49d953b6158b",
-   "t": "Leaders clash in final Spain election debate as housing dominates run-in",
-   "ko": "주택 문제가 경쟁을 지배하면서 스페인 최종 선거 토론에서 지도자들 충돌",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-27T06:03:39.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "d0228671f3c2",
-   "t": "At least 13 Niger soldiers killed in Sanam armed attack",
-   "ko": "사남 무장공격으로 니제르 군인 최소 13명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack?traffic_source=rss",
-   "at": "2026-11-27T04:06:52.000Z",
-   "ev": [
-    "sahel",
-    "niger"
-   ],
-   "cc": [
-    "Niger",
-    "Mali"
-   ]
-  },
-  {
-   "id": "17c4524e951a",
-   "t": "Trump downplays Russia, China support for Iran during talks with US troops",
-   "ko": "트럼프, 미군과의 회담에서 이란에 대한 러시아·중국 지원 경시",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops?traffic_source=rss",
-   "at": "2026-11-27T03:49:08.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Russia",
-    "China",
     "Iran"
    ]
   }
