@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-29T20:41:44.378Z",
+ "updated": "2026-11-30T02:32:13.516Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 6
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 7
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "UN News": {
    "ok": true,
@@ -27,10 +27,147 @@
   },
   "NPR": {
    "ok": true,
-   "n": 4
+   "n": 5
   }
  },
  "items": [
+  {
+   "id": "5e9aea3a7ed3",
+   "t": "Israel to seek death penalty for Palestinian in first case under new law",
+   "ko": "이스라엘, 새 법에 따라 팔레스타인인에 대해 첫 번째 사형 구형",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+   "at": "2026-11-30T02:04:11.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "eb764128f6ef",
+   "t": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+   "ko": "수백명의 미얀마 민족주의자들이 유엔 법원의 대량 학살 판결에 항의",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+   "at": "2026-11-30T00:47:55.000Z",
+   "ev": [
+    "myanmar",
+    "rohingya"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "ad687322de58",
+   "t": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+   "ko": "이란 전쟁 생중계: 테헤란은 미국 회담에서 진전이 없다고 말했습니다. 예멘의 라스 이사(Ras Isa) 히트",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+   "at": "2026-11-30T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "024667471f20",
+   "t": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "ko": "북한의 바비큐 붐은 전쟁과 사이버 범죄로 인한 현금 유입을 가리킨다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-29T23:19:35.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "4dee69aac8d7",
+   "t": "Communities say race for Congo's cobalt is poisoning their lives",
+   "ko": "지역사회에서는 콩고 코발트 경쟁이 자신들의 삶을 오염시키고 있다고 말합니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+   "at": "2026-11-29T22:20:49.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": []
+  },
+  {
+   "id": "8bf023356670",
+   "t": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+   "ko": "그는 ISIS를 위해 싸우다 거의 죽을 뻔했습니다. 이제 그는 미국의 고향에서 새로운 삶을 시작하고 있습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+   "at": "2026-11-29T22:20:43.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "b9b99290b5a0",
+   "t": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "ko": "후티 반군은 사우디 가스 시설과 제다 항구를 공격했다고 말했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-29T21:25:49.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "3f9754f52c8d",
+   "t": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+   "ko": "이스라엘, 하마스 무장해제 위해 가자지구 안정화군 시범 배치 승인",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+   "at": "2026-11-29T21:15:54.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "United States"
+   ]
+  },
+  {
+   "id": "901b9101d9dc",
+   "t": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+   "ko": "'특허적으로 거짓': SpaceX는이란이 Starlink를 사용하여 미국을 공격했다는 주장을 부인합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+   "at": "2026-11-29T21:14:23.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "7978368930d6",
+   "t": "Harry Styles fan injured after falling from balcony at concert",
+   "ko": "해리 스타일스 팬, 콘서트 도중 발코니에서 떨어져 부상",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-29T21:00:57.000Z",
+   "ev": [],
+   "cc": []
+  },
   {
    "id": "6d1c87995dfe",
    "t": "Estonia - Closing the Russian Border: Fair or Folly?",
@@ -1081,170 +1218,6 @@
    "cc": [
     "Israel",
     "Palestine"
-   ]
-  },
-  {
-   "id": "8bbbdcd9355b",
-   "t": "Bulgarians demand action by French after Marseille match violence",
-   "ko": "불가리아인, 마르세유전 폭력 사태 이후 프랑스에 조치 요구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss",
-   "at": "2026-11-28T02:30:27.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "a89cfc699210",
-   "t": "Israel kills two MSF staff in targeted strike on Gaza clinic",
-   "ko": "이스라엘, 가자지구 병원 표적 공격으로 국경없는의사회 직원 2명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
-   "at": "2026-11-28T01:55:03.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "ec278298d964",
-   "t": "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
-   "ko": "푸에르토리코 주민 수천명 '국가 분노의 날' 시위 참여",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest?traffic_source=rss",
-   "at": "2026-11-28T01:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "70414c38be0f",
-   "t": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
-   "ko": "이란 전쟁 라이브 : 이탈리아는 치명적인 쿠웨이트 공격의 드론이이란에서 만들어 졌다고 말합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
-   "at": "2026-11-28T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Italy",
-    "Kuwait"
-   ]
-  },
-  {
-   "id": "592576d67e72",
-   "t": "At least eight found dead on migrant boat off Spain’s Canary Islands",
-   "ko": "스페인 카나리아 제도 앞바다에서 이주 보트에서 최소 8명이 숨진 채 발견됐다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands?traffic_source=rss",
-   "at": "2026-11-27T23:57:03.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "276e911c487e",
-   "t": "US disables ship attempting to breach Iran blockade",
-   "ko": "미국, 이란 봉쇄 돌파 시도 선박 무력화",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
-   "at": "2026-11-27T23:55:16.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "99b4359d2ec6",
-   "t": "Sudan's lost generation: War is stealing the childhood of millions",
-   "ko": "수단의 잃어버린 세대: 전쟁은 수백만 명의 어린 시절을 훔치고 있습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-   "at": "2026-11-27T22:54:53.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "700060f62ce7",
-   "t": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
-   "ko": "케냐 사이비 종교 지도자, 123명 이상 기아로 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-   "at": "2026-11-27T22:33:17.000Z",
-   "ev": [],
-   "cc": [
-    "Kenya"
-   ]
-  },
-  {
-   "id": "3aeba5acc6f2",
-   "t": "US military says it disabled merchant ship trying to breach Iran blockade",
-   "ko": "미군 \"이란 봉쇄 돌파하려던 상선 무력화\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-   "at": "2026-11-27T22:22:02.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "686d9df20db3",
-   "t": "‘Activists of rhythm’: Fighting Spain’s far-right through art",
-   "ko": "'리듬 활동가': 예술을 통해 스페인 극우와 싸우다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/activists-of-rhythm-fighting-spains-far-right-through-art?traffic_source=rss",
-   "at": "2026-11-27T21:59:11.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "0bfabeb7d86e",
-   "t": "Uganda to withdraw troops from DR Congo",
-   "ko": "우간다, 콩고민주공화국에서 군대 철수",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261127-uganda-to-withdraw-troops-from-dr-congo",
-   "at": "2026-11-27T21:44:29.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Uganda",
-    "Democratic Republic of the Congo",
-    "South Africa"
-   ]
-  },
-  {
-   "id": "ca7308b64fa8",
-   "t": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-   "ko": "우크라이나, 흑해 휴전 제안 제출, 러시아 응답 기다리고 있다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-   "at": "2026-11-27T21:09:12.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
    ]
   }
  ]
