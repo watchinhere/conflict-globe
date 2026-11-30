@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T02:32:13.516Z",
+ "updated": "2026-11-30T12:18:21.585Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 3
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "The Guardian": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "DW": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "France 24": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "UN News": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,184 @@
   }
  },
  "items": [
+  {
+   "id": "98ce50aa2b3f",
+   "t": "Defence: EU deploys its financial firepower",
+   "ko": "국방: EU, 금융 화력 배치",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261130-defence-eu-deploys-its-financial-firepower",
+   "at": "2026-11-30T11:47:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "a4680bf900ae",
+   "t": "A look back at Duterte’s ‘war on drugs’ as ICC trial begins",
+   "ko": "ICC 재판이 시작되면서 두테르테의 '마약과의 전쟁'을 되돌아본다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261130-a-look-back-at-duterte-s-war-on-drugs-as-icc-trial-begins",
+   "at": "2026-11-30T11:40:41.000Z",
+   "ev": [],
+   "cc": [
+    "Philippines",
+    "France"
+   ]
+  },
+  {
+   "id": "d14e7e7208c8",
+   "t": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+   "ko": "스페이스X는 이란이 스타링크를 이용해 미군을 공격했다는 보도는 '명백히 거짓'이라고 밝혔다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
+   "at": "2026-11-30T11:37:09.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "b5e44832ddd4",
+   "t": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+   "ko": "후티 반군, 사우디와의 중재를 위해 오만에 보낸 '평화' 제안",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
+   "at": "2026-11-30T11:07:01.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Oman"
+   ]
+  },
+  {
+   "id": "5494b4f327dd",
+   "t": "Ex-Philippine leader Duterte goes on trial for crimes against humanity",
+   "ko": "필리핀 전 지도자 두테르테가 반인류범죄 혐의로 재판을 받는다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261130-ex-philippine-leader-duterte-goes-on-trial-for-crimes-against-humanity",
+   "at": "2026-11-30T10:57:15.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "65ae2050d73a",
+   "t": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+   "ko": "이란이 호르무즈를 통과하는 선박에 대해 이중 탭 공격을 하고 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
+   "at": "2026-11-30T10:53:11.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "1b65e5d68d51",
+   "t": "Bus carrying students and school staff crashes in Myanmar, killing 24",
+   "ko": "미얀마에서 학생과 교직원을 태운 버스가 추락해 24명이 사망했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+   "at": "2026-11-30T10:12:29.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "52b0a99c42f7",
+   "t": "Can Duterte's 'drug war' trial restore faith in international justice?",
+   "ko": "두테르테의 '마약전쟁' 재판이 국제 정의에 대한 신뢰를 회복할 수 있을까?",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+   "at": "2026-11-30T10:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "4e89339b2f34",
+   "t": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+   "ko": "두테르테 전 필리핀 지도자, ICC 재판에서 무죄 주장",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+   "at": "2026-11-30T09:54:06.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "8212e076bd4e",
+   "t": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+   "ko": "파키스탄, 후티 반군 방어를 위해 사우디아라비아에 군대 파견",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+   "at": "2026-11-30T09:43:01.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "a7a71acb8692",
+   "t": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
+   "ko": "예멘 지도자, '후티 반군이 패배할 때까지' 군사 작전 계속할 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+   "at": "2026-11-30T05:41:56.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "e4681c11094d",
+   "t": "Estonia to shut border with Russia over alleged sabotage plot",
+   "ko": "에스토니아, 사보타주 음모 혐의로 러시아와의 국경 폐쇄",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+   "at": "2026-11-30T03:36:43.000Z",
+   "ev": [],
+   "cc": [
+    "Estonia",
+    "Russia"
+   ]
+  },
+  {
+   "id": "e52c8d89507c",
+   "t": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
+   "ko": "두테르테 전 필리핀 지도자, 획기적인 ICC 재판이 시작되면서 무죄를 주장",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
+   "at": "2026-11-30T03:09:22.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "6384dc8c475b",
+   "t": "Blaze at Hong Kong warehouse triggers probe and inspections",
+   "ko": "홍콩 창고의 블레이즈로 조사 및 검사 시작",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-30T03:06:39.000Z",
+   "ev": [],
+   "cc": [
+    "Hong Kong"
+   ]
+  },
   {
    "id": "5e9aea3a7ed3",
    "t": "Israel to seek death penalty for Palestinian in first case under new law",
@@ -967,257 +1145,6 @@
    "cc": [
     "Ukraine",
     "Germany"
-   ]
-  },
-  {
-   "id": "66683e41449f",
-   "t": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-   "ko": "호르무즈 해협에서 수영하기: 전쟁으로 인해 간과된 환경 피해에 대한 루이스 퓨(Lewis Pugh)",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-   "at": "2026-11-28T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "3842ecb85184",
-   "t": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-   "ko": "아프가니스탄 동부의 한 학교에서 폭발이 발생해 10명이 사망하고 110명이 부상당했다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-   "at": "2026-11-28T11:32:37.000Z",
-   "ev": [],
-   "cc": [
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "f826fcf2da2b",
-   "t": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
-   "ko": "블랙 프라이데이에 셀프리지스에서 보안요원들이 팔레스타인 국기를 제거하려고 시도하고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
-   "at": "2026-11-28T11:30:07.000Z",
-   "ev": [],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "24e54fd9fa0b",
-   "t": "As Spain votes, what could change for Europe?",
-   "ko": "스페인이 투표를 하면 유럽에는 어떤 변화가 생길까요?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-28T11:24:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Spain",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "5fde5fe6d728",
-   "t": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-   "ko": "이스라엘 공습으로 가자지구 국경없는의사회 직원 2명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
-   "at": "2026-11-28T11:23:55.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "2a39c9ddd7e1",
-   "t": "More children reunited with their families amid war in Ukraine",
-   "ko": "우크라이나 전쟁 중 더 많은 어린이들이 가족과 재회했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine",
-   "at": "2026-11-28T10:53:48.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "2ec585ff1558",
-   "t": "War in the Middle East: Surge of violence in occupied West Bank",
-   "ko": "중동 전쟁: 점령된 서안지구에서 폭력사태 급증",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east-surge-of-violence-in-occupied-west-bank",
-   "at": "2026-11-28T10:51:21.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "c98f6550eee9",
-   "t": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
-   "ko": "시리아 쿠르드족, 바그다드 지도자의 중앙통제권 주장에 항의",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
-   "at": "2026-11-28T10:45:18.000Z",
-   "ev": [
-    "iran",
-    "syria"
-   ],
-   "cc": [
-    "Syria",
-    "Iraq",
-    "United States"
-   ]
-  },
-  {
-   "id": "8310d666859d",
-   "t": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "ko": "이스라엘 가자지구 의료원 공습으로 직원 2명 사망 국경없는의사회",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-28T10:34:58.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "721154925ae0",
-   "t": "World Health Organization sounds alarm as measles fight stalls",
-   "ko": "홍역 퇴치 중단에 세계보건기구(WHO)가 경고음을 울린다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/world-health-organization-sounds-alarm-as-measles-fight-stalls",
-   "at": "2026-11-28T10:34:55.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "ffbf778222ce",
-   "t": "Several students killed in blast beside Afghan school",
-   "ko": "아프가니스탄 학교 옆에서 폭발로 학생 여러 명이 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-   "at": "2026-11-28T10:05:26.000Z",
-   "ev": [],
-   "cc": [
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "1bfeb1a1f19e",
-   "t": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
-   "ko": "케냐 기아종교 지도자, 추종자 123명 사망에 유죄 판결",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
-   "at": "2026-11-28T09:59:11.000Z",
-   "ev": [],
-   "cc": [
-    "Kenya"
-   ]
-  },
-  {
-   "id": "6f5ec3104975",
-   "t": "Gaza’s chess players survive a genocide and rebuild a community",
-   "ko": "가자지구의 체스 선수들은 대량 학살에서 살아남아 지역 사회를 재건했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-   "at": "2026-11-28T09:41:45.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "2c7ab7feea9a",
-   "t": "What can we learn from successful peace deals? | Episode 2",
-   "ko": "성공적인 평화 협정에서 우리는 무엇을 배울 수 있습니까? | 에피소드 2",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-   "at": "2026-11-28T08:30:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "5c5ccb0181f1",
-   "t": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
-   "ko": "라이브: 모스크바가 밤새 공격을 차단하자 우크라이나는 레이저 기술로 러시아 드론을 격추했습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
-   "at": "2026-11-28T07:12:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "38468b355c85",
-   "t": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
-   "ko": "미 국방부가 시스템이 안전하다고 주장함에 따라 해커들이 미 공군 클라우드 플랫폼을 침해한 것으로 알려졌습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
-   "at": "2026-11-28T06:04:56.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "d4f62329faa8",
-   "t": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
-   "ko": "'마지막 지역 무장세력': 인도가 승리를 선언했지만 카슈미르 반군은 적응했다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss",
-   "at": "2026-11-28T04:30:16.000Z",
-   "ev": [],
-   "cc": [
-    "India",
-    "Kashmir"
-   ]
-  },
-  {
-   "id": "ecb5df903f5b",
-   "t": "Eight killed in Peruvian military helicopter crash",
-   "ko": "페루 군용 헬기 추락해 8명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-28T04:19:16.000Z",
-   "ev": [],
-   "cc": [
-    "Peru"
-   ]
-  },
-  {
-   "id": "d5c7b4da8156",
-   "t": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-   "ko": "이스라엘, 국경 없는 의사회 가자 병원에 '직격탄'으로 직원 2명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-   "at": "2026-11-28T03:45:58.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
    ]
   }
  ]
