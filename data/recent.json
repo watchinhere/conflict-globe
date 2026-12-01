@@ -1,7 +1,62 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "news": {
   "ukraine": [
+   {
+    "date": "2026-11-30",
+    "text": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+    "ko": "메르츠 독일 총리, 우크라이나에 러시아와의 전쟁 확대 경고",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+    "ko": "독일, 이탈리아, 리비아와 발트해 연안국 공격 이후 전쟁 확대에 대해 우크라이나에 경고",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "ko": "언론 자유 단체가 비난한 러시아 파업에 대한 뉴스 보도를 억제하는 우크라이나",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Russian tourist killed in South Africa hippo attack",
+    "ko": "남아프리카공화국 하마의 공격으로 러시아 관광객 사망",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+    "ko": "우크라이나: 점령 지역에서 수천 채의 가옥이 압수될 위험에 처해 있음",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/11/1168897"
+     }
+    ]
+   },
    {
     "date": "2026-11-29",
     "text": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
@@ -78,64 +133,31 @@
       "u": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine"
      }
     ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
-    "ko": "라이브: 모스크바가 밤새 공격을 차단하자 우크라이나는 레이저 기술로 러시아 드론을 격추했습니다",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-    "ko": "우크라이나, 흑해 휴전 제안 제출, 러시아 응답 기다리고 있다",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-    "ko": "전쟁에 지쳤지만 물러날 기미가 보이지 않는 키예프는 또 다른 혹독한 겨울을 맞이하고 있습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-    "ko": "젤렌스키, BBC 인터뷰에서 트럼프-푸틴 우정 '이상하다' 비판",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Kyiv offers Black Sea ceasefire to protect grain exports",
-    "ko": "키예프, 곡물 수출 보호를 위해 흑해 휴전 제안",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss"
-     }
-    ]
    }
   ],
   "sudan": [
+   {
+    "date": "2026-11-30",
+    "text": "The Sudanese Army says that it has destroyed a FB-10 air defence system in the Blue Nile region. Additionally, the Rapid Support Forces says that they have seized control of a town in the region.",
+    "sources": [
+     {
+      "t": "Sudan Tribune",
+      "u": "https://sudantribune.com/article/321812"
+     }
+    ],
+    "ko": "수단군은 블루나일 지역의 FB-10 방공 시스템을 파괴했다고 밝혔습니다. 또한, 신속지원군은 해당 지역의 한 마을을 장악했다고 밝혔습니다."
+   },
+   {
+    "date": "2026-11-30",
+    "text": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+    "ko": "전쟁의 상처를 입은 수단, 자살과 트라우마라는 소리 없는 위기에 맞서 싸우다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-11-27",
     "text": "Sudan's military announces that they have recaptured the Khor Maganza area in Ad-Damazin, Blue Nile, two days after Rapid Support Forces and Sudan People's Liberation Movement–North claimed control of the area.",
@@ -245,31 +267,53 @@
      }
     ],
     "ko": "수단 옴두르만에서 드론 공격으로 4명이 사망하고 9명이 부상했으며 유엔 건물이 파손됐다."
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Drone strikes hit homes and UN building in Sudan's Khartoum",
-    "ko": "수단 하르툼의 가옥과 유엔 건물에 드론 공격이 가해졌습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/africa/20261122-drone-strikes-hit-homes-and-un-building-in-sudan-s-khartoum"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Civilians killed in RSF drone strikes in Sudan",
-    "ko": "수단에서 RSF 드론 공격으로 민간인 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/22/civilians-killed-in-rsf-drone-strikes-in-sudan?traffic_source=rss"
-     }
-    ]
    }
   ],
   "iran": [
+   {
+    "date": "2026-12-01",
+    "text": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+    "ko": "이란 전쟁 생중계: 이란, 미국 봉쇄에 대응하기 위한 새로운 해군 조치 '곧' 다짐",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Iranian woman blogger sentenced to death over missile strike photo",
+    "ko": "이란 여성 블로거, 미사일 공격으로 사형 선고 사진",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+    "ko": "스페이스X는 이란이 스타링크를 이용해 미군을 공격했다는 보도는 '명백히 거짓'이라고 밝혔다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+    "ko": "이란이 호르무즈를 통과하는 선박에 대해 이중 탭 공격을 하고 있습니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-11-30",
     "text": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
@@ -357,53 +401,42 @@
       "u": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-    "ko": "북유럽 대서양 항공편 중단 :이란 전쟁이 계속해서 항공을 타격하는 방법",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
-    "ko": "시리아 쿠르드족, 바그다드 지도자의 중앙통제권 주장에 항의",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
-    "ko": "이란 전쟁 라이브 : 이탈리아는 치명적인 쿠웨이트 공격의 드론이이란에서 만들어 졌다고 말합니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "US disables ship attempting to breach Iran blockade",
-    "ko": "미국, 이란 봉쇄 돌파 시도 선박 무력화",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-11-30",
+    "text": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+    "ko": "후티 반군, 사우디와의 중재를 위해 오만에 보낸 '평화' 제안",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+    "ko": "파키스탄, 후티 반군 방어를 위해 사우디아라비아에 군대 파견",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
+    "ko": "예멘 지도자, '후티 반군이 패배할 때까지' 군사 작전 계속할 것",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-11-30",
     "text": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
@@ -414,6 +447,17 @@
       "u": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
      }
     ]
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country from the Houthis.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+     }
+    ],
+    "ko": "파키스탄은 후티 반군이 사우디를 공격하는 가운데 기존 합의에 따라 파키스탄군 라호르 군단 소속 병력 100명을 사우디아라비아에 파견한다고 발표했습니다."
    },
    {
     "date": "2026-11-29",
@@ -491,53 +535,31 @@
       "u": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil"
      }
     ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Saudi-led coalition strikes Houthi targets in Yemen",
-    "ko": "사우디 주도 연합군, 예멘 후티 반군 공습",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-    "ko": "이란 전쟁 라이브: 예멘에서 전투가 계속되면서 호르무즈에서 유조선에 불이 붙었습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
-    "ko": "메카 조약 동맹국, 사우디아라비아에 대한 '가증스러운' 후티 공격 비난",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Saudi strike kills ’11 civilians’ in Yemen’s Taiz: Houthi media",
-    "ko": "사우디 공습으로 예멘 타이즈에서 '민간인 11명' 사망: 후티 미디어",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media?traffic_source=rss"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-11-30",
+    "text": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+    "ko": "평화위원회 관리들은 이스라엘이 외국 평화유지군을 가자지구에 배치하는 것을 승인하자 트럼프에게 브리핑을 했습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+    "ko": "안보리 라이브: 평화 계획이 균형을 이루지 못함에 따라 가자지구에 첫 외국군 철수",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/11/1168899"
+     }
+    ]
+   },
    {
     "date": "2026-11-29",
     "text": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
@@ -649,28 +671,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-    "ko": "이스라엘, 국경 없는 의사회 가자 병원에 '직격탄'으로 직원 2명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Israel kills two MSF staff in targeted strike on Gaza clinic",
-    "ko": "이스라엘, 가자지구 병원 표적 공격으로 국경없는의사회 직원 2명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss"
      }
     ]
    }
@@ -811,6 +811,28 @@
   ],
   "westbank": [
    {
+    "date": "2026-12-01",
+    "text": "First Palestinian to face death penalty under new law",
+    "ko": "새로운 법에 따라 사형을 선고받은 최초의 팔레스타인인",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+    "ko": "우리가 알고 있는 것: 서안 지구에서 이스라엘 정착민이 스페인 언론인을 폭행했다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank"
+     }
+    ]
+   },
+   {
     "date": "2026-11-30",
     "text": "Israel to seek death penalty for Palestinian in first case under new law",
     "ko": "이스라엘, 새 법에 따라 팔레스타인인에 대해 첫 번째 사형 구형",
@@ -867,6 +889,17 @@
    },
    {
     "date": "2026-11-28",
+    "text": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. In a separate incident, five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
+    "sources": [
+     {
+      "t": "AA",
+      "u": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
+     }
+    ],
+    "ko": "복면을 쓴 이스라엘 정착민 수십 명이 팔레스타인인 6명을 공격해 부상을 입히고, 다른 여러 명을 폭행하고, 가옥 3채를 탈취하고, 서안 지구의 라말라 근처 알 무가이르와 데이르 자리르에 있는 건물을 파괴했습니다. 또 다른 사건에서는 팔레스타인인 5명이 알 말하와 헤브론 인근에서 이스라엘 정착민에게 구타를 당해 병원에 입원했습니다."
+   },
+   {
+    "date": "2026-11-28",
     "text": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
     "sources": [
      {
@@ -906,39 +939,6 @@
      {
       "t": "UN News",
       "u": "https://news.un.org/feed/view/en/story/2026/11/1168879"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Palestine Weekly: A night of arson sees Israel ‘Jewish terrorism’ reckoning",
-    "ko": "팔레스타인 주간지: 방화의 밤에 이스라엘은 '유대인 테러리즘'을 심판받는다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/24/palestine-weekly-a-night-of-arson-sees-israel-jewish-terrorism-reckoning?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Occupied West Bank ‘military zones’ become de facto Israeli settler land",
-    "ko": "점령된 서안 지구 '군사 구역'이 사실상 이스라엘 정착민 땅이 됨",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/11/23/military-zones-in-occupied-west-bank-become-israeli-settler-outpost-lands?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Monday briefing: What could Andy Burnham’s reset mean for the UK?",
-    "ko": "월요일 브리핑: Andy Burnham의 재설정이 영국에 어떤 의미가 있을까요?",
-    "sources": [
-     {
-      "t": "The Guardian",
-      "u": "https://www.theguardian.com/world/2026/nov/23/monday-briefing-what-could-andy-burnhams-reset-mean-for-the-uk"
      }
     ]
    }
@@ -1137,6 +1137,17 @@
   "myanmar": [
    {
     "date": "2026-11-30",
+    "text": "Bus carrying students and school staff crashes in Myanmar, killing 24",
+    "ko": "미얀마에서 학생과 교직원을 태운 버스가 추락해 24명이 사망했다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
     "text": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
     "ko": "수백명의 미얀마 민족주의자들이 유엔 법원의 대량 학살 판결에 항의",
     "sources": [
@@ -1255,20 +1266,20 @@
       "u": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-23",
-    "text": "14 countries acknowledge ICJ ruling of genocide against Rohingya",
-    "ko": "14개국, 로힝야족 학살에 대한 ICJ 판결 인정",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/asia-pacific/20261123-14-countries-acknowledge-icj-ruling-of-genocide-against-rohingya"
-     }
-    ]
    }
   ],
   "haiti": [
+   {
+    "date": "2026-11-30",
+    "text": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+    "ko": "아이티: '부켈레는 보안군에 작전 개시를 위한 자극제를 제공했습니다'",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations"
+     }
+    ]
+   },
    {
     "date": "2026-11-24",
     "text": "Bukele shares details on deaths of El Salvador’s troops in Haiti",
@@ -1387,17 +1398,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/video/20261119-haiti-salvador-s-bukele-publishes-video-of-attack-on-gang-leader-s-house"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Florida pastor found guilty over role in assassination of Haitian president",
-    "ko": "아이티 대통령 암살에 관여한 플로리다 목사, 유죄 판결",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cm702q0lg50po?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -1751,6 +1751,17 @@
   ],
   "lebanon": [
    {
+    "date": "2026-11-30",
+    "text": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "ko": "레바논, 화학무기 공격 혐의로 수배 중인 시리아 전 장군 체포",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-11-23",
     "text": "Lebanese families return to ruins after Israeli attacks in south",
     "ko": "이스라엘의 남부 공격으로 레바논 가족들은 폐허로 돌아갔다",
@@ -1868,17 +1879,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/video/newsfeed/2026/11/15/israeli-drone-filmed-flying-low-outside-homes-in-southern-lebanon?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-15",
-    "text": "Flames engulf Syrian refugee camp in eastern Lebanon",
-    "ko": "레바논 동부 시리아 난민캠프에 불길이 휩싸였습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/15/flames-engulf-syrian-refugee-camp-in-eastern-lebanon?traffic_source=rss"
      }
     ]
    }
@@ -2165,6 +2165,28 @@
   ],
   "syria": [
    {
+    "date": "2026-11-30",
+    "text": "French mother of five gets 16 years for role as Islamic State propagandist",
+    "ko": "다섯 자녀를 둔 프랑스 엄마, IS 선전원으로 16년 형 선고",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "ko": "레바논, 화학무기 공격 혐의로 수배 중인 시리아 전 장군 체포",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-11-29",
     "text": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
     "ko": "시리아 다마스쿠스에서 전쟁 잔해를 예술과 희망의 상징으로 바꾸는 작업",
@@ -2271,28 +2293,6 @@
      {
       "t": "UN News",
       "u": "https://news.un.org/feed/view/en/story/2026/11/1168814"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-15",
-    "text": "Flames engulf Syrian refugee camp in eastern Lebanon",
-    "ko": "레바논 동부 시리아 난민캠프에 불길이 휩싸였습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/15/flames-engulf-syrian-refugee-camp-in-eastern-lebanon?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-15",
-    "text": "Three sentenced to death over Jordan church attack",
-    "ko": "요르단 교회 공격으로 3명에 사형 선고",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261115-three-sentenced-to-death-over-jordan-church-attack"
      }
     ]
    }
@@ -2432,6 +2432,17 @@
    }
   ],
   "niger": [
+   {
+    "date": "2026-11-30",
+    "text": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+    "ko": "UTA 772 피해자협회 회장, 사르코지 형 선고 후 '반성하지 않는다'",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says"
+     }
+    ]
+   },
    {
     "date": "2026-11-27",
     "text": "At least 13 Niger soldiers killed in Sanam armed attack",
@@ -2714,6 +2725,28 @@
   ],
   "mexico": [
    {
+    "date": "2026-11-29",
+    "text": "Authorities find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in Los Reyes, Michoacán, Mexico, that killed seven cartel members and had ten others detained.",
+    "sources": [
+     {
+      "t": "TV Azteca in Spanish",
+      "u": "https://www.tvazteca.com/aztecanoticias/podria-ser-el-maniaco-william-fernando-alvarez-del-cartel-de-los-reyes-investigan-identidad-de-hombre-ejecutado-en-los-reyes-michoacan/"
+     }
+    ],
+    "ko": "당국은 로스 레예스 카르텔(Los Reyes Cártel)의 지도자인 윌리엄 페르난도 알바레즈(William Fernando Álvarez)의 시신을 발견하고 그의 죽음이 이번 주 초 멕시코 미초아칸주 로스 레예스에서 벌어진 작전의 결과임을 확인했습니다. 이 작전으로 카르텔 구성원 7명이 사망하고 10명이 구금되었습니다."
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Four gunmen are killed in a gunfight against authorities in Mazatlán, Sinaloa, Mexico.",
+    "sources": [
+     {
+      "t": "La Jornada in Spanish",
+      "u": "https://www.jornada.com.mx/noticia/2026/11/27/estados/enfrentamiento-en-mazatlan-sinaloa-dejo-a-cuatro-presuntos-sicarios-muertos"
+     }
+    ],
+    "ko": "멕시코 시날로아주 마사틀란에서 당국을 상대로 총격전이 벌어져 4명이 사망했습니다."
+   },
+   {
     "date": "2026-11-27",
     "text": "Four gunmen are killed after a gunfight against authorities in Mazatlán, Sinaloa, Mexico.",
     "sources": [
@@ -2820,28 +2853,6 @@
      {
       "t": "BBC",
       "u": "https://www.bbc.co.uk/news/articles/c5rmgkv2lk73o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Democrats reveal details for 2028 presidential primary following midterm victories – US politics live",
-    "ko": "민주당, 중간 승리 후 2028년 대선 예비선거 세부 사항 공개 – 미국 정치 생방송",
-    "sources": [
-     {
-      "t": "The Guardian",
-      "u": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-22",
-    "text": "How El Chapo Isidro, alleged Mexican cartel leader, was captured",
-    "ko": "멕시코 카르텔 지도자로 추정되는 엘 차포 이시드로(El Chapo Isidro)가 어떻게 체포되었는지",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/22/how-el-chapo-isidro-alleged-mexican-cartel-leader-was-captured?traffic_source=rss"
      }
     ]
    }
