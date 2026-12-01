@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T02:43:54.793Z",
+ "updated": "2026-12-01T20:40:02.963Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 6
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 1
+   "n": 3
   },
   "France 24": {
    "ok": true,
-   "n": 8
+   "n": 4
   },
   "UN News": {
    "ok": true,
-   "n": 3
+   "n": 4
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,331 @@
   }
  },
  "items": [
+  {
+   "id": "05a84a7b48e0",
+   "t": "Protests erupt in Beirut over Hezbollah explosives case",
+   "ko": "헤즈볼라 폭발물 사건으로 베이루트에서 시위가 벌어졌다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "at": "2026-12-01T19:55:43.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "c5e45ab5291e",
+   "t": "'Court of last resort': ICC prosecution 'presents pretty compelling case' against Duterte",
+   "ko": "'최후의 법원': ICC 기소는 두테르테에 대해 '매우 설득력 있는 사건을 제시'",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/spotlight/20261201-court-of-last-resort-icc-prosecution-presents-pretty-compelling-case-against-duterte",
+   "at": "2026-12-01T18:55:54.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "bacae187512c",
+   "t": "Independent team probes lead contamination after US Army Iowa detonations",
+   "ko": "독립팀, 미 육군 아이오와 폭발 이후 납 오염 조사",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/1/independent-team-probes-lead-contamination-after-us-army-iowa-detonations?traffic_source=rss",
+   "at": "2026-12-01T18:53:33.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "e6f3ea98d11c",
+   "t": "Manchester United: Can protests and relegation threat lead to more change?",
+   "ko": "맨체스터 유나이티드: 시위와 강등 위협이 더 많은 변화를 가져올 수 있을까요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/1/manchester-united-can-protests-and-relegation-threat-lead-to-more-change?traffic_source=rss",
+   "at": "2026-12-01T18:31:13.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "a2ea456bca0a",
+   "t": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
+   "ko": "베이루트에서 열린 친헤즈볼라 집회 도중 레바논 군인 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
+   "at": "2026-12-01T18:20:59.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "8ea3ab3cb5aa",
+   "t": "Pastor’s defiant message after Israeli settlers attack his church",
+   "ko": "이스라엘 정착민들이 교회를 공격한 후 목사님의 도전적인 메시지",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+   "at": "2026-12-01T18:16:19.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "f56cb015b32e",
+   "t": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+   "ko": "영국, 추가 구호 요청에 이스라엘 공격으로 가자지구 4명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+   "at": "2026-12-01T18:07:44.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "687950a0145d",
+   "t": "Iran prepares for regional economic summit as it defies US siege",
+   "ko": "이란, 미국의 포위 공격에 맞서 지역 경제 정상회담 준비",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
+   "at": "2026-12-01T17:54:55.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "44d068d4ddaa",
+   "t": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "ko": "유엔 “이스라엘과 헤즈볼라가 레바논 분쟁에서 전쟁범죄를 저질렀을 수도 있다”",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T17:47:29.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "9400219914b7",
+   "t": "Jerusalem Daily: Israeli settler pogroms target Palestinian Christian sites",
+   "ko": "예루살렘 데일리(Jerusalem Daily): 이스라엘 정착민 포그롬이 팔레스타인 기독교 유적지를 표적으로 삼았습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss",
+   "at": "2026-12-01T17:00:15.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "9d59e5ed428a",
+   "t": "20 years of France 24: Covering Gen Z protests in India and South Asia",
+   "ko": "프랑스 24 20주년: 인도와 남아시아의 Z세대 시위 취재",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-gen-z-protests-in-india-and-south-asia",
+   "at": "2026-12-01T16:17:22.000Z",
+   "ev": [
+    "delhi"
+   ],
+   "cc": [
+    "France",
+    "India"
+   ]
+  },
+  {
+   "id": "1db5d06770d4",
+   "t": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+   "ko": "후티 반군, 사우디 국경 인근에서 미사일 공격으로 예멘군 60명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+   "at": "2026-12-01T16:02:10.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "c736c9fb1e59",
+   "t": "UN says Israel likely committed war crimes in Lebanon",
+   "ko": "유엔 \"이스라엘이 레바논에서 전쟁범죄 저질렀을 가능성 있어\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon",
+   "at": "2026-12-01T16:02:10.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "491223b16013",
+   "t": "Russia strikes key Ukrainian bridge in major daytime attack",
+   "ko": "러시아, 주간 대규모 공격으로 우크라이나 주요 교량 공격",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T15:58:01.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "19976b06ccc3",
+   "t": "How India-Pakistan rivalry now extends to streaming services",
+   "ko": "인도-파키스탄 경쟁이 이제 스트리밍 서비스로 확장되는 방법",
+   "src": "DW",
+   "u": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-01T14:12:00.000Z",
+   "ev": [],
+   "cc": [
+    "India",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "4103cb2c9efb",
+   "t": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+   "ko": "두테르테 전 대통령 변호인단, 암살단 비난은 '전설'이라고 일축",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T14:11:21.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "373c5a48c4ec",
+   "t": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "ko": "이스라엘 극단주의자들이 미국 특사의 '역겨운 행위'를 비난하자 서안 지구 교회에 불을 질렀습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T13:46:27.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "United States"
+   ]
+  },
+  {
+   "id": "614b564ebd1c",
+   "t": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+   "ko": "UN 이민국 보고서, 아이티에서 150만 명의 이재민 기록 기록",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+   "at": "2026-12-01T12:00:00.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "e4574735bfb7",
+   "t": "Lebanon: UN&#039;s Türk urges accountability for Israel ‘crimes against humanity’",
+   "ko": "레바논: 유엔의 터키인, 이스라엘의 '인류에 반하는 범죄'에 대한 책임 촉구",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+   "at": "2026-12-01T12:00:00.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "f0b78a058c82",
+   "t": "Israel might have committed war crimes in Lebanon — UN",
+   "ko": "이스라엘이 레바논에서 전쟁범죄를 저질렀을 수도 있다 — UN",
+   "src": "DW",
+   "u": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-01T11:58:00.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "639ca606b864",
+   "t": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "ko": "유엔은 이스라엘이 레바논에서 반인도적 범죄를 저질렀을 가능성이 있다고 밝혔다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+   "at": "2026-12-01T10:38:36.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "210ef30ac0d2",
+   "t": "Ukrainians adapt to Russian attacks on railway system",
+   "ko": "우크라이나인들은 철도 시스템에 대한 러시아의 공격에 적응한다",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+   "at": "2026-12-01T09:45:02.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "25c13d026234",
+   "t": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+   "ko": "이스라엘 퇴역 장군들이 서안지구 정착민 공격으로부터 팔레스타인인들을 보호하고 있다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T06:12:20.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
   {
    "id": "3b69bc400399",
    "t": "First Palestinian to face death penalty under new law",
@@ -673,456 +998,6 @@
    "at": "2026-11-29T21:00:57.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "6d1c87995dfe",
-   "t": "Estonia - Closing the Russian Border: Fair or Folly?",
-   "ko": "에스토니아 - 러시아 국경 폐쇄: 공정한가 아니면 어리석은가?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
-   "at": "2026-11-29T20:20:21.000Z",
-   "ev": [],
-   "cc": [
-    "Estonia",
-    "Russia"
-   ]
-  },
-  {
-   "id": "a7095252d690",
-   "t": "Gunmen kill 11 coal miners in southwestern Pakistan",
-   "ko": "파키스탄 남서부서 무장괴한들, 석탄 광부 11명 사살",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-   "at": "2026-11-29T20:17:47.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "8f34ca054ccc",
-   "t": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-   "ko": "과테말라 내전 당시 잔혹행위 혐의로 전직 대령 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-   "at": "2026-11-29T19:34:45.000Z",
-   "ev": [],
-   "cc": [
-    "Guatemala"
-   ]
-  },
-  {
-   "id": "3af807cbea55",
-   "t": "War of words: Israel’s ‘Jewish terrorism’ debate",
-   "ko": "말의 전쟁: 이스라엘의 '유대인 테러리즘' 논쟁",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-   "at": "2026-11-29T19:30:23.000Z",
-   "ev": [
-    "gaza",
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "68eb24c76ecd",
-   "t": "Saudi-led coalition urges Houthis to return to negotiations",
-   "ko": "사우디 주도 연합군, 후티 반군에 협상 복귀 촉구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-   "at": "2026-11-29T19:14:13.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "7bb9fd971189",
-   "t": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
-   "ko": "시리아 다마스쿠스에서 전쟁 잔해를 예술과 희망의 상징으로 바꾸는 작업",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
-   "at": "2026-11-29T17:43:45.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria"
-   ]
-  },
-  {
-   "id": "1d57d035ac9b",
-   "t": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
-   "ko": "구조대원들이 그리스 크레타 섬에서 1,000명이 넘는 난민과 이주민을 구출했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
-   "at": "2026-11-29T17:35:01.000Z",
-   "ev": [],
-   "cc": [
-    "Greece"
-   ]
-  },
-  {
-   "id": "f6dcc51e086a",
-   "t": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-   "ko": "파키스탄, 방어 강화 위해 사우디아라비아에 군대 파견",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-   "at": "2026-11-29T17:34:13.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "cc903cae5edf",
-   "t": "Myanmar air raids kill at least 70 civilians, including children",
-   "ko": "미얀마 공습으로 어린이 포함 민간인 최소 70명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-   "at": "2026-11-29T17:32:53.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "a655c3bd5e68",
-   "t": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-   "ko": "이스라엘 정치인, 알아크사에 유대인 사원 건립 약속",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
-   "at": "2026-11-29T17:20:51.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "76369970e495",
-   "t": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-   "ko": "이스라엘 극우 장관, 팔레스타인에 대한 '역사적' 최초의 사형 선고를 환영",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-   "at": "2026-11-29T16:46:57.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "2374ce6bf6b2",
-   "t": "Canadian FM: We’re entering this new world in a position of strength",
-   "ko": "Canadian FM: 우리는 강력한 위치에서 이 새로운 세계에 들어서고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-   "at": "2026-11-29T16:04:53.000Z",
-   "ev": [],
-   "cc": [
-    "Canada",
-    "United States"
-   ]
-  },
-  {
-   "id": "76086d354142",
-   "t": "Israeli settlers assault Spanish journalist as troops stand by",
-   "ko": "이스라엘 정착민, 군대 대기 중 스페인 기자 폭행",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-   "at": "2026-11-29T15:58:52.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Spain"
-   ]
-  },
-  {
-   "id": "7e30d460fa6f",
-   "t": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-   "ko": "러시아는 계속해서 치명적인 공격으로 우크라이나를 공격하고 있으며 키예프는 드론 공격을 계속하고 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-   "at": "2026-11-29T15:10:56.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "6dead00c43de",
-   "t": "Switzerland votes to ease strict arms export rules",
-   "ko": "스위스, 엄격한 무기수출 규제 완화안 표결",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-29T14:09:46.000Z",
-   "ev": [],
-   "cc": [
-    "Switzerland"
-   ]
-  },
-  {
-   "id": "878e919a6305",
-   "t": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-   "ko": "가자지구 병원 파업으로 국경없는의사회 직원 2명이 사망한 것에 유엔 구호단장이 '분노'했다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-   "at": "2026-11-29T12:00:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "1632ae82580d",
-   "t": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-   "ko": "파키스탄, 후티 반군 공격에 방어 강화 위해 사우디아라비아에 병력 파견",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-   "at": "2026-11-29T11:29:44.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "42a16d6c8545",
-   "t": "Reconstruction: How America rewrote the end of slavery",
-   "ko": "재건: 미국이 노예 제도의 종말을 어떻게 다시 썼는가",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-   "at": "2026-11-29T11:26:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "ec1e584e669e",
-   "t": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-   "ko": "모스크바가 마을을 점령하겠다고 주장하자 러시아가 우크라이나를 공격해 3명이 사망했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-   "at": "2026-11-29T10:50:38.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "da4ea8399cff",
-   "t": "Bondi Beach attack hero receives Australia’s highest bravery award",
-   "ko": "본다이 비치 테러 영웅, 호주 최고의 용기상 수상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-   "at": "2026-11-29T10:38:29.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "3c49d5f25bb8",
-   "t": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-   "ko": "미얀마 민족주의자, 로힝야족 학살에 대한 ICJ 판결에 항의",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
-   "at": "2026-11-29T10:35:29.000Z",
-   "ev": [
-    "myanmar",
-    "rohingya"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "3719d8e29c3f",
-   "t": "Israeli West Bank settler industries are strangling the Palestinian economy",
-   "ko": "이스라엘 서안지구 정착민 산업이 팔레스타인 경제를 옥죄고 있다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
-   "at": "2026-11-29T10:29:24.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "03d9a7320169",
-   "t": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-   "ko": "파키스탄, 예멘 후티 반군이 홍해 항구 위협하자 사우디아라비아에 군대 파견",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-   "at": "2026-11-29T10:27:14.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "7da30ccdda05",
-   "t": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-   "ko": "파키스탄, 후티 반군 방어 강화 위해 사우디아라비아에 병력 파견",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-   "at": "2026-11-29T10:19:27.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "7288d00cb277",
-   "t": "Philippine families seek justice as Duterte’s ICC trial set to open",
-   "ko": "두테르테의 ICC 재판이 열리자 필리핀 가족들은 정의를 추구한다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-   "at": "2026-11-29T10:15:23.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "d9303cb88aa8",
-   "t": "Spaniards vote in contentious election that could see far-right gains",
-   "ko": "스페인 사람들, 극우파의 이득을 볼 수 있는 논쟁적인 선거에서 투표",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-   "at": "2026-11-29T09:38:16.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "687b3288004f",
-   "t": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
-   "ko": "사진으로 보는 한 주: 폭력에 맞서 여성들이 행진하고, EU 회담이 긴장 상태로 변하고, 후티 반군이 사우디 석유를 공격합니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
-   "at": "2026-11-29T09:34:24.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Canada"
-   ]
-  },
-  {
-   "id": "bec6f8e9c293",
-   "t": "Saudi-led coalition strikes Houthi targets in Yemen",
-   "ko": "사우디 주도 연합군, 예멘 후티 반군 공습",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-   "at": "2026-11-29T09:05:49.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "1d5cc63f9b6d",
-   "t": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
-   "ko": "젤렌스키는 러시아 선박 피격 이후 우크라이나는 리비아의 주권을 존중한다고 말했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
-   "at": "2026-11-29T08:30:03.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Libya",
-    "Russia"
-   ]
-  },
-  {
-   "id": "15b2b8366b7c",
-   "t": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-   "ko": "미니애폴리스에서 공격을 받은 소말리아계 미국인 우버 운전기사가 부상으로 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-   "at": "2026-11-29T07:13:32.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "Somalia"
-   ]
-  },
-  {
-   "id": "fff2fd75fb9a",
-   "t": "Is there still hope for democracy in the Middle East?",
-   "ko": "중동에는 아직도 민주주의에 대한 희망이 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
-   "at": "2026-11-29T07:11:21.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "59da00214aac",
-   "t": "Beach Boys frontman and co-founder Mike Love dies at 85",
-   "ko": "비치 보이스(Beach Boys)의 프론트맨이자 공동 창립자인 마이크 러브(Mike Love)가 85세의 나이로 사망했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
-   "at": "2026-11-29T06:55:54.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "502b17e14001",
-   "t": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-   "ko": "본다이 비치 총격 영웅, 호주 최고 용기 영예 수상",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-29T05:44:25.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
   }
  ]
 }
