@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T12:18:21.585Z",
+ "updated": "2026-12-01T02:43:54.793Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 3
+   "n": 6
   },
   "Al Jazeera": {
    "ok": true,
@@ -19,18 +19,346 @@
   },
   "France 24": {
    "ok": true,
-   "n": 6
+   "n": 8
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 3
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 3
   }
  },
  "items": [
+  {
+   "id": "3b69bc400399",
+   "t": "First Palestinian to face death penalty under new law",
+   "ko": "새로운 법에 따라 사형을 선고받은 최초의 팔레스타인인",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
+   "at": "2026-12-01T02:09:22.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "98864facd50c",
+   "t": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+   "ko": "남편이 낚시 중 익사한 지 하루 만에 시드니에서 여성과 두 아이의 시신이 발견됐다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T00:57:54.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "2ab2a94cee4e",
+   "t": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "ko": "미국 판사, 포트 후드 공격자 총살 계획 계획 중단",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T00:21:48.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "580b355b6490",
+   "t": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+   "ko": "이란 전쟁 생중계: 이란, 미국 봉쇄에 대응하기 위한 새로운 해군 조치 '곧' 다짐",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+   "at": "2026-12-01T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "0ad9c009e0d9",
+   "t": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
+   "ko": "판사는 Fort Hood Nidal Hasan의 총살형을 일시적으로 중단했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+   "at": "2026-11-30T23:54:46.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "10bd0a3a310e",
+   "t": "Iranian woman blogger sentenced to death over missile strike photo",
+   "ko": "이란 여성 블로거, 미사일 공격으로 사형 선고 사진",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
+   "at": "2026-11-30T22:47:11.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "0aaf76d0f3a7",
+   "t": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+   "ko": "우리가 알고 있는 것: 서안 지구에서 이스라엘 정착민이 스페인 언론인을 폭행했다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+   "at": "2026-11-30T21:57:37.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Spain",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "31fb8d81d10f",
+   "t": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+   "ko": "메르츠 독일 총리, 우크라이나에 러시아와의 전쟁 확대 경고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+   "at": "2026-11-30T21:39:44.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Germany",
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "38d35c840fcc",
+   "t": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+   "ko": "평화위원회 관리들은 이스라엘이 외국 평화유지군을 가자지구에 배치하는 것을 승인하자 트럼프에게 브리핑을 했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+   "at": "2026-11-30T20:59:57.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "United States"
+   ]
+  },
+  {
+   "id": "0e3e56a9ec03",
+   "t": "French mother of five gets 16 years for role as Islamic State propagandist",
+   "ko": "다섯 자녀를 둔 프랑스 엄마, IS 선전원으로 16년 형 선고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
+   "at": "2026-11-30T19:57:09.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "France",
+    "Syria",
+    "United States"
+   ]
+  },
+  {
+   "id": "a2180555145c",
+   "t": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+   "ko": "독일, 이탈리아, 리비아와 발트해 연안국 공격 이후 전쟁 확대에 대해 우크라이나에 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+   "at": "2026-11-30T19:50:30.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Germany",
+    "Italy",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "0678d31db86b",
+   "t": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+   "ko": "UTA 772 피해자협회 회장, 사르코지 형 선고 후 '반성하지 않는다'",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
+   "at": "2026-11-30T19:46:30.000Z",
+   "ev": [
+    "niger"
+   ],
+   "cc": [
+    "France",
+    "Libya",
+    "Niger"
+   ]
+  },
+  {
+   "id": "5d106cb73df3",
+   "t": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+   "ko": "레바논, 화학무기 공격 혐의로 수배 중인 시리아 전 장군 체포",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-30T19:37:09.000Z",
+   "ev": [
+    "lebanon",
+    "syria"
+   ],
+   "cc": [
+    "Lebanon",
+    "Syria"
+   ]
+  },
+  {
+   "id": "cd20606d721d",
+   "t": "Bolivia deploys army nationwide amid strike over diesel price hike",
+   "ko": "볼리비아, 경유 가격 인상 파업에 전국에 군대 배치",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+   "at": "2026-11-30T18:30:37.000Z",
+   "ev": [],
+   "cc": [
+    "Bolivia"
+   ]
+  },
+  {
+   "id": "c5d25b737f06",
+   "t": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+   "ko": "프랑스 법원, 리마 하산 의원에게 '테러' 미화 혐의 유죄 판결",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+   "at": "2026-11-30T18:19:46.000Z",
+   "ev": [],
+   "cc": [
+    "France",
+    "Israel"
+   ]
+  },
+  {
+   "id": "8aae38cfc86f",
+   "t": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+   "ko": "전쟁의 상처를 입은 수단, 자살과 트라우마라는 소리 없는 위기에 맞서 싸우다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
+   "at": "2026-11-30T17:50:11.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "aca02a557b7a",
+   "t": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+   "ko": "아이티: '부켈레는 보안군에 작전 개시를 위한 자극제를 제공했습니다'",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
+   "at": "2026-11-30T16:37:49.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti",
+    "El Salvador"
+   ]
+  },
+  {
+   "id": "25b117222cdf",
+   "t": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+   "ko": "추방된 셰이크 하시나가 12월에 방글라데시로 돌아올 것인가?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-11-30T15:17:00.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "3ec822c4bcb8",
+   "t": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "ko": "언론 자유 단체가 비난한 러시아 파업에 대한 뉴스 보도를 억제하는 우크라이나",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-30T14:28:39.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "2077daebbbac",
+   "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+   "ko": "가나, 금융 시스템을 겨냥한 사이버 공격으로 은행 인출 제한",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-30T12:45:13.000Z",
+   "ev": [],
+   "cc": [
+    "Ghana"
+   ]
+  },
+  {
+   "id": "3823dacc68bc",
+   "t": "Russian tourist killed in South Africa hippo attack",
+   "ko": "남아프리카공화국 하마의 공격으로 러시아 관광객 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-30T12:09:09.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "South Africa"
+   ]
+  },
+  {
+   "id": "5e802bbd1416",
+   "t": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+   "ko": "안보리 라이브: 평화 계획이 균형을 이루지 못함에 따라 가자지구에 첫 외국군 철수",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+   "at": "2026-11-30T12:00:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "60044e7b0961",
+   "t": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+   "ko": "우크라이나: 점령 지역에서 수천 채의 가옥이 압수될 위험에 처해 있음",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+   "at": "2026-11-30T12:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
   {
    "id": "98ce50aa2b3f",
    "t": "Defence: EU deploys its financial firepower",
@@ -794,357 +1122,6 @@
    "ev": [],
    "cc": [
     "Australia"
-   ]
-  },
-  {
-   "id": "cfe289bba5c6",
-   "t": "Police officer set on fire during Albania protests",
-   "ko": "알바니아 시위 도중 경찰에 총격을 가함",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
-   "at": "2026-11-29T01:47:57.000Z",
-   "ev": [],
-   "cc": [
-    "Albania"
-   ]
-  },
-  {
-   "id": "c06fc52607a2",
-   "t": "Men in Vienna rally against violence towards women",
-   "ko": "비엔나의 남성들은 여성에 대한 폭력에 반대하는 집회를 가졌습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-   "at": "2026-11-29T01:08:17.000Z",
-   "ev": [],
-   "cc": [
-    "Austria"
-   ]
-  },
-  {
-   "id": "e598cdefd904",
-   "t": "Can the US regain influence in the Sahel?",
-   "ko": "미국은 사헬 지역에서 영향력을 회복할 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-   "at": "2026-11-29T00:49:29.000Z",
-   "ev": [
-    "sahel"
-   ],
-   "cc": [
-    "United States",
-    "Russia",
-    "China"
-   ]
-  },
-  {
-   "id": "06249cee5e7f",
-   "t": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-   "ko": "이란 전쟁 라이브: 예멘에서 전투가 계속되면서 호르무즈에서 유조선에 불이 붙었습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-   "at": "2026-11-29T00:00:47.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Iran",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "9072a95d823b",
-   "t": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-   "ko": "이란, 이라크가 국경 단속 속에서 트럼프의 '도구'가 되지 말라고 경고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-   "at": "2026-11-28T23:57:47.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Iraq"
-   ]
-  },
-  {
-   "id": "7186a651a466",
-   "t": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "ko": "'그들은 계속 살인했다': 폭력적인 마약 전쟁의 기억을 다시 여는 전 대통령 살인 재판",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-28T23:14:55.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "079283ee3434",
-   "t": "Afghan school rocked by deadly blast",
-   "ko": "치명적인 폭발로 흔들리는 아프가니스탄 학교",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-   "at": "2026-11-28T20:41:24.000Z",
-   "ev": [],
-   "cc": [
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "6b0cc64c5692",
-   "t": "US civil rights group challenges ICE subpoenas as attack on speech",
-   "ko": "미국 시민권 단체, ICE 소환장에 연설 공격으로 이의 제기",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-   "at": "2026-11-28T18:27:22.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "f25774a0b413",
-   "t": "Ukraine restricts reporting on impact of Russian strikes",
-   "ko": "우크라이나, 러시아 공습 영향 보도 제한",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
-   "at": "2026-11-28T18:18:41.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "4332f341f942",
-   "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-   "ko": "러시아와 우크라이나가 에너지 인프라를 공격해 10명이 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-   "at": "2026-11-28T18:06:10.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "36226212355e",
-   "t": "Dozens reported killed in series of Myanmar air attacks",
-   "ko": "미얀마 공습으로 수십명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-   "at": "2026-11-28T17:29:28.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "2156ceea8d77",
-   "t": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "ko": "미얀마 결혼식장·학교 공습으로 수십명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-28T16:53:20.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "bf4858713455",
-   "t": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-   "ko": "NBC, 이스라엘에 대한 미국 군사 지원 중단 촉구 광고 중단",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-   "at": "2026-11-28T16:43:01.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Israel"
-   ]
-  },
-  {
-   "id": "1982eddaed64",
-   "t": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-   "ko": "미얀마 결혼식장에서 발생한 치명적인 공습의 여파를 보여주는 영상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-   "at": "2026-11-28T15:59:08.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "f27884410446",
-   "t": "Protesters against gender-based violence denounce 149 femicides in France",
-   "ko": "젠더 기반 폭력에 반대하는 시위자들, 프랑스에서 발생한 149건의 여성 살해를 비난하다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
-   "at": "2026-11-28T15:35:54.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "c204966dc440",
-   "t": "US environmental agency says no rise in contamination after Iowa detonation",
-   "ko": "미국 환경청은 아이오와주 폭발 이후 오염 증가는 없다고 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
-   "at": "2026-11-28T15:22:35.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "4abdabf066fe",
-   "t": "Violence erupts at anti-government protests in Albania",
-   "ko": "알바니아 반정부 시위에 폭력사태 발생",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-   "at": "2026-11-28T14:57:51.000Z",
-   "ev": [],
-   "cc": [
-    "Albania"
-   ]
-  },
-  {
-   "id": "027e6296bb4f",
-   "t": "Albania police, protesters clash as thousands rally against the government",
-   "ko": "알바니아 경찰과 시위대, 수천 명이 정부에 반대하는 집회에 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-   "at": "2026-11-28T14:50:01.000Z",
-   "ev": [],
-   "cc": [
-    "Albania"
-   ]
-  },
-  {
-   "id": "6fb0ee140367",
-   "t": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-   "ko": "가자지구 공격으로 국경없는의사회 직원 2명 사망 이스라엘과 하마스 연결",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
-   "at": "2026-11-28T14:31:26.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "a7161e835424",
-   "t": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "ko": "아프가니스탄 폭발로 학생 10명 사망, 100명 이상 부상",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-28T14:10:01.000Z",
-   "ev": [],
-   "cc": [
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "ff98cc406b16",
-   "t": "France holds nationwide protests against violence towards women",
-   "ko": "프랑스, 여성 폭력 반대 전국 시위",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
-   "at": "2026-11-28T14:00:25.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "2ec7b89be3ed",
-   "t": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-   "ko": "이란, 쿠웨이트 공습으로 이탈리아군 사망 후 유럽의 전쟁 역할 지적",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-   "at": "2026-11-28T13:42:53.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Kuwait",
-    "Italy"
-   ]
-  },
-  {
-   "id": "6cd00428bbe4",
-   "t": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
-   "ko": "이스라엘 가자지구 공습으로 국경없는의사회 의료진 2명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
-   "at": "2026-11-28T13:32:17.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "d02544b6b8f0",
-   "t": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-   "ko": "이란에서 해적판 알코올 중독으로 수십 명이 사망하고 중상을 입었습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-   "at": "2026-11-28T13:12:56.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "636a2b52035d",
-   "t": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-   "ko": "북유럽 대서양 항공편 중단 :이란 전쟁이 계속해서 항공을 타격하는 방법",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-   "at": "2026-11-28T12:56:53.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "462d706a32e9",
-   "t": "Ukraine's expertise comes in handy for international drone alliances",
-   "ko": "우크라이나의 전문성은 국제 드론 동맹에 도움이 됩니다",
-   "src": "DW",
-   "u": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-28T12:52:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Germany"
    ]
   }
  ]
