@@ -1,136 +1,140 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "news": {
   "ukraine": [
    {
-    "date": "2026-11-30",
-    "text": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
-    "ko": "메르츠 독일 총리, 우크라이나에 러시아와의 전쟁 확대 경고",
+    "date": "2026-12-02",
+    "text": "A Russian cruise missile strikes a bus station during morning rush hour in Kharkiv, Ukraine, killing six people and wounding 13 others.",
+    "sources": [
+     {
+      "t": "The Kyiv Independent",
+      "u": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
+     },
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
+     }
+    ],
+    "ko": "러시아의 순항미사일이 우크라이나 하르키프의 아침 출퇴근 시간에 버스 정류장을 공격해 6명이 사망하고 13명이 부상했다."
+   },
+   {
+    "date": "2026-12-02",
+    "text": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
+    "ko": "'사람들은 극도로 무서워': 치명적인 러시아 드론 공격이 키예프 중심부를 강타",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia"
+      "u": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
      }
     ]
    },
    {
-    "date": "2026-11-30",
-    "text": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-    "ko": "독일, 이탈리아, 리비아와 발트해 연안국 공격 이후 전쟁 확대에 대해 우크라이나에 경고",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-    "ko": "언론 자유 단체가 비난한 러시아 파업에 대한 뉴스 보도를 억제하는 우크라이나",
+    "date": "2026-12-02",
+    "text": "Rubio warns Ukraine war risks spreading into other countries",
+    "ko": "루비오, 우크라이나 전쟁 위험이 다른 나라로 확산 경고",
     "sources": [
      {
       "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "date": "2026-11-30",
-    "text": "Russian tourist killed in South Africa hippo attack",
-    "ko": "남아프리카공화국 하마의 공격으로 러시아 관광객 사망",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-    "ko": "우크라이나: 점령 지역에서 수천 채의 가옥이 압수될 위험에 처해 있음",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/11/1168897"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-    "ko": "러시아는 계속해서 치명적인 공격으로 우크라이나를 공격하고 있으며 키예프는 드론 공격을 계속하고 있습니다.",
+    "date": "2026-12-02",
+    "text": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
+    "ko": "FRANCE 24 20주년: 걸리버 크래그(Gulliver Cragg)와 함께 우크라이나의 전환점을 보고하다",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+      "u": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg"
      }
     ]
    },
    {
-    "date": "2026-11-29",
-    "text": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-    "ko": "모스크바가 마을을 점령하겠다고 주장하자 러시아가 우크라이나를 공격해 3명이 사망했다.",
+    "date": "2026-12-02",
+    "text": "Several people killed in Russian strike on Ukraine bus station",
+    "ko": "러시아의 우크라이나 버스정류장 공습으로 여러 명 사망",
     "sources": [
      {
       "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-11-29",
-    "text": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
-    "ko": "젤렌스키는 러시아 선박 피격 이후 우크라이나는 리비아의 주권을 존중한다고 말했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Ukraine restricts reporting on impact of Russian strikes",
-    "ko": "우크라이나, 러시아 공습 영향 보도 제한",
+    "date": "2026-12-02",
+    "text": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns",
+    "ko": "루비오, 폴란드가 미사일 격추를 추구함에 따라 우크라이나 전쟁이 국경 너머로 퍼질 수 있다고 경고",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+      "u": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
      }
     ]
    },
    {
-    "date": "2026-11-28",
-    "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-    "ko": "러시아와 우크라이나가 에너지 인프라를 공격해 10명이 사망",
+    "date": "2026-12-02",
+    "text": "Rubio warns of growing Russia-Ukraine war spillover threats",
+    "ko": "루비오, 러시아-우크라이나 전쟁 파급 위협 증가 경고",
     "sources": [
      {
       "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+      "u": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-11-28",
-    "text": "Ukraine's expertise comes in handy for international drone alliances",
-    "ko": "우크라이나의 전문성은 국제 드론 동맹에 도움이 됩니다",
+    "date": "2026-12-02",
+    "text": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
+    "ko": "우크라이나와 러시아 사이의 아제르바이잔: 위험한 균형 행위?",
     "sources": [
      {
       "t": "DW",
-      "u": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf"
+      "u": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-world-4025-rdf"
      }
     ]
    },
    {
-    "date": "2026-11-28",
-    "text": "More children reunited with their families amid war in Ukraine",
-    "ko": "우크라이나 전쟁 중 더 많은 어린이들이 가족과 재회했습니다.",
+    "date": "2026-12-02",
+    "text": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+    "ko": "치명적인 주간 러시아 공격 이후 키예프 지역의 BBC 현장",
     "sources": [
      {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine"
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "ko": "공기 중의 석면: 러시아의 공습으로 우크라이나의 숨겨진 건강 위기에 대한 우려가 촉발됨",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least five people and wounds dozens more. A Russian airstrike also destroys a bridge in Cherkasy.",
+    "sources": [
+     {
+      "t": "AP",
+      "u": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5"
+     }
+    ],
+    "ko": "러시아가 우크라이나 키예프에서 하룻밤 사이에 미사일과 드론 공격을 가해 최소 5명이 사망하고 수십 명이 부상을 입었습니다. 러시아의 공습으로 체르카시의 다리도 파괴되었습니다."
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Russia strikes key Ukrainian bridge in major daytime attack",
+    "ko": "러시아, 주간 대규모 공격으로 우크라이나 주요 교량 공격",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -271,6 +275,61 @@
   ],
   "iran": [
    {
+    "date": "2026-12-02",
+    "text": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+    "ko": "'굴욕적'",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Lebanon govt hardens stance on Hezbollah despite street protests",
+    "ko": "레바논 정부, 거리 시위에도 불구하고 헤즈볼라에 대한 입장 강경",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
+    "sources": [
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
+     }
+    ],
+    "ko": "이란 이슬람 혁명수비대는 유조선 세 척이 호르무즈 해협의 해군 기뢰를 공격했다고 밝혔습니다."
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Iran prepares for regional economic summit as it defies US siege",
+    "ko": "이란, 미국의 포위 공격에 맞서 지역 경제 정상회담 준비",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+    "ko": "후티 반군, 사우디 국경 인근에서 미사일 공격으로 예멘군 60명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border"
+     }
+    ]
+   },
+   {
     "date": "2026-12-01",
     "text": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
     "ko": "이란 전쟁 생중계: 이란, 미국 봉쇄에 대응하기 위한 새로운 해군 조치 '곧' 다짐",
@@ -346,64 +405,20 @@
       "u": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses"
      }
     ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-    "ko": "파키스탄, 후티 반군 공격에 방어 강화 위해 사우디아라비아에 병력 파견",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-    "ko": "이란 전쟁 라이브: 예멘에서 전투가 계속되면서 호르무즈에서 유조선에 불이 붙었습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-    "ko": "이란, 이라크가 국경 단속 속에서 트럼프의 '도구'가 되지 말라고 경고",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-    "ko": "이란, 쿠웨이트 공습으로 이탈리아군 사망 후 유럽의 전쟁 역할 지적",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-    "ko": "이란에서 해적판 알코올 중독으로 수십 명이 사망하고 중상을 입었습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-01",
+    "text": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+    "ko": "후티 반군, 사우디 국경 인근에서 미사일 공격으로 예멘군 60명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border"
+     }
+    ]
+   },
    {
     "date": "2026-11-30",
     "text": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
@@ -524,20 +539,42 @@
       "u": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
-    "ko": "사진으로 보는 한 주: 폭력에 맞서 여성들이 행진하고, EU 회담이 긴장 상태로 변하고, 후티 반군이 사우디 석유를 공격합니다",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-02",
+    "text": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+    "ko": "가자 지구에서 도로에 자동차를 유지하는 것은 특별한 도전이 되었습니다.",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+    "ko": "영국, 추가 구호 요청에 이스라엘 공격으로 가자지구 4명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in Az-Zawayda, Deir al-Balah Governorate.",
+    "sources": [
+     {
+      "t": "AFP via France 24",
+      "u": "https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"
+     }
+    ],
+    "ko": "가자지구 민방위국은 팔레스타인 칸 유니스(Khan Yunis)에서 이스라엘군의 포격으로 한 여성과 그녀의 3세 딸이 사망했으며, 데이르 알발라 주 아즈자와다(Az-Zawayda)에서는 이스라엘의 드론 공격으로 14세 어린이가 사망했다고 보고했다."
+   },
    {
     "date": "2026-11-30",
     "text": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
@@ -559,6 +596,17 @@
       "u": "https://news.un.org/feed/view/en/story/2026/11/1168899"
      }
     ]
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Israel's security cabinet approves an initial deployment of the International Stabilization Force into the Gaza Strip, restricting the operation to disarming Hamas, despite the force's broader mandate under a United Nations Security Council resolution.",
+    "sources": [
+     {
+      "t": "AFP via France 24",
+      "u": "https://www.france24.com/en/live-news/20261130-israel-approves-pilot-deployment-of-gaza-stabilisation-force"
+     }
+    ],
+    "ko": "이스라엘 보안 내각은 유엔 안전보장이사회 결의에 따라 군대의 권한이 확대되었음에도 불구하고 하마스를 무장해제하는 것으로 작전을 제한하는 가자지구에 국제안정화군의 초기 배치를 승인했습니다."
    },
    {
     "date": "2026-11-29",
@@ -629,53 +677,20 @@
       "u": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders"
      }
     ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "As Spain votes, what could change for Europe?",
-    "ko": "스페인이 투표를 하면 유럽에는 어떤 변화가 생길까요?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-    "ko": "이스라엘 공습으로 가자지구 국경없는의사회 직원 2명 사망",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "ko": "이스라엘 가자지구 의료원 공습으로 직원 2명 사망 국경없는의사회",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Gaza’s chess players survive a genocide and rebuild a community",
-    "ko": "가자지구의 체스 선수들은 대량 학살에서 살아남아 지역 사회를 재건했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss"
-     }
-    ]
    }
   ],
   "delhi": [
+   {
+    "date": "2026-12-01",
+    "text": "20 years of France 24: Covering Gen Z protests in India and South Asia",
+    "ko": "프랑스 24 20주년: 인도와 남아시아의 Z세대 시위 취재",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-gen-z-protests-in-india-and-south-asia"
+     }
+    ]
+   },
    {
     "date": "2026-11-27",
     "text": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
@@ -796,20 +811,97 @@
       "u": "https://www.france24.com/en/asia-pacific/20261101-india-tightens-security-as-opposition-holds-mega-rally-demanding-election-chief-s-resignation"
      }
     ]
-   },
-   {
-    "date": "2026-10-28",
-    "text": "Students on hunger strike in India demand restoration of student union",
-    "ko": "인도 단식농성 학생들, 학생회 복원 요구",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/10/28/students-on-hunger-strike-in-india-demand-restoration-of-student-union?traffic_source=rss"
-     }
-    ]
    }
   ],
   "westbank": [
+   {
+    "date": "2026-12-02",
+    "text": "Products exported from Israeli settlements to France despite planned ban",
+    "ko": "금지 계획에도 불구하고 이스라엘 정착촌에서 프랑스로 제품 수출",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/focus/20261202-products-exported-from-israeli-settlements-to-france-despite-planned-ban"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Pope Leo condemns ‘racist’ Israeli settler attacks on West Bank churches",
+    "ko": "교황 레오, 서안지구 교회에 대한 '인종차별주의' 이스라엘 정착민 공격 규탄",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Israel’s ‘religious war’ threatens Christian survival in the Holy Land",
+    "ko": "이스라엘의 '종교 전쟁'은 성지에서 기독교인의 생존을 위협합니다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Inside a West Bank church set on fire by Israeli extremists",
+    "ko": "이스라엘 극단주의자들이 방화한 서안 지구 교회 내부",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Pastor’s defiant message after Israeli settlers attack his church",
+    "ko": "이스라엘 정착민들이 교회를 공격한 후 목사님의 도전적인 메시지",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Jerusalem Daily: Israeli settler pogroms target Palestinian Christian sites",
+    "ko": "예루살렘 데일리(Jerusalem Daily): 이스라엘 정착민 포그롬이 팔레스타인 기독교 유적지를 표적으로 삼았습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+    "ko": "이스라엘 극단주의자들이 미국 특사의 '역겨운 행위'를 비난하자 서안 지구 교회에 불을 질렀습니다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+    "ko": "이스라엘 퇴역 장군들이 서안지구 정착민 공격으로부터 팔레스타인인들을 보호하고 있다",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-01",
     "text": "First Palestinian to face death penalty under new law",
@@ -851,94 +943,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-    "ko": "이스라엘 극우 장관, 팔레스타인에 대한 '역사적' 최초의 사형 선고를 환영",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Israeli settlers assault Spanish journalist as troops stand by",
-    "ko": "이스라엘 정착민, 군대 대기 중 스페인 기자 폭행",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Israeli West Bank settler industries are strangling the Palestinian economy",
-    "ko": "이스라엘 서안지구 정착민 산업이 팔레스타인 경제를 옥죄고 있다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. In a separate incident, five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
-    "sources": [
-     {
-      "t": "AA",
-      "u": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
-     }
-    ],
-    "ko": "복면을 쓴 이스라엘 정착민 수십 명이 팔레스타인인 6명을 공격해 부상을 입히고, 다른 여러 명을 폭행하고, 가옥 3채를 탈취하고, 서안 지구의 라말라 근처 알 무가이르와 데이르 자리르에 있는 건물을 파괴했습니다. 또 다른 사건에서는 팔레스타인인 5명이 알 말하와 헤브론 인근에서 이스라엘 정착민에게 구타를 당해 병원에 입원했습니다."
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
-    "sources": [
-     {
-      "t": "AA",
-      "u": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
-     }
-    ],
-    "ko": "복면을 쓴 이스라엘 정착민 수십 명이 팔레스타인인 6명을 공격해 부상을 입히고, 다른 여러 명을 폭행하고, 가옥 3채를 탈취하고, 서안 지구의 라말라 근처 알 무가이르와 데이르 자리르에 있는 건물을 파괴했습니다. 팔레스타인인 5명이 알말하와 헤브론 인근에서 이스라엘 정착민에게 구타를 당해 병원에 입원했습니다."
-   },
-   {
-    "date": "2026-11-28",
-    "text": "War in the Middle East: Surge of violence in occupied West Bank",
-    "ko": "중동 전쟁: 점령된 서안지구에서 폭력사태 급증",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east-surge-of-violence-in-occupied-west-bank"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
-    "ko": "이스라엘 정착민, 서안 지구 공격으로 팔레스타인 가족의 집 손상",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-25",
-    "text": "Türk warns of widening risk of atrocity crimes against Palestinians",
-    "ko": "터키, 팔레스타인에 대한 잔학행위 위험 확대 경고",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/11/1168879"
      }
     ]
    }
@@ -1136,6 +1140,17 @@
   ],
   "myanmar": [
    {
+    "date": "2026-12-02",
+    "text": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+    "ko": "미얀마: 유니세프는 폭력이 증가함에 따라 어린이를 위한 더 큰 보호를 촉구합니다.",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168915"
+     }
+    ]
+   },
+   {
     "date": "2026-11-30",
     "text": "Bus carrying students and school staff crashes in Myanmar, killing 24",
     "ko": "미얀마에서 학생과 교직원을 태운 버스가 추락해 24명이 사망했다.",
@@ -1255,20 +1270,20 @@
       "u": "https://www.aljazeera.com/news/2026/11/24/malaysia-set-to-return-thousands-of-rohingya-refugees-to-myanmar-2?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-23",
-    "text": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-    "ko": "영국, 로힝야족 학살 판결 이후 미얀마 군부 지도자들을 제재",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "haiti": [
+   {
+    "date": "2026-12-01",
+    "text": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+    "ko": "UN 이민국 보고서, 아이티에서 150만 명의 이재민 기록 기록",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168907"
+     }
+    ]
+   },
    {
     "date": "2026-11-30",
     "text": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
@@ -1387,17 +1402,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/11/19/why-are-bukeles-salvadoran-troops-in-haiti-and-what-have-they-achieved?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Haiti: Salvador’s Bukele publishes video of attack on gang leader’s house",
-    "ko": "아이티: 살바도르의 부켈레(Bukele)가 갱단 두목의 집 공격 영상 공개",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261119-haiti-salvador-s-bukele-publishes-video-of-attack-on-gang-leader-s-house"
      }
     ]
    }
@@ -1751,6 +1755,105 @@
   ],
   "lebanon": [
    {
+    "date": "2026-12-02",
+    "text": "Lebanon govt hardens stance on Hezbollah despite street protests",
+    "ko": "레바논 정부, 거리 시위에도 불구하고 헤즈볼라에 대한 입장 강경",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "A United Nations investigation concludes that Israel likely committed war crimes in Lebanon, including murder and forcible transfer of civilians.",
+    "sources": [
+     {
+      "t": "CNN",
+      "u": "https://edition.cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl"
+     }
+    ],
+    "ko": "유엔 조사에 따르면 이스라엘은 레바논에서 살인, 민간인 강제 이송 등 전쟁 범죄를 저질렀을 가능성이 높다."
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Protests erupt in Beirut over Hezbollah explosives case",
+    "ko": "헤즈볼라 폭발물 사건으로 베이루트에서 시위가 벌어졌다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
+    "ko": "베이루트에서 열린 친헤즈볼라 집회 도중 레바논 군인 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+    "ko": "유엔 “이스라엘과 헤즈볼라가 레바논 분쟁에서 전쟁범죄를 저질렀을 수도 있다”",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "UN says Israel likely committed war crimes in Lebanon",
+    "ko": "유엔 \"이스라엘이 레바논에서 전쟁범죄 저질렀을 가능성 있어\"",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Lebanon: UN&#039;s Türk urges accountability for Israel ‘crimes against humanity’",
+    "ko": "레바논: 유엔의 터키인, 이스라엘의 '인류에 반하는 범죄'에 대한 책임 촉구",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Israel might have committed war crimes in Lebanon — UN",
+    "ko": "이스라엘이 레바논에서 전쟁범죄를 저질렀을 수도 있다 — UN",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "text": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+    "ko": "유엔은 이스라엘이 레바논에서 반인도적 범죄를 저질렀을 가능성이 있다고 밝혔다.",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+     }
+    ]
+   },
+   {
     "date": "2026-11-30",
     "text": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
     "ko": "레바논, 화학무기 공격 혐의로 수배 중인 시리아 전 장군 체포",
@@ -1780,105 +1883,6 @@
      {
       "t": "NPR",
       "u": "https://www.npr.org/2026/11/22/nx-s1-6048710/lebanon-israel-army-conflict-homes"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-22",
-    "text": "What next for Iraq’s push against militias following Jurf al-Sakhar deal?",
-    "ko": "Jurf al-Sakhar 거래 이후 이라크가 민병대를 상대로 추진할 다음 단계는 무엇입니까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/22/what-next-for-iraqs-push-against-militias-following-jurf-al-sakhar-deal?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-21",
-    "text": "A grieving family in Lebanon returns to their village",
-    "ko": "레바논에서 슬픔에 잠긴 가족이 마을로 돌아왔습니다.",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/11/21/nx-s1-6012085/a-grieving-family-in-lebanon-returns-to-their-village"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Iraqi security forces deploy in Hezbollah stronghold under compromise deal",
-    "ko": "이라크 보안군, 타협 협상에 따라 헤즈볼라 거점에 배치",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261120-iraqi-security-forces-to-deploy-in-hezbollah-stronghold-under-compromise-deal"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Iraq's risky standoff: The state vs. Iran-allied militias",
-    "ko": "이라크의 위험한 대치: 국가 대 이란 동맹 민병대",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/iraq-s-risky-standoff-the-state-vs-iran-allied-militias/a-79995757?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-18",
-    "text": "World Bank official says Lebanon reconstruction making slow progress",
-    "ko": "세계은행 관계자는 레바논 재건이 느리게 진행되고 있다고 말했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/18/world-bank-official-says-lebanon-reconstruction-making-slow-progress?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-16",
-    "text": "Iraq deploys army to stronghold of Iran-backed Kataib Hezbollah",
-    "ko": "이라크, 이란 지원 카타이브 헤즈볼라 거점에 군대 배치",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/16/iran-deploys-army-to-stronghold-of-iran-backed-kataib-hezbollah?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-16",
-    "text": "Lebanon leading the way in mental health support",
-    "ko": "정신 건강 지원 분야를 선도하는 레바논",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/11/1168818"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-16",
-    "text": "Lebanon’s second airport could provide economic and political benefits",
-    "ko": "레바논의 두 번째 공항은 경제적, 정치적 이익을 제공할 수 있습니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/11/16/lebanons-second-airport-could-provide-economic-and-political-benefits?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-15",
-    "text": "Israeli drone filmed flying low outside homes in southern Lebanon",
-    "ko": "이스라엘 드론이 레바논 남부의 집 밖에서 낮게 비행하는 모습을 촬영했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/15/israeli-drone-filmed-flying-low-outside-homes-in-southern-lebanon?traffic_source=rss"
      }
     ]
    }
@@ -2299,6 +2303,17 @@
   ],
   "colombia": [
    {
+    "date": "2026-12-02",
+    "text": "An improvised device blasts in the headquarters of Radio Caracol, in Cali, Valle del Cauca Department, Colombia, leaving important material damage.",
+    "sources": [
+     {
+      "t": "Noticias Yahoo",
+      "u": "https://es-us.noticias.yahoo.com/ataque-explosivo-edificio-caracol-radio-130000668.html"
+     }
+    ],
+    "ko": "콜롬비아 발레 델 카우카 주의 칼리에 있는 라디오 카라콜 본사에서 급조된 장치가 폭발하여 심각한 물질적 피해를 입혔습니다."
+   },
+   {
     "date": "2026-11-27",
     "text": "A woman hostage is found dead in a rural area of Ábrego, Norte de Santander Department, Colombia. The hostage was kidnapped in August of this year, when she was traveling and was intercepted along with three members of the National Police, remaining in captivity for more 100 days.",
     "sources": [
@@ -2416,17 +2431,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/11/24/hostage-situation-reported-in-colombia-as-armed-men-flee-into-supermarket?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Car bomb destroys buildings in central Colombian city",
-    "ko": "차량폭탄으로 콜롬비아 중부 도시 건물 파괴",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/car-bomb-destroys-buildings-in-central-colombian-city"
      }
     ]
    }
@@ -2725,6 +2729,28 @@
   ],
   "mexico": [
    {
+    "date": "2026-12-02",
+    "text": "Carlos Alberto Ahumada Rivera, the leader of a Jalisco New Generation Cartel sicario cell, is arrested in the city of Tepic, Nayarit by Mexican authorities. Cartel blockades are reported on Federal Highways 15 and 15D.",
+    "sources": [
+     {
+      "t": "La Jornada",
+      "u": "https://www.jornada.com.mx/noticia/2026/12/02/politica/emite-eu-alerta-de-seguridad-por-bloqueos-y-quema-de-vehiculos-en-nayarit"
+     }
+    ],
+    "ko": "Jalisco New Generation Cartel sicario 세포의 리더인 Carlos Alberto Ahumada Rivera는 멕시코 당국에 의해 Nayarit의 Tepic 시에서 체포됩니다. 연방 고속도로 15번과 15D번에서 카르텔 봉쇄가 보고되었습니다."
+   },
+   {
+    "date": "2026-12-01",
+    "text": "A car bomb blasts near a police check in villanueva, Zacatecas, leaving two injuried and important material damage. Authorities from all three levels of government carried out a series of operations, arresting a suspect.",
+    "sources": [
+     {
+      "t": "N+Mas",
+      "u": "https://www.nmas.com.mx/seguridad/atentados-con-coche-bomba-en-mexico-recuento-de-casos-en-estados-despierta-video/"
+     }
+    ],
+    "ko": "사카테카스 빌라누에바의 경찰 검문소 근처에서 차량 폭탄이 터져 두 명이 부상을 입고 중요한 물질적 피해를 입었습니다. 세 수준의 정부 당국은 일련의 작전을 수행하여 용의자를 체포했습니다."
+   },
+   {
     "date": "2026-11-29",
     "text": "Authorities find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in Los Reyes, Michoacán, Mexico, that killed seven cartel members and had ten others detained.",
     "sources": [
@@ -2833,31 +2859,31 @@
       "u": "https://www.france24.com/en/americas/20261124-us-flew-surveillance-drone-over-mexico-to-help-capture-top-drug-lord"
      }
     ]
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Mexican authorities announce that they have killed 16 suspected members of the Beltrán-Leyva cartel during an operation yesterday to capture former high-ranking leader Fausto Isidro Meza Flores, who was on the FBI Ten Most Wanted Fugitives list, in Guasave, Sinaloa, Mexico.",
-    "sources": [
-     {
-      "t": "Voice of Emirates",
-      "u": "https://www.voiceofemirates.com/en/news/2026/11/23/mexico-announces-the-killing-of-16-suspected-drug-cartel-members-during-the-arrest-of-el-chapo-isidro/"
-     }
-    ],
-    "ko": "멕시코 당국은 어제 멕시코 시날로아주 구아사베에서 FBI의 수배 10인 명단에 올라 있던 전 고위 지도자 파우스토 이시드로 메자 플로레스를 체포하기 위한 작전 중 벨트란-레이바 카르텔 혐의자 16명을 사살했다고 발표했습니다."
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Mexican soldiers attacked in wake of drug lord's arrest",
-    "ko": "마약왕 체포에 멕시코 군인들 공격",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c5rmgkv2lk73o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "afpak": [
+   {
+    "date": "2026-12-02",
+    "text": "An improvised explosive device explodes in Bannu, Khyber Pakhtunkhwa, Pakistan, killing three children and wounding 17 other people.",
+    "sources": [
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/asia-pacific/three-children-killed-blast-pakistan-authorities-say-2026-12-02/"
+     }
+    ],
+    "ko": "파키스탄 카이베르 파크툰크와주 반누에서 급조 폭발 장치가 폭발해 어린이 3명이 사망하고 17명이 부상을 입었습니다."
+   },
+   {
+    "date": "2026-12-02",
+    "text": "At least three children among four killed by roadside bomb in Pakistan",
+    "ko": "파키스탄 길가 폭탄테러로 어린이 4명 중 최소 3명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-11-20",
     "text": "Iraq university’s removal of male professors teaching women sparks weeks of protests",
