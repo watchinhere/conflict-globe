@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T20:40:02.963Z",
+ "updated": "2026-12-02T16:27:18.147Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 5
+   "n": 10
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 4
+   "n": 9
   },
   "UN News": {
    "ok": true,
@@ -32,6 +32,449 @@
  },
  "items": [
   {
+   "id": "0e8fdaa6af52",
+   "t": "El Salvador: Mass trial of more than 500 alleged gang members",
+   "ko": "엘살바도르: 500명 이상의 갱단원에 대한 대규모 재판",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
+   "at": "2026-12-02T16:19:35.000Z",
+   "ev": [],
+   "cc": [
+    "El Salvador"
+   ]
+  },
+  {
+   "id": "f78a06077f5e",
+   "t": "Two children and police officer killed by man in New Jersey",
+   "ko": "뉴저지서 어린이 2명과 경찰관이 남성에 의해 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T16:11:27.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "0f3b58006a52",
+   "t": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+   "ko": "인도네시아 파푸아 독립기념일 불안으로 17명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+   "at": "2026-12-02T16:08:12.000Z",
+   "ev": [],
+   "cc": [
+    "Indonesia"
+   ]
+  },
+  {
+   "id": "008b062e3b37",
+   "t": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+   "ko": "미국, 중국이 궤도에 무기를 배치함에 따라 우주 전쟁이 임박합니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss",
+   "at": "2026-12-02T16:01:06.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "China",
+    "Russia"
+   ]
+  },
+  {
+   "id": "6de6667c39d2",
+   "t": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
+   "ko": "'사람들은 극도로 무서워': 치명적인 러시아 드론 공격이 키예프 중심부를 강타",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv",
+   "at": "2026-12-02T15:50:42.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "174f29bdacb0",
+   "t": "At least three children among four killed by roadside bomb in Pakistan",
+   "ko": "파키스탄 길가 폭탄테러로 어린이 4명 중 최소 3명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan?traffic_source=rss",
+   "at": "2026-12-02T15:49:40.000Z",
+   "ev": [
+    "afpak"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "c62347ff0ec8",
+   "t": "Rubio warns Ukraine war risks spreading into other countries",
+   "ko": "루비오, 우크라이나 전쟁 위험이 다른 나라로 확산 경고",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T15:39:51.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "41678b326ff0",
+   "t": "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
+   "ko": "네타냐후가 아이젠코트 연합에 반대하는 시위를 촉구한 배경은 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
+   "at": "2026-12-02T15:26:09.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "9724527f4cb1",
+   "t": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
+   "ko": "FRANCE 24 20주년: 걸리버 크래그(Gulliver Cragg)와 함께 우크라이나의 전환점을 보고하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
+   "at": "2026-12-02T15:21:12.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "c6db5026044f",
+   "t": "'Reckless campaign of aggression': NATO Foreign ministers hold talks amid Russian threats",
+   "ko": "'무모한 침략 캠페인': NATO 외무 장관, 러시아의 위협 속에서 회담",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
+   "at": "2026-12-02T15:14:47.000Z",
+   "ev": [],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "c68ff55f4e80",
+   "t": "Several people killed in Russian strike on Ukraine bus station",
+   "ko": "러시아의 우크라이나 버스정류장 공습으로 여러 명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss",
+   "at": "2026-12-02T15:11:49.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "09ceebc2cb26",
+   "t": "Israel's Eisenkot courts ultra-Orthodox parties before new govt announcement",
+   "ko": "이스라엘 아이젠코트, 새 정부 발표에 앞서 초정통 정당 법정에 회부",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261202-israel-s-eisenkot-courts-ultra-orthodox-parties-before-new-govt-announcement",
+   "at": "2026-12-02T15:11:18.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "2c24e30bf90c",
+   "t": "At least 100 dead as migrant boat attempts crossing to Europe from Senegal",
+   "ko": "세네갈에서 유럽으로 건너가려는 이주 보트로 최소 100명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
+   "at": "2026-12-02T15:04:31.000Z",
+   "ev": [],
+   "cc": [
+    "Senegal",
+    "Mauritania"
+   ]
+  },
+  {
+   "id": "90f6ccf8039b",
+   "t": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns",
+   "ko": "루비오, 폴란드가 미사일 격추를 추구함에 따라 우크라이나 전쟁이 국경 너머로 퍼질 수 있다고 경고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato",
+   "at": "2026-12-02T14:37:04.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Poland",
+    "United States"
+   ]
+  },
+  {
+   "id": "ce4ab3fe9f39",
+   "t": "Albania uses Israeli drones to curb protests",
+   "ko": "알바니아, 시위 진압 위해 이스라엘 드론 활용",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+   "at": "2026-12-02T14:11:00.000Z",
+   "ev": [],
+   "cc": [
+    "Albania",
+    "Israel"
+   ]
+  },
+  {
+   "id": "11da0b14a528",
+   "t": "Products exported from Israeli settlements to France despite planned ban",
+   "ko": "금지 계획에도 불구하고 이스라엘 정착촌에서 프랑스로 제품 수출",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/focus/20261202-products-exported-from-israeli-settlements-to-france-despite-planned-ban",
+   "at": "2026-12-02T13:31:34.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "France",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "0f67c8bfba4c",
+   "t": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+   "ko": "'굴욕적'",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+   "at": "2026-12-02T13:13:54.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "7a686aee4ff4",
+   "t": "Japan's nuclear-powered submarine plans open divisive defense debate",
+   "ko": "일본의 핵잠수함 계획으로 국방 분열 논쟁이 벌어진다",
+   "src": "DW",
+   "u": "https://www.dw.com/en/japan-s-nuclear-powered-submarine-plans-open-divisive-defense-debate/a-80116889?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-02T13:07:00.000Z",
+   "ev": [],
+   "cc": [
+    "Japan"
+   ]
+  },
+  {
+   "id": "d7ea8daeb440",
+   "t": "Why Britain’s stepping up war readiness, and what that means",
+   "ko": "영국이 전쟁 준비 태세를 강화하는 이유와 그 의미",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means?traffic_source=rss",
+   "at": "2026-12-02T12:26:29.000Z",
+   "ev": [],
+   "cc": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "da166a236bb2",
+   "t": "Rubio warns of growing Russia-Ukraine war spillover threats",
+   "ko": "루비오, 러시아-우크라이나 전쟁 파급 위협 증가 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
+   "at": "2026-12-02T12:17:05.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "bc47b9daa5ce",
+   "t": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "ko": "뉴서아프리카 해상 참사로 100명 이상 사망한 것으로 추정",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+   "at": "2026-12-02T12:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "Mauritania"
+   ]
+  },
+  {
+   "id": "ac0c09cda11e",
+   "t": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+   "ko": "미얀마: 유니세프는 폭력이 증가함에 따라 어린이를 위한 더 큰 보호를 촉구합니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+   "at": "2026-12-02T12:00:00.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "975f1d2a1d2d",
+   "t": "Pope Leo condemns ‘racist’ Israeli settler attacks on West Bank churches",
+   "ko": "교황 레오, 서안지구 교회에 대한 '인종차별주의' 이스라엘 정착민 공격 규탄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
+   "at": "2026-12-02T11:56:59.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "834d06d4e9b4",
+   "t": "Israel’s ‘religious war’ threatens Christian survival in the Holy Land",
+   "ko": "이스라엘의 '종교 전쟁'은 성지에서 기독교인의 생존을 위협합니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss",
+   "at": "2026-12-02T11:49:45.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "6351f2bf03f1",
+   "t": "Lebanon govt hardens stance on Hezbollah despite street protests",
+   "ko": "레바논 정부, 거리 시위에도 불구하고 헤즈볼라에 대한 입장 강경",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests",
+   "at": "2026-12-02T11:40:16.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "a7e4ee68ad7b",
+   "t": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+   "ko": "미국으로 추방된 이민자들을 수용하고 있는 중앙아프리카공화국 시설에서 화재가 발생해 여러 명이 부상당했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T11:26:40.000Z",
+   "ev": [],
+   "cc": [
+    "Central African Republic",
+    "United States"
+   ]
+  },
+  {
+   "id": "048124a99ed2",
+   "t": "Ugandan music legend Jose Chameleone dies aged 47",
+   "ko": "우간다 음악의 전설 호세 카멜레온(Jose Chameleone)이 47세의 나이로 사망했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T09:25:26.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "19aeb2463832",
+   "t": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
+   "ko": "우크라이나와 러시아 사이의 아제르바이잔: 위험한 균형 행위?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-02T08:23:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Azerbaijan",
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "42c8c28fa079",
+   "t": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+   "ko": "도쿄 철로에 여성 밀어낸 중국 남성, 살인 혐의로 기소",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T07:19:41.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "a9d5beb44cc5",
+   "t": "Would Nidal Hasan's execution have deterred more crime?",
+   "ko": "Nidal Hasan의 처형이 더 많은 범죄를 억제했을까요?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/would-nidal-hasan-s-execution-have-deterred-more-crime/a-80109138?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-02T06:32:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "69e138083e1b",
+   "t": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+   "ko": "치명적인 주간 러시아 공격 이후 키예프 지역의 BBC 현장",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T01:54:24.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "98eb95bdc5a3",
+   "t": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+   "ko": "공기 중의 석면: 러시아의 공습으로 우크라이나의 숨겨진 건강 위기에 대한 우려가 촉발됨",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T00:23:36.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ae3e519d5d46",
+   "t": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+   "ko": "가자 지구에서 도로에 자동차를 유지하는 것은 특별한 도전이 되었습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+   "at": "2026-12-02T00:01:48.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
    "id": "05a84a7b48e0",
    "t": "Protests erupt in Beirut over Hezbollah explosives case",
    "ko": "헤즈볼라 폭발물 사건으로 베이루트에서 시위가 벌어졌다.",
@@ -42,6 +485,21 @@
     "lebanon"
    ],
    "cc": []
+  },
+  {
+   "id": "93087b7211de",
+   "t": "Inside a West Bank church set on fire by Israeli extremists",
+   "ko": "이스라엘 극단주의자들이 방화한 서안 지구 교회 내부",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T19:05:05.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
   },
   {
    "id": "c5e45ab5291e",
@@ -599,405 +1057,6 @@
     "Haiti",
     "El Salvador"
    ]
-  },
-  {
-   "id": "25b117222cdf",
-   "t": "Will exiled Sheikh Hasina return to Bangladesh in December?",
-   "ko": "추방된 셰이크 하시나가 12월에 방글라데시로 돌아올 것인가?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-11-30T15:17:00.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "3ec822c4bcb8",
-   "t": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-   "ko": "언론 자유 단체가 비난한 러시아 파업에 대한 뉴스 보도를 억제하는 우크라이나",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-30T14:28:39.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "2077daebbbac",
-   "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-   "ko": "가나, 금융 시스템을 겨냥한 사이버 공격으로 은행 인출 제한",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-30T12:45:13.000Z",
-   "ev": [],
-   "cc": [
-    "Ghana"
-   ]
-  },
-  {
-   "id": "3823dacc68bc",
-   "t": "Russian tourist killed in South Africa hippo attack",
-   "ko": "남아프리카공화국 하마의 공격으로 러시아 관광객 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-30T12:09:09.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "South Africa"
-   ]
-  },
-  {
-   "id": "5e802bbd1416",
-   "t": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-   "ko": "안보리 라이브: 평화 계획이 균형을 이루지 못함에 따라 가자지구에 첫 외국군 철수",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-   "at": "2026-11-30T12:00:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "60044e7b0961",
-   "t": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-   "ko": "우크라이나: 점령 지역에서 수천 채의 가옥이 압수될 위험에 처해 있음",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-   "at": "2026-11-30T12:00:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "98ce50aa2b3f",
-   "t": "Defence: EU deploys its financial firepower",
-   "ko": "국방: EU, 금융 화력 배치",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261130-defence-eu-deploys-its-financial-firepower",
-   "at": "2026-11-30T11:47:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "a4680bf900ae",
-   "t": "A look back at Duterte’s ‘war on drugs’ as ICC trial begins",
-   "ko": "ICC 재판이 시작되면서 두테르테의 '마약과의 전쟁'을 되돌아본다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261130-a-look-back-at-duterte-s-war-on-drugs-as-icc-trial-begins",
-   "at": "2026-11-30T11:40:41.000Z",
-   "ev": [],
-   "cc": [
-    "Philippines",
-    "France"
-   ]
-  },
-  {
-   "id": "d14e7e7208c8",
-   "t": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-   "ko": "스페이스X는 이란이 스타링크를 이용해 미군을 공격했다는 보도는 '명백히 거짓'이라고 밝혔다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
-   "at": "2026-11-30T11:37:09.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Israel"
-   ]
-  },
-  {
-   "id": "b5e44832ddd4",
-   "t": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
-   "ko": "후티 반군, 사우디와의 중재를 위해 오만에 보낸 '평화' 제안",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-   "at": "2026-11-30T11:07:01.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Oman"
-   ]
-  },
-  {
-   "id": "5494b4f327dd",
-   "t": "Ex-Philippine leader Duterte goes on trial for crimes against humanity",
-   "ko": "필리핀 전 지도자 두테르테가 반인류범죄 혐의로 재판을 받는다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261130-ex-philippine-leader-duterte-goes-on-trial-for-crimes-against-humanity",
-   "at": "2026-11-30T10:57:15.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "65ae2050d73a",
-   "t": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-   "ko": "이란이 호르무즈를 통과하는 선박에 대해 이중 탭 공격을 하고 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
-   "at": "2026-11-30T10:53:11.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "1b65e5d68d51",
-   "t": "Bus carrying students and school staff crashes in Myanmar, killing 24",
-   "ko": "미얀마에서 학생과 교직원을 태운 버스가 추락해 24명이 사망했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
-   "at": "2026-11-30T10:12:29.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "52b0a99c42f7",
-   "t": "Can Duterte's 'drug war' trial restore faith in international justice?",
-   "ko": "두테르테의 '마약전쟁' 재판이 국제 정의에 대한 신뢰를 회복할 수 있을까?",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-   "at": "2026-11-30T10:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "4e89339b2f34",
-   "t": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-   "ko": "두테르테 전 필리핀 지도자, ICC 재판에서 무죄 주장",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-   "at": "2026-11-30T09:54:06.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "8212e076bd4e",
-   "t": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-   "ko": "파키스탄, 후티 반군 방어를 위해 사우디아라비아에 군대 파견",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-   "at": "2026-11-30T09:43:01.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Pakistan",
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "a7a71acb8692",
-   "t": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
-   "ko": "예멘 지도자, '후티 반군이 패배할 때까지' 군사 작전 계속할 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
-   "at": "2026-11-30T05:41:56.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "e4681c11094d",
-   "t": "Estonia to shut border with Russia over alleged sabotage plot",
-   "ko": "에스토니아, 사보타주 음모 혐의로 러시아와의 국경 폐쇄",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
-   "at": "2026-11-30T03:36:43.000Z",
-   "ev": [],
-   "cc": [
-    "Estonia",
-    "Russia"
-   ]
-  },
-  {
-   "id": "e52c8d89507c",
-   "t": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
-   "ko": "두테르테 전 필리핀 지도자, 획기적인 ICC 재판이 시작되면서 무죄를 주장",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
-   "at": "2026-11-30T03:09:22.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "6384dc8c475b",
-   "t": "Blaze at Hong Kong warehouse triggers probe and inspections",
-   "ko": "홍콩 창고의 블레이즈로 조사 및 검사 시작",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-30T03:06:39.000Z",
-   "ev": [],
-   "cc": [
-    "Hong Kong"
-   ]
-  },
-  {
-   "id": "5e9aea3a7ed3",
-   "t": "Israel to seek death penalty for Palestinian in first case under new law",
-   "ko": "이스라엘, 새 법에 따라 팔레스타인인에 대해 첫 번째 사형 구형",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-   "at": "2026-11-30T02:04:11.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "eb764128f6ef",
-   "t": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-   "ko": "수백명의 미얀마 민족주의자들이 유엔 법원의 대량 학살 판결에 항의",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-   "at": "2026-11-30T00:47:55.000Z",
-   "ev": [
-    "myanmar",
-    "rohingya"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "ad687322de58",
-   "t": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
-   "ko": "이란 전쟁 생중계: 테헤란은 미국 회담에서 진전이 없다고 말했습니다. 예멘의 라스 이사(Ras Isa) 히트",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
-   "at": "2026-11-30T00:00:00.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "024667471f20",
-   "t": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-   "ko": "북한의 바비큐 붐은 전쟁과 사이버 범죄로 인한 현금 유입을 가리킨다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-29T23:19:35.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "4dee69aac8d7",
-   "t": "Communities say race for Congo's cobalt is poisoning their lives",
-   "ko": "지역사회에서는 콩고 코발트 경쟁이 자신들의 삶을 오염시키고 있다고 말합니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
-   "at": "2026-11-29T22:20:49.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": []
-  },
-  {
-   "id": "8bf023356670",
-   "t": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
-   "ko": "그는 ISIS를 위해 싸우다 거의 죽을 뻔했습니다. 이제 그는 미국의 고향에서 새로운 삶을 시작하고 있습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
-   "at": "2026-11-29T22:20:43.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "b9b99290b5a0",
-   "t": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "ko": "후티 반군은 사우디 가스 시설과 제다 항구를 공격했다고 말했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-29T21:25:49.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "3f9754f52c8d",
-   "t": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-   "ko": "이스라엘, 하마스 무장해제 위해 가자지구 안정화군 시범 배치 승인",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-   "at": "2026-11-29T21:15:54.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "United States"
-   ]
-  },
-  {
-   "id": "901b9101d9dc",
-   "t": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-   "ko": "'특허적으로 거짓': SpaceX는이란이 Starlink를 사용하여 미국을 공격했다는 주장을 부인합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-   "at": "2026-11-29T21:14:23.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "7978368930d6",
-   "t": "Harry Styles fan injured after falling from balcony at concert",
-   "ko": "해리 스타일스 팬, 콘서트 도중 발코니에서 떨어져 부상",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-29T21:00:57.000Z",
-   "ev": [],
-   "cc": []
   }
  ]
 }
