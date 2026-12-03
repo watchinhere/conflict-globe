@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T16:27:18.147Z",
+ "updated": "2026-12-03T18:28:33.714Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 10
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,337 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 2
   },
   "France 24": {
    "ok": true,
-   "n": 9
+   "n": 5
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 7
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 2
   }
  },
  "items": [
+  {
+   "id": "52d2d7bd69a6",
+   "t": "Vatican report finds 'explosion' of cases where nuns and friars are abused by superiors",
+   "ko": "바티칸 보고서는 수녀와 수사들이 상사에 의해 학대당하는 사례가 '폭발'했다고 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors",
+   "at": "2026-12-03T17:45:29.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "3c0ec811f6fa",
+   "t": "Five hundred international troops to deploy to Gaza ‘within two months’",
+   "ko": "국제군 500명 '2개월 내' 가자 지구 전개 예정",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
+   "at": "2026-12-03T17:25:16.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "178e248ef8aa",
+   "t": "Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+   "ko": "러시아, 우크라이나에 대한 '가짜' 마크롱-번햄 통화에 대해 영국·프랑스 대사 소환",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+   "at": "2026-12-03T17:13:53.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "United Kingdom",
+    "France"
+   ]
+  },
+  {
+   "id": "c4b320bd4363",
+   "t": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+   "ko": "ISF 사령관: 가자 지구의 '비무장화'를 '쿼터백'할 준비가 된 군대",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
+   "at": "2026-12-03T17:02:45.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "7dac2d359bf9",
+   "t": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "ko": "러시아, 치명적인 공격으로 키예프에 혼란을 야기하면서 쇼핑센터 공습",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-03T16:49:43.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "abb9a1d8caf6",
+   "t": "Covering – Our reporters look back the war in Gaza – FRANCE 24's 20th anniversary",
+   "ko": "취재 - 기자들이 가자지구 전쟁을 되돌아본다 - FRANCE 24 창설 20주년",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary",
+   "at": "2026-12-03T16:21:07.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "7fc65e1f561e",
+   "t": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+   "ko": "키예프 쇼핑몰, 3일 연속 러시아 공습으로 4명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+   "at": "2026-12-03T16:17:33.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "acbc248980d7",
+   "t": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
+   "ko": "플라이두바이, 기내에서 '테러리스트' 도끼 공격을 받은 후 이스라엘행 항공편 재개",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
+   "at": "2026-12-03T15:35:08.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "a61ac916dbae",
+   "t": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+   "ko": "트럼프 공격 속에 노벨상 패널 개편으로 이스라엘 비판가 맡게 돼",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
+   "at": "2026-12-03T15:23:38.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "f639288aa4e8",
+   "t": "Four injured in Riyadh after Houthi missile intercepted",
+   "ko": "후티 미사일 요격으로 리야드에서 4명 부상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
+   "at": "2026-12-03T15:03:59.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": []
+  },
+  {
+   "id": "0becb8d879ac",
+   "t": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+   "ko": "세네갈 가족, 이주민 보트 참사로 100명 이상 사망 후 애도",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-03T13:58:20.000Z",
+   "ev": [],
+   "cc": [
+    "Senegal",
+    "Mauritania"
+   ]
+  },
+  {
+   "id": "2f3bc30f8532",
+   "t": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
+   "ko": "사우디아라비아서 '군사훈련' 시리아군 4명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia?traffic_source=rss",
+   "at": "2026-12-03T13:53:02.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "f8033b465fed",
+   "t": "Four killed in Russian attack on Kyiv shopping centre",
+   "ko": "러시아 키예프 쇼핑센터 공격으로 4명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
+   "at": "2026-12-03T13:15:18.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "b3316563085c",
+   "t": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
+   "ko": "UNRWA 국장은 이스라엘 공격 위험 때문에 가자지구 노동자 70명을 해고했다고 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+   "at": "2026-12-03T12:47:07.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "5d84079bc26a",
+   "t": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+   "ko": "볼리비아 전 육군참모총장, 2024년 무장봉기 혐의로 유죄 판결",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-03T12:44:57.000Z",
+   "ev": [],
+   "cc": [
+    "Bolivia"
+   ]
+  },
+  {
+   "id": "56ee8c86820a",
+   "t": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+   "ko": "안보리 라이브: 총격에 휘말린 선원 보호",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+   "at": "2026-12-03T12:00:00.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Liberia"
+   ]
+  },
+  {
+   "id": "306fcc795d6b",
+   "t": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "ko": "유엔, 수단 인도주의 게스트하우스 드론 공격 규탄",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+   "at": "2026-12-03T12:00:00.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "fcc94abde784",
+   "t": "New plan centres persons with disabilities at heart of aid response",
+   "ko": "새로운 계획은 장애인을 구호 대응의 중심에 두었습니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+   "at": "2026-12-03T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "04fc08982a48",
+   "t": "FRANCE 24 turns 20: InfoMigrants, migration news to counter misinformation",
+   "ko": "프랑스 24주년 20주년: InfoMigrants, 잘못된 정보에 대응하기 위한 이주 뉴스",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation",
+   "at": "2026-12-03T11:45:39.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "86dab7a8b5fe",
+   "t": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+   "ko": "마르코 루비오 \"러시아-우크라이나 전쟁, 다른 나라에도 파급될 수 있다\"",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+   "at": "2026-12-03T11:44:42.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "3e722a9b33f7",
+   "t": "Watch: Moment drone strike hits near Kyiv Opera House",
+   "ko": "시청: 키예프 오페라 하우스 근처에서 순간 드론 공격이 발생했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-03T05:11:47.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "c62347ff0ec8",
+   "t": "Rubio warns Ukraine war risks spreading into other countries",
+   "ko": "루비오, 우크라이나 전쟁 위험이 다른 나라로 확산 경고",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-02T23:41:16.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "b933d4b18bcb",
+   "t": "Syria general, Assad adviser extradited to France on war crime charges",
+   "ko": "시리아 장군·아사드 고문, 전쟁범죄 혐의로 프랑스로 송환",
+   "src": "DW",
+   "u": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-02T20:23:00.000Z",
+   "ev": [
+    "lebanon",
+    "syria"
+   ],
+   "cc": [
+    "Syria",
+    "France",
+    "Lebanon"
+   ]
+  },
   {
    "id": "0e8fdaa6af52",
    "t": "El Salvador: Mass trial of more than 500 alleged gang members",
@@ -106,21 +421,6 @@
    ],
    "cc": [
     "Pakistan"
-   ]
-  },
-  {
-   "id": "c62347ff0ec8",
-   "t": "Rubio warns Ukraine war risks spreading into other countries",
-   "ko": "루비오, 우크라이나 전쟁 위험이 다른 나라로 확산 경고",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-02T15:39:51.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States"
    ]
   },
   {
@@ -306,9 +606,7 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168916",
    "at": "2026-12-02T12:00:00.000Z",
    "ev": [],
-   "cc": [
-    "Mauritania"
-   ]
+   "cc": []
   },
   {
    "id": "ac0c09cda11e",
@@ -322,6 +620,38 @@
    ],
    "cc": [
     "Myanmar"
+   ]
+  },
+  {
+   "id": "6344dbaa9914",
+   "t": "Horn of Africa: &#039;Famine is never inevitable,&#039; Guterres warns, calling for swift action",
+   "ko": "아프리카의 뿔: '기근은 결코 피할 수 없다'고 구테레스 경고하며 신속한 조치 촉구",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+   "at": "2026-12-02T12:00:00.000Z",
+   "ev": [
+    "sudan",
+    "southsudan",
+    "somalia"
+   ],
+   "cc": [
+    "Somalia",
+    "South Sudan",
+    "Sudan"
+   ]
+  },
+  {
+   "id": "5df74efe346b",
+   "t": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+   "ko": "안보리 라이브: 예멘의 재개된 전쟁으로 기록적인 기아와 대규모 난민 발생",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+   "at": "2026-12-02T12:00:00.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
    ]
   },
   {
@@ -534,529 +864,6 @@
    "at": "2026-12-01T18:31:13.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "a2ea456bca0a",
-   "t": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
-   "ko": "베이루트에서 열린 친헤즈볼라 집회 도중 레바논 군인 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
-   "at": "2026-12-01T18:20:59.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "8ea3ab3cb5aa",
-   "t": "Pastor’s defiant message after Israeli settlers attack his church",
-   "ko": "이스라엘 정착민들이 교회를 공격한 후 목사님의 도전적인 메시지",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
-   "at": "2026-12-01T18:16:19.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "f56cb015b32e",
-   "t": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
-   "ko": "영국, 추가 구호 요청에 이스라엘 공격으로 가자지구 4명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
-   "at": "2026-12-01T18:07:44.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "687950a0145d",
-   "t": "Iran prepares for regional economic summit as it defies US siege",
-   "ko": "이란, 미국의 포위 공격에 맞서 지역 경제 정상회담 준비",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
-   "at": "2026-12-01T17:54:55.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "44d068d4ddaa",
-   "t": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "ko": "유엔 “이스라엘과 헤즈볼라가 레바논 분쟁에서 전쟁범죄를 저질렀을 수도 있다”",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T17:47:29.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "9400219914b7",
-   "t": "Jerusalem Daily: Israeli settler pogroms target Palestinian Christian sites",
-   "ko": "예루살렘 데일리(Jerusalem Daily): 이스라엘 정착민 포그롬이 팔레스타인 기독교 유적지를 표적으로 삼았습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss",
-   "at": "2026-12-01T17:00:15.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "9d59e5ed428a",
-   "t": "20 years of France 24: Covering Gen Z protests in India and South Asia",
-   "ko": "프랑스 24 20주년: 인도와 남아시아의 Z세대 시위 취재",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-gen-z-protests-in-india-and-south-asia",
-   "at": "2026-12-01T16:17:22.000Z",
-   "ev": [
-    "delhi"
-   ],
-   "cc": [
-    "France",
-    "India"
-   ]
-  },
-  {
-   "id": "1db5d06770d4",
-   "t": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
-   "ko": "후티 반군, 사우디 국경 인근에서 미사일 공격으로 예멘군 60명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
-   "at": "2026-12-01T16:02:10.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "c736c9fb1e59",
-   "t": "UN says Israel likely committed war crimes in Lebanon",
-   "ko": "유엔 \"이스라엘이 레바논에서 전쟁범죄 저질렀을 가능성 있어\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon",
-   "at": "2026-12-01T16:02:10.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "491223b16013",
-   "t": "Russia strikes key Ukrainian bridge in major daytime attack",
-   "ko": "러시아, 주간 대규모 공격으로 우크라이나 주요 교량 공격",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T15:58:01.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "19976b06ccc3",
-   "t": "How India-Pakistan rivalry now extends to streaming services",
-   "ko": "인도-파키스탄 경쟁이 이제 스트리밍 서비스로 확장되는 방법",
-   "src": "DW",
-   "u": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-01T14:12:00.000Z",
-   "ev": [],
-   "cc": [
-    "India",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "4103cb2c9efb",
-   "t": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-   "ko": "두테르테 전 대통령 변호인단, 암살단 비난은 '전설'이라고 일축",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T14:11:21.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "373c5a48c4ec",
-   "t": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-   "ko": "이스라엘 극단주의자들이 미국 특사의 '역겨운 행위'를 비난하자 서안 지구 교회에 불을 질렀습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T13:46:27.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "United States"
-   ]
-  },
-  {
-   "id": "614b564ebd1c",
-   "t": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-   "ko": "UN 이민국 보고서, 아이티에서 150만 명의 이재민 기록 기록",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-   "at": "2026-12-01T12:00:00.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
-   ]
-  },
-  {
-   "id": "e4574735bfb7",
-   "t": "Lebanon: UN&#039;s Türk urges accountability for Israel ‘crimes against humanity’",
-   "ko": "레바논: 유엔의 터키인, 이스라엘의 '인류에 반하는 범죄'에 대한 책임 촉구",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-   "at": "2026-12-01T12:00:00.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "f0b78a058c82",
-   "t": "Israel might have committed war crimes in Lebanon — UN",
-   "ko": "이스라엘이 레바논에서 전쟁범죄를 저질렀을 수도 있다 — UN",
-   "src": "DW",
-   "u": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-01T11:58:00.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "639ca606b864",
-   "t": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-   "ko": "유엔은 이스라엘이 레바논에서 반인도적 범죄를 저질렀을 가능성이 있다고 밝혔다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-   "at": "2026-12-01T10:38:36.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "210ef30ac0d2",
-   "t": "Ukrainians adapt to Russian attacks on railway system",
-   "ko": "우크라이나인들은 철도 시스템에 대한 러시아의 공격에 적응한다",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
-   "at": "2026-12-01T09:45:02.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "25c13d026234",
-   "t": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-   "ko": "이스라엘 퇴역 장군들이 서안지구 정착민 공격으로부터 팔레스타인인들을 보호하고 있다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T06:12:20.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "3b69bc400399",
-   "t": "First Palestinian to face death penalty under new law",
-   "ko": "새로운 법에 따라 사형을 선고받은 최초의 팔레스타인인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
-   "at": "2026-12-01T02:09:22.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "98864facd50c",
-   "t": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
-   "ko": "남편이 낚시 중 익사한 지 하루 만에 시드니에서 여성과 두 아이의 시신이 발견됐다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T00:57:54.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "2ab2a94cee4e",
-   "t": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "ko": "미국 판사, 포트 후드 공격자 총살 계획 계획 중단",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T00:21:48.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "580b355b6490",
-   "t": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
-   "ko": "이란 전쟁 생중계: 이란, 미국 봉쇄에 대응하기 위한 새로운 해군 조치 '곧' 다짐",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-   "at": "2026-12-01T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "0ad9c009e0d9",
-   "t": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
-   "ko": "판사는 Fort Hood Nidal Hasan의 총살형을 일시적으로 중단했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
-   "at": "2026-11-30T23:54:46.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "10bd0a3a310e",
-   "t": "Iranian woman blogger sentenced to death over missile strike photo",
-   "ko": "이란 여성 블로거, 미사일 공격으로 사형 선고 사진",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
-   "at": "2026-11-30T22:47:11.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "0aaf76d0f3a7",
-   "t": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
-   "ko": "우리가 알고 있는 것: 서안 지구에서 이스라엘 정착민이 스페인 언론인을 폭행했다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
-   "at": "2026-11-30T21:57:37.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Spain",
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "31fb8d81d10f",
-   "t": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
-   "ko": "메르츠 독일 총리, 우크라이나에 러시아와의 전쟁 확대 경고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
-   "at": "2026-11-30T21:39:44.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Germany",
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "38d35c840fcc",
-   "t": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
-   "ko": "평화위원회 관리들은 이스라엘이 외국 평화유지군을 가자지구에 배치하는 것을 승인하자 트럼프에게 브리핑을 했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
-   "at": "2026-11-30T20:59:57.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "United States"
-   ]
-  },
-  {
-   "id": "0e3e56a9ec03",
-   "t": "French mother of five gets 16 years for role as Islamic State propagandist",
-   "ko": "다섯 자녀를 둔 프랑스 엄마, IS 선전원으로 16년 형 선고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
-   "at": "2026-11-30T19:57:09.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "France",
-    "Syria",
-    "United States"
-   ]
-  },
-  {
-   "id": "a2180555145c",
-   "t": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-   "ko": "독일, 이탈리아, 리비아와 발트해 연안국 공격 이후 전쟁 확대에 대해 우크라이나에 경고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-   "at": "2026-11-30T19:50:30.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Germany",
-    "Italy",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0678d31db86b",
-   "t": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
-   "ko": "UTA 772 피해자협회 회장, 사르코지 형 선고 후 '반성하지 않는다'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
-   "at": "2026-11-30T19:46:30.000Z",
-   "ev": [
-    "niger"
-   ],
-   "cc": [
-    "France",
-    "Libya",
-    "Niger"
-   ]
-  },
-  {
-   "id": "5d106cb73df3",
-   "t": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-   "ko": "레바논, 화학무기 공격 혐의로 수배 중인 시리아 전 장군 체포",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-30T19:37:09.000Z",
-   "ev": [
-    "lebanon",
-    "syria"
-   ],
-   "cc": [
-    "Lebanon",
-    "Syria"
-   ]
-  },
-  {
-   "id": "cd20606d721d",
-   "t": "Bolivia deploys army nationwide amid strike over diesel price hike",
-   "ko": "볼리비아, 경유 가격 인상 파업에 전국에 군대 배치",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
-   "at": "2026-11-30T18:30:37.000Z",
-   "ev": [],
-   "cc": [
-    "Bolivia"
-   ]
-  },
-  {
-   "id": "c5d25b737f06",
-   "t": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-   "ko": "프랑스 법원, 리마 하산 의원에게 '테러' 미화 혐의 유죄 판결",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
-   "at": "2026-11-30T18:19:46.000Z",
-   "ev": [],
-   "cc": [
-    "France",
-    "Israel"
-   ]
-  },
-  {
-   "id": "8aae38cfc86f",
-   "t": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
-   "ko": "전쟁의 상처를 입은 수단, 자살과 트라우마라는 소리 없는 위기에 맞서 싸우다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
-   "at": "2026-11-30T17:50:11.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "aca02a557b7a",
-   "t": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
-   "ko": "아이티: '부켈레는 보안군에 작전 개시를 위한 자극제를 제공했습니다'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
-   "at": "2026-11-30T16:37:49.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti",
-    "El Salvador"
-   ]
   }
  ]
 }
