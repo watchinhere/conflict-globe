@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "news": {
   "ukraine": [
+   {
+    "date": "2026-12-03",
+    "text": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+    "ko": "'조악한 위조': 러시아, 우크라이나에 대한 '가짜' 마크롱-번햄 통화에 대해 영국·프랑스 대사 소환",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+     }
+    ]
+   },
    {
     "date": "2026-12-03",
     "text": "A Russian ballistic missile strikes a shopping center in Kyiv, Ukraine, killing four people and wounding 26 others.",
@@ -81,6 +92,39 @@
    },
    {
     "date": "2026-12-02",
+    "text": "Several people killed in Russian strike on Ukraine bus station",
+    "ko": "러시아의 우크라이나 버스정류장 공습으로 여러 명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns",
+    "ko": "루비오, 폴란드가 미사일 격추를 추구함에 따라 우크라이나 전쟁이 국경 너머로 퍼질 수 있다고 경고",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Rubio warns of growing Russia-Ukraine war spillover threats",
+    "ko": "루비오, 러시아-우크라이나 전쟁 파급 위협 증가 경고",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
     "text": "Russian forces launch a drone attack on Kyiv, killing at least ten people and wounding 50 others, and damaging the German embassy and Kyiv Opera House.",
     "sources": [
      {
@@ -89,57 +133,20 @@
      }
     ],
     "ko": "러시아군이 키예프에 드론 공격을 감행하여 최소 10명이 사망하고 50명이 부상을 입었으며 독일 대사관과 키예프 오페라 하우스가 피해를 입었습니다."
-   },
-   {
-    "date": "2026-12-02",
-    "text": "A Russian cruise missile strikes a bus station during morning rush hour in Kharkiv, Ukraine, killing six people and wounding 13 others.",
-    "sources": [
-     {
-      "t": "The Kyiv Independent",
-      "u": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
-     },
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
-     }
-    ],
-    "ko": "러시아의 순항미사일이 우크라이나 하르키프의 아침 출퇴근 시간에 버스 정류장을 공격해 6명이 사망하고 13명이 부상했다."
-   },
-   {
-    "date": "2026-12-02",
-    "text": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
-    "ko": "'사람들은 극도로 무서워': 치명적인 러시아 드론 공격이 키예프 중심부를 강타",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-02",
-    "text": "Rubio warns Ukraine war risks spreading into other countries",
-    "ko": "루비오, 우크라이나 전쟁 위험이 다른 나라로 확산 경고",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-02",
-    "text": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
-    "ko": "FRANCE 24 20주년: 걸리버 크래그(Gulliver Cragg)와 함께 우크라이나의 전환점을 보고하다",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg"
-     }
-    ]
    }
   ],
   "sudan": [
+   {
+    "date": "2026-12-04",
+    "text": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
+    "ko": "전쟁 범죄를 부인한 혐의로 기소된 UAE 외교관이 유엔의 차기 수장이 될 것인가?",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
    {
     "date": "2026-12-03",
     "text": "UN condemns drone strike on humanitarian guesthouse in Sudan",
@@ -260,20 +267,53 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/11/25/fire-breaks-out-following-drone-strikes-on-a-residential-area-in-al-damazin?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-24",
-    "text": "After Libya, where will Ukraine strike Russia next?",
-    "ko": "리비아 다음으로 우크라이나는 어디에서 러시아를 공격할 것인가?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/24/after-libya-where-will-ukraine-strike-russia-next?traffic_source=rss"
-     }
-    ]
    }
   ],
   "iran": [
+   {
+    "date": "2026-12-04",
+    "text": "Internal Army report raises questions about U.S. preparedness at Iran war's start",
+    "ko": "육군 내부 보고서, 이란 전쟁 시작에 따른 미국의 준비에 의문 제기",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/04/nx-s1-6064017/internal-army-report-raises-questions-about-u-s-preparedness-at-iran-wars-start"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "text": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
+    "ko": "사우디아라비아에서 시리아 장교 사망 후 이란 전쟁 확대 우려 커져",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "text": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+    "ko": "이란-미국 전쟁 중 호르무즈 해협과 그 너머에서 150척의 선박 공격 매핑",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Houthi rebels strike central Riyadh for first time in years-long war",
+    "ko": "후티 반군, 수년간의 전쟁 만에 처음으로 리야드 중심부 공격",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war"
+     }
+    ]
+   },
    {
     "date": "2026-12-02",
     "text": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
@@ -361,53 +401,68 @@
       "u": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false"
      }
     ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-    "ko": "이란이 호르무즈를 통과하는 선박에 대해 이중 탭 공격을 하고 있습니까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
-    "ko": "이란 전쟁 생중계: 테헤란은 미국 회담에서 진전이 없다고 말했습니다. 예멘의 라스 이사(Ras Isa) 히트",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-    "ko": "'특허적으로 거짓': SpaceX는이란이 Starlink를 사용하여 미국을 공격했다는 주장을 부인합니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-    "ko": "파키스탄, 방어 강화 위해 사우디아라비아에 군대 파견",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-04",
+    "text": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
+    "ko": "사우디아라비아에서 시리아 장교 사망 후 이란 전쟁 확대 우려 커져",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others are injured in a Houthi attack at a naval base in Saudi Arabia. The Syrian defense ministry's acknowledgement of the deaths is the first official confirmation that Syrian soldiers were stationed in Saudi Arabia.",
+    "sources": [
+     {
+      "t": "AP",
+      "u": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+     },
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/"
+     }
+    ],
+    "ko": "사우디아라비아의 해군 기지에서 후티 반군의 공격으로 시리아 해군 사령관을 포함한 시리아군 고위 장교 4명이 사망하고 7명이 부상을 입었습니다. 시리아 국방부가 사망자를 인정한 것은 시리아군이 사우디아라비아에 주둔했다는 최초의 공식 확인이다."
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and injuring at least four people.",
+    "sources": [
+     {
+      "t": "AFP via France 24",
+      "u": "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war"
+     }
+    ],
+    "ko": "사우디군이 리야드 시내를 겨냥한 후티 미사일을 요격했고, 파편이 떨어져 사무실 건물을 강타하고 최소 4명이 부상을 입었습니다."
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Houthi rebels strike central Riyadh for first time in years-long war",
+    "ko": "후티 반군, 수년간의 전쟁 만에 처음으로 리야드 중심부 공격",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "ko": "시리아는 후티 반군이 공격을 주장하면서 해군 사령관이 사우디 훈련 중 사망했다고 밝혔습니다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-03",
     "text": "Four injured in Riyadh after Houthi missile intercepted",
@@ -443,6 +498,17 @@
    },
    {
     "date": "2026-12-01",
+    "text": "A missile attack by the Houthis in Saudi Arabia, near the border with Yemen, kills 60 Yemeni government troops and injures 150.",
+    "sources": [
+     {
+      "t": "The Guardian",
+      "u": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+     }
+    ],
+    "ko": "예멘 국경 근처 사우디아라비아에서 후티 반군의 미사일 공격으로 예멘 정부군 60명이 사망하고 150명이 부상을 입었다."
+   },
+   {
+    "date": "2026-12-01",
     "text": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
     "ko": "후티 반군, 사우디 국경 인근에서 미사일 공격으로 예멘군 60명 사망",
     "sources": [
@@ -473,75 +539,31 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
-    "ko": "예멘 지도자, '후티 반군이 패배할 때까지' 군사 작전 계속할 것",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
-    "ko": "이란 전쟁 생중계: 테헤란은 미국 회담에서 진전이 없다고 말했습니다. 예멘의 라스 이사(Ras Isa) 히트",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country from the Houthis.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
-     }
-    ],
-    "ko": "파키스탄은 후티 반군이 사우디를 공격하는 가운데 기존 합의에 따라 파키스탄군 라호르 군단 소속 병력 100명을 사우디아라비아에 파견한다고 발표했습니다."
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "ko": "후티 반군은 사우디 가스 시설과 제다 항구를 공격했다고 말했습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Saudi-led coalition urges Houthis to return to negotiations",
-    "ko": "사우디 주도 연합군, 후티 반군에 협상 복귀 촉구",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-    "ko": "파키스탄, 방어 강화 위해 사우디아라비아에 군대 파견",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-04",
+    "text": "In Gaza, quail farming becomes a lifeline for families trying to survive",
+    "ko": "가자지구에서는 메추라기 양식이 생존을 위해 노력하는 가족들에게 생명줄이 됩니다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Our reporters look back the war in Gaza – FRANCE 24's 20th anniversary",
+    "ko": "기자들이 가자지구 전쟁을 되돌아본다 – FRANCE 24 창설 20주년",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary"
+     }
+    ]
+   },
    {
     "date": "2026-12-03",
     "text": "Five hundred international troops to deploy to Gaza ‘within two months’",
@@ -651,28 +673,6 @@
      }
     ],
     "ko": "이스라엘 보안 내각은 유엔 안전보장이사회 결의에 따라 군대의 권한이 확대되었음에도 불구하고 하마스를 무장해제하는 것으로 작전을 제한하는 가자지구에 국제안정화군의 초기 배치를 승인했습니다."
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-    "ko": "이스라엘, 하마스 무장해제 위해 가자지구 안정화군 시범 배치 승인",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "War of words: Israel’s ‘Jewish terrorism’ debate",
-    "ko": "말의 전쟁: 이스라엘의 '유대인 테러리즘' 논쟁",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss"
-     }
-    ]
    }
   ],
   "delhi": [
@@ -811,6 +811,17 @@
   ],
   "westbank": [
    {
+    "date": "2026-12-04",
+    "text": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+    "ko": "이스라엘 정착민들이 교회에 불을 붙인 지 며칠 만에 타이베가 크리스마스 트리를 밝힙니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-02",
     "text": "Products exported from Israeli settlements to France despite planned ban",
     "ko": "금지 계획에도 불구하고 이스라엘 정착촌에서 프랑스로 제품 수출",
@@ -928,17 +939,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "War of words: Israel’s ‘Jewish terrorism’ debate",
-    "ko": "말의 전쟁: 이스라엘의 '유대인 테러리즘' 논쟁",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss"
      }
     ]
    }
@@ -1270,6 +1270,39 @@
   ],
   "haiti": [
    {
+    "date": "2026-12-04",
+    "text": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+    "ko": "아이티의 엘살바도르 군대가 갱단으로부터 주요 기반 시설을 탈취했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
+    "sources": [
+     {
+      "t": "The Haitian Times",
+      "u": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/"
+     }
+    ],
+    "ko": "프랑스 국회는 1825년 프랑스가 국가의 독립을 위해 부과한 배상금을 평가하고 가능한 배상 가능성을 검토하기 위해 아이티와 합동위원회를 구성하는 법안을 승인하기 위해 134대0, 49표의 기권을 표결했습니다. 해당 법안은 상원에 제출될 예정이다."
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
+    "ko": "아이티의 엘살바도르 군인들: 부켈레 대통령을 위한 홍보 쿠데타인가 아니면 실제 현장에서의 진전인가?",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground"
+     }
+    ]
+   },
+   {
     "date": "2026-12-01",
     "text": "Record 1.5 million displaced in Haiti, UN migration agency reports",
     "ko": "UN 이민국 보고서, 아이티에서 150만 명의 이재민 기록 기록",
@@ -1365,39 +1398,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/americas/20261119-major-anti-gang-offensive-in-haiti-kills-34-suspected-gang-members"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Major anti-gang offensive in Haiti kills 34 suspected gang members",
-    "ko": "아이티에서 대규모 갱단 공세로 갱단원 용의자 34명 사망",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/americas/20261119-major-anti-gang-offensive-in-haiti-kills-34-suspected-gang-members"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Haiti police say at least 34 suspected gang members killed in raid",
-    "ko": "아이티 경찰은 이번 급습으로 갱단 용의자 최소 34명이 사망했다고 밝혔습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/19/haiti-police-say-at-least-34-suspected-gang-members-killed-in-raid?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Why are Bukele’s Salvadoran troops in Haiti and what have they achieved?",
-    "ko": "부켈레의 엘살바도르 군대가 아이티에 주둔한 이유는 무엇이며 그들이 달성한 성과는 무엇입니까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/19/why-are-bukeles-salvadoran-troops-in-haiti-and-what-have-they-achieved?traffic_source=rss"
      }
     ]
    }
@@ -1751,6 +1751,17 @@
   ],
   "lebanon": [
    {
+    "date": "2026-12-03",
+    "text": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
+    "ko": "프랑스, 2013년 시리아 화학무기 공격 관련 전쟁범죄 담당 전 아사드 고문 보유",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks"
+     }
+    ]
+   },
+   {
     "date": "2026-12-02",
     "text": "Syria general, Assad adviser extradited to France on war crime charges",
     "ko": "시리아 장군·아사드 고문, 전쟁범죄 혐의로 프랑스로 송환",
@@ -1868,17 +1879,6 @@
      {
       "t": "BBC",
       "u": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Lebanese families return to ruins after Israeli attacks in south",
-    "ko": "이스라엘의 남부 공격으로 레바논 가족들은 폐허로 돌아갔다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/23/lebanese-families-return-to-ruins-after-israeli-attacks-in-south?traffic_source=rss"
      }
     ]
    }
@@ -2165,6 +2165,39 @@
   ],
   "syria": [
    {
+    "date": "2026-12-04",
+    "text": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
+    "ko": "사우디아라비아에서 시리아 장교 사망 후 이란 전쟁 확대 우려 커져",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "ko": "시리아는 후티 반군이 공격을 주장하면서 해군 사령관이 사우디 훈련 중 사망했다고 밝혔습니다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "text": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
+    "ko": "프랑스, 2013년 시리아 화학무기 공격 관련 전쟁범죄 담당 전 아사드 고문 보유",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks"
+     }
+    ]
+   },
+   {
     "date": "2026-12-03",
     "text": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
     "ko": "사우디아라비아서 '군사훈련' 시리아군 4명 사망",
@@ -2260,39 +2293,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/11/26/two-syrian-security-personnel-killed-in-isil-suicide-attack?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-25",
-    "text": "An Islamic State suicide bomber blows himself up on a motorcycle at a checkpoint in Hasakah, Syria, killing two security forces and wounding five more.",
-    "sources": [
-     {
-      "t": "AA",
-      "u": "https://aa.com.tr/en/middle-east/isis-attack-on-military-headquarters-kills-2-in-northeastern-syria-official-says/4138076"
-     }
-    ],
-    "ko": "이슬람국가(IS) 자살폭탄 테러범이 시리아 하사카 검문소에서 오토바이를 타고 자폭해 보안군 2명이 사망하고 5명이 부상을 입었다."
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Global landmine casualties hit a five-year high, driven by Myanmar, Syria",
-    "ko": "미얀마, 시리아 등 전 세계 지뢰 피해 5년 만에 최고치",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/24/global-landmine-casualties-hit-a-five-year-high-driven-by-myanmar-syria?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Land mine casualties soar in Syria, two years after war",
-    "ko": "전쟁 2년 만에 시리아 지뢰 피해 급증",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
