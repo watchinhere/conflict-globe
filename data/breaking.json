@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:49:29.036Z",
+ "updated": "2026-12-04T18:49:49.357Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -19,18 +19,405 @@
   },
   "France 24": {
    "ok": true,
-   "n": 9
+   "n": 11
   },
   "UN News": {
    "ok": true,
-   "n": 7
+   "n": 5
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 2
   }
  },
  "items": [
+  {
+   "id": "cd8754b6f568",
+   "t": "Crete: Protests as more and more refugees arrive from Libya",
+   "ko": "크레타 섬: 리비아에서 점점 더 많은 난민이 도착함에 따라 시위",
+   "src": "DW",
+   "u": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-04T18:33:00.000Z",
+   "ev": [],
+   "cc": [
+    "Libya"
+   ]
+  },
+  {
+   "id": "21a6cb4d8951",
+   "t": "Five killed in explosion at Russian nuclear centre, officials say",
+   "ko": "러시아 원자력센터 폭발로 5명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-04T18:19:52.000Z",
+   "ev": [],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "8a943787b179",
+   "t": "Israeli army kills six people near southern Syria buffer zone",
+   "ko": "이스라엘군, 시리아 남부 완충지대서 6명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+   "at": "2026-12-04T17:37:57.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "21cc43063f1f",
+   "t": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+   "ko": "헤즈볼라가 '분노의 날'이라고 부르면서 레바논에서 시위와 충돌이 발생했습니다.",
+   "src": "DW",
+   "u": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-04T17:30:00.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "805432c77f0f",
+   "t": "Beirut protests intensify as Hezbollah weapons case referred to court",
+   "ko": "헤즈볼라 무기 사건이 법원에 회부되면서 베이루트 시위가 격화됐다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+   "at": "2026-12-04T16:59:17.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "1a0bdeca2288",
+   "t": "Photo reveals Starlink equipment in the ranks of Iran’s Revolutionary Guards",
+   "ko": "사진은 이란 혁명수비대의 Starlink 장비를 보여줍니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
+   "at": "2026-12-04T16:47:46.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "e37fa0e2f4d4",
+   "t": "France: Tribute to the victims of the racist attack in the Yvelines",
+   "ko": "프랑스: 이블린에서 발생한 인종차별 공격의 희생자들에 대한 추모",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
+   "at": "2026-12-04T16:31:46.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "096d0b644a6a",
+   "t": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
+   "ko": "러시아, 마크롱과 번햄의 녹취록이 가짜로 낙인찍힌 혐의로 영국·프랑스 대사 소환",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+   "at": "2026-12-04T16:30:03.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "United Kingdom",
+    "France"
+   ]
+  },
+  {
+   "id": "6b75a1a9d936",
+   "t": "Black man killed in racially motivated attack near Paris honored at national tribute",
+   "ko": "파리 인근에서 인종차별 공격으로 사망한 흑인, 국가 추모로 추모",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
+   "at": "2026-12-04T16:28:06.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "1016e2655287",
+   "t": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
+   "ko": "러시아는 '녹취록' 분쟁이 심화되면서 유럽과 협상하는 것은 상상하기 어렵다고 말했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
+   "at": "2026-12-04T16:25:01.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "France"
+   ]
+  },
+  {
+   "id": "4447619f06d9",
+   "t": "Estonia's border closure with Russia leaves families divided as others dig in",
+   "ko": "에스토니아와 러시아 국경 폐쇄로 가족들이 뿔뿔이 흩어지고 다른 사람들도 파헤쳐지고 있습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261204-estonia-s-border-closure-with-russia-leaves-families-divided-as-others-dig-in",
+   "at": "2026-12-04T16:17:53.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Estonia",
+    "Russia"
+   ]
+  },
+  {
+   "id": "0025e1dfc304",
+   "t": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+   "ko": "마침내 이스라엘 권력을 떠날지도 모르는 베냐민 네타냐후",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+   "at": "2026-12-04T16:16:53.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "0b0781a564c4",
+   "t": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
+   "ko": "헤즈볼라, 반정부 시위 중 헤즈볼라 무기 노리는 사람 누구라도 '손 끊겠다' 다짐",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
+   "at": "2026-12-04T16:13:15.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "725d3593bf5f",
+   "t": "How deadly riots in Indonesia's Papua region unfolded",
+   "ko": "인도네시아 파푸아 지역에서 발생한 치명적인 폭동",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-04T16:00:32.000Z",
+   "ev": [],
+   "cc": [
+    "Indonesia"
+   ]
+  },
+  {
+   "id": "fd9ea36cca81",
+   "t": "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list",
+   "ko": "유네스코가 알제리의 젤리지를 문화유산 목록에 추가하자 모로코의 분노",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261204-anger-in-morocco-as-unesco-adds-algeria-s-zellige-to-heritage-list",
+   "at": "2026-12-04T15:27:05.000Z",
+   "ev": [],
+   "cc": [
+    "Morocco",
+    "Algeria"
+   ]
+  },
+  {
+   "id": "e3a0f8347dc4",
+   "t": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
+   "ko": "미얀마 민족주의자들은 ICJ의 로힝야족 학살 판결에 반대하는 시위를 벌이고 있다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
+   "at": "2026-12-04T15:11:15.000Z",
+   "ev": [
+    "myanmar",
+    "rohingya"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "a5bc9bc5a74e",
+   "t": "French local official 'worried' a racist terror attack could happen in his city",
+   "ko": "프랑스 지방 관리는 자신의 도시에서 인종 차별 테러 공격이 일어날 수 있다고 '걱정'했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
+   "at": "2026-12-04T15:00:49.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "dae4b1e4bf68",
+   "t": "Backlash grows in the US over Amazon delivery drones",
+   "ko": "아마존 배송 드론으로 인해 미국에서 백래시 증가",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
+   "at": "2026-12-04T14:56:14.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "327d335bd2a7",
+   "t": "France 24 at 20: Reporter James Andre shares his most memorable moment",
+   "ko": "France 24 at 20: James Andre 기자가 가장 기억에 남는 순간을 공유합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261204-france-24-at-20-reporter-james-andre-shares-his-most-memorable-moment",
+   "at": "2026-12-04T14:49:37.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "0cdfc20da02e",
+   "t": "What we know about deadly accident at Russian nuclear centre",
+   "ko": "러시아 원자력 센터의 치명적인 사고에 대해 우리가 알고 있는 것",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-04T14:19:25.000Z",
+   "ev": [],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "2d04ed322c84",
+   "t": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+   "ko": "러시아는 우크라이나의 20평방킬로미터를 얻기 위해 11월에 68,000명의 군인을 잃었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
+   "at": "2026-12-04T13:32:28.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "0005dd278284",
+   "t": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests",
+   "ko": "헤즈볼라 시위 도중 레바논에서 수류탄 공격으로 군인 3명 부상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+   "at": "2026-12-04T12:38:40.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "4b6938b3f997",
+   "t": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+   "ko": "사우디아라비아에서 살해된 시리아 장교 시신이 다마스쿠스로 귀환",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
+   "at": "2026-12-04T12:27:00.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "d6a194ff758e",
+   "t": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+   "ko": "호르무즈 해협에서 공격이 강화되는 이유와 향후 조치는?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+   "at": "2026-12-04T12:02:10.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "35cb4c572313",
+   "t": "Gaza: Suspected meningitis cases quadruple",
+   "ko": "가자지구: 뇌수막염 의심 사례가 4배 증가",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+   "at": "2026-12-04T12:00:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "9ad70468335c",
+   "t": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+   "ko": "리비아 인권 옹호자 외 4명의 '특별한 개인'이 난센 난민상을 수상했습니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+   "at": "2026-12-04T12:00:00.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Libya"
+   ]
+  },
+  {
+   "id": "3f6a07f552fc",
+   "t": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+   "ko": "상원의원들은 엔비디아 이사회에 소환장을 요청했습니다. 그리고 최근 파업 이후 걸프전이 확대될 수 있습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+   "at": "2026-12-04T11:40:42.000Z",
+   "ev": [
+    "iran",
+    "syria"
+   ],
+   "cc": [
+    "Iran",
+    "Syria"
+   ]
+  },
+  {
+   "id": "8427f991981a",
+   "t": "They left Iraq for a better life. They died on the front lines of Russia's war",
+   "ko": "그들은 더 나은 삶을 위해 이라크를 떠났습니다. 그들은 러시아 전쟁의 최전선에서 사망했습니다",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+   "at": "2026-12-04T10:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Iraq",
+    "Russia",
+    "Ukraine"
+   ]
+  },
   {
    "id": "b62df3796400",
    "t": "Internal Army report raises questions about U.S. preparedness at Iran war's start",
@@ -74,18 +461,6 @@
    "at": "2026-12-04T09:23:45.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "21a6cb4d8951",
-   "t": "Five dead in serious incident at Russian nuclear centre, officials say",
-   "ko": "러시아 원자력센터에서 심각한 사고로 5명이 사망했다고 관리들이 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-04T09:21:24.000Z",
-   "ev": [],
-   "cc": [
-    "Russia"
-   ]
   },
   {
    "id": "2490e302c646",
@@ -179,8 +554,8 @@
   },
   {
    "id": "d191860275e4",
-   "t": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-   "ko": "홍콩 인플루언서 최 애비, 전 남편과 시어머니, 살인 혐의로 유죄 판결",
+   "t": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+   "ko": "홍콩 인플루언서 최애비, 전 남편과 시어머니 잔혹살인 혐의로 유죄판결",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-04T04:38:48.000Z",
@@ -604,372 +979,6 @@
     "Syria",
     "France",
     "Lebanon"
-   ]
-  },
-  {
-   "id": "0e8fdaa6af52",
-   "t": "El Salvador: Mass trial of more than 500 alleged gang members",
-   "ko": "엘살바도르: 500명 이상의 갱단원에 대한 대규모 재판",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
-   "at": "2026-12-02T16:19:35.000Z",
-   "ev": [],
-   "cc": [
-    "El Salvador"
-   ]
-  },
-  {
-   "id": "f78a06077f5e",
-   "t": "Two children and police officer killed by man in New Jersey",
-   "ko": "뉴저지서 어린이 2명과 경찰관이 남성에 의해 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-02T16:11:27.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "0f3b58006a52",
-   "t": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-   "ko": "인도네시아 파푸아 독립기념일 불안으로 17명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-   "at": "2026-12-02T16:08:12.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "008b062e3b37",
-   "t": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
-   "ko": "미국, 중국이 궤도에 무기를 배치함에 따라 우주 전쟁이 임박합니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss",
-   "at": "2026-12-02T16:01:06.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "China",
-    "Russia"
-   ]
-  },
-  {
-   "id": "6de6667c39d2",
-   "t": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
-   "ko": "'사람들은 극도로 무서워': 치명적인 러시아 드론 공격이 키예프 중심부를 강타",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv",
-   "at": "2026-12-02T15:50:42.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "174f29bdacb0",
-   "t": "At least three children among four killed by roadside bomb in Pakistan",
-   "ko": "파키스탄 길가 폭탄테러로 어린이 4명 중 최소 3명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan?traffic_source=rss",
-   "at": "2026-12-02T15:49:40.000Z",
-   "ev": [
-    "afpak"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "41678b326ff0",
-   "t": "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
-   "ko": "네타냐후가 아이젠코트 연합에 반대하는 시위를 촉구한 배경은 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
-   "at": "2026-12-02T15:26:09.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "9724527f4cb1",
-   "t": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
-   "ko": "FRANCE 24 20주년: 걸리버 크래그(Gulliver Cragg)와 함께 우크라이나의 전환점을 보고하다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
-   "at": "2026-12-02T15:21:12.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "c6db5026044f",
-   "t": "'Reckless campaign of aggression': NATO Foreign ministers hold talks amid Russian threats",
-   "ko": "'무모한 침략 캠페인': NATO 외무 장관, 러시아의 위협 속에서 회담",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
-   "at": "2026-12-02T15:14:47.000Z",
-   "ev": [],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "c68ff55f4e80",
-   "t": "Several people killed in Russian strike on Ukraine bus station",
-   "ko": "러시아의 우크라이나 버스정류장 공습으로 여러 명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss",
-   "at": "2026-12-02T15:11:49.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "09ceebc2cb26",
-   "t": "Israel's Eisenkot courts ultra-Orthodox parties before new govt announcement",
-   "ko": "이스라엘 아이젠코트, 새 정부 발표에 앞서 초정통 정당 법정에 회부",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261202-israel-s-eisenkot-courts-ultra-orthodox-parties-before-new-govt-announcement",
-   "at": "2026-12-02T15:11:18.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "2c24e30bf90c",
-   "t": "At least 100 dead as migrant boat attempts crossing to Europe from Senegal",
-   "ko": "세네갈에서 유럽으로 건너가려는 이주 보트로 최소 100명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
-   "at": "2026-12-02T15:04:31.000Z",
-   "ev": [],
-   "cc": [
-    "Senegal",
-    "Mauritania"
-   ]
-  },
-  {
-   "id": "90f6ccf8039b",
-   "t": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns",
-   "ko": "루비오, 폴란드가 미사일 격추를 추구함에 따라 우크라이나 전쟁이 국경 너머로 퍼질 수 있다고 경고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato",
-   "at": "2026-12-02T14:37:04.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Poland",
-    "United States"
-   ]
-  },
-  {
-   "id": "ce4ab3fe9f39",
-   "t": "Albania uses Israeli drones to curb protests",
-   "ko": "알바니아, 시위 진압 위해 이스라엘 드론 활용",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
-   "at": "2026-12-02T14:11:00.000Z",
-   "ev": [],
-   "cc": [
-    "Albania",
-    "Israel"
-   ]
-  },
-  {
-   "id": "11da0b14a528",
-   "t": "Products exported from Israeli settlements to France despite planned ban",
-   "ko": "금지 계획에도 불구하고 이스라엘 정착촌에서 프랑스로 제품 수출",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/focus/20261202-products-exported-from-israeli-settlements-to-france-despite-planned-ban",
-   "at": "2026-12-02T13:31:34.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "France",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "0f67c8bfba4c",
-   "t": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
-   "ko": "'굴욕적'",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
-   "at": "2026-12-02T13:13:54.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "7a686aee4ff4",
-   "t": "Japan's nuclear-powered submarine plans open divisive defense debate",
-   "ko": "일본의 핵잠수함 계획으로 국방 분열 논쟁이 벌어진다",
-   "src": "DW",
-   "u": "https://www.dw.com/en/japan-s-nuclear-powered-submarine-plans-open-divisive-defense-debate/a-80116889?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-02T13:07:00.000Z",
-   "ev": [],
-   "cc": [
-    "Japan"
-   ]
-  },
-  {
-   "id": "d7ea8daeb440",
-   "t": "Why Britain’s stepping up war readiness, and what that means",
-   "ko": "영국이 전쟁 준비 태세를 강화하는 이유와 그 의미",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means?traffic_source=rss",
-   "at": "2026-12-02T12:26:29.000Z",
-   "ev": [],
-   "cc": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "da166a236bb2",
-   "t": "Rubio warns of growing Russia-Ukraine war spillover threats",
-   "ko": "루비오, 러시아-우크라이나 전쟁 파급 위협 증가 경고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
-   "at": "2026-12-02T12:17:05.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "bc47b9daa5ce",
-   "t": "New West Africa sea tragedy believed to leave more than 100 dead",
-   "ko": "뉴서아프리카 해상 참사로 100명 이상 사망한 것으로 추정",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-   "at": "2026-12-02T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "ac0c09cda11e",
-   "t": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-   "ko": "미얀마: 유니세프는 폭력이 증가함에 따라 어린이를 위한 더 큰 보호를 촉구합니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-   "at": "2026-12-02T12:00:00.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "6344dbaa9914",
-   "t": "Horn of Africa: &#039;Famine is never inevitable,&#039; Guterres warns, calling for swift action",
-   "ko": "아프리카의 뿔: '기근은 결코 피할 수 없다'고 구테레스 경고하며 신속한 조치 촉구",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-   "at": "2026-12-02T12:00:00.000Z",
-   "ev": [
-    "sudan",
-    "southsudan",
-    "somalia"
-   ],
-   "cc": [
-    "Somalia",
-    "South Sudan",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "5df74efe346b",
-   "t": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-   "ko": "안보리 라이브: 예멘의 재개된 전쟁으로 기록적인 기아와 대규모 난민 발생",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-   "at": "2026-12-02T12:00:00.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "975f1d2a1d2d",
-   "t": "Pope Leo condemns ‘racist’ Israeli settler attacks on West Bank churches",
-   "ko": "교황 레오, 서안지구 교회에 대한 '인종차별주의' 이스라엘 정착민 공격 규탄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
-   "at": "2026-12-02T11:56:59.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "834d06d4e9b4",
-   "t": "Israel’s ‘religious war’ threatens Christian survival in the Holy Land",
-   "ko": "이스라엘의 '종교 전쟁'은 성지에서 기독교인의 생존을 위협합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss",
-   "at": "2026-12-02T11:49:45.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "6351f2bf03f1",
-   "t": "Lebanon govt hardens stance on Hezbollah despite street protests",
-   "ko": "레바논 정부, 거리 시위에도 불구하고 헤즈볼라에 대한 입장 강경",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests",
-   "at": "2026-12-02T11:40:16.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "a7e4ee68ad7b",
-   "t": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-   "ko": "미국으로 추방된 이민자들을 수용하고 있는 중앙아프리카공화국 시설에서 화재가 발생해 여러 명이 부상당했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-02T11:26:40.000Z",
-   "ev": [],
-   "cc": [
-    "Central African Republic",
-    "United States"
    ]
   }
  ]
