@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T18:49:49.357Z",
+ "updated": "2026-12-05T01:37:53.210Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 6
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,157 @@
   }
  },
  "items": [
+  {
+   "id": "65b4340dd35e",
+   "t": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "ko": "미국 대법원은 포트 후드 공격자의 처형을 중단하지 않을 것입니다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T01:26:01.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "a18832ed4603",
+   "t": "US F-16 fighter jet goes down near Strait of Hormuz",
+   "ko": "미 F-16 전투기, 호르무즈 해협 인근서 추락",
+   "src": "DW",
+   "u": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-05T00:33:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "bc0b811618fa",
+   "t": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+   "ko": "이란 전쟁 생중계: 미 공군 F-16이 호르무즈 해협 근처에 추락했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+   "at": "2026-12-05T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "2b7f63d202fa",
+   "t": "Russia: What really happened at the nuclear research center blast?",
+   "ko": "러시아: 원자력 연구 센터 폭발에서 실제로 무슨 일이 일어났나요?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-04T23:59:00.000Z",
+   "ev": [],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "a9b7ef72687a",
+   "t": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+   "ko": "팔레스타인인, 이스라엘 교도소서 의료 방치로 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+   "at": "2026-12-04T23:47:16.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "e57b83996cab",
+   "t": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+   "ko": "튀니지서 보트 침몰해 이주민 23명 중 어린이 4명 숨진 채 발견",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+   "at": "2026-12-04T23:02:12.000Z",
+   "ev": [],
+   "cc": [
+    "Tunisia"
+   ]
+  },
+  {
+   "id": "9cf858800642",
+   "t": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
+   "ko": "국회의원들이 주요 헌법 개정을 지지한 후 아비 아흐메드(Abiy Ahmed)가 대통령이 될 예정",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
+   "at": "2026-12-04T22:03:42.000Z",
+   "ev": [
+    "ethiopia",
+    "niger"
+   ],
+   "cc": [
+    "Ethiopia",
+    "Niger",
+    "Chad"
+   ]
+  },
+  {
+   "id": "edd0ed72b42e",
+   "t": "Colombia arrests three linked to bombing attacks on media outlets",
+   "ko": "콜롬비아, 언론매체 폭탄테러 연루자 3명 체포",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+   "at": "2026-12-04T21:12:19.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia"
+   ]
+  },
+  {
+   "id": "763678900316",
+   "t": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+   "ko": "당국이 통제 캠페인을 강화함에 따라 모기 떼가 하르툼에 몰려들었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+   "at": "2026-12-04T20:33:25.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": []
+  },
+  {
+   "id": "5ab2ba28f48d",
+   "t": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+   "ko": "이란은 전쟁이 시작된 지 몇 달 만에 ECO 정상회담을 개최하면서 집단적 협력을 모색하고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+   "at": "2026-12-04T20:05:19.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "67ddbe5605a4",
+   "t": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "ko": "그녀는 전남편과 그의 가족을 위해 수백만 달러를 썼고 그들은 잔인하게 그녀를 죽였습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-04T19:02:19.000Z",
+   "ev": [],
+   "cc": [
+    "Hong Kong"
+   ]
+  },
   {
    "id": "cd8754b6f568",
    "t": "Crete: Protests as more and more refugees arrive from Libya",
@@ -53,6 +204,22 @@
    "ev": [],
    "cc": [
     "Russia"
+   ]
+  },
+  {
+   "id": "701dfbccf100",
+   "t": "France deports Swedish climate academic Andreas Malm over October 7 comments",
+   "ko": "프랑스, 10월 7일 댓글로 스웨덴 기후학자 ​​안드레아스 말름 추방",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
+   "at": "2026-12-04T17:53:33.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "France",
+    "Israel",
+    "United Kingdom"
    ]
   },
   {
@@ -947,38 +1114,6 @@
    ],
    "cc": [
     "Russia"
-   ]
-  },
-  {
-   "id": "c62347ff0ec8",
-   "t": "Rubio warns Ukraine war risks spreading into other countries",
-   "ko": "루비오, 우크라이나 전쟁 위험이 다른 나라로 확산 경고",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-02T23:41:16.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "b933d4b18bcb",
-   "t": "Syria general, Assad adviser extradited to France on war crime charges",
-   "ko": "시리아 장군·아사드 고문, 전쟁범죄 혐의로 프랑스로 송환",
-   "src": "DW",
-   "u": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-02T20:23:00.000Z",
-   "ev": [
-    "lebanon",
-    "syria"
-   ],
-   "cc": [
-    "Syria",
-    "France",
-    "Lebanon"
    ]
   }
  ]
