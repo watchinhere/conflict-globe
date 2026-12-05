@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T01:37:53.210Z",
+ "updated": "2026-12-05T09:46:53.216Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 6
+   "n": 9
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "UN News": {
    "ok": true,
@@ -32,12 +32,159 @@
  },
  "items": [
   {
+   "id": "6957d78e9118",
+   "t": "In Yemen’s besieged Taiz, war forces children to learn from home",
+   "ko": "예멘의 포위된 타이즈에서 전쟁으로 아이들은 집에서 배우도록 강요받고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+   "at": "2026-12-05T08:57:59.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "3b5e799770fc",
+   "t": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+   "ko": "'준비할 방법이 없다': 총살형을 목격한 미국인들",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T08:54:40.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "731627415c4f",
+   "t": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+   "ko": "발로치 분리주의자들이 파키스탄 레코 디크 구리 광산에서 인질을 납치했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+   "at": "2026-12-05T08:27:25.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "2e85b3299bc6",
+   "t": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "ko": "파키스탄 광산 공격으로 5명이 사망하고 외국인 인질이 붙잡혔다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T08:10:36.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "7081bd57cbe6",
+   "t": "The peril of affordability politics",
+   "ko": "경제성 정치의 위험성",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+   "at": "2026-12-05T06:16:32.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "e8eb33a3450e",
+   "t": "At least 30 hostages taken at Canadian-run mine in Pakistan",
+   "ko": "파키스탄 캐나다 광산서 인질 최소 30명 체포",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+   "at": "2026-12-05T06:12:11.000Z",
+   "ev": [],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "7849b54dd8f5",
+   "t": "Highway tunnel fire in China kills 26, state media reports",
+   "ko": "중국 고속도로 터널 화재로 26명 사망, 국영 언론 보도",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T06:05:38.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "b5eff4e8dc17",
+   "t": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+   "ko": "부부의 리몬첼로 중독 사망에 대한 BBC 조사에서 제기된 새로운 질문",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T06:02:51.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "e7e9e9570f51",
+   "t": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+   "ko": "러시아의 키예프 공습으로 2명이 사망하고 최소 11명이 부상당했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+   "at": "2026-12-05T05:28:55.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ac87df363d4c",
+   "t": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+   "ko": "중국에서 터널 화재로 26명이 사망한 트럭 운전사 체포",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+   "at": "2026-12-05T04:42:38.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "19db551c46df",
+   "t": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
+   "ko": "파키스탄 구리-금 광산에서 무장단체 인질극으로 최소 5명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+   "at": "2026-12-05T03:10:28.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "f1731e98b233",
+   "t": "ICC hears testimony linking ex-Philippines president to death squads",
+   "ko": "ICC, 전 필리핀 대통령과 암살단 관련 증언 청취",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+   "at": "2026-12-05T02:27:54.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
    "id": "65b4340dd35e",
    "t": "US Supreme Court will not stop Fort Hood attacker's execution",
    "ko": "미국 대법원은 포트 후드 공격자의 처형을 중단하지 않을 것입니다",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T01:26:01.000Z",
+   "at": "2026-12-05T02:00:24.000Z",
    "ev": [],
    "cc": [
     "United States"
@@ -60,8 +207,8 @@
   },
   {
    "id": "bc0b811618fa",
-   "t": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-   "ko": "이란 전쟁 생중계: 미 공군 F-16이 호르무즈 해협 근처에 추락했습니다.",
+   "t": "Iran war live: Tehran claims another US F-16 downed US jet near Hormuz",
+   "ko": "이란 전쟁 생중계 : 테헤란은 호르 무즈 근처에서 또 다른 미국 F-16이 미국 제트기를 격추했다고 주장합니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
    "at": "2026-12-05T00:00:00.000Z",
@@ -1100,20 +1247,6 @@
    "cc": [
     "Russia",
     "Ukraine"
-   ]
-  },
-  {
-   "id": "3e722a9b33f7",
-   "t": "Watch: Moment drone strike hits near Kyiv Opera House",
-   "ko": "시청: 키예프 오페라 하우스 근처에서 순간 드론 공격이 발생했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-03T05:11:47.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
    ]
   }
  ]
