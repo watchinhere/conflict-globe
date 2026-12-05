@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T09:46:53.216Z",
+ "updated": "2026-12-05T18:41:08.113Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 4
   },
   "France 24": {
    "ok": true,
@@ -23,14 +23,316 @@
   },
   "UN News": {
    "ok": true,
-   "n": 5
+   "n": 2
   },
   "NPR": {
    "ok": true,
-   "n": 2
+   "n": 3
   }
  },
  "items": [
+  {
+   "id": "2e85b3299bc6",
+   "t": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "ko": "파키스탄 광산 공격으로 8명 중 3명 외국인 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T18:08:07.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "2cff6fcc662d",
+   "t": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+   "ko": "헤즈볼라 수장, 헤즈볼라의 '존재'를 지키기 위한 정치적 캠페인 맹세",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+   "at": "2026-12-05T17:15:37.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "48eb01f691ac",
+   "t": "Armed men kill at least 30 in village attacks in central Nigeria",
+   "ko": "나이지리아 중부 마을에서 무장괴한들에 의한 공격으로 최소 30명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+   "at": "2026-12-05T16:51:11.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "e19b097ce120",
+   "t": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+   "ko": "호르무즈 해협에서 발생한 미국 F-16 추락의 원인은 아군 사격입니까?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+   "at": "2026-12-05T16:25:48.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "36c0008ae502",
+   "t": "At least five killed in Pakistan mine attack, dozens still held hostage",
+   "ko": "파키스탄 지뢰 공격으로 최소 5명 사망, 수십 명 여전히 인질로 잡혀",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+   "at": "2026-12-05T16:24:29.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "5451c3d40cc3",
+   "t": "US Army firing squad set to execute Fort Hood shooter Nidal Hasan",
+   "ko": "미 육군 총살대, 포트후드 총격범 니달 하산 처형 예정",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+   "at": "2026-12-05T16:04:23.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "73264a40f45a",
+   "t": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+   "ko": "'가짜' 마크롱-번햄 통화 기록: 모스크바는 무엇을 달성하려고 하는가?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+   "at": "2026-12-05T15:55:18.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "France",
+    "United Kingdom",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "fdb2ddcc094f",
+   "t": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+   "ko": "이란은 미국 땅을 공격할 수 없지만 미국 기지를 폭격할 수는 있습니다: 도하 포럼의 아라그치",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+   "at": "2026-12-05T15:33:49.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "b6f1dab68a67",
+   "t": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+   "ko": "이란의 아라그치 총리는 미국의 전쟁 목표가 실패했다고 말하며 협상된 해결책을 촉구했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+   "at": "2026-12-05T15:20:01.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "65b4340dd35e",
+   "t": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+   "ko": "대법원이 연기 승인을 거부한 후 포트 후드 공격자 처형이 진행될 예정",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T15:11:37.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "7f0ff6435407",
+   "t": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+   "ko": "이란이 F-16 전투기를 아군 사격에 맞았다고 말하자 미국은 오만에서 F-16 조종사를 구출했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+   "at": "2026-12-05T14:55:22.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Oman",
+    "Iran"
+   ]
+  },
+  {
+   "id": "fb335fe1238f",
+   "t": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+   "ko": "브라질 대법원, 자이르 보우소나루의 형량을 줄일 수 있는 법안 검토",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
+   "at": "2026-12-05T14:54:31.000Z",
+   "ev": [],
+   "cc": [
+    "Brazil"
+   ]
+  },
+  {
+   "id": "ac613aa04d7d",
+   "t": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+   "ko": "이란군, 호르무즈 해협에서 미국 F-16 추락 사고에 아군 사격 책임",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+   "at": "2026-12-05T14:37:16.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Oman"
+   ]
+  },
+  {
+   "id": "42fdc9eeea96",
+   "t": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+   "ko": "트럼프 \"미 F-16 호르무즈해협 추락, 조종사 구출됐다\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+   "at": "2026-12-05T14:34:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "74ad1004bd16",
+   "t": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
+   "ko": "맨체스터 유나이티드 대 코벤트리: 마스크를 쓴 시위로 인해 팀 버스가 경기를 지연시키다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
+   "at": "2026-12-05T14:00:29.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "fe7d2257c79f",
+   "t": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+   "ko": "독립 주장, 생활비… 무엇이 인도네시아 파푸아의 불안을 촉발시켰는가?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
+   "at": "2026-12-05T13:29:29.000Z",
+   "ev": [],
+   "cc": [
+    "Indonesia"
+   ]
+  },
+  {
+   "id": "435cab123a5e",
+   "t": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
+   "ko": "러시아가 새로운 논란을 불러일으키면서 유럽은 우크라이나 평화 회담을 추진하고 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+   "at": "2026-12-05T12:58:22.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia",
+    "Japan"
+   ]
+  },
+  {
+   "id": "7549300a156f",
+   "t": "French protesters rally against banquets accused of fostering far-right ideas",
+   "ko": "프랑스 시위대, 극우 사상 조장 혐의로 연회 반대 집회",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261205-french-protesters-rally-against-banquets-accused-of-fostering-far-right-ideas",
+   "at": "2026-12-05T12:49:21.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "bf8dc004e189",
+   "t": "US army set for first execution since 1961 over 2009 Fort Hood killings",
+   "ko": "미군, 2009년 포트후드 살해 사건에 대해 1961년 이후 첫 사형 집행",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-army-set-for-first-execution-since-1961-over-2009-fort-hood-killings",
+   "at": "2026-12-05T11:57:45.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "42d4d4dbc6bb",
+   "t": "Eight civilians killed, foreigners seized: Can Pakistan protect its mines?",
+   "ko": "민간인 8명 사망, 외국인 체포: 파키스탄은 광산을 보호할 수 있을까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+   "at": "2026-12-05T11:55:42.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "9f077e38a1e0",
+   "t": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
+   "ko": "수단의 자발적인 주방 운영에는 비용이 많이 들지만 많은 사람들에게는 생명선입니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
+   "at": "2026-12-05T11:08:45.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "2dff3cc8cd24",
+   "t": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+   "ko": "파키스탄 관리 \"발루치스탄 광산 캠프 공격으로 5명 사망, 다수 인질로 잡혀\"",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+   "at": "2026-12-05T10:43:08.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
   {
    "id": "6957d78e9118",
    "t": "In Yemen’s besieged Taiz, war forces children to learn from home",
@@ -62,20 +364,6 @@
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
    "at": "2026-12-05T08:27:25.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "2e85b3299bc6",
-   "t": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "ko": "파키스탄 광산 공격으로 5명이 사망하고 외국인 인질이 붙잡혔다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T08:10:36.000Z",
    "ev": [
     "balochistan"
    ],
@@ -177,18 +465,6 @@
    "at": "2026-12-05T02:27:54.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "65b4340dd35e",
-   "t": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "ko": "미국 대법원은 포트 후드 공격자의 처형을 중단하지 않을 것입니다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T02:00:24.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
   },
   {
    "id": "a18832ed4603",
@@ -975,278 +1251,6 @@
    ],
    "cc": [
     "Haiti"
-   ]
-  },
-  {
-   "id": "f0c615c9cd76",
-   "t": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
-   "ko": "프랑스, 2013년 시리아 화학무기 공격 관련 전쟁범죄 담당 전 아사드 고문 보유",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
-   "at": "2026-12-03T18:29:43.000Z",
-   "ev": [
-    "lebanon",
-    "syria"
-   ],
-   "cc": [
-    "France",
-    "Syria",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "52d2d7bd69a6",
-   "t": "Vatican report finds 'explosion' of cases where nuns and friars are abused by superiors",
-   "ko": "바티칸 보고서는 수녀와 수사들이 상사에 의해 학대당하는 사례가 '폭발'했다고 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors",
-   "at": "2026-12-03T17:45:29.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "3c0ec811f6fa",
-   "t": "Five hundred international troops to deploy to Gaza ‘within two months’",
-   "ko": "국제군 500명 '2개월 내' 가자 지구 전개 예정",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-   "at": "2026-12-03T17:25:16.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "178e248ef8aa",
-   "t": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-   "ko": "'조악한 위조': 러시아, 우크라이나에 대한 '가짜' 마크롱-번햄 통화에 대해 영국·프랑스 대사 소환",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
-   "at": "2026-12-03T17:13:53.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
-   "id": "c4b320bd4363",
-   "t": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
-   "ko": "ISF 사령관: 가자 지구의 '비무장화'를 '쿼터백'할 준비가 된 군대",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
-   "at": "2026-12-03T17:02:45.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "abb9a1d8caf6",
-   "t": "Our reporters look back the war in Gaza – FRANCE 24's 20th anniversary",
-   "ko": "기자들이 가자지구 전쟁을 되돌아본다 – FRANCE 24 창설 20주년",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary",
-   "at": "2026-12-03T16:21:07.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "7fc65e1f561e",
-   "t": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
-   "ko": "키예프 쇼핑몰, 3일 연속 러시아 공습으로 4명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
-   "at": "2026-12-03T16:17:33.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "acbc248980d7",
-   "t": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-   "ko": "플라이두바이, 기내에서 '테러리스트' 도끼 공격을 받은 후 이스라엘행 항공편 재개",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
-   "at": "2026-12-03T15:35:08.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "a61ac916dbae",
-   "t": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
-   "ko": "트럼프 공격 속에 노벨상 패널 개편으로 이스라엘 비판가 맡게 돼",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
-   "at": "2026-12-03T15:23:38.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "f639288aa4e8",
-   "t": "Four injured in Riyadh after Houthi missile intercepted",
-   "ko": "후티 미사일 요격으로 리야드에서 4명 부상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
-   "at": "2026-12-03T15:03:59.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": []
-  },
-  {
-   "id": "0becb8d879ac",
-   "t": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-   "ko": "세네갈 가족, 이주민 보트 참사로 100명 이상 사망 후 애도",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-03T13:58:20.000Z",
-   "ev": [],
-   "cc": [
-    "Senegal",
-    "Mauritania"
-   ]
-  },
-  {
-   "id": "2f3bc30f8532",
-   "t": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
-   "ko": "사우디아라비아서 '군사훈련' 시리아군 4명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia?traffic_source=rss",
-   "at": "2026-12-03T13:53:02.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "f8033b465fed",
-   "t": "Four killed in Russian attack on Kyiv shopping centre",
-   "ko": "러시아 키예프 쇼핑센터 공격으로 4명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
-   "at": "2026-12-03T13:15:18.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "b3316563085c",
-   "t": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
-   "ko": "UNRWA 국장은 이스라엘 공격 위험 때문에 가자지구 노동자 70명을 해고했다고 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-   "at": "2026-12-03T12:47:07.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "5d84079bc26a",
-   "t": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-   "ko": "볼리비아 전 육군참모총장, 2024년 무장봉기 혐의로 유죄 판결",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-03T12:44:57.000Z",
-   "ev": [],
-   "cc": [
-    "Bolivia"
-   ]
-  },
-  {
-   "id": "56ee8c86820a",
-   "t": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-   "ko": "안보리 라이브: 총격에 휘말린 선원 보호",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-   "at": "2026-12-03T12:00:00.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Liberia"
-   ]
-  },
-  {
-   "id": "306fcc795d6b",
-   "t": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-   "ko": "유엔, 수단 인도주의 게스트하우스 드론 공격 규탄",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-   "at": "2026-12-03T12:00:00.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "fcc94abde784",
-   "t": "New plan centres persons with disabilities at heart of aid response",
-   "ko": "새로운 계획은 장애인을 구호 대응의 중심에 두었습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-   "at": "2026-12-03T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "04fc08982a48",
-   "t": "FRANCE 24 turns 20: InfoMigrants, migration news to counter misinformation",
-   "ko": "프랑스 24주년 20주년: InfoMigrants, 잘못된 정보에 대응하기 위한 이주 뉴스",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation",
-   "at": "2026-12-03T11:45:39.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "86dab7a8b5fe",
-   "t": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-   "ko": "마르코 루비오 \"러시아-우크라이나 전쟁, 다른 나라에도 파급될 수 있다\"",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-   "at": "2026-12-03T11:44:42.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
    ]
   }
  ]
