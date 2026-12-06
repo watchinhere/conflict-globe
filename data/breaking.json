@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-06T00:49:51.869Z",
+ "updated": "2026-12-06T08:38:38.283Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 10
+   "n": 13
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "France 24": {
    "ok": true,
-   "n": 12
+   "n": 15
   },
   "UN News": {
    "ok": true,
@@ -32,18 +32,233 @@
  },
  "items": [
   {
+   "id": "e41b9b1ad457",
+   "t": "Israel's Eisenkot races to form government as Sunday deadline looms",
+   "ko": "이스라엘 아이젠코트, 일요일 마감 기한 다가옴에 따라 정부 구성 경쟁",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+   "at": "2026-12-06T08:32:22.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "859a57d09925",
+   "t": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "ko": "IDF, 가자지구 공습으로 하마스 군수장 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T08:13:55.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "050a90a91ba0",
+   "t": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+   "ko": "이스라엘 정착민들은 민간인 생활을 훼손하기 위해 서안 지구 노동자들을 표적으로 삼고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+   "at": "2026-12-06T07:14:50.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "fe6c63b468cb",
+   "t": "Children in war zones cannot wait for another anniversary",
+   "ko": "전쟁 지역의 아이들은 또 다른 기념일을 기다릴 수 없습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+   "at": "2026-12-06T06:51:17.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "5b7d4fc0666e",
+   "t": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+   "ko": "프랑스 르펜, 새로운 유럽 동맹에 주목하며 로마에서 멜로니 만나",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+   "at": "2026-12-06T06:23:21.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "France",
+    "Italy",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "82e88467218c",
+   "t": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+   "ko": "이스라엘, 가자지구 공격으로 하마스 사령관 나페즈 사비 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+   "at": "2026-12-06T06:17:58.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "0d3f620f408e",
+   "t": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+   "ko": "중동 라이브 : 이스라엘은 가자 공격으로 하마스 군 수장을 살해했다고 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+   "at": "2026-12-06T06:15:29.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "United States"
+   ]
+  },
+  {
+   "id": "f35cab216cbf",
+   "t": "Germany is desperately seeking its fighter jet of the future",
+   "ko": "독일은 미래의 전투기를 필사적으로 찾고 있다",
+   "src": "DW",
+   "u": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-06T06:10:00.000Z",
+   "ev": [],
+   "cc": [
+    "Germany",
+    "France"
+   ]
+  },
+  {
+   "id": "44aafd40002d",
+   "t": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+   "ko": "차비스타, 베네수엘라 성소로 향하는 마차도 호송대 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+   "at": "2026-12-06T05:48:16.000Z",
+   "ev": [],
+   "cc": [
+    "Venezuela"
+   ]
+  },
+  {
+   "id": "2e85b3299bc6",
+   "t": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "ko": "파키스탄 광산 공격으로 8명 중 3명 외국인 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T03:21:21.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "89b3e05c7c74",
+   "t": "Surfer dies in shark attack in eastern Australia",
+   "ko": "호주 동부서 서퍼, 상어 공격으로 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T03:04:45.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "459bbf691b8f",
+   "t": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+   "ko": "BBC는 포트 후드 총살형을 목격한 기자와 이야기를 나눈다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T02:39:16.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "5c70056e5ce7",
+   "t": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+   "ko": "이스라엘 초정통파 지도자들이 아이젠코트의 연합 제안을 논의하고 있다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+   "at": "2026-12-06T02:28:16.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "48dea70c03d8",
+   "t": "Grenade injures Lebanese security forces during Hezbollah protests",
+   "ko": "헤즈볼라 시위 중 수류탄으로 레바논 보안군 부상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+   "at": "2026-12-06T02:19:56.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "eeed6ce1aa38",
+   "t": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+   "ko": "Uvira에 가까워지면서 전투가 벌어지면서 DRC에서 또 다른 반군이 장악할 것이라는 두려움이 커지고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+   "at": "2026-12-06T02:02:16.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo",
+    "Burundi"
+   ]
+  },
+  {
+   "id": "f3a25d2bd12b",
+   "t": "New Yorkers march to honour Chinese chef killed in subway attack",
+   "ko": "뉴욕 시민들, 지하철 테러로 사망한 중국인 요리사 추모 행진",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+   "at": "2026-12-06T01:04:55.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
    "id": "faaa7cd45dd6",
-   "t": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-   "ko": "이란 전쟁 생중계: IRGC는 유조선 5척에 불이 붙었다고 밝혔습니다. 베이루트에서 헤즈볼라 시위",
+   "t": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+   "ko": "이란 전쟁 라이브: 사우디, 이란, 카타르, 투르키예, 파키스탄, 이집트 촉구 외교",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
    "at": "2026-12-06T00:00:00.000Z",
    "ev": [
-    "iran",
-    "lebanon"
+    "iran"
    ],
    "cc": [
-    "Iran"
+    "Iran",
+    "Saudi Arabia",
+    "Qatar"
    ]
   },
   {
@@ -58,20 +273,6 @@
    ],
    "cc": [
     "Palestine"
-   ]
-  },
-  {
-   "id": "2e85b3299bc6",
-   "t": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "ko": "파키스탄 광산 공격으로 8명 중 3명 외국인 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T23:09:51.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
    ]
   },
   {
@@ -242,6 +443,21 @@
    ]
   },
   {
+   "id": "075404a872f7",
+   "t": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+   "ko": "헤즈볼라 수장, 폭력 사태가 커지자 레바논 정부에 '무기한' 항의하겠다고 다짐",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+   "at": "2026-12-05T19:27:20.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
    "id": "9cbb7f1b9a26",
    "t": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
    "ko": "미 육군, 포트후드 총격범 니달 하산 총살형",
@@ -269,8 +485,8 @@
   },
   {
    "id": "5512baa365ae",
-   "t": "Hezbollah says it is launching political movement to defend its existence",
-   "ko": "헤즈볼라는 자신의 존재를 지키기 위해 정치적 운동을 시작하고 있다고 밝혔습니다.",
+   "t": "Hezbollah says it is launching political campaign to defend its existence",
+   "ko": "헤즈볼라는 자신의 존재를 지키기 위해 정치적 캠페인을 시작할 것이라고 밝혔습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-05T18:55:01.000Z",
@@ -1298,125 +1514,6 @@
    "ev": [],
    "cc": [
     "Russia"
-   ]
-  },
-  {
-   "id": "68d005cac527",
-   "t": "Fort Hood shooter Nidal Hasan files last-ditch appeal as US Army prepares for firing squad execution",
-   "ko": "포트후드 사수 니달 하산(Nidal Hasan), 미 육군이 총살형 집행을 준비하는 가운데 최후의 항소 제기",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261204-fort-hood-shooter-nidal-hasan-files-last-ditch-appeal-as-us-army-prepares-for-firing-squad-execution",
-   "at": "2026-12-04T08:31:29.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "1acb4b6edfb1",
-   "t": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-   "ko": "홍콩 법원, 최 애비의 끔찍한 살인 혐의로 전남편과 처가에 유죄 판결",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-   "at": "2026-12-04T08:20:17.000Z",
-   "ev": [],
-   "cc": [
-    "Hong Kong"
-   ]
-  },
-  {
-   "id": "fea4142f9c77",
-   "t": "Indonesian police report at least 62 people killed in Papua unrest",
-   "ko": "인도네시아 경찰, 파푸아 불안으로 최소 62명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-   "at": "2026-12-04T07:57:49.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "9838d724b349",
-   "t": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
-   "ko": "전쟁 범죄를 부인한 혐의로 기소된 UAE 외교관이 유엔의 차기 수장이 될 것인가?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-04T07:40:00.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "United Arab Emirates",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "572db03a45a8",
-   "t": "In Gaza, quail farming becomes a lifeline for families trying to survive",
-   "ko": "가자지구에서는 메추라기 양식이 생존을 위해 노력하는 가족들에게 생명줄이 됩니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-   "at": "2026-12-04T06:14:51.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "47d823c07f23",
-   "t": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-   "ko": "이란-미국 전쟁 중 호르무즈 해협과 그 너머에서 150척의 선박 공격 매핑",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-   "at": "2026-12-04T05:22:45.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": []
-  },
-  {
-   "id": "d191860275e4",
-   "t": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-   "ko": "홍콩 인플루언서 최애비, 전 남편과 시어머니 잔혹살인 혐의로 유죄판결",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-04T04:38:48.000Z",
-   "ev": [],
-   "cc": [
-    "Hong Kong"
-   ]
-  },
-  {
-   "id": "034133f8821b",
-   "t": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-   "ko": "이스라엘 정착민들이 교회에 불을 붙인 지 며칠 만에 타이베가 크리스마스 트리를 밝힙니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
-   "at": "2026-12-04T04:36:06.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "2155354d3714",
-   "t": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-   "ko": "아이티의 엘살바도르 군대가 갱단으로부터 주요 기반 시설을 탈취했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
-   "at": "2026-12-04T02:23:24.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
    ]
   }
  ]
