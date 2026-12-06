@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T18:41:08.113Z",
+ "updated": "2026-12-06T00:49:51.869Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 8
+   "n": 10
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "UN News": {
    "ok": true,
@@ -32,17 +32,253 @@
  },
  "items": [
   {
+   "id": "faaa7cd45dd6",
+   "t": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+   "ko": "이란 전쟁 생중계: IRGC는 유조선 5척에 불이 붙었다고 밝혔습니다. 베이루트에서 헤즈볼라 시위",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+   "at": "2026-12-06T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "e4fb39f37c06",
+   "t": "Bethlehem Christmas tree lights up during troubled times",
+   "ko": "어려운 시기에도 베들레헴 크리스마스 트리가 켜집니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+   "at": "2026-12-05T23:39:45.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
    "id": "2e85b3299bc6",
    "t": "Three foreigners among eight killed in militant attack on Pakistan mine",
    "ko": "파키스탄 광산 공격으로 8명 중 3명 외국인 사망",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T18:08:07.000Z",
+   "at": "2026-12-05T23:09:51.000Z",
    "ev": [
     "balochistan"
    ],
    "cc": [
     "Pakistan"
+   ]
+  },
+  {
+   "id": "9d97d5f04c7a",
+   "t": "Watch: What we know about attack on Pakistan mine",
+   "ko": "보기: 파키스탄 광산 공격에 대해 우리가 알고 있는 것",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T22:59:01.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "d1b4e7cd22d9",
+   "t": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+   "ko": "F-16이 호르무즈 근처에서 추락했을 때 이란 전쟁에 얼마나 많은 미국 항공기가 영향을 미쳤습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+   "at": "2026-12-05T22:16:18.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "6b1a785933cd",
+   "t": "US military executes Fort Hood attacker by firing squad",
+   "ko": "미군, 포트후드 공격자 총살형",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T21:48:29.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "ab2f60806d42",
+   "t": "Al Mayadeen correspondent struck by rubber bullets live on air",
+   "ko": "알 마야딘 특파원이 고무탄에 맞아 생방송 중",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+   "at": "2026-12-05T21:37:14.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "02503680443c",
+   "t": "Iran’s national identity in the face of the US-Israeli War",
+   "ko": "미국-이스라엘 전쟁에 직면한 이란의 국가 정체성",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+   "at": "2026-12-05T21:11:39.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "29596afb6e01",
+   "t": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+   "ko": "미 육군, 포트 후드에서 니달 하산(Nidal Hasan)을 총살형",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+   "at": "2026-12-05T20:34:40.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "f47a469864d0",
+   "t": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+   "ko": "영국 이민 개혁에 반대하는 시위대, '관' 들고 행진",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+   "at": "2026-12-05T20:34:22.000Z",
+   "ev": [],
+   "cc": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "7d198ca796ed",
+   "t": "Hezbollah supporters block roads in protest over disarmament",
+   "ko": "헤즈볼라 지지자들, 군축 반대 시위로 도로 봉쇄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+   "at": "2026-12-05T20:31:14.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "4586a994d708",
+   "t": "Greece tax site temporarily taken offline over cyber-attack",
+   "ko": "사이버 공격으로 인해 그리스 세금 사이트가 일시적으로 오프라인 상태가 되었습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T20:16:36.000Z",
+   "ev": [],
+   "cc": [
+    "Greece"
+   ]
+  },
+  {
+   "id": "2a96dd764eb0",
+   "t": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+   "ko": "파키스탄: 지뢰 공격으로 사망 8명 중 외국인 3명",
+   "src": "DW",
+   "u": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-05T20:01:00.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "5e8897801688",
+   "t": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+   "ko": "세르비아 차기 정부는 이스라엘에 대한 무기 수출을 중단할 것이라고 학생 운동이 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+   "at": "2026-12-05T19:56:43.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Serbia",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "db3830d20941",
+   "t": "Doha Forum 2026: Can global trust be rebuilt?",
+   "ko": "도하 포럼 2026: 글로벌 신뢰를 재구축할 수 있을까요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+   "at": "2026-12-05T19:34:10.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "19dfee0a9b7a",
+   "t": "Food fighters & the French feast police",
+   "ko": "푸드 파이터와 프랑스 축제 경찰",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
+   "at": "2026-12-05T19:27:20.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "9cbb7f1b9a26",
+   "t": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+   "ko": "미 육군, 포트후드 총격범 니달 하산 총살형",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+   "at": "2026-12-05T19:24:53.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "09815786d0db",
+   "t": "Nine killed in Baloch separatist attack on Pakistan mine",
+   "ko": "파키스탄 광산에 대한 발로흐족 분리주의자 공격으로 9명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+   "at": "2026-12-05T19:17:39.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "5512baa365ae",
+   "t": "Hezbollah says it is launching political movement to defend its existence",
+   "ko": "헤즈볼라는 자신의 존재를 지키기 위해 정치적 운동을 시작하고 있다고 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-05T18:55:01.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
    ]
   },
   {
@@ -102,8 +338,8 @@
   },
   {
    "id": "5451c3d40cc3",
-   "t": "US Army firing squad set to execute Fort Hood shooter Nidal Hasan",
-   "ko": "미 육군 총살대, 포트후드 총격범 니달 하산 처형 예정",
+   "t": "US Army firing squad executes Fort Hood shooter, Trump hails 'act of justice'",
+   "ko": "미 육군 총살대, 포트후드 총격범 처형, 트럼프 \"정의의 행위\" 환영",
    "src": "France 24",
    "u": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
    "at": "2026-12-05T16:04:23.000Z",
@@ -1176,76 +1412,6 @@
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
    "at": "2026-12-04T02:23:24.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
-   ]
-  },
-  {
-   "id": "4abdbd532171",
-   "t": "Houthi rebels strike central Riyadh for first time in years-long war",
-   "ko": "후티 반군, 수년간의 전쟁 만에 처음으로 리야드 중심부 공격",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-   "at": "2026-12-03T22:39:23.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "7dac2d359bf9",
-   "t": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "ko": "러시아, 치명적인 공격으로 키예프에 혼란을 야기하면서 쇼핑센터 공습",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-03T22:21:29.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "af368bfdfc3c",
-   "t": "Brigitte Macron's brother Jean-Michel Trogneux's death reignites false claims",
-   "ko": "Brigitte Macron의 형제 Jean-Michel Trogneux의 죽음으로 잘못된 주장이 다시 시작되었습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims",
-   "at": "2026-12-03T21:51:54.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "79e6a29c5f8f",
-   "t": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "ko": "시리아는 후티 반군이 공격을 주장하면서 해군 사령관이 사우디 훈련 중 사망했다고 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-03T19:10:57.000Z",
-   "ev": [
-    "yemen",
-    "syria"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Syria",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "3a282da8dad7",
-   "t": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
-   "ko": "아이티의 엘살바도르 군인들: 부켈레 대통령을 위한 홍보 쿠데타인가 아니면 실제 현장에서의 진전인가?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
-   "at": "2026-12-03T18:46:17.000Z",
    "ev": [
     "haiti"
    ],
