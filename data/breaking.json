@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-06T08:38:38.283Z",
+ "updated": "2026-12-06T17:33:27.279Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 13
+   "n": 12
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,423 @@
   },
   "DW": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "France 24": {
    "ok": true,
-   "n": 15
+   "n": 13
   },
   "UN News": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 5
   }
  },
  "items": [
+  {
+   "id": "8fddb83a77c5",
+   "t": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+   "at": "2026-12-06T17:13:38.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia",
+    "Yemen",
+    "Iran"
+   ]
+  },
+  {
+   "id": "7d2cf96fe77e",
+   "t": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T16:45:33.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "c204939ead12",
+   "t": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+   "at": "2026-12-06T16:37:53.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "c86fa6aa8c6d",
+   "t": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+   "at": "2026-12-06T16:35:09.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Qatar",
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "3e1fa405cd52",
+   "t": "One killed, 28 wounded in Somalia clashes",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+   "at": "2026-12-06T16:31:45.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia"
+   ]
+  },
+  {
+   "id": "a45ba06a04ff",
+   "t": "Some scientists have linked tear gas to reproduction issues",
+   "ko": null,
+   "src": "DW",
+   "u": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-06T16:03:00.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "4e65db4b1216",
+   "t": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+   "at": "2026-12-06T15:49:09.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "0d3f620f408e",
+   "t": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+   "at": "2026-12-06T15:44:27.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "f122aa407374",
+   "t": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+   "at": "2026-12-06T15:39:18.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9bd4302f03a3",
+   "t": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+   "at": "2026-12-06T15:37:26.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "bb6928ba60b8",
+   "t": "Israeli strike kills Hamas military chief in Gaza",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "at": "2026-12-06T14:55:35.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "f6966f2d985b",
+   "t": "Mugabe’s Secret Genocide | True Crime Reports",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
+   "at": "2026-12-06T14:53:49.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "fe90309efa10",
+   "t": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
+   "at": "2026-12-06T14:35:05.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia"
+   ]
+  },
+  {
+   "id": "24f16748de61",
+   "t": "Scores killed in north-central Nigeria during spate of violent attacks",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+   "at": "2026-12-06T14:16:23.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "3ebc3bdcde6a",
+   "t": "UK protesters demand more AI oversight",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
+   "at": "2026-12-06T14:12:52.000Z",
+   "ev": [],
+   "cc": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "89b3e05c7c74",
+   "t": "Surfer dies in shark attack in eastern Australia",
+   "ko": "호주 동부서 서퍼, 상어 공격으로 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T13:24:41.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "4b53d523bf2c",
+   "t": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "at": "2026-12-06T13:08:52.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "881dc4629347",
+   "t": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+   "at": "2026-12-06T13:05:38.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "e17cdfd0ca86",
+   "t": "Australia remembers Bondi shooting victims, almost one year on",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+   "at": "2026-12-06T13:02:54.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "757d2a3fed7d",
+   "t": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+   "at": "2026-12-06T12:19:57.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Oman"
+   ]
+  },
+  {
+   "id": "859a57d09925",
+   "t": "Hamas military chief killed in overnight Gaza strike",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T12:17:02.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "18e809ae710d",
+   "t": "New Yorkers demand justice after Chinese chef dies from subway attack",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+   "at": "2026-12-06T11:50:04.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "755b5a88613d",
+   "t": "France to halve number of tourist visas to Russians says officials",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
+   "at": "2026-12-06T10:37:46.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "France",
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ef338e76eaf8",
+   "t": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
+   "at": "2026-12-06T10:29:52.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "612cf37e4cab",
+   "t": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+   "at": "2026-12-06T10:12:51.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "6c8dfe77f72e",
+   "t": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+   "at": "2026-12-06T09:55:01.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "de607ccd517a",
+   "t": "Pakistan says all attackers are dead following a mining camp attack",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+   "at": "2026-12-06T09:52:02.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "f650a5e6c319",
+   "t": "Iran says war with US remains volatile as leaders attend Doha Forum",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
+   "at": "2026-12-06T09:47:29.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "ad0bea5dd336",
+   "t": "Fire breaks out in Chinese traffic tunnel, killing 26",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+   "at": "2026-12-06T09:20:25.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "5372474c446c",
+   "t": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+   "at": "2026-12-06T08:53:14.000Z",
+   "ev": [],
+   "cc": [
+    "Canada",
+    "Pakistan"
+   ]
+  },
   {
    "id": "e41b9b1ad457",
    "t": "Israel's Eisenkot races to form government as Sunday deadline looms",
@@ -44,17 +445,15 @@
    ]
   },
   {
-   "id": "859a57d09925",
-   "t": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "ko": "IDF, 가자지구 공습으로 하마스 군수장 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-06T08:13:55.000Z",
-   "ev": [
-    "gaza"
-   ],
+   "id": "1dbd0b3afa30",
+   "t": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+   "at": "2026-12-06T07:16:55.000Z",
+   "ev": [],
    "cc": [
-    "Palestine"
+    "Israel"
    ]
   },
   {
@@ -84,8 +483,8 @@
   },
   {
    "id": "5b7d4fc0666e",
-   "t": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
-   "ko": "프랑스 르펜, 새로운 유럽 동맹에 주목하며 로마에서 멜로니 만나",
+   "t": "France's Le Pen calls for reform of 'technocratic' EU after meeting Meloni in Rome",
+   "ko": null,
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
    "at": "2026-12-06T06:23:21.000Z",
@@ -95,7 +494,7 @@
    "cc": [
     "France",
     "Italy",
-    "Ukraine"
+    "Spain"
    ]
   },
   {
@@ -111,22 +510,6 @@
    "cc": [
     "Israel",
     "Palestine"
-   ]
-  },
-  {
-   "id": "0d3f620f408e",
-   "t": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
-   "ko": "중동 라이브 : 이스라엘은 가자 공격으로 하마스 군 수장을 살해했다고 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-   "at": "2026-12-06T06:15:29.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "United States"
    ]
   },
   {
@@ -166,18 +549,6 @@
    ],
    "cc": [
     "Pakistan"
-   ]
-  },
-  {
-   "id": "89b3e05c7c74",
-   "t": "Surfer dies in shark attack in eastern Australia",
-   "ko": "호주 동부서 서퍼, 상어 공격으로 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-06T03:04:45.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
    ]
   },
   {
@@ -732,6 +1103,23 @@
    ]
   },
   {
+   "id": "2e9316787c45",
+   "t": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+   "at": "2026-12-05T12:00:00.000Z",
+   "ev": [
+    "ukraine",
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo",
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
    "id": "bf8dc004e189",
    "t": "US army set for first execution since 1961 over 2009 Fort Hood killings",
    "ko": "미군, 2009년 포트후드 살해 사건에 대해 1961년 이후 첫 사형 집행",
@@ -1125,395 +1513,6 @@
    ],
    "cc": [
     "Lebanon"
-   ]
-  },
-  {
-   "id": "805432c77f0f",
-   "t": "Beirut protests intensify as Hezbollah weapons case referred to court",
-   "ko": "헤즈볼라 무기 사건이 법원에 회부되면서 베이루트 시위가 격화됐다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-   "at": "2026-12-04T16:59:17.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "1a0bdeca2288",
-   "t": "Photo reveals Starlink equipment in the ranks of Iran’s Revolutionary Guards",
-   "ko": "사진은 이란 혁명수비대의 Starlink 장비를 보여줍니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
-   "at": "2026-12-04T16:47:46.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "e37fa0e2f4d4",
-   "t": "France: Tribute to the victims of the racist attack in the Yvelines",
-   "ko": "프랑스: 이블린에서 발생한 인종차별 공격의 희생자들에 대한 추모",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
-   "at": "2026-12-04T16:31:46.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "096d0b644a6a",
-   "t": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-   "ko": "러시아, 마크롱과 번햄의 녹취록이 가짜로 낙인찍힌 혐의로 영국·프랑스 대사 소환",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-   "at": "2026-12-04T16:30:03.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
-   "id": "6b75a1a9d936",
-   "t": "Black man killed in racially motivated attack near Paris honored at national tribute",
-   "ko": "파리 인근에서 인종차별 공격으로 사망한 흑인, 국가 추모로 추모",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
-   "at": "2026-12-04T16:28:06.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "1016e2655287",
-   "t": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
-   "ko": "러시아는 '녹취록' 분쟁이 심화되면서 유럽과 협상하는 것은 상상하기 어렵다고 말했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
-   "at": "2026-12-04T16:25:01.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "France"
-   ]
-  },
-  {
-   "id": "4447619f06d9",
-   "t": "Estonia's border closure with Russia leaves families divided as others dig in",
-   "ko": "에스토니아와 러시아 국경 폐쇄로 가족들이 뿔뿔이 흩어지고 다른 사람들도 파헤쳐지고 있습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261204-estonia-s-border-closure-with-russia-leaves-families-divided-as-others-dig-in",
-   "at": "2026-12-04T16:17:53.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Estonia",
-    "Russia"
-   ]
-  },
-  {
-   "id": "0025e1dfc304",
-   "t": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-   "ko": "마침내 이스라엘 권력을 떠날지도 모르는 베냐민 네타냐후",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-   "at": "2026-12-04T16:16:53.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "0b0781a564c4",
-   "t": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
-   "ko": "헤즈볼라, 반정부 시위 중 헤즈볼라 무기 노리는 사람 누구라도 '손 끊겠다' 다짐",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
-   "at": "2026-12-04T16:13:15.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "725d3593bf5f",
-   "t": "How deadly riots in Indonesia's Papua region unfolded",
-   "ko": "인도네시아 파푸아 지역에서 발생한 치명적인 폭동",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-04T16:00:32.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "fd9ea36cca81",
-   "t": "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list",
-   "ko": "유네스코가 알제리의 젤리지를 문화유산 목록에 추가하자 모로코의 분노",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261204-anger-in-morocco-as-unesco-adds-algeria-s-zellige-to-heritage-list",
-   "at": "2026-12-04T15:27:05.000Z",
-   "ev": [],
-   "cc": [
-    "Morocco",
-    "Algeria"
-   ]
-  },
-  {
-   "id": "e3a0f8347dc4",
-   "t": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
-   "ko": "미얀마 민족주의자들은 ICJ의 로힝야족 학살 판결에 반대하는 시위를 벌이고 있다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
-   "at": "2026-12-04T15:11:15.000Z",
-   "ev": [
-    "myanmar",
-    "rohingya"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "a5bc9bc5a74e",
-   "t": "French local official 'worried' a racist terror attack could happen in his city",
-   "ko": "프랑스 지방 관리는 자신의 도시에서 인종 차별 테러 공격이 일어날 수 있다고 '걱정'했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
-   "at": "2026-12-04T15:00:49.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "dae4b1e4bf68",
-   "t": "Backlash grows in the US over Amazon delivery drones",
-   "ko": "아마존 배송 드론으로 인해 미국에서 백래시 증가",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
-   "at": "2026-12-04T14:56:14.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "327d335bd2a7",
-   "t": "France 24 at 20: Reporter James Andre shares his most memorable moment",
-   "ko": "France 24 at 20: James Andre 기자가 가장 기억에 남는 순간을 공유합니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261204-france-24-at-20-reporter-james-andre-shares-his-most-memorable-moment",
-   "at": "2026-12-04T14:49:37.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "0cdfc20da02e",
-   "t": "What we know about deadly accident at Russian nuclear centre",
-   "ko": "러시아 원자력 센터의 치명적인 사고에 대해 우리가 알고 있는 것",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-04T14:19:25.000Z",
-   "ev": [],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "2d04ed322c84",
-   "t": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
-   "ko": "러시아는 우크라이나의 20평방킬로미터를 얻기 위해 11월에 68,000명의 군인을 잃었습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
-   "at": "2026-12-04T13:32:28.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0005dd278284",
-   "t": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests",
-   "ko": "헤즈볼라 시위 도중 레바논에서 수류탄 공격으로 군인 3명 부상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
-   "at": "2026-12-04T12:38:40.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "4b6938b3f997",
-   "t": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
-   "ko": "사우디아라비아에서 살해된 시리아 장교 시신이 다마스쿠스로 귀환",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
-   "at": "2026-12-04T12:27:00.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "d6a194ff758e",
-   "t": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-   "ko": "호르무즈 해협에서 공격이 강화되는 이유와 향후 조치는?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
-   "at": "2026-12-04T12:02:10.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "35cb4c572313",
-   "t": "Gaza: Suspected meningitis cases quadruple",
-   "ko": "가자지구: 뇌수막염 의심 사례가 4배 증가",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-   "at": "2026-12-04T12:00:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "9ad70468335c",
-   "t": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-   "ko": "리비아 인권 옹호자 외 4명의 '특별한 개인'이 난센 난민상을 수상했습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-   "at": "2026-12-04T12:00:00.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Libya"
-   ]
-  },
-  {
-   "id": "3f6a07f552fc",
-   "t": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
-   "ko": "상원의원들은 엔비디아 이사회에 소환장을 요청했습니다. 그리고 최근 파업 이후 걸프전이 확대될 수 있습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-   "at": "2026-12-04T11:40:42.000Z",
-   "ev": [
-    "iran",
-    "syria"
-   ],
-   "cc": [
-    "Iran",
-    "Syria"
-   ]
-  },
-  {
-   "id": "8427f991981a",
-   "t": "They left Iraq for a better life. They died on the front lines of Russia's war",
-   "ko": "그들은 더 나은 삶을 위해 이라크를 떠났습니다. 그들은 러시아 전쟁의 최전선에서 사망했습니다",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-   "at": "2026-12-04T10:00:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Iraq",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "b62df3796400",
-   "t": "Internal Army report raises questions about U.S. preparedness at Iran war's start",
-   "ko": "육군 내부 보고서, 이란 전쟁 시작에 따른 미국의 준비에 의문 제기",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6064017/internal-army-report-raises-questions-about-u-s-preparedness-at-iran-wars-start",
-   "at": "2026-12-04T09:42:42.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran",
-    "Kuwait"
-   ]
-  },
-  {
-   "id": "b56a9f5eac6e",
-   "t": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
-   "ko": "사우디아라비아에서 시리아 장교 사망 후 이란 전쟁 확대 우려 커져",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia",
-   "at": "2026-12-04T09:41:05.000Z",
-   "ev": [
-    "iran",
-    "yemen",
-    "syria"
-   ],
-   "cc": [
-    "Iran",
-    "Syria",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "99f65aea45b6",
-   "t": "Philippine VP Sara Duterte testifies at impeachment trial",
-   "ko": "탄핵심판에서 증언하는 사라 두테르테 필리핀 부통령",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
-   "at": "2026-12-04T09:23:45.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "2490e302c646",
-   "t": "Five staff killed in fire ‘incident’ at Russian nuclear research centre",
-   "ko": "러시아 원자력연구소 화재 '사고'로 직원 5명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-   "at": "2026-12-04T08:54:56.000Z",
-   "ev": [],
-   "cc": [
-    "Russia"
    ]
   }
  ]
