@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07T04:38:33.865Z",
+ "updated": "2026-12-07T16:20:59.151Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 13
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,422 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 6
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "5102a208bb30",
+   "t": "How Notre-Dame's stained-glass windows sparked the restoration's longest feud",
+   "ko": "노트르담의 스테인드글라스 창문이 어떻게 복원의 가장 긴 불화를 촉발시켰는가",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
+   "at": "2026-12-07T16:10:35.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "1cf8aa81258d",
+   "t": "Who was behind jihadist attack in southern Syria foiled by IDF?",
+   "ko": "IDF가 저지한 시리아 남부 지하디스트 공격의 배후는 누구였습니까?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria",
+   "at": "2026-12-07T16:01:15.000Z",
+   "ev": [
+    "iran",
+    "syria"
+   ],
+   "cc": [
+    "Syria",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "103265c41e7b",
+   "t": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
+   "ko": "'슬프고 분노': 중국 요리사 살해, 뉴욕과 베이징에서 분노 촉발",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing",
+   "at": "2026-12-07T15:55:51.000Z",
+   "ev": [],
+   "cc": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "0be5003df84a",
+   "t": "Will Balochistan militancy harm Pakistan's foreign investment push?",
+   "ko": "발루치스탄의 전투가 파키스탄의 외국인 투자 추진에 해를 끼칠 것인가?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-07T15:54:00.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "b93d9b5e7371",
+   "t": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+   "ko": "우크라이나의 Zelenskyy는 유럽 금융 시스템에 대한 러시아의 공격을 경고했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+   "at": "2026-12-07T15:05:55.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "8af8619657e2",
+   "t": "'Ukraine has to have its own, on-the-ground independent voice': The Kyiv Independent",
+   "ko": "'우크라이나는 현장에서 독립적인 목소리를 가져야 합니다': 키예프 인디펜던트",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/perspective/20261207-ukraine-has-to-have-its-own-on-the-ground-independent-voice-the-kyiv-independent",
+   "at": "2026-12-07T14:48:05.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "13f2eae39e6a",
+   "t": "Iranians fear renewed attacks despite Israel’s leadership change",
+   "ko": "이란, 이스라엘 지도부 교체에도 불구하고 공격 재개 우려",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
+   "at": "2026-12-07T14:24:12.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "a0eb2ea09bc1",
+   "t": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+   "ko": "노르웨이 FM: 이스라엘 정부는 가자 전쟁을 위한 '허용적인 환경'을 조성했습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+   "at": "2026-12-07T14:23:52.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Norway",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "da94df827590",
+   "t": "Israel's Eisenkot a 'beleaguered, embattled leader going in'",
+   "ko": "이스라엘 아이젠코트, '포위당하고 궁지에 몰린 지도자' 진입",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in",
+   "at": "2026-12-07T14:10:13.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "France"
+   ]
+  },
+  {
+   "id": "561bd8ce35ae",
+   "t": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+   "ko": "전 세계가 인도주의법에 대한 '전면적인 공격'에 직면해 있다고 유엔 사무총장이 경고했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+   "at": "2026-12-07T14:09:42.000Z",
+   "ev": [
+    "ukraine",
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "8804f5313747",
+   "t": "China flaunts military hardware in biggest air show",
+   "ko": "중국, 최대 에어쇼에서 군사 장비 과시",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+   "at": "2026-12-07T13:35:56.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "25d512e40284",
+   "t": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
+   "ko": "이스라엘의 전쟁과 경제 위기로 인해 레바논의 식량 불안이 악화되었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
+   "at": "2026-12-07T13:33:19.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "aed150d32e9d",
+   "t": "Taliban crackdown forces Afghan women into informal jobs",
+   "ko": "탈레반 탄압으로 아프가니스탄 여성들이 비공식 일자리에 취업",
+   "src": "DW",
+   "u": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-07T13:15:00.000Z",
+   "ev": [
+    "afpak"
+   ],
+   "cc": [
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "3d95cc02927c",
+   "t": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
+   "ko": "기술주 중심의 나스닥을 포함해 미국 증권거래소 5곳에서 23시간 거래가 시작됩니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+   "at": "2026-12-07T13:08:27.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "France"
+   ]
+  },
+  {
+   "id": "b600f03c6dc5",
+   "t": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
+   "ko": "지뢰폭탄 공격으로 드러난 파키스탄의 발루치스탄 딜레마",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
+   "at": "2026-12-07T12:33:25.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "fcf1cb1ad227",
+   "t": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
+   "ko": "아이젠코트 당은 이란에 대한 이스라엘-미국의 새로운 공격에 대해 열려 있다고 말했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
+   "at": "2026-12-07T12:15:33.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "6c779179c9c1",
+   "t": "Security Council Live: Myanmar crisis in the spotlight",
+   "ko": "안보리 라이브: 주목받는 미얀마 위기",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+   "at": "2026-12-07T12:00:00.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "9d59e7162490",
+   "t": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+   "ko": "레바논: 내전 2년, 실향민의 귀환은 회복이 아니다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+   "at": "2026-12-07T12:00:00.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "03b521f788b6",
+   "t": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "ko": "DR 콩고: UN 위원회는 다시 발생하는 폭력 속에서 민간인을 보호하기 위한 긴급 조치를 촉구합니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+   "at": "2026-12-07T12:00:00.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
+   "id": "c6643b4331c0",
+   "t": "Guterres: International humanitarian law under serious attack worldwide",
+   "ko": "구테레스: 국제인도법이 전 세계적으로 심각한 공격을 받고 있다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+   "at": "2026-12-07T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "79bcf77e08da",
+   "t": "Humanitarians seek $37 billion for aid operations in 2027",
+   "ko": "인도주의자들은 2027년 구호 활동을 위해 370억 달러를 모색하고 있습니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+   "at": "2026-12-07T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "5519064c2714",
+   "t": "Civilians join NATO for Estonia exercises amid Russian threat",
+   "ko": "러시아의 위협 속에 민간인들이 에스토니아 훈련을 위해 NATO에 합류",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat",
+   "at": "2026-12-07T11:41:45.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Estonia",
+    "Russia",
+    "France"
+   ]
+  },
+  {
+   "id": "cb3bb2998c26",
+   "t": "Hezbollah supporters protest in Beirut as unrest flares for 6th day",
+   "ko": "헤즈볼라 지지자들, 6일째 불안이 고조되자 베이루트에서 항의 시위",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261207-hezbollah-supporters-protest-in-beirut-as-unrest-flares-for-6th-day",
+   "at": "2026-12-07T11:38:20.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "827fa31c3c2c",
+   "t": "Lebanon: Hezbollah supporters block Beirut airport road",
+   "ko": "레바논: 헤즈볼라 지지자들이 베이루트 공항 도로를 봉쇄했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
+   "at": "2026-12-07T11:37:55.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "64c80c35db74",
+   "t": "Does the US have an exit strategy for the Iran war?",
+   "ko": "미국은 이란 전쟁에 대한 출구 전략을 갖고 있는가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
+   "at": "2026-12-07T11:29:04.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "4e856943017f",
+   "t": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "ko": "파키스탄, 인도 스파이 기관이 구리 광산 공격을 주도하고 있다고 비난",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-07T11:11:22.000Z",
+   "ev": [],
+   "cc": [
+    "Pakistan",
+    "India"
+   ]
+  },
+  {
+   "id": "c2be529a29b1",
+   "t": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "ko": "호르무즈 근처에서 추락한 전투기는 '아군 사격' 사건이었다고 미군이 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-07T10:49:32.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "7d2cf96fe77e",
+   "t": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "ko": "뉴욕 시민들, 지하철 테러로 사망한 이민자 요리사 추모 행진",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-07T09:27:38.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "15386fb668f1",
+   "t": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+   "ko": "세네갈 시위대, 이주 보트 참사 이후 EU 비자에 대한 더 쉬운 접근 요구",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-07T07:11:13.000Z",
+   "ev": [],
+   "cc": [
+    "Senegal"
+   ]
+  },
   {
    "id": "1a1430ca73f6",
    "t": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
@@ -95,18 +495,6 @@
    "cc": [
     "Pakistan",
     "India"
-   ]
-  },
-  {
-   "id": "c2be529a29b1",
-   "t": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "ko": "호르무즈 근처에서 추락한 전투기는 '아군 사격' 사건이었다고 미군이 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-07T00:45:21.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
    ]
   },
   {
@@ -260,18 +648,6 @@
     "Saudi Arabia",
     "Yemen",
     "Iran"
-   ]
-  },
-  {
-   "id": "7d2cf96fe77e",
-   "t": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "ko": "뉴욕 시민들, 지하철 테러로 사망한 이민자 요리사 추모 행진",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-06T16:45:33.000Z",
-   "ev": [],
-   "cc": [
-    "China"
    ]
   },
   {
@@ -526,6 +902,23 @@
    ],
    "cc": [
     "Palestine"
+   ]
+  },
+  {
+   "id": "3ba3953d161d",
+   "t": "When harmony crosses borders",
+   "ko": "조화가 국경을 넘을 때",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+   "at": "2026-12-06T12:00:00.000Z",
+   "ev": [
+    "myanmar",
+    "delhi"
+   ],
+   "cc": [
+    "India",
+    "Saudi Arabia",
+    "Afghanistan"
    ]
   },
   {
@@ -1147,365 +1540,6 @@
    ],
    "cc": [
     "Pakistan"
-   ]
-  },
-  {
-   "id": "5451c3d40cc3",
-   "t": "US Army firing squad executes Fort Hood shooter, Trump hails 'act of justice'",
-   "ko": "미 육군 총살대, 포트후드 총격범 처형, 트럼프 \"정의의 행위\" 환영",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-   "at": "2026-12-05T16:04:23.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "73264a40f45a",
-   "t": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-   "ko": "'가짜' 마크롱-번햄 통화 기록: 모스크바는 무엇을 달성하려고 하는가?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
-   "at": "2026-12-05T15:55:18.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "France",
-    "United Kingdom",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "fdb2ddcc094f",
-   "t": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-   "ko": "이란은 미국 땅을 공격할 수 없지만 미국 기지를 폭격할 수는 있습니다: 도하 포럼의 아라그치",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-   "at": "2026-12-05T15:33:49.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "b6f1dab68a67",
-   "t": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-   "ko": "이란의 아라그치 총리는 미국의 전쟁 목표가 실패했다고 말하며 협상된 해결책을 촉구했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-   "at": "2026-12-05T15:20:01.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "65b4340dd35e",
-   "t": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-   "ko": "대법원이 연기 승인을 거부한 후 포트 후드 공격자 처형이 진행될 예정",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T15:11:37.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "7f0ff6435407",
-   "t": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
-   "ko": "이란이 F-16 전투기를 아군 사격에 맞았다고 말하자 미국은 오만에서 F-16 조종사를 구출했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
-   "at": "2026-12-05T14:55:22.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Oman",
-    "Iran"
-   ]
-  },
-  {
-   "id": "fb335fe1238f",
-   "t": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
-   "ko": "브라질 대법원, 자이르 보우소나루의 형량을 줄일 수 있는 법안 검토",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
-   "at": "2026-12-05T14:54:31.000Z",
-   "ev": [],
-   "cc": [
-    "Brazil"
-   ]
-  },
-  {
-   "id": "ac613aa04d7d",
-   "t": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
-   "ko": "이란군, 호르무즈 해협에서 미국 F-16 추락 사고에 아군 사격 책임",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
-   "at": "2026-12-05T14:37:16.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Oman"
-   ]
-  },
-  {
-   "id": "42fdc9eeea96",
-   "t": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
-   "ko": "트럼프 \"미 F-16 호르무즈해협 추락, 조종사 구출됐다\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
-   "at": "2026-12-05T14:34:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "74ad1004bd16",
-   "t": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
-   "ko": "맨체스터 유나이티드 대 코벤트리: 마스크를 쓴 시위로 인해 팀 버스가 경기를 지연시키다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
-   "at": "2026-12-05T14:00:29.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "fe7d2257c79f",
-   "t": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
-   "ko": "독립 주장, 생활비… 무엇이 인도네시아 파푸아의 불안을 촉발시켰는가?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
-   "at": "2026-12-05T13:29:29.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "435cab123a5e",
-   "t": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
-   "ko": "러시아가 새로운 논란을 불러일으키면서 유럽은 우크라이나 평화 회담을 추진하고 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
-   "at": "2026-12-05T12:58:22.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia",
-    "Japan"
-   ]
-  },
-  {
-   "id": "7549300a156f",
-   "t": "French protesters rally against banquets accused of fostering far-right ideas",
-   "ko": "프랑스 시위대, 극우 사상 조장 혐의로 연회 반대 집회",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261205-french-protesters-rally-against-banquets-accused-of-fostering-far-right-ideas",
-   "at": "2026-12-05T12:49:21.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "2e9316787c45",
-   "t": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
-   "ko": "요약된 세계 뉴스: 콩고민주공화국에 폭력이 재발하고, 우크라이나에 대한 러시아의 공격, 토양의 날 초콜릿 경고",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168938",
-   "at": "2026-12-05T12:00:00.000Z",
-   "ev": [
-    "ukraine",
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "bf8dc004e189",
-   "t": "US army set for first execution since 1961 over 2009 Fort Hood killings",
-   "ko": "미군, 2009년 포트후드 살해 사건에 대해 1961년 이후 첫 사형 집행",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/us-army-set-for-first-execution-since-1961-over-2009-fort-hood-killings",
-   "at": "2026-12-05T11:57:45.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "42d4d4dbc6bb",
-   "t": "Eight civilians killed, foreigners seized: Can Pakistan protect its mines?",
-   "ko": "민간인 8명 사망, 외국인 체포: 파키스탄은 광산을 보호할 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-   "at": "2026-12-05T11:55:42.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "9f077e38a1e0",
-   "t": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-   "ko": "수단의 자발적인 주방 운영에는 비용이 많이 들지만 많은 사람들에게는 생명선입니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-   "at": "2026-12-05T11:08:45.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "2dff3cc8cd24",
-   "t": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-   "ko": "파키스탄 관리 \"발루치스탄 광산 캠프 공격으로 5명 사망, 다수 인질로 잡혀\"",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-   "at": "2026-12-05T10:43:08.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "6957d78e9118",
-   "t": "In Yemen’s besieged Taiz, war forces children to learn from home",
-   "ko": "예멘의 포위된 타이즈에서 전쟁으로 아이들은 집에서 배우도록 강요받고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-   "at": "2026-12-05T08:57:59.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "3b5e799770fc",
-   "t": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "ko": "'준비할 방법이 없다': 총살형을 목격한 미국인들",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T08:54:40.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "731627415c4f",
-   "t": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-   "ko": "발로치 분리주의자들이 파키스탄 레코 디크 구리 광산에서 인질을 납치했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-   "at": "2026-12-05T08:27:25.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "7081bd57cbe6",
-   "t": "The peril of affordability politics",
-   "ko": "경제성 정치의 위험성",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
-   "at": "2026-12-05T06:16:32.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "e8eb33a3450e",
-   "t": "At least 30 hostages taken at Canadian-run mine in Pakistan",
-   "ko": "파키스탄 캐나다 광산서 인질 최소 30명 체포",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-   "at": "2026-12-05T06:12:11.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "7849b54dd8f5",
-   "t": "Highway tunnel fire in China kills 26, state media reports",
-   "ko": "중국 고속도로 터널 화재로 26명 사망, 국영 언론 보도",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T06:05:38.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "b5eff4e8dc17",
-   "t": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-   "ko": "부부의 리몬첼로 중독 사망에 대한 BBC 조사에서 제기된 새로운 질문",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T06:02:51.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "e7e9e9570f51",
-   "t": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-   "ko": "러시아의 키예프 공습으로 2명이 사망하고 최소 11명이 부상당했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-   "at": "2026-12-05T05:28:55.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "ac87df363d4c",
-   "t": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
-   "ko": "중국에서 터널 화재로 26명이 사망한 트럭 운전사 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-   "at": "2026-12-05T04:42:38.000Z",
-   "ev": [],
-   "cc": [
-    "China"
    ]
   }
  ]
