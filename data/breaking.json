@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08T05:26:03.193Z",
+ "updated": "2026-12-08T17:10:18.774Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 4
+   "n": 7
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,475 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 13
+   "n": 11
   },
   "UN News": {
    "ok": true,
-   "n": 8
+   "n": 10
   },
   "NPR": {
    "ok": true,
-   "n": 4
+   "n": 3
   }
  },
  "items": [
+  {
+   "id": "89ba919a5d2b",
+   "t": "Far right takes power in German state for first time since World War Two",
+   "ko": "극우파, 2차 세계대전 이후 처음으로 독일 정권 장악",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T16:56:50.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "a653bb050572",
+   "t": "Syrians brave winter cold to celebrate two years since Assad's fall",
+   "ko": "시리아, 아사드 몰락 2주년 기념 위해 겨울 추위에 용감히 맞서다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall",
+   "at": "2026-12-08T16:44:27.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria"
+   ]
+  },
+  {
+   "id": "835eb9bfdddb",
+   "t": "Two years after Assad's fall: Inside Syria's political transition",
+   "ko": "아사드 몰락 2년 후: 시리아의 정치적 전환 내부",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition",
+   "at": "2026-12-08T16:43:11.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria",
+    "Russia"
+   ]
+  },
+  {
+   "id": "d6bd64037c62",
+   "t": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "ko": "에티오피아 선수 프레히워트 게세세(Frehiwot Gesese) 자택에서 숨진 채 발견",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T16:42:33.000Z",
+   "ev": [
+    "ethiopia"
+   ],
+   "cc": [
+    "Ethiopia",
+    "Peru"
+   ]
+  },
+  {
+   "id": "c1d1ee6459bb",
+   "t": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
+   "ko": "'극단주의' AfD가 2차 세계대전 이후 독일 최초의 극우 주 정부를 이끌게 됐다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
+   "at": "2026-12-08T16:39:56.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "a3ee422d1efd",
+   "t": "Gaza war: Could a new Israeli government improve Palestinians' lives?",
+   "ko": "가자 전쟁: 새로운 이스라엘 정부가 팔레스타인 사람들의 삶을 개선할 수 있을까요?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives",
+   "at": "2026-12-08T16:35:21.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "6a717c24f74e",
+   "t": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+   "ko": "젤렌스키, 트럼프 자금 삭감 위협에 러시아 압박 촉구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+   "at": "2026-12-08T16:29:42.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "30629d4f5e94",
+   "t": "France may force budget through after pension concession to the far right",
+   "ko": "프랑스는 연금 양보 이후 극우에 예산을 강제할 수도 있다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-france-may-force-budget-through-after-pension-concession-to-the-far-right",
+   "at": "2026-12-08T16:28:36.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "1cc3ad245aba",
+   "t": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+   "ko": "베이루트에서 혼란스러운 헤즈볼라 시위: 또 다른 레바논 내전?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-08T16:20:00.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "f205070d2184",
+   "t": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
+   "ko": "세네갈: 러시아가 의도적으로 다카르에서 정치적 위기를 조성하고 있습니까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-08T16:18:00.000Z",
+   "ev": [],
+   "cc": [
+    "Senegal",
+    "Russia",
+    "France"
+   ]
+  },
+  {
+   "id": "ddf467c355e1",
+   "t": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+   "ko": "미 하원의원, 이스라엘 가자지구 전쟁을 '집단 학살'로 규정한 것을 철회",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+   "at": "2026-12-08T15:39:31.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "c3d7ed961fc5",
+   "t": "Could China hold the key to ending the Russia-Ukraine war?",
+   "ko": "중국이 러시아-우크라이나 전쟁을 종식시킬 열쇠를 쥐고 있을 수 있을까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
+   "at": "2026-12-08T15:25:05.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "772f4732533a",
+   "t": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad",
+   "ko": "수천명의 시리아인들이 아사드의 몰락 2주년을 기념하기 위해 거리로 집회를 열었습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
+   "at": "2026-12-08T15:17:23.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": []
+  },
+  {
+   "id": "71126b47259b",
+   "t": "Gunmen kill dozens in coordinated attacks in Nigeria",
+   "ko": "나이지리아에서 무장괴한의 합동공격으로 수십명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+   "at": "2026-12-08T15:09:06.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "435b626a6bfa",
+   "t": "Indonesia’s military evacuates thousands from Papua after riots",
+   "ko": "폭동 이후 인도네시아군, 파푸아에서 수천명 철수",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+   "at": "2026-12-08T15:04:42.000Z",
+   "ev": [],
+   "cc": [
+    "Indonesia"
+   ]
+  },
+  {
+   "id": "be3cc0ce3a49",
+   "t": "UN Security Council demands end to attacks on hospitals in war",
+   "ko": "유엔 안전보장이사회, 전쟁 중 병원 공격 중단 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
+   "at": "2026-12-08T15:00:12.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Russia"
+   ]
+  },
+  {
+   "id": "1bec1b522244",
+   "t": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
+   "ko": "RSF 남코르도판 공습으로 민간인 14명 사망, 수천명 피난",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
+   "at": "2026-12-08T14:11:31.000Z",
+   "ev": [
+    "sudan",
+    "darfur"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "667b7f9d574c",
+   "t": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+   "ko": "중국인 셰프 미국 사망, 아시아 스타들의 추모로 중국 내 분노 촉발",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+   "at": "2026-12-08T13:59:29.000Z",
+   "ev": [],
+   "cc": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "0613f45d89bf",
+   "t": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+   "ko": "'민주주의의 암울한 날': 나치 시대 이후 처음으로 극우 정당이 독일 국가를 이끌다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+   "at": "2026-12-08T13:45:30.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "b966b6e62acb",
+   "t": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+   "ko": "젤렌스키 \"미국이 우크라이나에 대한 지원을 중단하지 않기를 바란다\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
+   "at": "2026-12-08T13:43:34.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "United States",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "503cb83f63e2",
+   "t": "Gaza’s people with disabilities fight Israel’s genocide through art",
+   "ko": "가자지구의 장애인들이 예술을 통해 이스라엘의 대량 학살에 맞서 싸우다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
+   "at": "2026-12-08T13:28:26.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "9b371c7a12c0",
+   "t": "Lebanese gov’t doubles down on Hezbollah case, as protests intensify",
+   "ko": "레바논 정부는 시위가 격화됨에 따라 헤즈볼라 사건을 두 배로 늘리지 않습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
+   "at": "2026-12-08T13:26:57.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "b586cf3ef008",
+   "t": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
+   "ko": "'진홍의 실': 서안 지구의 이스라엘 장벽이 팔레스타인 생활을 어떻게 방해하고 있습니까?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
+   "at": "2026-12-08T12:55:10.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "Jordan"
+   ]
+  },
+  {
+   "id": "37e478666936",
+   "t": "Pakistan attacks Afghan site after terror attack on mine project",
+   "ko": "파키스탄, 광산 프로젝트에 대한 테러 공격 후 아프가니스탄 현장 공격",
+   "src": "DW",
+   "u": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-08T12:49:00.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "b52c4ee2aa3e",
+   "t": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "ko": "뉴욕시 량제차이 살해 사건의 10대 용의자들에 대한 기소가 살인으로 격상됐다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T12:34:08.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "8edb41b4ccdc",
+   "t": "A far-right party will lead a German state for the first time since the Nazi era",
+   "ko": "극우 정당이 나치 시대 이후 처음으로 독일 국가를 이끌게 된다",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+   "at": "2026-12-08T12:29:28.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "1fc36d161c69",
+   "t": "Live: Chancellor Merz calls far-right AfD takeover a 'profound turning point' for Germany",
+   "ko": "라이브: 메르츠 총리는 극우 AfD 인수가 독일의 '심오한 전환점'이라고 말했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+   "at": "2026-12-08T12:24:44.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "57c548053676",
+   "t": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "ko": "국방부는 미국 정부가 폐쇄되면 유럽에서 군대를 철수하고 우크라이나 지원을 중단할 준비를 하고 있습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T12:18:11.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "ba41cdbc59e4",
+   "t": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+   "ko": "우크라이나가 '가장 치명적인 겨울'에 접어들자 드론 공격으로 어린이들을 지하로 몰아넣다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+   "at": "2026-12-08T12:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "10726f1fae49",
+   "t": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+   "ko": "세계 뉴스 요약: 첫 번째 UN 청소년 타운홀, 안전 보장 이사회는 전쟁에서 의료 보호를 위한 도구를 채택하고 파키스탄의 테러 공격을 비난합니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+   "at": "2026-12-08T12:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "Pakistan",
+    "Germany"
+   ]
+  },
+  {
+   "id": "e1a2510facf1",
+   "t": "Aiming Higher initiative increases education opportunities for young refugees",
+   "ko": "Aiming Higher 이니셔티브로 난민 청소년의 교육 기회 확대",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+   "at": "2026-12-08T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "e3a51da1110e",
+   "t": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "ko": "거대 소매업체인 Woolworths와 Australia Post가 사이버 공격으로 의심됨",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T11:35:44.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "2a60a906427b",
+   "t": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+   "ko": "UAE, 수단 RSF 민병대와 싸우기 위해 콜롬비아 용병 훈련",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+   "at": "2026-12-08T09:43:55.000Z",
+   "ev": [
+    "sudan",
+    "colombia"
+   ],
+   "cc": [
+    "United Arab Emirates",
+    "Colombia",
+    "Sudan"
+   ]
+  },
   {
    "id": "83fe4bdf04b8",
    "t": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
@@ -85,6 +538,18 @@
     "United States",
     "Russia",
     "Ukraine"
+   ]
+  },
+  {
+   "id": "91f071a435dd",
+   "t": "Indigenous deaths in custody jump to record level in Australia",
+   "ko": "호주에서 구금 중 원주민 사망이 기록적인 수준으로 뛰어 올랐습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T02:28:45.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
    ]
   },
   {
@@ -960,512 +1425,6 @@
     "Saudi Arabia",
     "Yemen",
     "Iran"
-   ]
-  },
-  {
-   "id": "c204939ead12",
-   "t": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-   "ko": "이스라엘군, 가자지구 공습으로 하마스 무장단체 수장 사살",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
-   "at": "2026-12-06T16:37:53.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "c86fa6aa8c6d",
-   "t": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-   "ko": "카타르 총리 \"미국과 협력, 이란 공격 정당화할 수 없다\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-   "at": "2026-12-06T16:35:09.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Qatar",
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "3e1fa405cd52",
-   "t": "One killed, 28 wounded in Somalia clashes",
-   "ko": "소말리아 충돌로 1명 사망, 28명 부상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-   "at": "2026-12-06T16:31:45.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "Somalia"
-   ]
-  },
-  {
-   "id": "a45ba06a04ff",
-   "t": "Some scientists have linked tear gas to reproduction issues",
-   "ko": "일부 과학자들은 최루탄을 생식 문제와 연관시켰습니다.",
-   "src": "DW",
-   "u": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-06T16:03:00.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "4e65db4b1216",
-   "t": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-   "ko": "이란 FM: 봉쇄와 제재는 우리 주권을 위한 대가입니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-   "at": "2026-12-06T15:49:09.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "0d3f620f408e",
-   "t": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-   "ko": "🔴 중동 라이브: 리야드 랜드마크 파이살리아 타워가 드론에 의해 강타되었습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-   "at": "2026-12-06T15:44:27.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "f122aa407374",
-   "t": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-   "ko": "Zelenskyy는 키예프에서 열린 우크라이나 군대의 날에 참석했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-   "at": "2026-12-06T15:39:18.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "9bd4302f03a3",
-   "t": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-   "ko": "미 육군, 포트후드 총격범 니달 하산 총살형",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-   "at": "2026-12-06T15:37:26.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "bb6928ba60b8",
-   "t": "Israeli strike kills Hamas military chief in Gaza",
-   "ko": "이스라엘, 가자지구 하마스군 사령관 공습으로 사망",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-   "at": "2026-12-06T14:55:35.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "f6966f2d985b",
-   "t": "Mugabe’s Secret Genocide | True Crime Reports",
-   "ko": "무가베의 비밀 대량 학살 | 실제 범죄 보고서",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
-   "at": "2026-12-06T14:53:49.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "fe90309efa10",
-   "t": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
-   "ko": "소말리아 남부 도시 바이도아를 장악하기 위한 전투에서 불꽃과 싸우고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
-   "at": "2026-12-06T14:35:05.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "Somalia"
-   ]
-  },
-  {
-   "id": "24f16748de61",
-   "t": "Scores killed in north-central Nigeria during spate of violent attacks",
-   "ko": "나이지리아 중북부에서 폭력 공격으로 수십 명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
-   "at": "2026-12-06T14:16:23.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "3ebc3bdcde6a",
-   "t": "UK protesters demand more AI oversight",
-   "ko": "영국 시위대, AI 감독 강화 요구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-   "at": "2026-12-06T14:12:52.000Z",
-   "ev": [],
-   "cc": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "89b3e05c7c74",
-   "t": "Surfer dies in shark attack in eastern Australia",
-   "ko": "호주 동부서 서퍼, 상어 공격으로 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-06T13:24:41.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "4b53d523bf2c",
-   "t": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
-   "ko": "헤즈볼라가 '실존' 시위를 계속하면서 레바논은 위기에 처해 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
-   "at": "2026-12-06T13:08:52.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "881dc4629347",
-   "t": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
-   "ko": "이스라엘, 다섯 번째 하마스 사령관 사살… 가자지구의 '정전 함정' 부각",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
-   "at": "2026-12-06T13:05:38.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "e17cdfd0ca86",
-   "t": "Australia remembers Bondi shooting victims, almost one year on",
-   "ko": "호주, 본다이 총격 사건 1년여 만에 희생자 기억",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
-   "at": "2026-12-06T13:02:54.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "757d2a3fed7d",
-   "t": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-   "ko": "이란은 호르무즈 선박에 대한 공격을 위해 오만의 만 밀수업자를 이용하고 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
-   "at": "2026-12-06T12:19:57.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Oman"
-   ]
-  },
-  {
-   "id": "859a57d09925",
-   "t": "Hamas military chief killed in overnight Gaza strike",
-   "ko": "하마스 군수뇌부, 가자지구 파업으로 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-06T12:17:02.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "3ba3953d161d",
-   "t": "When harmony crosses borders",
-   "ko": "조화가 국경을 넘을 때",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168942",
-   "at": "2026-12-06T12:00:00.000Z",
-   "ev": [
-    "myanmar",
-    "delhi"
-   ],
-   "cc": [
-    "India",
-    "Saudi Arabia",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "18e809ae710d",
-   "t": "New Yorkers demand justice after Chinese chef dies from subway attack",
-   "ko": "중국인 요리사가 지하철 테러로 사망한 후 뉴욕 주민들은 정의를 요구합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-   "at": "2026-12-06T11:50:04.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "755b5a88613d",
-   "t": "France to halve number of tourist visas to Russians says officials",
-   "ko": "프랑스, 러시아 관광비자 수 절반으로 줄인다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
-   "at": "2026-12-06T10:37:46.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "France",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "ef338e76eaf8",
-   "t": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
-   "ko": "본다이 해변 공격 기념일, 호주 유대인들에게 '매우 어려움'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
-   "at": "2026-12-06T10:29:52.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "612cf37e4cab",
-   "t": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
-   "ko": "치명적인 반유대주의 공격 기념일을 기념하기 위해 시드니 본다이 해변에 군중들이 모였다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
-   "at": "2026-12-06T10:12:51.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "6c8dfe77f72e",
-   "t": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-   "ko": "헤즈볼라, 폭력 사태가 커지자 레바논 정부에 '무기한' 항의하겠다고 다짐",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
-   "at": "2026-12-06T09:55:01.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "de607ccd517a",
-   "t": "Pakistan says all attackers are dead following a mining camp attack",
-   "ko": "파키스탄, 광산 캠프 공격으로 공격자 모두 사망했다고 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-   "at": "2026-12-06T09:52:02.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "f650a5e6c319",
-   "t": "Iran says war with US remains volatile as leaders attend Doha Forum",
-   "ko": "이란은 지도자들이 도하 포럼에 참석함에 따라 미국과의 전쟁이 여전히 불안하다고 말했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
-   "at": "2026-12-06T09:47:29.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "ad0bea5dd336",
-   "t": "Fire breaks out in Chinese traffic tunnel, killing 26",
-   "ko": "중국 교통터널에서 화재가 발생해 26명이 사망했다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-   "at": "2026-12-06T09:20:25.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "5372474c446c",
-   "t": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-   "ko": "캐나다 배릭, 무장세력에 의해 8명 사망 후 파키스탄 광산 작업 중단",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-   "at": "2026-12-06T08:53:14.000Z",
-   "ev": [],
-   "cc": [
-    "Canada",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "b6c893386a02",
-   "t": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-   "ko": "파키스탄, 인도 정보기관이 치명적인 지뢰 공격을 주도했다고 비난",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
-   "at": "2026-12-06T08:53:14.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "e41b9b1ad457",
-   "t": "Israel's Eisenkot races to form government as Sunday deadline looms",
-   "ko": "이스라엘 아이젠코트, 일요일 마감 기한 다가옴에 따라 정부 구성 경쟁",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
-   "at": "2026-12-06T08:32:22.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "1dbd0b3afa30",
-   "t": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-   "ko": "이스라엘 아이젠코트, 네타냐후 시대 종식 시도 마감 시한",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
-   "at": "2026-12-06T07:16:55.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "050a90a91ba0",
-   "t": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-   "ko": "이스라엘 정착민들은 민간인 생활을 훼손하기 위해 서안 지구 노동자들을 표적으로 삼고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-   "at": "2026-12-06T07:14:50.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "fe6c63b468cb",
-   "t": "Children in war zones cannot wait for another anniversary",
-   "ko": "전쟁 지역의 아이들은 또 다른 기념일을 기다릴 수 없습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
-   "at": "2026-12-06T06:51:17.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "5b7d4fc0666e",
-   "t": "France's Le Pen calls for reform of 'technocratic' EU after meeting Meloni in Rome",
-   "ko": "프랑스 르펜, 로마서 멜로니 만난 뒤 '기술주의' EU 개혁 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
-   "at": "2026-12-06T06:23:21.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "France",
-    "Italy",
-    "Spain"
-   ]
-  },
-  {
-   "id": "82e88467218c",
-   "t": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-   "ko": "이스라엘, 가자지구 공격으로 하마스 사령관 나페즈 사비 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-   "at": "2026-12-06T06:17:58.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "f35cab216cbf",
-   "t": "Germany is desperately seeking its fighter jet of the future",
-   "ko": "독일은 미래의 전투기를 필사적으로 찾고 있다",
-   "src": "DW",
-   "u": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-06T06:10:00.000Z",
-   "ev": [],
-   "cc": [
-    "Germany",
-    "France"
-   ]
-  },
-  {
-   "id": "44aafd40002d",
-   "t": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-   "ko": "차비스타, 베네수엘라 성소로 향하는 마차도 호송대 공격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
-   "at": "2026-12-06T05:48:16.000Z",
-   "ev": [],
-   "cc": [
-    "Venezuela"
    ]
   }
  ]
