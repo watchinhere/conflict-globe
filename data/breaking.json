@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08T17:10:18.774Z",
+ "updated": "2026-12-09T02:45:44.085Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -19,18 +19,329 @@
   },
   "France 24": {
    "ok": true,
-   "n": 11
+   "n": 14
   },
   "UN News": {
    "ok": true,
-   "n": 10
+   "n": 13
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 6
   }
  },
  "items": [
+  {
+   "id": "369c5de7936d",
+   "t": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+   "ko": "리야드 킹덤타워에 대한 후티 공습으로 13명 부상, 현장 피해",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+   "at": "2026-12-09T02:02:32.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": []
+  },
+  {
+   "id": "479b6c01fcea",
+   "t": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+   "ko": "인권단체, 마약보트 혐의에 대한 미국의 공습을 '대량살인'이라고 비난",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+   "at": "2026-12-09T01:23:42.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "aeff8e1b76d6",
+   "t": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+   "ko": "사우디아라비아가 후티 미사일을 요격하면서 폭발이 리야드를 뒤흔들었다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+   "at": "2026-12-09T01:16:30.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "8fe8d8c5537c",
+   "t": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+   "ko": "아프가니스탄, 분쟁 격화로 파키스탄에 보복공격 개시",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+   "at": "2026-12-09T00:33:27.000Z",
+   "ev": [
+    "afpak",
+    "balochistan"
+   ],
+   "cc": [
+    "Afghanistan",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "9726ee217f99",
+   "t": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+   "ko": "USAID 삭감 이후 HIV 사망에 실제로 어떤 일이 일어났는지 측정한 최초의 연구입니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+   "at": "2026-12-09T00:00:54.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "3c720250fce4",
+   "t": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+   "ko": "이란 전쟁 라이브: 미국이 제재를 강화합니다. 후티 미사일이 리야드 타워에 충돌",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+   "at": "2026-12-09T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "16ea648552d1",
+   "t": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
+   "ko": "라이브: 헤즈볼라 지지자들, 폭발물 사건으로 베이루트에서 경찰과 충돌",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
+   "at": "2026-12-08T23:41:50.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "b86c292ffeff",
+   "t": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+   "ko": "러시아의 새로운 전술로 인해 우크라이나인이 사망하고 건물이 손상되었으며 키예프의 삶이 바뀌었습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+   "at": "2026-12-08T23:15:44.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "1be51a28c78c",
+   "t": "What we know about New York subway killing of chef Liang Jie Cai",
+   "ko": "뉴욕 지하철에서 셰프 Liang Jie Cai 살해 사건에 대해 우리가 알고 있는 것",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T23:10:52.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "b34b62b69f37",
+   "t": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+   "ko": "중국인 구타로 뉴욕 지하철에 주방위군 순찰대 추가",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+   "at": "2026-12-08T22:38:48.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "f5a70e60adb0",
+   "t": "Plateau attack victims say security forces didn't help",
+   "ko": "고원 공격 피해자들은 보안군이 도움이 되지 않았다고 말합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
+   "at": "2026-12-08T22:28:15.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "6de5660458fa",
+   "t": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+   "ko": "친팔레스타인 운동가, 이스라엘에 무기 공급하는 공장 유리창 깨뜨려",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+   "at": "2026-12-08T22:23:32.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "f3f6907d7761",
+   "t": "'A test of the health and of the resilience of German democracy'",
+   "ko": "'독일 민주주의의 건전성과 탄력성에 대한 시험'",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy",
+   "at": "2026-12-08T21:53:19.000Z",
+   "ev": [],
+   "cc": [
+    "Germany",
+    "Russia"
+   ]
+  },
+  {
+   "id": "ff0f9b108fe8",
+   "t": "Beijing residents react to NYC subway killing of Chinese immigrant",
+   "ko": "뉴욕 지하철 중국인 이민자 살해에 베이징 주민들 반응",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+   "at": "2026-12-08T21:27:41.000Z",
+   "ev": [],
+   "cc": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "96de8c8e83b7",
+   "t": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+   "ko": "우크라이나의 젤렌스키는 트럼프가 추가 자금 삭감을 위협하자 미국이 러시아에 압력을 가할 것을 촉구했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+   "at": "2026-12-08T20:40:47.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States",
+    "Russia"
+   ]
+  },
+  {
+   "id": "e983a6dd15a9",
+   "t": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+   "ko": "'NAZA' 영화제작자들, 이스라엘군의 가자지구 민간인 학살 폭로",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+   "at": "2026-12-08T20:34:56.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "9a6750c3cb52",
+   "t": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+   "ko": "카타르는 이란의 LNG 운반선 공격 이후에도 중재할 수 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+   "at": "2026-12-08T20:32:03.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Qatar",
+    "Iran"
+   ]
+  },
+  {
+   "id": "03f1aba85875",
+   "t": "Satellite images show Russian military infrastructure build-up on Finnish border",
+   "ko": "위성 이미지는 핀란드 국경에 러시아 군사 기반 시설이 구축되어 있음을 보여줍니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+   "at": "2026-12-08T20:29:41.000Z",
+   "ev": [],
+   "cc": [
+    "Russia",
+    "Finland",
+    "Sweden"
+   ]
+  },
+  {
+   "id": "6afd9c801daa",
+   "t": "UNHCR launches campaign to improve refugees' access to higher education",
+   "ko": "UNHCR, 난민의 고등교육 접근성 향상을 위한 캠페인 시작",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261208-unhcr-launches-campaign-to-improve-refugees-access-to-higher-education",
+   "at": "2026-12-08T20:05:06.000Z",
+   "ev": [],
+   "cc": [
+    "Burundi",
+    "Rwanda"
+   ]
+  },
+  {
+   "id": "37b2c959c7d8",
+   "t": "Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership",
+   "ko": "AfD의 지그문트가 작센-안할트 주 총리에 당선되자 마그데부르크에서 시위가 벌어졌습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/protests-in-magdeburg-as-afd-s-siegmund-wins-saxony-anhalt-state-premiership",
+   "at": "2026-12-08T19:55:40.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "63dff6d3df58",
+   "t": "AfD forms Germany's first far-right state govt since World War II",
+   "ko": "AfD, 2차 세계대전 이후 독일 최초의 극우 정부 구성",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
+   "at": "2026-12-08T19:37:33.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "ae5344800c42",
+   "t": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
+   "ko": "헤즈볼라는 아운 대통령이 폭발물 사건을 추적하겠다고 다짐하자 전국적인 파업을 촉구했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+   "at": "2026-12-08T19:35:20.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "d3ae6c9bb387",
+   "t": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "ko": "에스토니아는 NATO가 2030년까지 러시아의 위협을 방어할 준비가 되어 있는지 의문을 제기하고 있습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T17:18:43.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Estonia",
+    "Russia"
+   ]
+  },
   {
    "id": "89ba919a5d2b",
    "t": "Far right takes power in German state for first time since World War Two",
@@ -456,6 +767,48 @@
    "cc": []
   },
   {
+   "id": "dace0f46a64f",
+   "t": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+   "ko": "소말리아: 인도주의 자금이 급감해 어린이들의 생명이 위태로워지고 있다고 유엔이 경고했습니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+   "at": "2026-12-08T12:00:00.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia"
+   ]
+  },
+  {
+   "id": "385666a8b8b7",
+   "t": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+   "ko": "UN 기구가 비판적인 구호 호소를 시작하면서 전 세계 위기 상황에서 젠더 기반 폭력이 급증하고 있습니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+   "at": "2026-12-08T12:00:00.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "f95daaa7986e",
+   "t": "Nearly 4 million Syrians return home two years after political transition",
+   "ko": "정치적 전환 2년 만에 시리아인 400만 명 귀국",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+   "at": "2026-12-08T12:00:00.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria"
+   ]
+  },
+  {
    "id": "e3a51da1110e",
    "t": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
    "ko": "거대 소매업체인 Woolworths와 Australia Post가 사이버 공격으로 의심됨",
@@ -718,18 +1071,6 @@
    ],
    "cc": [
     "Lebanon"
-   ]
-  },
-  {
-   "id": "1be51a28c78c",
-   "t": "What we know about New York subway killing of chef Liang Jie Cai",
-   "ko": "뉴욕 지하철에서 셰프 Liang Jie Cai 살해 사건에 대해 우리가 알고 있는 것",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-07T20:04:54.000Z",
-   "ev": [],
-   "cc": [
-    "China"
    ]
   },
   {
@@ -1259,172 +1600,6 @@
    ],
    "cc": [
     "Nigeria"
-   ]
-  },
-  {
-   "id": "12ceff8f1893",
-   "t": "Pakistan says huge car bomb used in mine attack, blames India",
-   "ko": "파키스탄, 지뢰 공격에 거대한 차량 폭탄 사용, 인도 비난",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-   "at": "2026-12-07T02:28:46.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "7ed07c2399f2",
-   "t": "US military launches another boat strike in Caribbean Sea, killing two",
-   "ko": "미군, 카리브해에서 또 다른 보트 공격, 2명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-   "at": "2026-12-07T00:40:11.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "6e911fe85585",
-   "t": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-   "ko": "이란 전쟁 생중계 : 미국은 F-16이 호르 무즈 근처에서 또 다른 미국 항공기의 공격을 받아 격추되었다고 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-   "at": "2026-12-07T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "f8dae0ad45a6",
-   "t": "Twenty-five years of repression through the lens of exile",
-   "ko": "망명이라는 렌즈를 통한 25년간의 탄압",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
-   "at": "2026-12-06T21:58:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "d10f00c4ad17",
-   "t": "Hezbollah supporters block Beirut airport route amid government clashes",
-   "ko": "헤즈볼라 지지자들, 정부 충돌 속에 베이루트 공항 노선 봉쇄",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
-   "at": "2026-12-06T21:46:25.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "4ed90247a17c",
-   "t": "Thousands take to Mexico's streets to protest electoral rules",
-   "ko": "수천 명이 멕시코 거리로 나와 선거 규정에 항의했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
-   "at": "2026-12-06T20:35:09.000Z",
-   "ev": [
-    "mexico"
-   ],
-   "cc": [
-    "Mexico"
-   ]
-  },
-  {
-   "id": "26d8497aa0de",
-   "t": "How Myanmar was finally held accountable for genocide",
-   "ko": "미얀마가 마침내 집단 학살에 대한 책임을 지게 된 이유",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-   "at": "2026-12-06T20:25:29.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar",
-    "Gambia"
-   ]
-  },
-  {
-   "id": "844ecbf80c9b",
-   "t": "Houthi drone strikes iconic Riyadh tower",
-   "ko": "후티 반군 드론, 상징적인 리야드 타워 공격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-   "at": "2026-12-06T20:24:16.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "9204a30a2790",
-   "t": "Massive car bomb used in Pakistani mining camp attack, officials say",
-   "ko": "파키스탄 광산캠프 공격에 대규모 차량폭탄 사용",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-   "at": "2026-12-06T19:50:15.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "69a56d7ccec0",
-   "t": "Schumer’s victory: The Establishment Strikes Back",
-   "ko": "Schumer의 승리: 기득권층의 역습",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
-   "at": "2026-12-06T19:30:25.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "d34be03acd36",
-   "t": "Dozens killed in attacks in Nigerian plateau, local group says",
-   "ko": "나이지리아 고원에서 공격으로 수십 명이 사망했다고 현지 단체가 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-06T17:18:08.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "8fddb83a77c5",
-   "t": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-   "ko": "이란의 지원을 받는 후티 반군이 주장하는 공격으로 사우디아라비아 수도의 한 건물이 공격을 받았습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-   "at": "2026-12-06T17:13:38.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen",
-    "Iran"
    ]
   }
  ]
