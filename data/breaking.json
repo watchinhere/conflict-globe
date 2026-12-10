@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09T16:09:17.902Z",
+ "updated": "2026-12-10T06:19:24.838Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 11
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 10
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 7
   },
   "France 24": {
    "ok": true,
-   "n": 10
+   "n": 6
   },
   "UN News": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,287 @@
   }
  },
  "items": [
+  {
+   "id": "4c86e06bbc03",
+   "t": "Israeli who lost parents on October 7 holds government accountable",
+   "ko": "10월 7일에 부모를 잃은 이스라엘, 정부에 책임을 묻다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
+   "at": "2026-12-10T05:57:38.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "1c2adc8ef209",
+   "t": "How Russia's war in Ukraine is changing life in Kaliningrad",
+   "ko": "러시아의 우크라이나 전쟁이 칼리닌그라드의 삶을 어떻게 변화시키고 있는가?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-10T05:46:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "10abaf161e12",
+   "t": "What part did ChatGPT play in Canadian mass shooting?",
+   "ko": "캐나다 총격 사건에서 ChatGPT는 어떤 역할을 했나요?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-10T05:43:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "233234b47eef",
+   "t": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+   "ko": "'반쪽 나라': 알리예프의 미국 방문으로 이란-아제르바이잔 관계가 악화됨",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+   "at": "2026-12-10T05:03:17.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "38f841ed9f59",
+   "t": "Colombia’s president says drone missed him but killed a woman",
+   "ko": "콜롬비아 대통령 \"드론이 자신을 놓쳤지만 여성 1명 사망\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+   "at": "2026-12-10T04:08:43.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia"
+   ]
+  },
+  {
+   "id": "39364e25c95f",
+   "t": "Colombia president says he was targeted by drone strike",
+   "ko": "콜롬비아 대통령 \"드론 공격 표적 됐다\"",
+   "src": "DW",
+   "u": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-10T04:04:00.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia",
+    "United States"
+   ]
+  },
+  {
+   "id": "071874e3630a",
+   "t": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+   "ko": "사우디아라비아, 후티 반군의 무역이 더욱 가혹해지자 사나에 대한 공습 강화",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+   "at": "2026-12-10T03:42:56.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "3f33f1f1a598",
+   "t": "Ukraine, US and Europe weigh peace talks with Russia",
+   "ko": "우크라이나, 미국, 유럽은 러시아와 평화 회담을 논의하고 있습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+   "at": "2026-12-10T02:05:53.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States",
+    "Russia"
+   ]
+  },
+  {
+   "id": "768dcb2db1be",
+   "t": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+   "ko": "루비오 미 국무장관, 수단의 즉각적인 90일 휴전 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+   "at": "2026-12-10T02:00:56.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "United States",
+    "Sudan",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "b81ba74f699d",
+   "t": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+   "ko": "이스라엘 의회, 가디 아이젠코트가 이끄는 새 정부 출범에 대한 투표 실시",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+   "at": "2026-12-10T01:31:28.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "c794e5f3c743",
+   "t": "Hezbollah supporters clash with riot police on ninth day of protests",
+   "ko": "헤즈볼라 지지자들, 시위 9일째 진압경찰과 충돌",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+   "at": "2026-12-10T01:16:11.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "97ee2dcbe1d1",
+   "t": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+   "ko": "'두바이 드레스는 이제 그만' - 콩고민주공화국 전쟁 속에서 매력을 찾은 고마",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T00:28:17.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
+   "id": "a1b7513a0df9",
+   "t": "Who are the foreign military contractors operating in eastern DRC?",
+   "ko": "동부 콩고에서 활동하는 외국 군사 계약자는 누구입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+   "at": "2026-12-10T00:06:18.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
+   "id": "ec47763fd5fe",
+   "t": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
+   "ko": "이란 전쟁 생중계: 트럼프는 미국이 '승리'하고 있으며 이란과의 전쟁을 '끝낼 수' 없다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+   "at": "2026-12-10T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "95c6691b9603",
+   "t": "Colombia’s president says drone attack targeting his helicopter killed one",
+   "ko": "콜롬비아 대통령은 자신의 헬리콥터를 겨냥한 드론 공격으로 한 명이 사망했다고 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+   "at": "2026-12-09T22:26:58.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia"
+   ]
+  },
+  {
+   "id": "4081372122fd",
+   "t": "Haiti gang violence drives families from their homes in Carrefour",
+   "ko": "아이티 갱단의 폭력사태로 가족들이 까르푸의 집에서 쫓겨납니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+   "at": "2026-12-09T22:10:12.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "e97c3a69e4b8",
+   "t": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+   "ko": "후티 반군, 사우디아라비아 공습: 실제 공격을 담은 가짜 동영상이 급속도로 확산",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
+   "at": "2026-12-09T20:24:03.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "c0b016d99026",
+   "t": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "ko": "루비오, 트럼프 지지에 의문을 제기한 우크라이나 젤렌스키에 \"배은망덕하다\"",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-09T19:25:51.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "ece31233b1f4",
+   "t": "UN at stalemate in race to replace Guterres",
+   "ko": "유엔, 구테헤스 후임 경쟁 교착상태",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+   "at": "2026-12-09T16:25:31.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Costa Rica",
+    "United Kingdom",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "id": "be94427b1586",
+   "t": "Macron rekindles France’s 80-year love affair with nuclear power",
+   "ko": "마크롱, 프랑스의 80년 원자력 사랑에 다시 불붙다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
+   "at": "2026-12-09T16:10:54.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
   {
    "id": "a8d5ae766890",
    "t": "Activist disrupts defence contractors forum over ‘US war machine’",
@@ -251,6 +532,21 @@
    ],
    "cc": [
     "Lebanon"
+   ]
+  },
+  {
+   "id": "a0d5b4d95c76",
+   "t": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+   "ko": "새로운 보고서에 따르면 우크라이나 민간인 피해는 2022년 초 이후 최고 수준입니다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+   "at": "2026-12-09T12:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
    ]
   },
   {
@@ -1212,298 +1508,6 @@
     "United Arab Emirates",
     "Colombia",
     "Sudan"
-   ]
-  },
-  {
-   "id": "83fe4bdf04b8",
-   "t": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-   "ko": "파키스탄의 공습으로 님로즈에서 아프가니스탄 군인 3명이 사망했다고 관리가 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
-   "at": "2026-12-08T04:43:57.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "e77353dec63d",
-   "t": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
-   "ko": "라이브: 트럼프는 군대를 위협하고, 미국 정부가 폐쇄되면 우크라이나는 감축합니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-   "at": "2026-12-08T04:23:41.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "3f10dc4b88e8",
-   "t": "New York subway teens face murder over Chinese immigrant death",
-   "ko": "뉴욕 지하철 10대들 중국인 이민자 사망으로 살인 사건 발생",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
-   "at": "2026-12-08T04:08:12.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "ef63b480f546",
-   "t": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
-   "ko": "젤렌스키 \"트럼프, 우크라이나 원조 삭감 위협하자 미국에 러시아 압박 촉구\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
-   "at": "2026-12-08T03:12:40.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "91f071a435dd",
-   "t": "Indigenous deaths in custody jump to record level in Australia",
-   "ko": "호주에서 구금 중 원주민 사망이 기록적인 수준으로 뛰어 올랐습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T02:28:45.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "b48982d7db75",
-   "t": "Reports of up to 100 killed in southern Somalia",
-   "ko": "소말리아 남부서 최대 100명 사망 보도",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-   "at": "2026-12-08T02:14:29.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "Somalia"
-   ]
-  },
-  {
-   "id": "52736dff983b",
-   "t": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
-   "ko": "이란 전쟁 생방송: 트럼프는 미국이 더 이상 테헤란과 거래할 필요가 없다고 말했습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-   "at": "2026-12-08T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "edb551cdb0a0",
-   "t": "More than 100 states pledge to uphold rules of war at Jordan conference",
-   "ko": "100개 이상의 국가가 요르단 회의에서 전쟁 규칙을 지지하겠다고 약속했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-   "at": "2026-12-07T23:28:56.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Jordan",
-    "Myanmar",
-    "Israel"
-   ]
-  },
-  {
-   "id": "cff50148333d",
-   "t": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-   "ko": "트럼프, 우크라이나 원조·민주당 예산 갈등 놓고 군사교체 위협",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-   "at": "2026-12-07T22:59:50.000Z",
-   "ev": [
-    "ukraine",
-    "iran"
-   ],
-   "cc": [
-    "Ukraine",
-    "Iran"
-   ]
-  },
-  {
-   "id": "ea03bc4d3d75",
-   "t": "What's behind growing warnings about AI and quantum risks?",
-   "ko": "AI와 양자 위험에 대한 경고가 늘어나고 있는 이유는 무엇입니까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
-   "at": "2026-12-07T22:19:06.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "c90d96a1cea4",
-   "t": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
-   "ko": "초정통파의 군사 면제 요구로 아이젠콧이 구속됨",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
-   "at": "2026-12-07T22:07:32.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "b5fdd8ebbb2f",
-   "t": "Lebanese army fires tear gas at Hezbollah supporters",
-   "ko": "레바논군, 헤즈볼라 지지자들에게 최루탄 발사",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-   "at": "2026-12-07T22:06:12.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "c1eebd2ccb1c",
-   "t": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-   "ko": "멕시코에서 '여당에 유리한' 선거 규정에 수천 명이 항의",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-   "at": "2026-12-07T21:54:10.000Z",
-   "ev": [
-    "mexico"
-   ],
-   "cc": [
-    "Mexico"
-   ]
-  },
-  {
-   "id": "c52b7d86b82c",
-   "t": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-   "ko": "젤렌스키: 영국이 장거리 미사일을 약속하면서 러시아는 '수년 만에 전장에서 가장 약한 상태'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
-   "at": "2026-12-07T21:44:09.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "United Kingdom",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "ec954b48a047",
-   "t": "Three teens indicted over killing of Chinese chef in New York",
-   "ko": "뉴욕서 중국인 요리사 살해한 10대 3명 기소",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
-   "at": "2026-12-07T21:19:43.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "49ba14f0649e",
-   "t": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-   "ko": "이스라엘 크루즈선, 이탈리아서 팔레스타인 반대 시위에 직면",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-   "at": "2026-12-07T21:14:02.000Z",
-   "ev": [],
-   "cc": [
-    "Israel",
-    "Italy"
-   ]
-  },
-  {
-   "id": "fb014e2ceff1",
-   "t": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-   "ko": "헤즈볼라 지지자들, 레바논 시위 계속되자 도로 막고 타이어 불태워",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-   "at": "2026-12-07T21:11:38.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "6c4213243cb2",
-   "t": "Putting words in their mouth: how far will Russia go after fake Burnham-Macron transcript?",
-   "ko": "입에 말 넣기: 러시아는 가짜 번햄-마크롱 성적표를 어디까지 추적할 것인가?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-debate/20261207-putting-words-in-their-mouth-how-far-will-russia-go-after-fake-burnham-macron-transcript",
-   "at": "2026-12-07T19:49:39.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
-   "id": "e52e5531c27a",
-   "t": "'Open political confrontation between Hezbollah and the Lebanese government'",
-   "ko": "'헤즈볼라와 레바논 정부의 공개적인 정치적 대결'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government",
-   "at": "2026-12-07T18:46:23.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "Iran"
-   ]
-  },
-  {
-   "id": "b41ffff1c512",
-   "t": "Israel: Who is Gadi Eisenkot?",
-   "ko": "이스라엘: Gadi Eisenkot는 누구입니까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
-   "at": "2026-12-07T16:27:16.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "5102a208bb30",
-   "t": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
-   "ko": "스테인드글라스 대치: 어떻게 노트르담의 창문이 복원의 가장 긴 불화가 되었는지",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
-   "at": "2026-12-07T16:10:35.000Z",
-   "ev": [],
-   "cc": [
-    "France"
    ]
   }
  ]
