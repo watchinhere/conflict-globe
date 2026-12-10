@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T06:19:24.838Z",
+ "updated": "2026-12-10T23:19:42.176Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 8
+   "n": 13
   },
   "Al Jazeera": {
    "ok": true,
@@ -15,22 +15,457 @@
   },
   "DW": {
    "ok": true,
-   "n": 7
+   "n": 4
   },
   "France 24": {
    "ok": true,
-   "n": 6
+   "n": 11
   },
   "UN News": {
    "ok": true,
-   "n": 7
+   "n": 3
   },
   "NPR": {
    "ok": true,
-   "n": 7
+   "n": 2
   }
  },
  "items": [
+  {
+   "id": "3253dd5649ed",
+   "t": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise",
+   "at": "2026-12-10T22:35:10.000Z",
+   "ev": [],
+   "cc": [
+    "France",
+    "Ghana",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "c40b55c9ce4c",
+   "t": "Why is the UK blocking visitor visas for Eritreans?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+   "at": "2026-12-10T22:19:37.000Z",
+   "ev": [],
+   "cc": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "2b52e2243ef0",
+   "t": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+   "at": "2026-12-10T22:04:32.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "d3ccf511cc7a",
+   "t": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T21:51:00.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "2d7d4423d72f",
+   "t": "Sudan RSF chief says three and a half year war isn't his fault",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
+   "at": "2026-12-10T21:46:58.000Z",
+   "ev": [
+    "ukraine",
+    "sudan"
+   ],
+   "cc": [
+    "Sudan",
+    "United States",
+    "Russia"
+   ]
+  },
+  {
+   "id": "b9b7883beb50",
+   "t": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
+   "at": "2026-12-10T21:33:10.000Z",
+   "ev": [],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "1ca49d9a9b24",
+   "t": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+   "at": "2026-12-10T21:23:28.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "United States",
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "e009c9f56e8d",
+   "t": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+   "at": "2026-12-10T21:08:34.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "daf078534ae1",
+   "t": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+   "at": "2026-12-10T20:40:32.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "489ae4dec812",
+   "t": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+   "at": "2026-12-10T20:21:38.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "52d91806a310",
+   "t": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T20:21:05.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "45547830d93a",
+   "t": "Women in Yemen face growing hardship as war rages on",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+   "at": "2026-12-10T20:12:28.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "2532b008f6f7",
+   "t": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
+   "at": "2026-12-10T20:01:57.000Z",
+   "ev": [],
+   "cc": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "972c1aad1f69",
+   "t": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
+   "at": "2026-12-10T19:50:36.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "491f1c6732e1",
+   "t": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
+   "at": "2026-12-10T19:42:15.000Z",
+   "ev": [],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "1c1e50ae857a",
+   "t": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T19:23:11.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "47df4b71ee9a",
+   "t": "What’s the impact of renewed violence in Somalia?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+   "at": "2026-12-10T19:03:48.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia"
+   ]
+  },
+  {
+   "id": "60c33146560d",
+   "t": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
+   "at": "2026-12-10T18:48:30.000Z",
+   "ev": [],
+   "cc": [
+    "Indonesia"
+   ]
+  },
+  {
+   "id": "b2665d624f87",
+   "t": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine",
+   "at": "2026-12-10T17:45:29.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "7a3e84e76f26",
+   "t": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T17:31:39.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "63f13379efde",
+   "t": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+   "at": "2026-12-10T17:09:07.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "dcb4d478e44f",
+   "t": "How much crime is there on the New York City subway?",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T16:46:44.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "05724fb075d8",
+   "t": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+   "at": "2026-12-10T16:12:20.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "899851f5bd17",
+   "t": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+   "at": "2026-12-10T16:11:58.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "655083600a96",
+   "t": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso",
+   "at": "2026-12-10T16:01:41.000Z",
+   "ev": [
+    "sahel",
+    "burkina",
+    "niger"
+   ],
+   "cc": [
+    "Niger",
+    "Mali",
+    "Burkina Faso"
+   ]
+  },
+  {
+   "id": "ed6698f4368a",
+   "t": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+   "at": "2026-12-10T16:00:55.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "059381c5197f",
+   "t": "Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions",
+   "at": "2026-12-10T15:59:26.000Z",
+   "ev": [
+    "ethiopia"
+   ],
+   "cc": [
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "61bc91954d91",
+   "t": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T13:44:50.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "1abf92879265",
+   "t": "Nigeria demands justice after citizen is shot dead by South African police",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T12:14:04.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria",
+    "South Africa"
+   ]
+  },
+  {
+   "id": "6404e4102949",
+   "t": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+   "at": "2026-12-10T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "6997c784aecd",
+   "t": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+   "at": "2026-12-10T12:00:00.000Z",
+   "ev": [
+    "southsudan"
+   ],
+   "cc": [
+    "South Sudan"
+   ]
+  },
+  {
+   "id": "7478f997a84c",
+   "t": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T06:07:39.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia"
+   ]
+  },
   {
    "id": "4c86e06bbc03",
    "t": "Israeli who lost parents on October 7 holds government accountable",
@@ -59,11 +494,36 @@
    ]
   },
   {
+   "id": "a078757225f5",
+   "t": "How Russia's war against Ukraine is changing life in Kaliningrad",
+   "ko": null,
+   "src": "DW",
+   "u": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-10T05:46:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
    "id": "10abaf161e12",
    "t": "What part did ChatGPT play in Canadian mass shooting?",
    "ko": "캐나다 총격 사건에서 ChatGPT는 어떤 역할을 했나요?",
    "src": "DW",
    "u": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-10T05:43:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "869ff9f0c47c",
+   "t": "What role did ChatGPT play in Canadian school shooting?",
+   "ko": null,
+   "src": "DW",
+   "u": "https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-10T05:43:00.000Z",
    "ev": [],
    "cc": []
@@ -811,703 +1271,6 @@
    ],
    "cc": [
     "Russia"
-   ]
-  },
-  {
-   "id": "1be51a28c78c",
-   "t": "What we know about New York subway killing of chef Liang Jie Cai",
-   "ko": "뉴욕 지하철에서 셰프 Liang Jie Cai 살해 사건에 대해 우리가 알고 있는 것",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T23:10:52.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "b34b62b69f37",
-   "t": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-   "ko": "중국인 구타로 뉴욕 지하철에 주방위군 순찰대 추가",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-   "at": "2026-12-08T22:38:48.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "f5a70e60adb0",
-   "t": "Plateau attack victims say security forces didn't help",
-   "ko": "고원 공격 피해자들은 보안군이 도움이 되지 않았다고 말합니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
-   "at": "2026-12-08T22:28:15.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "6de5660458fa",
-   "t": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-   "ko": "친팔레스타인 운동가, 이스라엘에 무기 공급하는 공장 유리창 깨뜨려",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
-   "at": "2026-12-08T22:23:32.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "f3f6907d7761",
-   "t": "'A test of the health and of the resilience of German democracy'",
-   "ko": "'독일 민주주의의 건전성과 탄력성에 대한 시험'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy",
-   "at": "2026-12-08T21:53:19.000Z",
-   "ev": [],
-   "cc": [
-    "Germany",
-    "Russia"
-   ]
-  },
-  {
-   "id": "ff0f9b108fe8",
-   "t": "Beijing residents react to NYC subway killing of Chinese immigrant",
-   "ko": "뉴욕 지하철 중국인 이민자 살해에 베이징 주민들 반응",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-   "at": "2026-12-08T21:27:41.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "United States"
-   ]
-  },
-  {
-   "id": "96de8c8e83b7",
-   "t": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
-   "ko": "우크라이나의 젤렌스키는 트럼프가 추가 자금 삭감을 위협하자 미국이 러시아에 압력을 가할 것을 촉구했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
-   "at": "2026-12-08T20:40:47.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States",
-    "Russia"
-   ]
-  },
-  {
-   "id": "e983a6dd15a9",
-   "t": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-   "ko": "'NAZA' 영화제작자들, 이스라엘군의 가자지구 민간인 학살 폭로",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-   "at": "2026-12-08T20:34:56.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "9a6750c3cb52",
-   "t": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-   "ko": "카타르는 이란의 LNG 운반선 공격 이후에도 중재할 수 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-   "at": "2026-12-08T20:32:03.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Qatar",
-    "Iran"
-   ]
-  },
-  {
-   "id": "03f1aba85875",
-   "t": "Satellite images show Russian military infrastructure build-up on Finnish border",
-   "ko": "위성 이미지는 핀란드 국경에 러시아 군사 기반 시설이 구축되어 있음을 보여줍니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
-   "at": "2026-12-08T20:29:41.000Z",
-   "ev": [],
-   "cc": [
-    "Russia",
-    "Finland",
-    "Sweden"
-   ]
-  },
-  {
-   "id": "6afd9c801daa",
-   "t": "UNHCR launches campaign to improve refugees' access to higher education",
-   "ko": "UNHCR, 난민의 고등교육 접근성 향상을 위한 캠페인 시작",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-unhcr-launches-campaign-to-improve-refugees-access-to-higher-education",
-   "at": "2026-12-08T20:05:06.000Z",
-   "ev": [],
-   "cc": [
-    "Burundi",
-    "Rwanda"
-   ]
-  },
-  {
-   "id": "37b2c959c7d8",
-   "t": "Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership",
-   "ko": "AfD의 지그문트가 작센-안할트 주 총리에 당선되자 마그데부르크에서 시위가 벌어졌습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/protests-in-magdeburg-as-afd-s-siegmund-wins-saxony-anhalt-state-premiership",
-   "at": "2026-12-08T19:55:40.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "63dff6d3df58",
-   "t": "AfD forms Germany's first far-right state govt since World War II",
-   "ko": "AfD, 2차 세계대전 이후 독일 최초의 극우 정부 구성",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
-   "at": "2026-12-08T19:37:33.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "ae5344800c42",
-   "t": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
-   "ko": "헤즈볼라는 아운 대통령이 폭발물 사건을 추적하겠다고 다짐하자 전국적인 파업을 촉구했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
-   "at": "2026-12-08T19:35:20.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "d3ae6c9bb387",
-   "t": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-   "ko": "에스토니아는 NATO가 2030년까지 러시아의 위협을 방어할 준비가 되어 있는지 의문을 제기하고 있습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T17:18:43.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Estonia",
-    "Russia"
-   ]
-  },
-  {
-   "id": "89ba919a5d2b",
-   "t": "Far right takes power in German state for first time since World War Two",
-   "ko": "극우파, 2차 세계대전 이후 처음으로 독일 정권 장악",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T16:56:50.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "a653bb050572",
-   "t": "Syrians brave winter cold to celebrate two years since Assad's fall",
-   "ko": "시리아, 아사드 몰락 2주년 기념 위해 겨울 추위에 용감히 맞서다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall",
-   "at": "2026-12-08T16:44:27.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria"
-   ]
-  },
-  {
-   "id": "835eb9bfdddb",
-   "t": "Two years after Assad's fall: Inside Syria's political transition",
-   "ko": "아사드 몰락 2년 후: 시리아의 정치적 전환 내부",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition",
-   "at": "2026-12-08T16:43:11.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria",
-    "Russia"
-   ]
-  },
-  {
-   "id": "d6bd64037c62",
-   "t": "Ethiopian athlete Frehiwot Gesese found killed at home",
-   "ko": "에티오피아 선수 프레히워트 게세세(Frehiwot Gesese) 자택에서 숨진 채 발견",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T16:42:33.000Z",
-   "ev": [
-    "ethiopia"
-   ],
-   "cc": [
-    "Ethiopia",
-    "Peru"
-   ]
-  },
-  {
-   "id": "c1d1ee6459bb",
-   "t": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
-   "ko": "'극단주의' AfD가 2차 세계대전 이후 독일 최초의 극우 주 정부를 이끌게 됐다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
-   "at": "2026-12-08T16:39:56.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "a3ee422d1efd",
-   "t": "Gaza war: Could a new Israeli government improve Palestinians' lives?",
-   "ko": "가자 전쟁: 새로운 이스라엘 정부가 팔레스타인 사람들의 삶을 개선할 수 있을까요?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives",
-   "at": "2026-12-08T16:35:21.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "6a717c24f74e",
-   "t": "Zelensky urges pressure on Russia after Trump threatens funding cut",
-   "ko": "젤렌스키, 트럼프 자금 삭감 위협에 러시아 압박 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
-   "at": "2026-12-08T16:29:42.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "30629d4f5e94",
-   "t": "France may force budget through after pension concession to the far right",
-   "ko": "프랑스는 연금 양보 이후 극우에 예산을 강제할 수도 있다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-france-may-force-budget-through-after-pension-concession-to-the-far-right",
-   "at": "2026-12-08T16:28:36.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "1cc3ad245aba",
-   "t": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-   "ko": "베이루트에서 혼란스러운 헤즈볼라 시위: 또 다른 레바논 내전?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-08T16:20:00.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "f205070d2184",
-   "t": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
-   "ko": "세네갈: 러시아가 의도적으로 다카르에서 정치적 위기를 조성하고 있습니까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-08T16:18:00.000Z",
-   "ev": [],
-   "cc": [
-    "Senegal",
-    "Russia",
-    "France"
-   ]
-  },
-  {
-   "id": "ddf467c355e1",
-   "t": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-   "ko": "미 하원의원, 이스라엘 가자지구 전쟁을 '집단 학살'로 규정한 것을 철회",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
-   "at": "2026-12-08T15:39:31.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "United States",
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "c3d7ed961fc5",
-   "t": "Could China hold the key to ending the Russia-Ukraine war?",
-   "ko": "중국이 러시아-우크라이나 전쟁을 종식시킬 열쇠를 쥐고 있을 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
-   "at": "2026-12-08T15:25:05.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "772f4732533a",
-   "t": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad",
-   "ko": "수천명의 시리아인들이 아사드의 몰락 2주년을 기념하기 위해 거리로 집회를 열었습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
-   "at": "2026-12-08T15:17:23.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": []
-  },
-  {
-   "id": "71126b47259b",
-   "t": "Gunmen kill dozens in coordinated attacks in Nigeria",
-   "ko": "나이지리아에서 무장괴한의 합동공격으로 수십명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
-   "at": "2026-12-08T15:09:06.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "435b626a6bfa",
-   "t": "Indonesia’s military evacuates thousands from Papua after riots",
-   "ko": "폭동 이후 인도네시아군, 파푸아에서 수천명 철수",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-   "at": "2026-12-08T15:04:42.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "be3cc0ce3a49",
-   "t": "UN Security Council demands end to attacks on hospitals in war",
-   "ko": "유엔 안전보장이사회, 전쟁 중 병원 공격 중단 촉구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
-   "at": "2026-12-08T15:00:12.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Russia"
-   ]
-  },
-  {
-   "id": "1bec1b522244",
-   "t": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
-   "ko": "RSF 남코르도판 공습으로 민간인 14명 사망, 수천명 피난",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
-   "at": "2026-12-08T14:11:31.000Z",
-   "ev": [
-    "sudan",
-    "darfur"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "667b7f9d574c",
-   "t": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-   "ko": "중국인 셰프 미국 사망, 아시아 스타들의 추모로 중국 내 분노 촉발",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-   "at": "2026-12-08T13:59:29.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "United States"
-   ]
-  },
-  {
-   "id": "0613f45d89bf",
-   "t": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
-   "ko": "'민주주의의 암울한 날': 나치 시대 이후 처음으로 극우 정당이 독일 국가를 이끌다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
-   "at": "2026-12-08T13:45:30.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "b966b6e62acb",
-   "t": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
-   "ko": "젤렌스키 \"미국이 우크라이나에 대한 지원을 중단하지 않기를 바란다\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-   "at": "2026-12-08T13:43:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "503cb83f63e2",
-   "t": "Gaza’s people with disabilities fight Israel’s genocide through art",
-   "ko": "가자지구의 장애인들이 예술을 통해 이스라엘의 대량 학살에 맞서 싸우다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
-   "at": "2026-12-08T13:28:26.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "9b371c7a12c0",
-   "t": "Lebanese gov’t doubles down on Hezbollah case, as protests intensify",
-   "ko": "레바논 정부는 시위가 격화됨에 따라 헤즈볼라 사건을 두 배로 늘리지 않습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
-   "at": "2026-12-08T13:26:57.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "b586cf3ef008",
-   "t": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
-   "ko": "'진홍의 실': 서안 지구의 이스라엘 장벽이 팔레스타인 생활을 어떻게 방해하고 있습니까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
-   "at": "2026-12-08T12:55:10.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "Jordan"
-   ]
-  },
-  {
-   "id": "37e478666936",
-   "t": "Pakistan attacks Afghan site after terror attack on mine project",
-   "ko": "파키스탄, 광산 프로젝트에 대한 테러 공격 후 아프가니스탄 현장 공격",
-   "src": "DW",
-   "u": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-08T12:49:00.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "b52c4ee2aa3e",
-   "t": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-   "ko": "뉴욕시 량제차이 살해 사건의 10대 용의자들에 대한 기소가 살인으로 격상됐다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T12:34:08.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "8edb41b4ccdc",
-   "t": "A far-right party will lead a German state for the first time since the Nazi era",
-   "ko": "극우 정당이 나치 시대 이후 처음으로 독일 국가를 이끌게 된다",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-   "at": "2026-12-08T12:29:28.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "1fc36d161c69",
-   "t": "Live: Chancellor Merz calls far-right AfD takeover a 'profound turning point' for Germany",
-   "ko": "라이브: 메르츠 총리는 극우 AfD 인수가 독일의 '심오한 전환점'이라고 말했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
-   "at": "2026-12-08T12:24:44.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "57c548053676",
-   "t": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "ko": "국방부는 미국 정부가 폐쇄되면 유럽에서 군대를 철수하고 우크라이나 지원을 중단할 준비를 하고 있습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T12:18:11.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "ba41cdbc59e4",
-   "t": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-   "ko": "우크라이나가 '가장 치명적인 겨울'에 접어들자 드론 공격으로 어린이들을 지하로 몰아넣다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-   "at": "2026-12-08T12:00:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "10726f1fae49",
-   "t": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
-   "ko": "세계 뉴스 요약: 첫 번째 UN 청소년 타운홀, 안전 보장 이사회는 전쟁에서 의료 보호를 위한 도구를 채택하고 파키스탄의 테러 공격을 비난합니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168955",
-   "at": "2026-12-08T12:00:00.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan",
-    "Germany"
-   ]
-  },
-  {
-   "id": "e1a2510facf1",
-   "t": "Aiming Higher initiative increases education opportunities for young refugees",
-   "ko": "Aiming Higher 이니셔티브로 난민 청소년의 교육 기회 확대",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-   "at": "2026-12-08T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "dace0f46a64f",
-   "t": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "ko": "소말리아: 인도주의 자금이 급감해 어린이들의 생명이 위태로워지고 있다고 유엔이 경고했습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-   "at": "2026-12-08T12:00:00.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "Somalia"
-   ]
-  },
-  {
-   "id": "385666a8b8b7",
-   "t": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-   "ko": "UN 기구가 비판적인 구호 호소를 시작하면서 전 세계 위기 상황에서 젠더 기반 폭력이 급증하고 있습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168962",
-   "at": "2026-12-08T12:00:00.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "f95daaa7986e",
-   "t": "Nearly 4 million Syrians return home two years after political transition",
-   "ko": "정치적 전환 2년 만에 시리아인 400만 명 귀국",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-   "at": "2026-12-08T12:00:00.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria"
-   ]
-  },
-  {
-   "id": "e3a51da1110e",
-   "t": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "ko": "거대 소매업체인 Woolworths와 Australia Post가 사이버 공격으로 의심됨",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T11:35:44.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "2a60a906427b",
-   "t": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
-   "ko": "UAE, 수단 RSF 민병대와 싸우기 위해 콜롬비아 용병 훈련",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
-   "at": "2026-12-08T09:43:55.000Z",
-   "ev": [
-    "sudan",
-    "colombia"
-   ],
-   "cc": [
-    "United Arab Emirates",
-    "Colombia",
-    "Sudan"
    ]
   }
  ]
