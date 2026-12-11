@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "news": {
   "ukraine": [
+   {
+    "date": "2026-12-10",
+    "text": "Sudan RSF chief says three and a half year war isn't his fault",
+    "ko": "수단 RSF 대표 \"3년 반 전쟁은 자신의 잘못 아니다\"",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+    "ko": "우크라이나, 러시아 타간로크 공습으로 14명 사망 당국 발표",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
+    "ko": "작고 빠르며 저렴한: 러시아의 새로운 무기가 우크라이나에 점점 더 위협이 되는 이유",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+    "ko": "푸틴 대통령, 연말 기자회견에서 우크라이나 전쟁 종식 일정 제시 거부",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+    "ko": "푸틴 대통령, 연례 기자회견과 전화통화에서 우크라이나 전쟁에 대해 질문",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "ko": "푸틴 대통령은 러시아인들이 전쟁이 언제 끝날지 묻는 가운데 우크라이나 동부 정복은 '불가피하다'고 말했다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "How Russia's war against Ukraine is changing life in Kaliningrad",
+    "ko": "우크라이나에 대한 러시아의 전쟁이 칼리닌그라드의 삶을 어떻게 변화시키고 있습니까?",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "How Russia's war in Ukraine is changing life in Kaliningrad",
@@ -56,86 +133,20 @@
       "u": "https://news.un.org/feed/view/en/story/2026/12/1168969"
      }
     ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-    "ko": "우크라이나에 대한 러시아의 최악의 공격 중 하나의 희생자 추적",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-    "ko": "간호사, 구조대원, 사서: 우크라이나에서 러시아 공격으로 사망한 수십 명 추적",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-    "ko": "러시아의 새로운 전술로 인해 우크라이나인이 사망하고 건물이 손상되었으며 키예프의 삶이 바뀌었습니다.",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
-    "ko": "우크라이나의 젤렌스키는 트럼프가 추가 자금 삭감을 위협하자 미국이 러시아에 압력을 가할 것을 촉구했다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-    "ko": "에스토니아는 NATO가 2030년까지 러시아의 위협을 방어할 준비가 되어 있는지 의문을 제기하고 있습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Zelensky urges pressure on Russia after Trump threatens funding cut",
-    "ko": "젤렌스키, 트럼프 자금 삭감 위협에 러시아 압박 촉구",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Could China hold the key to ending the Russia-Ukraine war?",
-    "ko": "중국이 러시아-우크라이나 전쟁을 종식시킬 열쇠를 쥐고 있을 수 있을까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss"
-     }
-    ]
    }
   ],
   "sudan": [
+   {
+    "date": "2026-12-10",
+    "text": "Sudan RSF chief says three and a half year war isn't his fault",
+    "ko": "수단 RSF 대표 \"3년 반 전쟁은 자신의 잘못 아니다\"",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
@@ -256,20 +267,20 @@
       "u": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf"
      }
     ]
-   },
-   {
-    "date": "2026-12-03",
-    "text": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-    "ko": "유엔, 수단 인도주의 게스트하우스 드론 공격 규탄",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168923"
-     }
-    ]
    }
   ],
   "iran": [
+   {
+    "date": "2026-12-10",
+    "text": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
+    "ko": "FRANCE 24는 엘론 머스크의 스타링크가 이란군 손에서 발견됐다고 밝혔습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
@@ -390,20 +401,20 @@
       "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "'Open political confrontation between Hezbollah and the Lebanese government'",
-    "ko": "'헤즈볼라와 레바논 정부의 공개적인 정치적 대결'",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-10",
+    "text": "Women in Yemen face growing hardship as war rages on",
+    "ko": "전쟁이 격화되면서 예멘 여성들은 점점 더 큰 어려움에 직면해 있습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
@@ -524,20 +535,20 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-    "ko": "이란 전쟁 라이브: 미국이 제재를 강화합니다. 후티 미사일이 리야드 타워에 충돌",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-10",
+    "text": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+    "ko": "나비 필레이(Navi Pillay)는 노벨 평화상을 받으면서 가자지구 대학살 보고서를 옹호했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-08",
     "text": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -656,17 +667,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Israeli strike kills Hamas military chief in Gaza",
-    "ko": "이스라엘, 가자지구 하마스군 사령관 공습으로 사망",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
      }
     ]
    }
@@ -1095,28 +1095,6 @@
       "u": "https://www.france24.com/en/video/20261027-chad-hosts-hundreds-of-thousands-of-sudanese-refugees-as-regional-humanitarian-crisis-extends"
      }
     ]
-   },
-   {
-    "date": "2026-10-26",
-    "text": "The fall of El-Fasher, one year on",
-    "ko": "El-Fasher의 몰락, 1년 후",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/the-fall-of-el-fasher-one-year-on"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-26",
-    "text": "UK sanctions Sudanese military leaders implicated in El Fasher ‘campaign of rape’",
-    "ko": "영국, 엘 파셰르 '강간 캠페인'에 연루된 수단 군부 지도자 제재",
-    "sources": [
-     {
-      "t": "The Guardian",
-      "u": "https://www.theguardian.com/global-development/2026/oct/26/uk-sanctions-sudanese-military-leaders-implicated-in-el-fasher-campaign-of"
-     }
-    ]
    }
   ],
   "myanmar": [
@@ -1389,6 +1367,28 @@
   ],
   "nigeria": [
    {
+    "date": "2026-12-10",
+    "text": "Gunmen kill teacher and abduct students in Nigeria school raid",
+    "ko": "나이지리아 학교 급습, 무장괴한이 교사 살해하고 학생 납치",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Nigeria demands justice after citizen is shot dead by South African police",
+    "ko": "나이지리아는 남아프리카 경찰의 총격으로 시민이 사망한 후 정의를 요구합니다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-08",
     "text": "Plateau attack victims say security forces didn't help",
     "ko": "고원 공격 피해자들은 보안군이 도움이 되지 않았다고 말합니다",
@@ -1497,31 +1497,20 @@
       "u": "https://www.aljazeera.com/news/2026/11/25/nigerias-tinubu-pledges-to-bring-peace-to-insurgency-hit-northeast-region?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Dozens drown as boat capsizes in Nigeria en route to funeral",
-    "ko": "나이지리아에서 장례식에 가던 보트가 전복되어 수십 명이 익사했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/22/dozens-drown-as-boat-capsizes-in-nigeria-en-route-to-funeral?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Overturned boat carrying mourners to funeral kills at least 24 in Nigeria",
-    "ko": "나이지리아 장례식장에 조문객 태운 보트 전복돼 최소 24명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/22/overturned-boat-carrying-mourners-to-funeral-kills-at-least-four-in-nigeria?traffic_source=rss"
-     }
-    ]
    }
   ],
   "ethiopia": [
+   {
+    "date": "2026-12-10",
+    "text": "Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions",
+    "ko": "에티오피아 티그라이(Tigray)와 암하라(Amhara) 지역의 내전은 수그러들 기미가 보이지 않습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions"
+     }
+    ]
+   },
    {
     "date": "2026-12-08",
     "text": "Ethiopian athlete Frehiwot Gesese found killed at home",
@@ -1642,20 +1631,20 @@
       "u": "https://www.france24.com/en/inside-ethiopia-s-war-rare-access-to-a-hospital-treating-victims-of-renewed-fighting"
      }
     ]
-   },
-   {
-    "date": "2026-11-13",
-    "text": "Neither war nor peace in Tigray - is Ethiopia's latest conflict really over?",
-    "ko": "티그라이의 전쟁도 평화도 아닌 에티오피아의 최근 분쟁은 정말로 끝난 것인가?",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cm3egjgvp794o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "sahel": [
+   {
+    "date": "2026-12-10",
+    "text": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
+    "ko": "유럽, 니제르, 말리, 부르키나파소와의 협력 재개 검토",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso"
+     }
+    ]
+   },
    {
     "date": "2026-11-29",
     "text": "Can the US regain influence in the Sahel?",
@@ -1721,20 +1710,20 @@
       "u": "https://www.bbc.co.uk/news/articles/crkgv58pknyeo?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "date": "2026-10-26",
-    "text": "Why Ukraine may be involved in Mali's conflict",
-    "ko": "우크라이나가 말리 분쟁에 개입하는 이유",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/why-ukraine-may-be-involved-in-mali-s-conflict/a-79743423?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
    }
   ],
   "lebanon": [
+   {
+    "date": "2026-12-10",
+    "text": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+    "ko": "미국은 이스라엘의 지속적인 침공에도 불구하고 레바논에 대한 임시 법적 지위를 종료합니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "Hezbollah supporters clash with riot police on ninth day of protests",
@@ -1853,17 +1842,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "'Open political confrontation between Hezbollah and the Lebanese government'",
-    "ko": "'헤즈볼라와 레바논 정부의 공개적인 정치적 대결'",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government"
      }
     ]
    }
@@ -2008,6 +1986,17 @@
   ],
   "somalia": [
    {
+    "date": "2026-12-10",
+    "text": "What’s the impact of renewed violence in Somalia?",
+    "ko": "소말리아에서 다시 발생한 폭력 사태는 어떤 영향을 미치나요?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-08",
     "text": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
     "ko": "소말리아: 인도주의 자금이 급감해 어린이들의 생명이 위태로워지고 있다고 유엔이 경고했습니다.",
@@ -2125,17 +2114,6 @@
      {
       "t": "UN News",
       "u": "https://news.un.org/feed/view/en/story/2026/11/1168874"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Somalia expels UAE ambassador, accuses Abu Dhabi of violating sovereignty",
-    "ko": "소말리아, UAE 대사 추방, 아부다비 주권 침해 비난",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/19/somalia-expels-uae-ambassador-accuses-abu-dhabi-of-violating-sovereignty?traffic_source=rss"
      }
     ]
    }
@@ -2277,6 +2255,17 @@
   "colombia": [
    {
     "date": "2026-12-10",
+    "text": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+    "ko": "콜롬비아 대통령은 자신의 헬리콥터가 여성을 살해한 드론 공격의 표적이 됐다고 말했습니다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
     "text": "Colombia’s president says drone missed him but killed a woman",
     "ko": "콜롬비아 대통령 \"드론이 자신을 놓쳤지만 여성 1명 사망\"",
     "sources": [
@@ -2395,20 +2384,20 @@
       "u": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Colombian president taunts arrested supermarket hostage-takers",
-    "ko": "콜롬비아 대통령, 체포된 슈퍼마켓 인질범 조롱",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/26/colombian-president-taunts-arrested-supermarket-hostage-takers?traffic_source=rss"
-     }
-    ]
    }
   ],
   "niger": [
+   {
+    "date": "2026-12-10",
+    "text": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
+    "ko": "유럽, 니제르, 말리, 부르키나파소와의 협력 재개 검토",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso"
+     }
+    ]
+   },
    {
     "date": "2026-12-04",
     "text": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
@@ -2463,53 +2452,20 @@
       "u": "https://www.france24.com/en/video/20261027-algeria-deploys-army-units-to-niger-to-protect-economic-interests"
      }
     ]
-   },
-   {
-    "date": "2026-10-26",
-    "text": "The fall of El-Fasher, one year on",
-    "ko": "El-Fasher의 몰락, 1년 후",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/the-fall-of-el-fasher-one-year-on"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-26",
-    "text": "Algeria’s president orders troop deployment to neighbouring Niger",
-    "ko": "알제리 대통령, 이웃 국가 니제르에 병력 배치 명령",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/10/26/algerias-president-orders-troop-deployment-to-neighbouring-niger?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-26",
-    "text": "Algeria to send troops to Niger in first foreign deployment since 1973",
-    "ko": "알제리, 1973년 이후 첫 해외파병으로 니제르에 군대 파병",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cm4g14n1e5wko?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-26",
-    "text": "Algeria’s military deployment to Niger: What’s behind the move?",
-    "ko": "알제리의 니제르 파병: 그 배경은 무엇입니까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/10/26/algerias-military-deployment-to-niger-whats-behind-the-move?traffic_source=rss"
-     }
-    ]
    }
   ],
   "southsudan": [
+   {
+    "date": "2026-12-10",
+    "text": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "ko": "남수단: 5개 주에서 기근 위험이 다가오면서 기록적인 870만 명이 심각한 기아에 직면해 있습니다.",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168980"
+     }
+    ]
+   },
    {
     "date": "2026-12-02",
     "text": "Horn of Africa: &#039;Famine is never inevitable,&#039; Guterres warns, calling for swift action",
@@ -3050,6 +3006,17 @@
    }
   ],
   "burkina": [
+   {
+    "date": "2026-12-10",
+    "text": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
+    "ko": "유럽, 니제르, 말리, 부르키나파소와의 협력 재개 검토",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso"
+     }
+    ]
+   },
    {
     "date": "2026-11-20",
     "text": "Guinea bans Burkina Faso broadcaster, escalating diplomatic tensions",
