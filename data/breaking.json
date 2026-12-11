@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T23:19:42.176Z",
+ "updated": "2026-12-11T12:08:50.050Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 13
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 7
   },
   "The Guardian": {
    "ok": false,
@@ -15,26 +15,240 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "France 24": {
    "ok": true,
-   "n": 11
+   "n": 7
   },
   "UN News": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "NPR": {
    "ok": true,
-   "n": 2
+   "n": 0
   }
  },
  "items": [
   {
+   "id": "b103665dece1",
+   "t": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+   "ko": "자리를 잡지 못한 이스라엘 총리 네타냐후는 아이젠코트에 대한 항의를 촉구했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
+   "at": "2026-12-11T11:26:09.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "79a4d8a2003c",
+   "t": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+   "ko": "러시아, 우크라이나 전역 주요 기반 시설 공격으로 최소 16명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+   "at": "2026-12-11T10:26:24.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "21b6b266296b",
+   "t": "Huge medieval church unearthed in Sudan after centuries",
+   "ko": "수백 년 만에 수단에서 거대한 중세 교회가 발굴됐다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries",
+   "at": "2026-12-11T10:08:52.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "b7ebedfe168f",
+   "t": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+   "ko": "가디 아이젠코트가 베냐민 네타냐후를 몰아내고 이스라엘 총리가 되었습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+   "at": "2026-12-11T10:04:47.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "09ad83bcf10b",
+   "t": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+   "ko": "콜롬비아 대통령, 갱단 캠프 파업으로 FARC 반군 20명 사망 발표",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+   "at": "2026-12-11T09:57:12.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia"
+   ]
+  },
+  {
+   "id": "b427393c530e",
+   "t": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+   "ko": "무장 갱단과의 전투로 아이티 지역이 포위당했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+   "at": "2026-12-11T08:27:52.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "e0028eb3486a",
+   "t": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+   "ko": "'마비까지 7분': 영국 국방 기술 책임자의 AI 공격 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+   "at": "2026-12-11T08:21:20.000Z",
+   "ev": [],
+   "cc": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "3795c7955223",
+   "t": "Eritreans flee to the mountains as military call-up intensifies",
+   "ko": "에리트레아인들은 군사 소집이 강화되자 산으로 피신한다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T08:02:42.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "0b7b7de984d0",
+   "t": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+   "ko": "드니프로에 대한 '매우 시끄러운' 탄도미사일 공격, 키예프 남부 다리 손상",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged",
+   "at": "2026-12-11T08:00:03.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "fc7f1d59e15d",
+   "t": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+   "ko": "친헤즈볼라 시위가 열흘째 접어들자 레바논군이 불꽃을 발사했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+   "at": "2026-12-11T05:11:05.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "286c845e15c1",
+   "t": "Sudanese find refuge in Chad again as war upturns West Darfur",
+   "ko": "서부 다르푸르 전쟁으로 인해 수단인들이 다시 차드에서 피난처를 찾았습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+   "at": "2026-12-11T05:02:53.000Z",
+   "ev": [
+    "sudan",
+    "darfur"
+   ],
+   "cc": [
+    "Sudan",
+    "Chad"
+   ]
+  },
+  {
+   "id": "cf3f7c09f31e",
+   "t": "Unearthed medieval church sheds light on Sudan's Christian kingdoms of Nubia",
+   "ko": "발굴된 중세 교회는 수단의 누비아 기독교 왕국을 조명합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia",
+   "at": "2026-12-11T04:27:28.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan",
+    "Egypt"
+   ]
+  },
+  {
+   "id": "51796cb1b3ac",
+   "t": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+   "ko": "라이브: 키예프 중심부에서 차량 폭발로 4명이 사망하고 러시아가 우크라이나 여러 지역을 공격했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+   "at": "2026-12-11T03:57:03.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "15dde897b38a",
+   "t": "Anthony Albanese reassures Australians after high profile cyber attacks",
+   "ko": "Anthony Albanese는 세간의 이목을 끄는 사이버 공격 이후 호주인들을 안심시켰습니다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T03:11:04.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "05d4f51dd1de",
+   "t": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+   "ko": "Gadi Eisenkot는 이스라엘의 새로운 총리입니다. 그것이 어떻게 나라를 바꿀 수 있습니까?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T00:12:22.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "1e1dbb174ab2",
+   "t": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "ko": "'비겁한 유명 인사는 필요하지 않습니다': 중국 유명 인사들, 뉴욕 요리사 살해 비난 촉구",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T23:43:05.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
    "id": "3253dd5649ed",
    "t": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
-   "ko": null,
+   "ko": "'흑인성에 대한 자부심과 흑인 공통의 목적의식 증가'",
    "src": "France 24",
    "u": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise",
    "at": "2026-12-10T22:35:10.000Z",
@@ -48,7 +262,7 @@
   {
    "id": "c40b55c9ce4c",
    "t": "Why is the UK blocking visitor visas for Eritreans?",
-   "ko": null,
+   "ko": "영국이 에리트레아인의 방문 비자를 차단하는 이유는 무엇입니까?",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
    "at": "2026-12-10T22:19:37.000Z",
@@ -58,9 +272,21 @@
    ]
   },
   {
+   "id": "d8ef470322b8",
+   "t": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+   "ko": "시청: 아이젠코트는 이스라엘의 새 총리입니다. 이제 네타냐후는 어떻게 될까요?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T22:12:55.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
    "id": "2b52e2243ef0",
    "t": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-   "ko": null,
+   "ko": "나비 필레이(Navi Pillay)는 노벨 평화상을 받으면서 가자지구 대학살 보고서를 옹호했습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
    "at": "2026-12-10T22:04:32.000Z",
@@ -76,7 +302,7 @@
   {
    "id": "d3ccf511cc7a",
    "t": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-   "ko": null,
+   "ko": "네타냐후는 가디 아이젠코트가 신임투표에서 승리한 후 이스라엘 총리직에서 축출되었습니다",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T21:51:00.000Z",
@@ -87,8 +313,8 @@
   },
   {
    "id": "2d7d4423d72f",
-   "t": "Sudan RSF chief says three and a half year war isn't his fault",
-   "ko": null,
+   "t": "Sudan's RSF chief says three-and-a-half-year war isn't his fault",
+   "ko": "수단 RSF 국장은 3년 반 동안의 전쟁은 자신의 잘못이 아니라고 말했습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
    "at": "2026-12-10T21:46:58.000Z",
@@ -98,14 +324,14 @@
    ],
    "cc": [
     "Sudan",
-    "United States",
-    "Russia"
+    "South Africa",
+    "United States"
    ]
   },
   {
    "id": "b9b7883beb50",
    "t": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
-   "ko": null,
+   "ko": "'푸틴 대통령, 국내 재정·정치·사회·경제적 압박이 커지고 있다'",
    "src": "France 24",
    "u": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
    "at": "2026-12-10T21:33:10.000Z",
@@ -117,7 +343,7 @@
   {
    "id": "1ca49d9a9b24",
    "t": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-   "ko": null,
+   "ko": "미국은 이스라엘의 지속적인 침공에도 불구하고 레바논에 대한 임시 법적 지위를 종료합니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
    "at": "2026-12-10T21:23:28.000Z",
@@ -133,7 +359,7 @@
   {
    "id": "e009c9f56e8d",
    "t": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-   "ko": null,
+   "ko": "가디 아이젠코트, 이스라엘 새 총리 후보로 선출",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
    "at": "2026-12-10T21:08:34.000Z",
@@ -145,7 +371,7 @@
   {
    "id": "daf078534ae1",
    "t": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-   "ko": null,
+   "ko": "FRANCE 24는 엘론 머스크의 스타링크가 이란군 손에서 발견됐다고 밝혔습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
    "at": "2026-12-10T20:40:32.000Z",
@@ -160,7 +386,7 @@
   {
    "id": "489ae4dec812",
    "t": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "ko": null,
+   "ko": "네타냐후 후임으로 가디 아이젠코트가 이스라엘의 새 총리가 됨",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
    "at": "2026-12-10T20:21:38.000Z",
@@ -172,7 +398,7 @@
   {
    "id": "52d91806a310",
    "t": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "ko": null,
+   "ko": "나이지리아 학교 급습, 무장괴한이 교사 살해하고 학생 납치",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T20:21:05.000Z",
@@ -186,7 +412,7 @@
   {
    "id": "45547830d93a",
    "t": "Women in Yemen face growing hardship as war rages on",
-   "ko": null,
+   "ko": "전쟁이 격화되면서 예멘 여성들은 점점 더 큰 어려움에 직면해 있습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
    "at": "2026-12-10T20:12:28.000Z",
@@ -200,7 +426,7 @@
   {
    "id": "2532b008f6f7",
    "t": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
-   "ko": null,
+   "ko": "트럼프, 뉴욕 지하철 중국인 이민자 살해 사건 시진핑과 통화",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
    "at": "2026-12-10T20:01:57.000Z",
@@ -213,7 +439,7 @@
   {
    "id": "972c1aad1f69",
    "t": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-   "ko": null,
+   "ko": "이스라엘의 새로운 시대? 네타냐후 시대를 깨기 위한 아이젠코트의 시도",
    "src": "France 24",
    "u": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
    "at": "2026-12-10T19:50:36.000Z",
@@ -225,7 +451,7 @@
   {
    "id": "491f1c6732e1",
    "t": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
-   "ko": null,
+   "ko": "사담 후세인의 고향 주민들이 오랜 이라크 망명 생활을 마치고 고국으로 돌아왔습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
    "at": "2026-12-10T19:42:15.000Z",
@@ -237,7 +463,7 @@
   {
    "id": "1c1e50ae857a",
    "t": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "ko": null,
+   "ko": "우크라이나, 러시아 타간로크 공습으로 14명 사망 당국 발표",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T19:23:11.000Z",
@@ -252,7 +478,7 @@
   {
    "id": "47df4b71ee9a",
    "t": "What’s the impact of renewed violence in Somalia?",
-   "ko": null,
+   "ko": "소말리아에서 다시 발생한 폭력 사태는 어떤 영향을 미치나요?",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
    "at": "2026-12-10T19:03:48.000Z",
@@ -266,7 +492,7 @@
   {
    "id": "60c33146560d",
    "t": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
-   "ko": null,
+   "ko": "인도네시아에서 수백명의 파푸아인 시위, 독립 국민투표 요구",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
    "at": "2026-12-10T18:48:30.000Z",
@@ -278,7 +504,7 @@
   {
    "id": "b2665d624f87",
    "t": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
-   "ko": null,
+   "ko": "작고 빠르며 저렴한: 러시아의 새로운 무기가 우크라이나에 점점 더 위협이 되는 이유",
    "src": "France 24",
    "u": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine",
    "at": "2026-12-10T17:45:29.000Z",
@@ -293,7 +519,7 @@
   {
    "id": "7a3e84e76f26",
    "t": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "ko": null,
+   "ko": "뉴욕 시장 맘다니(Mamdani)가 지하철 테러 대응에 대해 사과했다고 지역사회 지도자들이 밝혔습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T17:31:39.000Z",
@@ -305,7 +531,7 @@
   {
    "id": "63f13379efde",
    "t": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-   "ko": null,
+   "ko": "아이젠코트는 네타냐후를 축출하기 위한 신임투표를 앞두고 크네세트에 연설합니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
    "at": "2026-12-10T17:09:07.000Z",
@@ -317,7 +543,7 @@
   {
    "id": "dcb4d478e44f",
    "t": "How much crime is there on the New York City subway?",
-   "ko": null,
+   "ko": "뉴욕시 지하철에는 얼마나 많은 범죄가 있습니까?",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T16:46:44.000Z",
@@ -327,7 +553,7 @@
   {
    "id": "05724fb075d8",
    "t": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
-   "ko": null,
+   "ko": "인공 지능: 세계는 전쟁의 '새로운 시대'에 진입하고 있다고 마크롱은 말했습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
    "at": "2026-12-10T16:12:20.000Z",
@@ -339,7 +565,7 @@
   {
    "id": "899851f5bd17",
    "t": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-   "ko": null,
+   "ko": "푸틴 대통령, 연말 기자회견에서 우크라이나 전쟁 종식 일정 제시 거부",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
    "at": "2026-12-10T16:11:58.000Z",
@@ -354,7 +580,7 @@
   {
    "id": "655083600a96",
    "t": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
-   "ko": null,
+   "ko": "유럽, 니제르, 말리, 부르키나파소와의 협력 재개 검토",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso",
    "at": "2026-12-10T16:01:41.000Z",
@@ -372,7 +598,7 @@
   {
    "id": "ed6698f4368a",
    "t": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-   "ko": null,
+   "ko": "푸틴 대통령, 연례 기자회견과 전화통화에서 우크라이나 전쟁에 대해 질문",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
    "at": "2026-12-10T16:00:55.000Z",
@@ -387,7 +613,7 @@
   {
    "id": "059381c5197f",
    "t": "Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions",
-   "ko": null,
+   "ko": "에티오피아 티그라이(Tigray)와 암하라(Amhara) 지역의 내전은 수그러들 기미가 보이지 않습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions",
    "at": "2026-12-10T15:59:26.000Z",
@@ -401,7 +627,7 @@
   {
    "id": "61bc91954d91",
    "t": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-   "ko": null,
+   "ko": "푸틴 대통령은 러시아인들이 전쟁이 언제 끝날지 묻는 가운데 우크라이나 동부 정복은 '불가피하다'고 말했다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T13:44:50.000Z",
@@ -416,7 +642,7 @@
   {
    "id": "1abf92879265",
    "t": "Nigeria demands justice after citizen is shot dead by South African police",
-   "ko": null,
+   "ko": "나이지리아는 남아프리카 경찰의 총격으로 시민이 사망한 후 정의를 요구합니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T12:14:04.000Z",
@@ -431,7 +657,7 @@
   {
    "id": "6404e4102949",
    "t": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-   "ko": null,
+   "ko": "유엔 고문은 새로운 위험이 등장함에 따라 대량 학살 예방에 더 많은 투자가 필요하다고 경고합니다.",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168982",
    "at": "2026-12-10T12:00:00.000Z",
@@ -441,7 +667,7 @@
   {
    "id": "6997c784aecd",
    "t": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-   "ko": null,
+   "ko": "남수단: 5개 주에서 기근 위험이 다가오면서 기록적인 870만 명이 심각한 기아에 직면해 있습니다.",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168980",
    "at": "2026-12-10T12:00:00.000Z",
@@ -455,7 +681,7 @@
   {
    "id": "7478f997a84c",
    "t": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "ko": null,
+   "ko": "콜롬비아 대통령은 자신의 헬리콥터가 여성을 살해한 드론 공격의 표적이 됐다고 말했습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-10T06:07:39.000Z",
@@ -496,7 +722,7 @@
   {
    "id": "a078757225f5",
    "t": "How Russia's war against Ukraine is changing life in Kaliningrad",
-   "ko": null,
+   "ko": "우크라이나에 대한 러시아의 전쟁이 칼리닌그라드의 삶을 어떻게 변화시키고 있습니까?",
    "src": "DW",
    "u": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-10T05:46:00.000Z",
@@ -521,7 +747,7 @@
   {
    "id": "869ff9f0c47c",
    "t": "What role did ChatGPT play in Canadian school shooting?",
-   "ko": null,
+   "ko": "캐나다 학교 총격 사건에서 ChatGPT는 어떤 역할을 했나요?",
    "src": "DW",
    "u": "https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-10T05:43:00.000Z",
@@ -992,285 +1218,6 @@
    ],
    "cc": [
     "Lebanon"
-   ]
-  },
-  {
-   "id": "a0d5b4d95c76",
-   "t": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-   "ko": "새로운 보고서에 따르면 우크라이나 민간인 피해는 2022년 초 이후 최고 수준입니다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-   "at": "2026-12-09T12:00:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "a9263d5b63b4",
-   "t": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-   "ko": "이스라엘 크네세트가 네타냐후의 사법개혁을 뒤집었다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
-   "at": "2026-12-09T11:49:56.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "623637353011",
-   "t": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
-   "ko": "헤즈볼라 시위 9일째이자 가장 큰 날 이후 베이루트 도로가 재개통됨",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
-   "at": "2026-12-09T11:41:07.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "ca550d3e1fa2",
-   "t": "Houthis strike iconic Saudi skyscraper, second hit in less than a week",
-   "ko": "후티 반군이 사우디의 상징적인 초고층 건물을 공습하고 일주일도 채 안 되어 두 번째 공격을 받았습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
-   "at": "2026-12-09T11:14:25.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "b27978d999c7",
-   "t": "A ‘community on edge’: Anger deepens over NYC killing of Chinese chef",
-   "ko": "'위기에 처한 커뮤니티': 뉴욕에서 중국 요리사 살해에 대한 분노가 깊어짐",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-a-community-on-edge-anger-deepens-over-nyc-killing-of-chinese-chef",
-   "at": "2026-12-09T11:00:09.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "065fd91d0554",
-   "t": "Houthis strike Riyadh's iconic Kingdom Tower",
-   "ko": "후티 반군이 리야드의 상징적인 킹덤 타워를 공격했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-houthis-strike-riyadh-s-iconic-kingdom-tower",
-   "at": "2026-12-09T10:57:20.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "4de71e58e8cf",
-   "t": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "ko": "후티 반군 발사체가 리야드 고층빌딩을 강타해 최소 13명이 부상했다고 사우디 관리들이 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-09T10:33:42.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "987b939eb7e4",
-   "t": "Syrians celebrate the anniversary of the fall of a dictator",
-   "ko": "시리아인들이 독재자의 몰락 기념일을 축하하고 있다",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-   "at": "2026-12-09T10:00:00.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria"
-   ]
-  },
-  {
-   "id": "cbc6a0530bfb",
-   "t": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-   "ko": "우크라이나에 대한 러시아의 최악의 공격 중 하나의 희생자 추적",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-09T09:31:05.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "a778e33b9413",
-   "t": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-   "ko": "이란 지원 후티 반군, 사우디 수도 초고층 건물 공습",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-   "at": "2026-12-09T08:40:12.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "26067bad6793",
-   "t": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-   "ko": "간호사, 구조대원, 사서: 우크라이나에서 러시아 공격으로 사망한 수십 명 추적",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-09T05:54:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0acc27d25f6c",
-   "t": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-   "ko": "후티 반군이 사우디아라비아의 상징인 킹덤 타워를 공격해 13명이 부상을 입었다고 보고됨",
-   "src": "DW",
-   "u": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-09T04:21:00.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "369c5de7936d",
-   "t": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
-   "ko": "리야드 킹덤타워에 대한 후티 공습으로 13명 부상, 현장 피해",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-   "at": "2026-12-09T02:02:32.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": []
-  },
-  {
-   "id": "479b6c01fcea",
-   "t": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
-   "ko": "인권단체, 마약보트 혐의에 대한 미국의 공습을 '대량살인'이라고 비난",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
-   "at": "2026-12-09T01:23:42.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "aeff8e1b76d6",
-   "t": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-   "ko": "사우디아라비아가 후티 미사일을 요격하면서 폭발이 리야드를 뒤흔들었다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
-   "at": "2026-12-09T01:16:30.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "8fe8d8c5537c",
-   "t": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
-   "ko": "아프가니스탄, 분쟁 격화로 파키스탄에 보복공격 개시",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-   "at": "2026-12-09T00:33:27.000Z",
-   "ev": [
-    "afpak",
-    "balochistan"
-   ],
-   "cc": [
-    "Afghanistan",
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "9726ee217f99",
-   "t": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-   "ko": "USAID 삭감 이후 HIV 사망에 실제로 어떤 일이 일어났는지 측정한 최초의 연구입니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-   "at": "2026-12-09T00:00:54.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "3c720250fce4",
-   "t": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-   "ko": "이란 전쟁 라이브: 미국이 제재를 강화합니다. 후티 미사일이 리야드 타워에 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-   "at": "2026-12-09T00:00:00.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "16ea648552d1",
-   "t": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
-   "ko": "라이브: 헤즈볼라 지지자들, 폭발물 사건으로 베이루트에서 경찰과 충돌",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
-   "at": "2026-12-08T23:41:50.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "b86c292ffeff",
-   "t": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-   "ko": "러시아의 새로운 전술로 인해 우크라이나인이 사망하고 건물이 손상되었으며 키예프의 삶이 바뀌었습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-   "at": "2026-12-08T23:15:44.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
    ]
   }
  ]
