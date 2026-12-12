@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T12:08:50.050Z",
+ "updated": "2026-12-12T06:03:52.183Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 7
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,474 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "France 24": {
    "ok": true,
-   "n": 7
+   "n": 9
   },
   "UN News": {
    "ok": true,
-   "n": 2
+   "n": 7
   },
   "NPR": {
    "ok": true,
-   "n": 0
+   "n": 1
   }
  },
  "items": [
+  {
+   "id": "a5e9440eba77",
+   "t": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+   "at": "2026-12-12T04:48:51.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "ae3f0d9ec9f2",
+   "t": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+   "at": "2026-12-12T03:41:25.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "fec82f8e078f",
+   "t": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+   "at": "2026-12-12T02:07:26.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "301c2edd47d3",
+   "t": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
+   "at": "2026-12-12T01:35:57.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "aa10e84e6671",
+   "t": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T01:25:30.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "3536e2f26aa3",
+   "t": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+   "at": "2026-12-12T00:12:08.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "5b418581e5a2",
+   "t": "Somali military helicopter crash kills 13",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+   "at": "2026-12-12T00:00:40.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia"
+   ]
+  },
+  {
+   "id": "9740d2ec2de2",
+   "t": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+   "at": "2026-12-12T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Iran",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "53f8e70e6037",
+   "t": "Why some Sikhs say Modi isn’t welcome in Canada",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
+   "at": "2026-12-11T23:49:15.000Z",
+   "ev": [],
+   "cc": [
+    "Canada"
+   ]
+  },
+  {
+   "id": "8367f88104ad",
+   "t": "At least one killed in shooting at Milwaukee Islamic centre",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "at": "2026-12-11T23:04:02.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "ca9a7cd206d4",
+   "t": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T22:21:56.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "e8b5b48c6257",
+   "t": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T22:08:16.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "4b3c601fdb37",
+   "t": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+   "at": "2026-12-11T21:57:05.000Z",
+   "ev": [],
+   "cc": [
+    "Canada"
+   ]
+  },
+  {
+   "id": "5e3623f69890",
+   "t": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
+   "at": "2026-12-11T21:50:24.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "a567b741461a",
+   "t": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+   "at": "2026-12-11T21:26:44.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "47e0046b73ad",
+   "t": "HRW urges probe into alleged war crimes in Tigray",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
+   "at": "2026-12-11T21:21:54.000Z",
+   "ev": [
+    "ethiopia"
+   ],
+   "cc": [
+    "Ethiopia",
+    "Kenya",
+    "Malawi"
+   ]
+  },
+  {
+   "id": "422af2bc81d1",
+   "t": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "at": "2026-12-11T21:15:44.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "b4e7ffbbaa78",
+   "t": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+   "at": "2026-12-11T21:11:36.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "77ea05f939a8",
+   "t": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+   "at": "2026-12-11T20:37:07.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "82a40b9d9f54",
+   "t": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "at": "2026-12-11T20:32:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "3795c7955223",
+   "t": "Eritreans flee to the mountains as military call-up intensifies",
+   "ko": "에리트레아인들은 군사 소집이 강화되자 산으로 피신한다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T18:56:18.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "f63238c89e42",
+   "t": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+   "at": "2026-12-11T18:02:58.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "5c56f948f64e",
+   "t": "South Africa: Fate of refugees hangs in balance",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance",
+   "at": "2026-12-11T17:11:08.000Z",
+   "ev": [],
+   "cc": [
+    "South Africa"
+   ]
+  },
+  {
+   "id": "3eda7ba6eec6",
+   "t": "'Life and death moment': International Criminal Court faces growing threats",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats",
+   "at": "2026-12-11T17:02:11.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Russia"
+   ]
+  },
+  {
+   "id": "75006ef0bea7",
+   "t": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+   "at": "2026-12-11T16:56:22.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "a3b6fbcf9fb4",
+   "t": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T16:43:48.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "621892202b3e",
+   "t": "Fight against Haitian gangs causes hundreds to flee their homes",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes",
+   "at": "2026-12-11T15:36:19.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "629a5c391ff7",
+   "t": "How strong is Hamas in Gaza after years of war?",
+   "ko": null,
+   "src": "DW",
+   "u": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-11T13:57:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "3b3ac84e36e5",
+   "t": "Myanmar genocide ruling exposes limits of international law",
+   "ko": null,
+   "src": "DW",
+   "u": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-11T13:37:00.000Z",
+   "ev": [
+    "myanmar",
+    "rohingya"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "36e953dfad6b",
+   "t": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+   "at": "2026-12-11T12:14:30.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "bfb29d3d6045",
+   "t": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+   "at": "2026-12-11T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "80ba893bfda8",
+   "t": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+   "at": "2026-12-11T12:00:00.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "7cb75d14ab51",
+   "t": "Security Council LIVE: Syria’s fragile progress",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+   "at": "2026-12-11T12:00:00.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria"
+   ]
+  },
+  {
+   "id": "4bb6754c5269",
+   "t": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+   "at": "2026-12-11T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "f93a781746e1",
+   "t": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+   "at": "2026-12-11T12:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
   {
    "id": "b103665dece1",
    "t": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
@@ -125,16 +577,6 @@
    "cc": [
     "United Kingdom"
    ]
-  },
-  {
-   "id": "3795c7955223",
-   "t": "Eritreans flee to the mountains as military call-up intensifies",
-   "ko": "에리트레아인들은 군사 소집이 강화되자 산으로 피신한다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-11T08:02:42.000Z",
-   "ev": [],
-   "cc": []
   },
   {
    "id": "0b7b7de984d0",
@@ -690,534 +1132,6 @@
    ],
    "cc": [
     "Colombia"
-   ]
-  },
-  {
-   "id": "4c86e06bbc03",
-   "t": "Israeli who lost parents on October 7 holds government accountable",
-   "ko": "10월 7일에 부모를 잃은 이스라엘, 정부에 책임을 묻다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
-   "at": "2026-12-10T05:57:38.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "1c2adc8ef209",
-   "t": "How Russia's war in Ukraine is changing life in Kaliningrad",
-   "ko": "러시아의 우크라이나 전쟁이 칼리닌그라드의 삶을 어떻게 변화시키고 있는가?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-10T05:46:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "a078757225f5",
-   "t": "How Russia's war against Ukraine is changing life in Kaliningrad",
-   "ko": "우크라이나에 대한 러시아의 전쟁이 칼리닌그라드의 삶을 어떻게 변화시키고 있습니까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-10T05:46:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "10abaf161e12",
-   "t": "What part did ChatGPT play in Canadian mass shooting?",
-   "ko": "캐나다 총격 사건에서 ChatGPT는 어떤 역할을 했나요?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-10T05:43:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "869ff9f0c47c",
-   "t": "What role did ChatGPT play in Canadian school shooting?",
-   "ko": "캐나다 학교 총격 사건에서 ChatGPT는 어떤 역할을 했나요?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-10T05:43:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "233234b47eef",
-   "t": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-   "ko": "'반쪽 나라': 알리예프의 미국 방문으로 이란-아제르바이잔 관계가 악화됨",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-   "at": "2026-12-10T05:03:17.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "38f841ed9f59",
-   "t": "Colombia’s president says drone missed him but killed a woman",
-   "ko": "콜롬비아 대통령 \"드론이 자신을 놓쳤지만 여성 1명 사망\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-   "at": "2026-12-10T04:08:43.000Z",
-   "ev": [
-    "colombia"
-   ],
-   "cc": [
-    "Colombia"
-   ]
-  },
-  {
-   "id": "39364e25c95f",
-   "t": "Colombia president says he was targeted by drone strike",
-   "ko": "콜롬비아 대통령 \"드론 공격 표적 됐다\"",
-   "src": "DW",
-   "u": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-10T04:04:00.000Z",
-   "ev": [
-    "colombia"
-   ],
-   "cc": [
-    "Colombia",
-    "United States"
-   ]
-  },
-  {
-   "id": "071874e3630a",
-   "t": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-   "ko": "사우디아라비아, 후티 반군의 무역이 더욱 가혹해지자 사나에 대한 공습 강화",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-   "at": "2026-12-10T03:42:56.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "3f33f1f1a598",
-   "t": "Ukraine, US and Europe weigh peace talks with Russia",
-   "ko": "우크라이나, 미국, 유럽은 러시아와 평화 회담을 논의하고 있습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-   "at": "2026-12-10T02:05:53.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States",
-    "Russia"
-   ]
-  },
-  {
-   "id": "768dcb2db1be",
-   "t": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-   "ko": "루비오 미 국무장관, 수단의 즉각적인 90일 휴전 촉구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-   "at": "2026-12-10T02:00:56.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "United States",
-    "Sudan",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "b81ba74f699d",
-   "t": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
-   "ko": "이스라엘 의회, 가디 아이젠코트가 이끄는 새 정부 출범에 대한 투표 실시",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
-   "at": "2026-12-10T01:31:28.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "c794e5f3c743",
-   "t": "Hezbollah supporters clash with riot police on ninth day of protests",
-   "ko": "헤즈볼라 지지자들, 시위 9일째 진압경찰과 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
-   "at": "2026-12-10T01:16:11.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "97ee2dcbe1d1",
-   "t": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-   "ko": "'두바이 드레스는 이제 그만' - 콩고민주공화국 전쟁 속에서 매력을 찾은 고마",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T00:28:17.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo"
-   ]
-  },
-  {
-   "id": "a1b7513a0df9",
-   "t": "Who are the foreign military contractors operating in eastern DRC?",
-   "ko": "동부 콩고에서 활동하는 외국 군사 계약자는 누구입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-   "at": "2026-12-10T00:06:18.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo"
-   ]
-  },
-  {
-   "id": "ec47763fd5fe",
-   "t": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-   "ko": "이란 전쟁 생중계: 트럼프는 미국이 '승리'하고 있으며 이란과의 전쟁을 '끝낼 수' 없다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-   "at": "2026-12-10T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "95c6691b9603",
-   "t": "Colombia’s president says drone attack targeting his helicopter killed one",
-   "ko": "콜롬비아 대통령은 자신의 헬리콥터를 겨냥한 드론 공격으로 한 명이 사망했다고 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-   "at": "2026-12-09T22:26:58.000Z",
-   "ev": [
-    "colombia"
-   ],
-   "cc": [
-    "Colombia"
-   ]
-  },
-  {
-   "id": "4081372122fd",
-   "t": "Haiti gang violence drives families from their homes in Carrefour",
-   "ko": "아이티 갱단의 폭력사태로 가족들이 까르푸의 집에서 쫓겨납니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
-   "at": "2026-12-09T22:10:12.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
-   ]
-  },
-  {
-   "id": "e97c3a69e4b8",
-   "t": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
-   "ko": "후티 반군, 사우디아라비아 공습: 실제 공격을 담은 가짜 동영상이 급속도로 확산",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
-   "at": "2026-12-09T20:24:03.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "c0b016d99026",
-   "t": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "ko": "루비오, 트럼프 지지에 의문을 제기한 우크라이나 젤렌스키에 \"배은망덕하다\"",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-09T19:25:51.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "ece31233b1f4",
-   "t": "UN at stalemate in race to replace Guterres",
-   "ko": "유엔, 구테헤스 후임 경쟁 교착상태",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
-   "at": "2026-12-09T16:25:31.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Costa Rica",
-    "United Kingdom",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "be94427b1586",
-   "t": "Macron rekindles France’s 80-year love affair with nuclear power",
-   "ko": "마크롱, 프랑스의 80년 원자력 사랑에 다시 불붙다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
-   "at": "2026-12-09T16:10:54.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "a8d5ae766890",
-   "t": "Activist disrupts defence contractors forum over ‘US war machine’",
-   "ko": "활동가, '미국 전쟁 기계'에 대한 방위 계약자 포럼 방해",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
-   "at": "2026-12-09T15:22:45.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "de33c89a053e",
-   "t": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
-   "ko": "이스라엘 아이젠코트는 초정통당과 거래를 체결한 뒤 네타냐후를 축출할 예정이다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
-   "at": "2026-12-09T14:59:13.000Z",
-   "ev": [],
-   "cc": [
-    "Israel",
-    "France"
-   ]
-  },
-  {
-   "id": "5fa7a77453e2",
-   "t": "'Press freedom is your right to know,' says Reporters Without Borders chief Thibaut Bruttin",
-   "ko": "국경없는기자회 대표 티보 브루틴은 “언론의 자유는 알 권리”라고 말했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/perspective/20261209-press-freedom-is-your-right-to-know-reporters-without-borders-head-thibaut-bruttin",
-   "at": "2026-12-09T14:56:53.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "e1bbb467aca8",
-   "t": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
-   "ko": "뉴욕 지하철에서 Liang Jie Cai 살인: 치명적인 공격으로 지역 사회가 동요했습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
-   "at": "2026-12-09T14:49:52.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "ddc88c5a6f5c",
-   "t": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-   "ko": "말레이시아, 추방 확대로 로힝야족, 미얀마로 돌아갈까 두려워",
-   "src": "DW",
-   "u": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-09T14:31:00.000Z",
-   "ev": [
-    "myanmar",
-    "rohingya"
-   ],
-   "cc": [
-    "Myanmar",
-    "Malaysia"
-   ]
-  },
-  {
-   "id": "eb9f3f97fd41",
-   "t": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
-   "ko": "아마존 방어: 세계의 '폐'를 위해 싸우는 원주민 수호자",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
-   "at": "2026-12-09T13:40:11.000Z",
-   "ev": [],
-   "cc": [
-    "Brazil"
-   ]
-  },
-  {
-   "id": "f692d36e31dd",
-   "t": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-   "ko": "EU의 무역 '킬 스위치': 억제 수단인가, 아니면 무역 전쟁을 향한 진전인가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-   "at": "2026-12-09T13:31:14.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "6a1a50f2d4c2",
-   "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "ko": "Anthropic은 Claude AI가 보안 시스템을 크랙하는 데 사용되는 것을 차단하려고 시도합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-09T13:08:04.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "f2a5bc87dda6",
-   "t": "Hezbollah supporters block roads in latest protest",
-   "ko": "헤즈볼라 지지자들, 최근 시위에서 도로 봉쇄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
-   "at": "2026-12-09T13:06:39.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "2a28ece906f0",
-   "t": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
-   "ko": "인도 드론 또는 새: 지금 방글라데시의 깃털을 휘젓고 있는 것은 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
-   "at": "2026-12-09T13:04:14.000Z",
-   "ev": [
-    "delhi"
-   ],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "3bc3d2d8c46f",
-   "t": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
-   "ko": "겨울철 스모그가 뉴델리와 경쟁하면서 보스니아에서 대기 오염으로 연간 3,300명이 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
-   "at": "2026-12-09T13:02:49.000Z",
-   "ev": [
-    "delhi"
-   ],
-   "cc": []
-  },
-  {
-   "id": "a268874d8308",
-   "t": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
-   "ko": "작센안할트에서 극우파가 정권을 잡은 뒤 독일 전역에서 수천 명이 집회를 펼쳤습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
-   "at": "2026-12-09T13:00:33.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "4dbf162ff37e",
-   "t": "Iran declares public holiday, govt shutdown amid energy shortages",
-   "ko": "이란, 에너지 부족으로 공휴일 선포, 정부 폐쇄",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages",
-   "at": "2026-12-09T12:58:40.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "France"
-   ]
-  },
-  {
-   "id": "7bc01c4784e1",
-   "t": "Houthis 'sending very powerful message' with strike on landmark Saudi tower",
-   "ko": "후티 반군, 사우디 랜드마크 타워 공격으로 '매우 강력한 메시지 전달'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261209-houthis-sending-very-powerful-message-with-strike-on-landmark-saudi-tower",
-   "at": "2026-12-09T12:56:27.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen",
-    "France"
-   ]
-  },
-  {
-   "id": "0bac6512e076",
-   "t": "Ukrainian air strike hits Russian port city of Taganrog, local governor says",
-   "ko": "우크라이나 공습이 러시아 항구 도시 타간로크를 강타했다고 현지 주지사가 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261209-ukrainian-air-strike-hits-russian-port-city-of-taganrog-local-governor-says",
-   "at": "2026-12-09T12:52:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "84575b018dbd",
-   "t": "Hezbollah and Amal divided on antigovernment protests, but alliance remains",
-   "ko": "헤즈볼라와 아말은 반정부 시위로 분열됐지만 동맹은 남아있다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
-   "at": "2026-12-09T12:43:49.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "403c65e76556",
-   "t": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-   "ko": "헤즈볼라 대 레바논 국가: 2008년 이후 주요 인화점",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
-   "at": "2026-12-09T12:29:22.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
    ]
   }
  ]
