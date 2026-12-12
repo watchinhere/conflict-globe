@@ -1,11 +1,178 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "news": {
   "ukraine": [
    {
+    "date": "2026-12-11",
+    "text": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+    "sources": [
+     {
+      "t": "BBC News",
+      "u": "https://www.bbc.com/news/articles/cm782y0v445do"
+     }
+    ],
+    "ko": "러시아가 우크라이나 자포리지아에서 버스 두 대를 공격해 25명이 사망했습니다."
+   },
+   {
+    "date": "2026-12-11",
+    "text": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
+    "sources": [
+     {
+      "t": "BBC News",
+      "u": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
+     }
+    ],
+    "ko": "우크라이나 키예프에서 차량 폭탄이 터져 우크라이나군 고위 장교 3명을 포함해 4명이 사망했습니다."
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "ko": "젤렌스키, 우크라이나에서 버스 공격으로 29명 사망한 러시아의 '미친' 공격 규탄",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "ko": "우크라이나와 러시아는 트럼프가 지원하는 크리스마스와 신년 휴전을 지지한다는 신호를 보냈습니다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+    "ko": "젤렌스키는 제안된 휴가 휴전이 '지속적인 평화 협상'의 기회라고 말했습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+    "ko": "푸틴과 젤렌스키는 러시아-우크라이나 휴일 휴전 제안을 지지한다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+    "ko": "러시아, 우크라이나 자포리지아에서 버스 공격으로 20명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+    "ko": "우크라이나 전쟁: 러시아의 자포리자(Zaporizhzhia) 버스에 대한 '미친, 잔혹한' 공격으로 최소 25명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+    "ko": "우크라이나 군 수뇌부가 사망한 키예프 차량폭탄 공격 현장",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+    "ko": "우크라이나: 사상자 급증에 WHO, 외상 키트 제공",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168984"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+    "ko": "러시아, 우크라이나 전역 주요 기반 시설 공격으로 최소 16명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+    "ko": "드니프로에 대한 '매우 시끄러운' 탄도미사일 공격, 키예프 남부 다리 손상",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
+     }
+    ]
+   }
+  ],
+  "sudan": [
+   {
+    "date": "2026-12-11",
+    "text": "Huge medieval church unearthed in Sudan after centuries",
+    "ko": "수백 년 만에 수단에서 거대한 중세 교회가 발굴됐다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Sudanese find refuge in Chad again as war upturns West Darfur",
+    "ko": "서부 다르푸르 전쟁으로 인해 수단인들이 다시 차드에서 피난처를 찾았습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Unearthed medieval church sheds light on Sudan's Christian kingdoms of Nubia",
+    "ko": "발굴된 중세 교회는 수단의 누비아 기독교 왕국을 조명합니다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia"
+     }
+    ]
+   },
+   {
     "date": "2026-12-10",
-    "text": "Sudan RSF chief says three and a half year war isn't his fault",
-    "ko": "수단 RSF 대표 \"3년 반 전쟁은 자신의 잘못 아니다\"",
+    "text": "Sudan's RSF chief says three-and-a-half-year war isn't his fault",
+    "ko": "수단 RSF 국장은 3년 반 동안의 전쟁은 자신의 잘못이 아니라고 말했습니다.",
     "sources": [
      {
       "t": "France 24",
@@ -13,129 +180,6 @@
      }
     ]
    },
-   {
-    "date": "2026-12-10",
-    "text": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-    "ko": "우크라이나, 러시아 타간로크 공습으로 14명 사망 당국 발표",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
-    "ko": "작고 빠르며 저렴한: 러시아의 새로운 무기가 우크라이나에 점점 더 위협이 되는 이유",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-    "ko": "푸틴 대통령, 연말 기자회견에서 우크라이나 전쟁 종식 일정 제시 거부",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-    "ko": "푸틴 대통령, 연례 기자회견과 전화통화에서 우크라이나 전쟁에 대해 질문",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-    "ko": "푸틴 대통령은 러시아인들이 전쟁이 언제 끝날지 묻는 가운데 우크라이나 동부 정복은 '불가피하다'고 말했다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "How Russia's war against Ukraine is changing life in Kaliningrad",
-    "ko": "우크라이나에 대한 러시아의 전쟁이 칼리닌그라드의 삶을 어떻게 변화시키고 있습니까?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "How Russia's war in Ukraine is changing life in Kaliningrad",
-    "ko": "러시아의 우크라이나 전쟁이 칼리닌그라드의 삶을 어떻게 변화시키고 있는가?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Ukraine, US and Europe weigh peace talks with Russia",
-    "ko": "우크라이나, 미국, 유럽은 러시아와 평화 회담을 논의하고 있습니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-    "ko": "루비오, 트럼프 지지에 의문을 제기한 우크라이나 젤렌스키에 \"배은망덕하다\"",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Ukrainian air strike hits Russian port city of Taganrog, local governor says",
-    "ko": "우크라이나 공습이 러시아 항구 도시 타간로크를 강타했다고 현지 주지사가 밝혔습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261209-ukrainian-air-strike-hits-russian-port-city-of-taganrog-local-governor-says"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-    "ko": "새로운 보고서에 따르면 우크라이나 민간인 피해는 2022년 초 이후 최고 수준입니다",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168969"
-     }
-    ]
-   }
-  ],
-  "sudan": [
    {
     "date": "2026-12-10",
     "text": "Sudan RSF chief says three and a half year war isn't his fault",
@@ -223,53 +267,31 @@
       "u": "https://news.un.org/feed/view/en/story/2026/12/1168951"
      }
     ]
-   },
-   {
-    "date": "2026-12-06",
-    "text": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
-    "sources": [
-     {
-      "t": "Defense Blog",
-      "u": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp"
-     }
-    ],
-    "ko": "신속지원군 소속으로 알려진 일류신 Il-76TD 화물기가 니알라 공항에 착륙한 후 파괴되었습니다."
-   },
-   {
-    "date": "2026-12-05",
-    "text": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-    "ko": "수단의 자발적인 주방 운영에는 비용이 많이 들지만 많은 사람들에게는 생명선입니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "text": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-    "ko": "당국이 통제 캠페인을 강화함에 따라 모기 떼가 하르툼에 몰려들었습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "text": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
-    "ko": "전쟁 범죄를 부인한 혐의로 기소된 UAE 외교관이 유엔의 차기 수장이 될 것인가?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
    }
   ],
   "iran": [
+   {
+    "date": "2026-12-12",
+    "text": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+    "ko": "미국 상원, 크리스마스 셧다운을 막기 위해 임시 자금 법안 통과",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+    "ko": "이란 전쟁 생중계: 예멘의 전투가 격화되면서 후티 미사일이 리야드를 표적으로 삼았습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
@@ -379,31 +401,20 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
-    "ko": "이란 전쟁 생방송: 트럼프는 미국이 더 이상 테헤란과 거래할 필요가 없다고 말했습니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-    "ko": "트럼프, 우크라이나 원조·민주당 예산 갈등 놓고 군사교체 위협",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-12",
+    "text": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+    "ko": "이란 전쟁 생중계: 예멘의 전투가 격화되면서 후티 미사일이 리야드를 표적으로 삼았습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "Women in Yemen face growing hardship as war rages on",
@@ -524,20 +535,53 @@
       "u": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-    "ko": "사우디아라비아가 후티 미사일을 요격하면서 폭발이 리야드를 뒤흔들었다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-11",
+    "text": "Israeli attacks kill eight people and injure 18 others in Gaza.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://aje.news/vryjwf?update=5235178"
+     }
+    ],
+    "ko": "이스라엘의 공격으로 가자지구에서 8명이 사망하고 18명이 부상을 입었습니다."
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+    "ko": "맘다니는 네타냐후의 퇴진을 환영하고 가자지구 학살 종식을 촉구",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "How strong is Hamas in Gaza after years of war?",
+    "ko": "수년간의 전쟁 이후 가자지구의 하마스는 얼마나 강해졌습니까?",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+    "ko": "가디 아이젠코트가 베냐민 네타냐후를 몰아내고 이스라엘 총리가 되었습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
@@ -623,50 +667,6 @@
      {
       "t": "UN News",
       "u": "https://news.un.org/feed/view/en/story/2026/12/1168951"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Six Palestinians are killed, including Nafez Sabih, commander of Al-Qassam Brigades, and two children, and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
-     }
-    ],
-    "ko": "가자시티 건물에 대한 이스라엘의 공습으로 나페즈 사비 알카삼 여단 사령관과 어린이 2명을 포함해 팔레스타인인 6명이 사망하고 9명이 부상을 입었다. Sabih는 전쟁이 시작된 이후 암살된 다섯 번째 Al-Qassam 여단 사령관입니다."
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Six Palestinians, including the commander of Al-Qassam Brigades Nafez Sabih, as well as two children, are killed and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
-     }
-    ],
-    "ko": "가자시티의 한 건물에 대한 이스라엘의 공습으로 알카삼 여단 사령관 나페즈 사비를 포함한 팔레스타인인 6명과 어린이 2명이 사망하고 9명이 부상을 입었습니다. Sabih는 전쟁이 시작된 이후 암살된 다섯 번째 Al-Qassam 여단 사령관입니다."
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades' commander to be assassinated since the start of the war.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
-     }
-    ],
-    "ko": "가자지구의 한 건물에 대한 이스라엘의 공습으로 나페즈 사비와 어린이 2명을 포함해 팔레스타인인 6명이 사망하고 9명이 부상을 입었습니다. Sabih는 전쟁이 시작된 이후 암살된 다섯 번째 알-카삼 여단의 사령관입니다."
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-    "ko": "이스라엘군, 가자지구 공습으로 하마스 무장단체 수장 사살",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
      }
     ]
    }
@@ -1009,6 +1009,17 @@
   ],
   "darfur": [
    {
+    "date": "2026-12-11",
+    "text": "Sudanese find refuge in Chad again as war upturns West Darfur",
+    "ko": "서부 다르푸르 전쟁으로 인해 수단인들이 다시 차드에서 피난처를 찾았습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-08",
     "text": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
     "ko": "RSF 남코르도판 공습으로 민간인 14명 사망, 수천명 피난",
@@ -1073,31 +1084,20 @@
       "u": "https://www.aljazeera.com/news/2026/10/29/strikes-on-darfur-market-in-sudan-kill-more-than-100-rights-group-says?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-10-27",
-    "text": "Sudan: One year after the fall of El-Fasher",
-    "ko": "수단: El-Fasher가 함락된 지 1년 후",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261027-sudan-one-year-after-the-fall-of-el-fasher"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-27",
-    "text": "Chad hosts hundreds of thousands of Sudanese refugees as regional humanitarian crisis extends",
-    "ko": "지역적 인도주의적 위기가 확대됨에 따라 차드는 수십만 명의 수단 난민을 수용하고 있습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261027-chad-hosts-hundreds-of-thousands-of-sudanese-refugees-as-regional-humanitarian-crisis-extends"
-     }
-    ]
    }
   ],
   "myanmar": [
+   {
+    "date": "2026-12-11",
+    "text": "Myanmar genocide ruling exposes limits of international law",
+    "ko": "미얀마 대량 학살 판결은 국제법의 한계를 드러낸다",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
    {
     "date": "2026-12-09",
     "text": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
@@ -1218,20 +1218,42 @@
       "u": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Myanmar air raids kill at least 70 civilians, including children",
-    "ko": "미얀마 공습으로 어린이 포함 민간인 최소 70명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
-     }
-    ]
    }
   ],
   "haiti": [
+   {
+    "date": "2026-12-11",
+    "text": "Fight against Haitian gangs causes hundreds to flee their homes",
+    "ko": "아이티 갱단과의 싸움으로 수백 명이 고향을 떠나다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+    "ko": "세계 뉴스 요약: 아이티에서 폭력이 증가하고 X, 전 세계 의료비 지출 불평등 세 자릿수, UN 인권 전문가가 공격을 받고 있음",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168993"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+    "ko": "무장 갱단과의 전투로 아이티 지역이 포위당했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-09",
     "text": "Haiti gang violence drives families from their homes in Carrefour",
@@ -1330,39 +1352,6 @@
       "u": "https://www.aljazeera.com/news/2026/11/20/two-salvadoran-soldiers-killed-in-haiti-while-handling-explosives?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Two Salvadoran soldiers killed in Haiti while handling explosives",
-    "ko": "아이티에서 폭발물 취급 중 엘살바도르 군인 2명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/20/two-salvadoran-soldiers-killed-in-haiti-while-handling-explosives?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Haiti police say 34 gang members killed in capital raid",
-    "ko": "아이티 경찰, 수도 습격으로 갱단원 34명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/20/haiti-police-say-34-gang-members-killed-in-capital-raid?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-19",
-    "text": "The Haitian National Police say that 34 alleged gang members were killed during an operation in Port-au-Prince, in an area under the influence of the Viv Ansanm alliance, with the assistance of the Haitian government task force involving Erik Prince's private security contractors.",
-    "sources": [
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/americas/police-operation-haiti-leaves-least-34-alleged-gang-members-dead-2026-11-19/"
-     }
-    ],
-    "ko": "아이티 경찰은 비브 안산(Viv Ansanm) 동맹의 영향을 받는 지역인 포르토프랭스에서 에릭 프린스(Erik Prince)의 민간 보안 계약자들이 참여하는 아이티 정부 태스크포스의 지원을 받아 작전을 수행하는 동안 갱단원 34명이 사망했다고 밝혔습니다."
    }
   ],
   "nigeria": [
@@ -1501,6 +1490,17 @@
   ],
   "ethiopia": [
    {
+    "date": "2026-12-11",
+    "text": "HRW urges probe into alleged war crimes in Tigray",
+    "ko": "HRW, 티그레이 전쟁 범죄 혐의에 대한 조사 촉구",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray"
+     }
+    ]
+   },
+   {
     "date": "2026-12-10",
     "text": "Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions",
     "ko": "에티오피아 티그라이(Tigray)와 암하라(Amhara) 지역의 내전은 수그러들 기미가 보이지 않습니다.",
@@ -1620,17 +1620,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/11/14/ethiopia-blames-egypt-eritrea-for-tigray-attacks?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-14",
-    "text": "Inside Ethiopia's war: Rare access to a hospital treating victims of renewed fighting",
-    "ko": "에티오피아 전쟁 속: 다시 전쟁의 희생자들을 치료하는 병원에 대한 접근이 거의 불가능함",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/inside-ethiopia-s-war-rare-access-to-a-hospital-treating-victims-of-renewed-fighting"
-     }
-    ]
    }
   ],
   "sahel": [
@@ -1713,6 +1702,17 @@
    }
   ],
   "lebanon": [
+   {
+    "date": "2026-12-11",
+    "text": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+    "ko": "친헤즈볼라 시위가 열흘째 접어들자 레바논군이 불꽃을 발사했다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
@@ -1833,20 +1833,20 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-    "ko": "헤즈볼라 지지자들, 레바논 시위 계속되자 도로 막고 타이어 불태워",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
-     }
-    ]
    }
   ],
   "rohingya": [
+   {
+    "date": "2026-12-11",
+    "text": "Myanmar genocide ruling exposes limits of international law",
+    "ko": "미얀마 대량 학살 판결은 국제법의 한계를 드러낸다",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
    {
     "date": "2026-12-09",
     "text": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
@@ -1971,20 +1971,20 @@
       "u": "https://www.france24.com/en/asia-pacific/20261123-14-countries-acknowledge-icj-ruling-of-genocide-against-rohingya"
      }
     ]
-   },
-   {
-    "date": "2026-11-21",
-    "text": "When you see smoke, run: Rohingya who escaped Myanmar’s genocide tell their stories",
-    "ko": "연기 보면 달려라: 미얀마 학살을 피해 탈출한 로힝야족의 이야기",
-    "sources": [
-     {
-      "t": "The Guardian",
-      "u": "https://www.theguardian.com/world/2026/nov/21/rohingya-who-escaped-myanmars-genocide-tell-their-stories"
-     }
-    ]
    }
   ],
   "somalia": [
+   {
+    "date": "2026-12-12",
+    "text": "Somali military helicopter crash kills 13",
+    "ko": "소말리아군 헬기 추락, 13명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "What’s the impact of renewed violence in Somalia?",
@@ -2105,20 +2105,20 @@
       "u": "https://www.bbc.co.uk/news/articles/ck62y23z58yeo?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-25",
-    "text": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-    "ko": "소말리아: 바이도아(Baidoa)에서는 기근 위험이 감소하지만 수백만 명이 여전히 굶주리고 있습니다.",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/11/1168874"
-     }
-    ]
    }
   ],
   "syria": [
+   {
+    "date": "2026-12-11",
+    "text": "Security Council LIVE: Syria’s fragile progress",
+    "ko": "안보리 라이브: 시리아의 취약한 진전",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168990"
+     }
+    ]
+   },
    {
     "date": "2026-12-09",
     "text": "Syrians celebrate the anniversary of the fall of a dictator",
@@ -2239,20 +2239,20 @@
       "u": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-03",
-    "text": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
-    "ko": "프랑스, 2013년 시리아 화학무기 공격 관련 전쟁범죄 담당 전 아사드 고문 보유",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks"
-     }
-    ]
    }
   ],
   "colombia": [
+   {
+    "date": "2026-12-11",
+    "text": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+    "ko": "콜롬비아 대통령, 갱단 캠프 파업으로 FARC 반군 20명 사망 발표",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "Colombian president says his helicopter was targeted in drone attack that killed woman",
@@ -2373,17 +2373,6 @@
      }
     ],
     "ko": "초코주 콘도토 경찰서에 대한 드론 공격으로 경찰관 1명이 사망하고 2명이 부상해 지난주 도시 지역에서 두 번째 드론 공격이 발생했다."
-   },
-   {
-    "date": "2026-11-26",
-    "text": "How a teen’s death raises questions about Colombia’s security crackdown",
-    "ko": "십대의 죽음이 콜롬비아의 보안 단속에 대한 의문을 제기하는 방법",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown?traffic_source=rss"
-     }
-    ]
    }
   ],
   "niger": [
@@ -2439,17 +2428,6 @@
      {
       "t": "UN News",
       "u": "https://news.un.org/feed/view/en/story/2026/11/1168779"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-27",
-    "text": "Algeria to deploy army units to Niger to protect economic interests",
-    "ko": "알제리, 경제적 이익 보호 위해 니제르에 군대 배치",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261027-algeria-deploys-army-units-to-niger-to-protect-economic-interests"
      }
     ]
    }
@@ -2529,17 +2507,6 @@
      {
       "t": "UN News",
       "u": "https://news.un.org/feed/view/en/story/2026/11/1168774"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-27",
-    "text": "Co-ordinated cattle raids kill at least 72 people in South Sudan",
-    "ko": "남수단에서 소떼 습격으로 최소 72명 사망",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cr3wvl9qz3v2o?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -3191,13 +3158,13 @@
  "tallies": {
   "ukraine": {
    "cum": "369,028–827,000+",
-   "cur": "53,367",
+   "cur": "55,092",
    "year": "2026",
    "page": "Russo-Ukrainian war"
   },
   "sudan": {
    "cum": "1,521,000+",
-   "cur": "13,730",
+   "cur": "14,072",
    "year": "2026",
    "page": "Sudanese Civil War"
   },
@@ -3209,61 +3176,61 @@
   },
   "yemen": {
    "cum": "385,000+",
-   "cur": "12,893",
+   "cur": "13,276",
    "year": "2026",
    "page": "Yemeni civil war (2014–present)"
   },
   "myanmar": {
    "cum": "214,000+",
-   "cur": "10,138",
+   "cur": "10,316",
    "year": "2026",
    "page": "Myanmar conflict"
   },
   "drc": {
    "cum": "219,700+",
-   "cur": "4,338",
+   "cur": "4,417",
    "year": "2026",
    "page": "Congolese Civil War (disambiguation)"
   },
   "afpak": {
    "cum": "380,000–2,805,000+",
-   "cur": "6,344",
+   "cur": "6,418",
    "year": "2026",
    "page": "Afghan conflict"
   },
   "ethiopia": {
    "cum": "500,000–616,300+",
-   "cur": "7,125",
+   "cur": "7,183",
    "year": "2026",
    "page": "Ethiopian civil war (disambiguation)"
   },
   "sahel": {
    "cum": "488,500+",
-   "cur": "22,506",
+   "cur": "22,974",
    "year": "2026",
    "page": "War in the Sahel"
   },
   "gaza": {
    "cum": "254,000–263,000+",
-   "cur": "12,073",
+   "cur": "12,087",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "lebanon": {
    "cum": "254,000–263,000+",
-   "cur": "12,073",
+   "cur": "12,087",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "haiti": {
    "cum": "26,300+",
-   "cur": "3,252",
+   "cur": "3,362",
    "year": "2026",
-   "page": "Haitian crisis (2018–present)"
+   "page": "Haitian crisis"
   },
   "somalia": {
    "cum": "376,200–1,000,000+",
-   "cur": "7,275",
+   "cur": "7,436",
    "year": "2026",
    "page": "Somali Civil War"
   },
@@ -3275,49 +3242,49 @@
   },
   "syria": {
    "cum": "664,800+",
-   "cur": "1,860",
+   "cur": "1,881",
    "year": "2026",
    "page": "Aftermath of the Syrian civil war"
   },
   "westbank": {
    "cum": "254,000–263,000+",
-   "cur": "12,073",
+   "cur": "12,087",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "mexico": {
    "cum": "358,000–417,000",
-   "cur": "6,881",
+   "cur": "6,979",
    "year": "2026",
    "page": "Mexican drug war"
   },
   "colombia": {
    "cum": "460,300+",
-   "cur": "1,956",
+   "cur": "1,891",
    "year": "2026",
    "page": "Colombian conflict"
   },
   "mozambique": {
    "cum": "7,800+",
-   "cur": "563",
+   "cur": "603",
    "year": "2026",
    "page": "Insurgency in Cabo Delgado"
   },
   "southsudan": {
    "cum": "1,521,000+",
-   "cur": "13,730",
+   "cur": "14,072",
    "year": "2026",
    "page": "Sudanese Civil War"
   },
   "cameroon": {
    "cum": "11,000+",
-   "cur": "1,783",
+   "cur": "1,810",
    "year": "2026",
    "page": "Cameroonian Civil War (disambiguation)"
   },
   "balochistan": {
    "cum": "23,100+",
-   "cur": "2,028",
+   "cur": "2,184",
    "year": "2026",
    "page": "Terrorism in Pakistan"
   },
