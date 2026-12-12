@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-12T06:03:52.183Z",
+ "updated": "2026-12-12T21:58:03.381Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 8
+   "n": 12
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -15,26 +15,413 @@
   },
   "DW": {
    "ok": true,
-   "n": 2
+   "n": 4
   },
   "France 24": {
    "ok": true,
-   "n": 9
+   "n": 12
   },
   "UN News": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "NPR": {
    "ok": true,
-   "n": 1
+   "n": 2
   }
  },
  "items": [
   {
+   "id": "e13ecdf87029",
+   "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "ko": "세르비아 폭발물 공장에서 폭발이 발생해 11명이 사망하고 1,700명 이상이 부상당했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T21:08:28.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "a8ce0bacc6cb",
+   "t": "Italian police fire water cannon as clashes erupt at Rome protest",
+   "ko": "로마 시위에서 충돌이 일어나자 이탈리아 경찰이 물대포를 발사합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+   "at": "2026-12-12T20:55:33.000Z",
+   "ev": [],
+   "cc": [
+    "Italy"
+   ]
+  },
+  {
+   "id": "669864158980",
+   "t": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+   "ko": "가자지구에서 모로코는 이스라엘과의 관계와 팔레스타인 지원의 균형을 맞췄습니다.",
+   "src": "DW",
+   "u": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-12T20:46:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Morocco",
+    "Israel"
+   ]
+  },
+  {
+   "id": "125019e4d655",
+   "t": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+   "ko": "트럼프 “푸틴, 우크라이나 전쟁 격화 중단할 것”…젤렌스키에 모스크바로 회담 촉구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+   "at": "2026-12-12T20:45:50.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States",
+    "Russia"
+   ]
+  },
+  {
+   "id": "07cd422edd3e",
+   "t": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+   "ko": "애도하는 Jacky Liang, 아시아계 뉴요커들은 정의가 무엇을 의미하는지 고심하고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+   "at": "2026-12-12T20:28:26.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "992fd2b4cec3",
+   "t": "Paris protesters demand French news channel CNews be taken off air",
+   "ko": "파리 시위대, 프랑스 뉴스 채널 CNews 방송 중단 요구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
+   "at": "2026-12-12T19:40:31.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "1fb88cff184e",
+   "t": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "ko": "세르비아 폭발 생존자들은 집이 흔들리는 비명과 폭발 소리에 잠에서 깨어났다고 설명합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T19:36:43.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "0506d9aadf89",
+   "t": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+   "ko": "'거의 종말론적인 장면': 세르비아 폭발 현장의 BBC 기자",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T17:59:21.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "52daaa19838b",
+   "t": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+   "ko": "판사, 뉴욕 지하철 테러 사건 용의자 15세 소녀 구금",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss",
+   "at": "2026-12-12T17:56:52.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "18d701b1714e",
+   "t": "Serbia: Massive blasts at explosives factory, hundreds wounded",
+   "ko": "세르비아: 폭발물 공장에서 대규모 폭발, 수백명 부상",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded",
+   "at": "2026-12-12T17:39:10.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "424a5109dd6c",
+   "t": "Myanmar nationals returned from Malaysia despite risks of persecution",
+   "ko": "박해의 위험에도 불구하고 말레이시아에서 돌아온 미얀마 국민",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
+   "at": "2026-12-12T16:58:54.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar",
+    "Malaysia"
+   ]
+  },
+  {
+   "id": "05f643949492",
+   "t": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+   "ko": "예멘 아덴 해안경비대 본부 드론 공격으로 4명 사망: 당국",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+   "at": "2026-12-12T16:27:37.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "efc2eab4f11c",
+   "t": "Serbia factory blast: What we know about the disaster and its implications",
+   "ko": "세르비아 공장 폭발: 재난과 그 영향에 대해 우리가 알고 있는 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+   "at": "2026-12-12T16:09:54.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "1c2d241ef018",
+   "t": "Several killed in Serbia explosions",
+   "ko": "세르비아 폭발로 여러 명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
+   "at": "2026-12-12T15:28:31.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "9162caa6466f",
+   "t": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+   "ko": "헤즈볼라와 레바논 정부 사이의 긴장이 고조되는 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
+   "at": "2026-12-12T15:05:46.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "257ae1b49f14",
+   "t": "Houthis say 55 killed in prison strike",
+   "ko": "후티 반군, 교도소 파업으로 55명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
+   "at": "2026-12-12T15:01:57.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "41e119d095a4",
+   "t": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+   "ko": "가자지구 의료진, 이스라엘 공습으로 숨진 산모의 자궁에서 아기 구출",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+   "at": "2026-12-12T14:45:27.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "fbe95150dab6",
+   "t": "Deadly blast hits Serbian factory, injuring hundreds of people",
+   "ko": "세르비아 공장에서 치명적인 폭발이 일어나 수백 명이 부상당했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
+   "at": "2026-12-12T14:28:02.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "aa10e84e6671",
+   "t": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "ko": "밀워키 모스크서 '무슬림 공동체 표적 공격'으로 1명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T14:21:38.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "5a38b4913f3e",
+   "t": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+   "ko": "인도와 캐나다, 2023년 살해와 외교적 갈등 이후 관계 재건 모색",
+   "src": "DW",
+   "u": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-12T14:06:00.000Z",
+   "ev": [],
+   "cc": [
+    "India",
+    "Canada"
+   ]
+  },
+  {
+   "id": "3ffd7c1a2ef4",
+   "t": "What we know: The Serbian factory blast devastating an entire town",
+   "ko": "우리가 알고 있는 것: 마을 전체를 파괴한 세르비아 공장 폭발",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
+   "at": "2026-12-12T13:57:56.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "11fa03b33c97",
+   "t": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "ko": "가자지구 의사들, 이스라엘 공습으로 사망한 엄마에게서 태어난 아기 구출",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T12:44:39.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "0c6ebfd92e0c",
+   "t": "Bringing war-torn Gaza’s historic Firas Market back to life",
+   "ko": "전쟁으로 피폐해진 가자지구의 역사적인 피라스 시장을 되살리세요",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+   "at": "2026-12-12T12:00:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "2c24a87895a6",
+   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "ko": "'재앙이다': 순간 폭발로 세르비아 폭발물 공장이 찢어졌다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T11:33:13.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "cd883a71f068",
+   "t": "Putin agrees to holiday ceasefire",
+   "ko": "푸틴, '휴전' 합의",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+   "at": "2026-12-12T09:21:34.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "France"
+   ]
+  },
+  {
+   "id": "3e1f12fe6d9e",
+   "t": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+   "ko": "세르비아 폭발물 공장에서 대형 폭발이 발생해 최소 11명이 사망하고 1,700명 이상이 부상당했습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "at": "2026-12-12T09:18:01.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "12d147fe2e70",
+   "t": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+   "ko": "세르비아 폭발물 공장에서 엄청난 폭발이 발생해 수백 명이 사망하고 부상을 입었습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "at": "2026-12-12T08:36:07.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "88f50e94ead3",
+   "t": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
+   "ko": "편히 쉬세요, 펀치: 일본은 사랑하는 아기 원숭이에게 눈물을 흘리며 작별을 고합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
+   "at": "2026-12-12T07:45:29.000Z",
+   "ev": [],
+   "cc": [
+    "Japan"
+   ]
+  },
+  {
+   "id": "342fe266116d",
+   "t": "Massive blast at Serbian explosives factory kills at least 11, injuring over 1,700",
+   "ko": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 최소 11명이 사망하고 1,700명 이상이 부상당했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+   "at": "2026-12-12T07:26:13.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "e8b5b48c6257",
+   "t": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "ko": "우크라이나와 러시아는 트럼프가 지원하는 크리스마스와 신년 휴전을 지지한다는 신호를 보냈습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T06:02:14.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
    "id": "a5e9440eba77",
    "t": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-   "ko": null,
+   "ko": "UN 요구에도 불구하고 이스라엘이 UNRWA 학교 폐쇄를 계속하는 이유",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
    "at": "2026-12-12T04:48:51.000Z",
@@ -46,7 +433,7 @@
   {
    "id": "ae3f0d9ec9f2",
    "t": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
-   "ko": null,
+   "ko": "밀워키 모스크 공격: 총잡이로 의심되는 피해자에 대해 우리가 알고 있는 것",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
    "at": "2026-12-12T03:41:25.000Z",
@@ -56,7 +443,7 @@
   {
    "id": "fec82f8e078f",
    "t": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-   "ko": null,
+   "ko": "미국 상원, 크리스마스 셧다운을 막기 위해 임시 자금 법안 통과",
    "src": "France 24",
    "u": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
    "at": "2026-12-12T02:07:26.000Z",
@@ -71,7 +458,7 @@
   {
    "id": "301c2edd47d3",
    "t": "Eyewitness recounts surviving the Milwaukee mosque shooting",
-   "ko": null,
+   "ko": "목격자, 밀워키 모스크 총격 사건에서 살아남았다",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
    "at": "2026-12-12T01:35:57.000Z",
@@ -79,19 +466,19 @@
    "cc": []
   },
   {
-   "id": "aa10e84e6671",
-   "t": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "ko": null,
+   "id": "2cce0e7c573f",
+   "t": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+   "ko": "남편을 살해한 여성이 딸을 사칭해 감옥에서 탈출했다. 그리고 그녀는 사라졌다",
    "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-12T01:25:30.000Z",
+   "u": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-12T00:32:35.000Z",
    "ev": [],
    "cc": []
   },
   {
    "id": "3536e2f26aa3",
    "t": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-   "ko": null,
+   "ko": "경찰: 밀워키가 '무슬림 공동체를 겨냥한 공격'을 가했다",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
    "at": "2026-12-12T00:12:08.000Z",
@@ -101,7 +488,7 @@
   {
    "id": "5b418581e5a2",
    "t": "Somali military helicopter crash kills 13",
-   "ko": null,
+   "ko": "소말리아군 헬기 추락, 13명 사망",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
    "at": "2026-12-12T00:00:40.000Z",
@@ -115,7 +502,7 @@
   {
    "id": "9740d2ec2de2",
    "t": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-   "ko": null,
+   "ko": "이란 전쟁 생방송: 예멘의 전투가 격화되면서 후티 미사일이 리야드를 표적으로 삼았습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
    "at": "2026-12-12T00:00:00.000Z",
@@ -131,7 +518,7 @@
   {
    "id": "53f8e70e6037",
    "t": "Why some Sikhs say Modi isn’t welcome in Canada",
-   "ko": null,
+   "ko": "일부 시크교도들이 Modi가 캐나다에서 환영받지 못한다고 말하는 이유",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
    "at": "2026-12-11T23:49:15.000Z",
@@ -141,9 +528,19 @@
    ]
   },
   {
+   "id": "f644a151c1a2",
+   "t": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+   "ko": "스트레이 키즈는 K팝 활동 9년차, 모두 30세 미만임에도 불구하고 정말 늙었다고 느낀다고 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T23:09:01.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
    "id": "8367f88104ad",
    "t": "At least one killed in shooting at Milwaukee Islamic centre",
-   "ko": null,
+   "ko": "밀워키 이슬람 센터에서 총격 사건이 발생해 최소 1명이 사망했습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
    "at": "2026-12-11T23:04:02.000Z",
@@ -153,7 +550,7 @@
   {
    "id": "ca9a7cd206d4",
    "t": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "ko": null,
+   "ko": "젤렌스키, 우크라이나에서 버스 공격으로 29명 사망한 러시아의 '미친' 공격 규탄",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-11T22:21:56.000Z",
@@ -166,24 +563,9 @@
    ]
   },
   {
-   "id": "e8b5b48c6257",
-   "t": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "ko": null,
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-11T22:08:16.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
    "id": "4b3c601fdb37",
    "t": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-   "ko": null,
+   "ko": "캐나다 Modi 집회 밖에서 시크교 시위자들은 책임을 요구합니다",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
    "at": "2026-12-11T21:57:05.000Z",
@@ -195,7 +577,7 @@
   {
    "id": "5e3623f69890",
    "t": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
-   "ko": null,
+   "ko": "젤렌스키 \"휴전 휴전 제안은 '지속적인 평화 협상' 기회\"",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
    "at": "2026-12-11T21:50:24.000Z",
@@ -210,7 +592,7 @@
   {
    "id": "a567b741461a",
    "t": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-   "ko": null,
+   "ko": "푸틴과 젤렌스키는 러시아-우크라이나 휴일 휴전 제안을 지지한다",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
    "at": "2026-12-11T21:26:44.000Z",
@@ -224,7 +606,7 @@
   {
    "id": "47e0046b73ad",
    "t": "HRW urges probe into alleged war crimes in Tigray",
-   "ko": null,
+   "ko": "HRW, 티그레이 전쟁 범죄 혐의에 대한 조사 촉구",
    "src": "France 24",
    "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
    "at": "2026-12-11T21:21:54.000Z",
@@ -240,7 +622,7 @@
   {
    "id": "422af2bc81d1",
    "t": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-   "ko": null,
+   "ko": "러시아, 우크라이나 자포리지아에서 버스 공격으로 20명 사망",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
    "at": "2026-12-11T21:15:44.000Z",
@@ -255,7 +637,7 @@
   {
    "id": "b4e7ffbbaa78",
    "t": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-   "ko": null,
+   "ko": "맘다니는 네타냐후의 퇴진을 환영하고 가자지구 학살 종식을 촉구",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
    "at": "2026-12-11T21:11:36.000Z",
@@ -270,7 +652,7 @@
   {
    "id": "77ea05f939a8",
    "t": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
-   "ko": null,
+   "ko": "밀워키 이슬람 센터에서 총격 용의자 포함 2명이 사망한 것으로 알려졌습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
    "at": "2026-12-11T20:37:07.000Z",
@@ -280,7 +662,7 @@
   {
    "id": "82a40b9d9f54",
    "t": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
-   "ko": null,
+   "ko": "밀워키 이슬람 센터에서 총격 사건으로 총격범 등 2명 사망",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
    "at": "2026-12-11T20:32:00.000Z",
@@ -302,7 +684,7 @@
   {
    "id": "f63238c89e42",
    "t": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
-   "ko": null,
+   "ko": "이스라엘 아이젠코트, 군대 증강 약속, 취임 첫날 네타냐후 만나",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
    "at": "2026-12-11T18:02:58.000Z",
@@ -314,7 +696,7 @@
   {
    "id": "5c56f948f64e",
    "t": "South Africa: Fate of refugees hangs in balance",
-   "ko": null,
+   "ko": "남아프리카공화국: 난민의 운명이 위태로워요",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance",
    "at": "2026-12-11T17:11:08.000Z",
@@ -326,7 +708,7 @@
   {
    "id": "3eda7ba6eec6",
    "t": "'Life and death moment': International Criminal Court faces growing threats",
-   "ko": null,
+   "ko": "'생사의 순간': 국제형사재판소는 점점 커지는 위협에 직면해 있습니다",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats",
    "at": "2026-12-11T17:02:11.000Z",
@@ -339,7 +721,7 @@
   {
    "id": "75006ef0bea7",
    "t": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-   "ko": null,
+   "ko": "우크라이나 전쟁: 러시아의 자포리자(Zaporizhzhia) 버스에 대한 '미친, 잔혹한' 공격으로 최소 25명 사망",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
    "at": "2026-12-11T16:56:22.000Z",
@@ -354,7 +736,7 @@
   {
    "id": "a3b6fbcf9fb4",
    "t": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "ko": null,
+   "ko": "우크라이나 군 수뇌부가 사망한 키예프 차량폭탄 공격 현장",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-11T16:43:48.000Z",
@@ -368,7 +750,7 @@
   {
    "id": "621892202b3e",
    "t": "Fight against Haitian gangs causes hundreds to flee their homes",
-   "ko": null,
+   "ko": "아이티 갱단과의 싸움으로 수백 명이 고향을 떠나다",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes",
    "at": "2026-12-11T15:36:19.000Z",
@@ -382,7 +764,7 @@
   {
    "id": "629a5c391ff7",
    "t": "How strong is Hamas in Gaza after years of war?",
-   "ko": null,
+   "ko": "수년간의 전쟁 이후 가자 지구의 하마스는 얼마나 강해졌습니까?",
    "src": "DW",
    "u": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-11T13:57:00.000Z",
@@ -396,7 +778,7 @@
   {
    "id": "3b3ac84e36e5",
    "t": "Myanmar genocide ruling exposes limits of international law",
-   "ko": null,
+   "ko": "미얀마 대량 학살 판결은 국제법의 한계를 드러낸다",
    "src": "DW",
    "u": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-11T13:37:00.000Z",
@@ -411,7 +793,7 @@
   {
    "id": "36e953dfad6b",
    "t": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-   "ko": null,
+   "ko": "아이젠코트가 이스라엘의 새 총리가 됩니다. 그리고 다이앤 렘(Diane Rehm)이 의사 조력 죽음을 원하는 이유",
    "src": "NPR",
    "u": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
    "at": "2026-12-11T12:14:30.000Z",
@@ -423,7 +805,7 @@
   {
    "id": "bfb29d3d6045",
    "t": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-   "ko": null,
+   "ko": "'세상은 바뀔 수 있다': 유니세프가 80주년을 맞아 어린이들이 중심 무대에 섰습니다.",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168992",
    "at": "2026-12-11T12:00:00.000Z",
@@ -433,7 +815,7 @@
   {
    "id": "80ba893bfda8",
    "t": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
-   "ko": null,
+   "ko": "세계 뉴스 요약: 아이티에서 폭력이 증가하고 X, 전 세계 의료비 지출 불평등 세 자릿수, UN 인권 전문가가 공격을 받고 있음",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168993",
    "at": "2026-12-11T12:00:00.000Z",
@@ -447,7 +829,7 @@
   {
    "id": "7cb75d14ab51",
    "t": "Security Council LIVE: Syria’s fragile progress",
-   "ko": null,
+   "ko": "안보리 라이브: 시리아의 취약한 진전",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168990",
    "at": "2026-12-11T12:00:00.000Z",
@@ -461,7 +843,7 @@
   {
    "id": "4bb6754c5269",
    "t": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-   "ko": null,
+   "ko": "안보리 라이브: 중앙아프리카를 혼란에 빠뜨린 무장 폭력",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168985",
    "at": "2026-12-11T12:00:00.000Z",
@@ -471,7 +853,7 @@
   {
    "id": "f93a781746e1",
    "t": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-   "ko": null,
+   "ko": "우크라이나: 사상자 급증에 WHO, 외상 키트 제공",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168984",
    "at": "2026-12-11T12:00:00.000Z",
@@ -739,399 +1121,6 @@
     "Palestine",
     "United States",
     "Israel"
-   ]
-  },
-  {
-   "id": "d3ccf511cc7a",
-   "t": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-   "ko": "네타냐후는 가디 아이젠코트가 신임투표에서 승리한 후 이스라엘 총리직에서 축출되었습니다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T21:51:00.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "2d7d4423d72f",
-   "t": "Sudan's RSF chief says three-and-a-half-year war isn't his fault",
-   "ko": "수단 RSF 국장은 3년 반 동안의 전쟁은 자신의 잘못이 아니라고 말했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
-   "at": "2026-12-10T21:46:58.000Z",
-   "ev": [
-    "ukraine",
-    "sudan"
-   ],
-   "cc": [
-    "Sudan",
-    "South Africa",
-    "United States"
-   ]
-  },
-  {
-   "id": "b9b7883beb50",
-   "t": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
-   "ko": "'푸틴 대통령, 국내 재정·정치·사회·경제적 압박이 커지고 있다'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
-   "at": "2026-12-10T21:33:10.000Z",
-   "ev": [],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "1ca49d9a9b24",
-   "t": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-   "ko": "미국은 이스라엘의 지속적인 침공에도 불구하고 레바논에 대한 임시 법적 지위를 종료합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
-   "at": "2026-12-10T21:23:28.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "United States",
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "e009c9f56e8d",
-   "t": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-   "ko": "가디 아이젠코트, 이스라엘 새 총리 후보로 선출",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-   "at": "2026-12-10T21:08:34.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "daf078534ae1",
-   "t": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-   "ko": "FRANCE 24는 엘론 머스크의 스타링크가 이란군 손에서 발견됐다고 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
-   "at": "2026-12-10T20:40:32.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "489ae4dec812",
-   "t": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "ko": "네타냐후 후임으로 가디 아이젠코트가 이스라엘의 새 총리가 됨",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-   "at": "2026-12-10T20:21:38.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "52d91806a310",
-   "t": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "ko": "나이지리아 학교 급습, 무장괴한이 교사 살해하고 학생 납치",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T20:21:05.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "45547830d93a",
-   "t": "Women in Yemen face growing hardship as war rages on",
-   "ko": "전쟁이 격화되면서 예멘 여성들은 점점 더 큰 어려움에 직면해 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-   "at": "2026-12-10T20:12:28.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "2532b008f6f7",
-   "t": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
-   "ko": "트럼프, 뉴욕 지하철 중국인 이민자 살해 사건 시진핑과 통화",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
-   "at": "2026-12-10T20:01:57.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "United States"
-   ]
-  },
-  {
-   "id": "972c1aad1f69",
-   "t": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-   "ko": "이스라엘의 새로운 시대? 네타냐후 시대를 깨기 위한 아이젠코트의 시도",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
-   "at": "2026-12-10T19:50:36.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "491f1c6732e1",
-   "t": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
-   "ko": "사담 후세인의 고향 주민들이 오랜 이라크 망명 생활을 마치고 고국으로 돌아왔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
-   "at": "2026-12-10T19:42:15.000Z",
-   "ev": [],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "1c1e50ae857a",
-   "t": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "ko": "우크라이나, 러시아 타간로크 공습으로 14명 사망 당국 발표",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T19:23:11.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "47df4b71ee9a",
-   "t": "What’s the impact of renewed violence in Somalia?",
-   "ko": "소말리아에서 다시 발생한 폭력 사태는 어떤 영향을 미치나요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
-   "at": "2026-12-10T19:03:48.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "Somalia"
-   ]
-  },
-  {
-   "id": "60c33146560d",
-   "t": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
-   "ko": "인도네시아에서 수백명의 파푸아인 시위, 독립 국민투표 요구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
-   "at": "2026-12-10T18:48:30.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "b2665d624f87",
-   "t": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
-   "ko": "작고 빠르며 저렴한: 러시아의 새로운 무기가 우크라이나에 점점 더 위협이 되는 이유",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine",
-   "at": "2026-12-10T17:45:29.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "7a3e84e76f26",
-   "t": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "ko": "뉴욕 시장 맘다니(Mamdani)가 지하철 테러 대응에 대해 사과했다고 지역사회 지도자들이 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T17:31:39.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "63f13379efde",
-   "t": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-   "ko": "아이젠코트는 네타냐후를 축출하기 위한 신임투표를 앞두고 크네세트에 연설합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
-   "at": "2026-12-10T17:09:07.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "dcb4d478e44f",
-   "t": "How much crime is there on the New York City subway?",
-   "ko": "뉴욕시 지하철에는 얼마나 많은 범죄가 있습니까?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T16:46:44.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "05724fb075d8",
-   "t": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
-   "ko": "인공 지능: 세계는 전쟁의 '새로운 시대'에 진입하고 있다고 마크롱은 말했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
-   "at": "2026-12-10T16:12:20.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "899851f5bd17",
-   "t": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-   "ko": "푸틴 대통령, 연말 기자회견에서 우크라이나 전쟁 종식 일정 제시 거부",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
-   "at": "2026-12-10T16:11:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "655083600a96",
-   "t": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
-   "ko": "유럽, 니제르, 말리, 부르키나파소와의 협력 재개 검토",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso",
-   "at": "2026-12-10T16:01:41.000Z",
-   "ev": [
-    "sahel",
-    "burkina",
-    "niger"
-   ],
-   "cc": [
-    "Niger",
-    "Mali",
-    "Burkina Faso"
-   ]
-  },
-  {
-   "id": "ed6698f4368a",
-   "t": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-   "ko": "푸틴 대통령, 연례 기자회견과 전화통화에서 우크라이나 전쟁에 대해 질문",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
-   "at": "2026-12-10T16:00:55.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "059381c5197f",
-   "t": "Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions",
-   "ko": "에티오피아 티그라이(Tigray)와 암하라(Amhara) 지역의 내전은 수그러들 기미가 보이지 않습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions",
-   "at": "2026-12-10T15:59:26.000Z",
-   "ev": [
-    "ethiopia"
-   ],
-   "cc": [
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "61bc91954d91",
-   "t": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-   "ko": "푸틴 대통령은 러시아인들이 전쟁이 언제 끝날지 묻는 가운데 우크라이나 동부 정복은 '불가피하다'고 말했다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T13:44:50.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "1abf92879265",
-   "t": "Nigeria demands justice after citizen is shot dead by South African police",
-   "ko": "나이지리아는 남아프리카 경찰의 총격으로 시민이 사망한 후 정의를 요구합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T12:14:04.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria",
-    "South Africa"
-   ]
-  },
-  {
-   "id": "6404e4102949",
-   "t": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-   "ko": "유엔 고문은 새로운 위험이 등장함에 따라 대량 학살 예방에 더 많은 투자가 필요하다고 경고합니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168982",
-   "at": "2026-12-10T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "6997c784aecd",
-   "t": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-   "ko": "남수단: 5개 주에서 기근 위험이 다가오면서 기록적인 870만 명이 심각한 기아에 직면해 있습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168980",
-   "at": "2026-12-10T12:00:00.000Z",
-   "ev": [
-    "southsudan"
-   ],
-   "cc": [
-    "South Sudan"
-   ]
-  },
-  {
-   "id": "7478f997a84c",
-   "t": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "ko": "콜롬비아 대통령은 자신의 헬리콥터가 여성을 살해한 드론 공격의 표적이 됐다고 말했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T06:07:39.000Z",
-   "ev": [
-    "colombia"
-   ],
-   "cc": [
-    "Colombia"
    ]
   }
  ]
