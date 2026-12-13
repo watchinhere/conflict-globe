@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "news": {
   "ukraine": [
+   {
+    "date": "2026-12-12",
+    "text": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+    "ko": "트럼프 “푸틴, 우크라이나 전쟁 격화 중단할 것”…젤렌스키에 모스크바로 회담 촉구",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Putin agrees to holiday ceasefire",
+    "ko": "푸틴, '휴전' 합의",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+    "ko": "라이브: 키예프 중심부에서 차량 폭발로 4명이 사망하고 러시아가 우크라이나 여러 지역을 공격했습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+     }
+    ]
+   },
    {
     "date": "2026-12-11",
     "text": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
@@ -98,39 +131,6 @@
      {
       "t": "BBC",
       "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-    "ko": "우크라이나: 사상자 급증에 WHO, 외상 키트 제공",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168984"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
-    "ko": "러시아, 우크라이나 전역 주요 기반 시설 공격으로 최소 16명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-    "ko": "드니프로에 대한 '매우 시끄러운' 탄도미사일 공격, 키예프 남부 다리 손상",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
      }
     ]
    }
@@ -272,6 +272,17 @@
   "iran": [
    {
     "date": "2026-12-12",
+    "text": "Houthis say 55 killed in prison strike",
+    "ko": "후티 반군, 교도소 파업으로 55명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
     "text": "US Senate passes stopgap funding bill to avert Christmas shutdown",
     "ko": "미국 상원, 크리스마스 셧다운을 막기 위해 임시 자금 법안 통과",
     "sources": [
@@ -390,20 +401,31 @@
       "u": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
      }
     ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-    "ko": "카타르는 이란의 LNG 운반선 공격 이후에도 중재할 수 있습니까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-12",
+    "text": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+    "ko": "예멘 아덴 해안경비대 본부 드론 공격으로 4명 사망: 당국",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Houthis say 55 killed in prison strike",
+    "ko": "후티 반군, 교도소 파업으로 55명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike"
+     }
+    ]
+   },
    {
     "date": "2026-12-12",
     "text": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
@@ -513,31 +535,64 @@
       "u": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
      }
     ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-    "ko": "후티 반군이 사우디아라비아의 상징인 킹덤 타워를 공격해 13명이 부상을 입었다고 보고됨",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
-    "ko": "리야드 킹덤타워에 대한 후티 공습으로 13명 부상, 현장 피해",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-12",
+    "text": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+     }
+    ],
+    "ko": "가자지구에서 이스라엘의 공격으로 알 마와시의 임산부와 남편, 칸 유니스, 자발리아의 여러 명을 포함해 최소 6명의 팔레스타인인이 사망했습니다."
+   },
+   {
+    "date": "2026-12-12",
+    "text": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+    "ko": "가자지구에서 모로코는 이스라엘과의 관계와 팔레스타인 지원의 균형을 맞췄습니다.",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+    "ko": "가자지구 의료진, 이스라엘 공습으로 숨진 산모의 자궁에서 아기 구출",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "ko": "가자지구 의사들, 이스라엘 공습으로 사망한 엄마에게서 태어난 아기 구출",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Bringing war-torn Gaza’s historic Firas Market back to life",
+    "ko": "전쟁으로 피폐해진 가자지구의 역사적인 피라스 시장을 되살리세요",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+     }
+    ]
+   },
    {
     "date": "2026-12-11",
     "text": "Israeli attacks kill eight people and injure 18 others in Gaza.",
@@ -612,61 +667,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-    "ko": "미 하원의원, 이스라엘 가자지구 전쟁을 '집단 학살'로 규정한 것을 철회",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Gaza’s people with disabilities fight Israel’s genocide through art",
-    "ko": "가자지구의 장애인들이 예술을 통해 이스라엘의 대량 학살에 맞서 싸우다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-    "ko": "노르웨이 FM: 이스라엘 정부는 가자 전쟁을 위한 '허용적인 환경'을 조성했습니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-    "ko": "전 세계가 인도주의법에 대한 '전면적인 공격'에 직면해 있다고 유엔 사무총장이 경고했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-    "ko": "세계 뉴스 요약: 가자지구의 폭우, 예멘의 기아 악화, 수단의 드론 공격",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168951"
      }
     ]
    }
@@ -1088,6 +1088,17 @@
   ],
   "myanmar": [
    {
+    "date": "2026-12-12",
+    "text": "Myanmar nationals returned from Malaysia despite risks of persecution",
+    "ko": "박해의 위험에도 불구하고 말레이시아에서 돌아온 미얀마 국민",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-11",
     "text": "Myanmar genocide ruling exposes limits of international law",
     "ko": "미얀마 대량 학살 판결은 국제법의 한계를 드러낸다",
@@ -1205,17 +1216,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-    "ko": "수백명의 미얀마 민족주의자들이 유엔 법원의 대량 학살 판결에 항의",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss"
      }
     ]
    }
@@ -1703,6 +1703,17 @@
   ],
   "lebanon": [
    {
+    "date": "2026-12-12",
+    "text": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+    "ko": "헤즈볼라와 레바논 정부 사이의 긴장이 고조되는 이유는 무엇입니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-11",
     "text": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
     "ko": "친헤즈볼라 시위가 열흘째 접어들자 레바논군이 불꽃을 발사했다.",
@@ -1820,17 +1831,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Lebanese army fires tear gas at Hezbollah supporters",
-    "ko": "레바논군, 헤즈볼라 지지자들에게 최루탄 발사",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss"
      }
     ]
    }
