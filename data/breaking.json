@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T01:20:39.398Z",
+ "updated": "2026-12-14T16:21:18.260Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 11
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 16
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,532 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 13
+   "n": 12
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "NPR": {
    "ok": true,
-   "n": 6
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "22a6fce6075a",
+   "t": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "ko": "이스라엘 새 내각, 2023년 10월 7일 공격에 대한 조사 승인",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T16:03:02.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "44c20f8a7a99",
+   "t": "Israel’s new prime minister announces October 7 investigation",
+   "ko": "이스라엘 새 총리, 10월 7일 조사 발표",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+   "at": "2026-12-14T16:02:31.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "5f259319c8b9",
+   "t": "At least 13 killed in armed attack in Colombia, president says",
+   "ko": "콜롬비아 무장공격으로 최소 13명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T15:59:13.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia"
+   ]
+  },
+  {
+   "id": "9ba97dd48ac4",
+   "t": "Several killed as five-storey building collapses in DR Congo",
+   "ko": "콩고민주공화국 5층 건물 붕괴로 다수 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+   "at": "2026-12-14T15:42:48.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
+   "id": "06531a0590ff",
+   "t": "New documentary highlights The Gambia's battle over FGM",
+   "ko": "새로운 다큐멘터리는 FGM을 둘러싼 감비아의 전투를 조명합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/perspective/20261214-new-documentary-highlights-the-gambia-s-battle-over-fgm",
+   "at": "2026-12-14T15:42:38.000Z",
+   "ev": [],
+   "cc": [
+    "Gambia"
+   ]
+  },
+  {
+   "id": "706d66852db4",
+   "t": "Russia agrees additional holiday pause in hostilities against Ukraine",
+   "ko": "러시아, 우크라이나에 대한 적대 행위의 추가 휴가 중단에 동의",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+   "at": "2026-12-14T15:31:27.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "a88c975ccca3",
+   "t": "Russia confirms three holiday ceasefires in Ukraine",
+   "ko": "러시아, 우크라이나 3차례 휴전 확정",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+   "at": "2026-12-14T15:12:51.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "eaf16938ef1a",
+   "t": "Serbia: Barić residents return to homes devastated by factory explosions",
+   "ko": "세르비아: 공장 폭발로 파괴된 바리치 주민들이 집으로 돌아왔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
+   "at": "2026-12-14T15:01:51.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "43429fcf77cb",
+   "t": "War in Ukraine: The underground battle inside abandoned gas pipelines",
+   "ko": "우크라이나 전쟁: 버려진 가스관 내부의 지하 전투",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
+   "at": "2026-12-14T14:52:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "5f6babf5f896",
+   "t": "Australia remembers Bondi shooting, vows to curb anti-Semitism",
+   "ko": "호주, 본다이 총격 사건 기억하고 반유대주의 억제하겠다고 다짐",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism",
+   "at": "2026-12-14T14:50:45.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "61bb4b3ae5bc",
+   "t": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
+   "ko": "밀워키 이후: 폭력적인 선언문을 검열하면 모방 공격을 막을 수 있는 이유",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss",
+   "at": "2026-12-14T14:18:48.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "0d6bc94b11ad",
+   "t": "Serbia blast is latest at a European arms factory: What’s going on?",
+   "ko": "세르비아의 최근 유럽 무기 공장 폭발 사건: 무슨 일이 일어나고 있는 걸까요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+   "at": "2026-12-14T14:16:43.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "9e4d7aa3576e",
+   "t": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+   "ko": "예루살렘 데일리: 이스라엘 새 정부, 10월 7일 테러 조사 예정",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
+   "at": "2026-12-14T14:11:49.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "e61e15aa0627",
+   "t": "Drone attack on Sudan’s capital Khartoum kills one",
+   "ko": "수단 수도 하르툼에 드론 공격, 1명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+   "at": "2026-12-14T14:02:18.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "0440a9b9cd5f",
+   "t": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
+   "ko": "인도의 최근 석탄 비극: 광부들이 계속 갇히는 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
+   "at": "2026-12-14T13:59:25.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "f791e1eb89c2",
+   "t": "Ruins smoulder in Serbian town, two days after blast",
+   "ko": "폭발 이틀 만에 세르비아 마을 유적에서 연기 피어오르다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+   "at": "2026-12-14T13:17:20.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "4ccdb49a6946",
+   "t": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "ko": "이스라엘 새 정부, 네타냐후와 결별하고 10월 7일 조사 시작",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "at": "2026-12-14T12:42:40.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "3ab69f70bd2d",
+   "t": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+   "ko": "러시아가 유럽을 상대로 하이브리드 전쟁을 강화할 가능성이 있다고 영국군 참모총장이 경고",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T12:36:25.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "United Kingdom",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "b9569778894f",
+   "t": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
+   "ko": "유럽연합(EU), 유럽 슈퍼마켓 냉동고 공격에 이란 사이버부대 제재",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+   "at": "2026-12-14T12:34:42.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "France"
+   ]
+  },
+  {
+   "id": "445b03659f31",
+   "t": "Players attack referee at a Uganda match over a decision dispute",
+   "ko": "우간다 경기에서 판정 분쟁으로 심판을 공격한 선수들",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+   "at": "2026-12-14T12:23:52.000Z",
+   "ev": [],
+   "cc": [
+    "Uganda"
+   ]
+  },
+  {
+   "id": "656bd5efa0d9",
+   "t": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+   "ko": "수단의 블루나일강에서 폭력사태가 심화되어 수천 명의 이재민 발생",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+   "at": "2026-12-14T12:00:00.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "07dbce725ba1",
+   "t": "Serbia: UN official calls for investigation after deadly blast",
+   "ko": "세르비아: 유엔 관리, 치명적인 폭발 이후 조사 촉구",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+   "at": "2026-12-14T12:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "6fae484ea933",
+   "t": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+   "ko": "레바논 판사, 베이루트 항구 폭발 관련 전 총리 등 수십명 소환",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+   "at": "2026-12-14T11:58:35.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "2f8f3c78c450",
+   "t": "Hospital struck in Taiz as fighting intensifies across Yemen",
+   "ko": "예멘 전역에서 전투가 격화되면서 타이즈 병원이 공격을 받았습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+   "at": "2026-12-14T11:48:32.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "d52fc95d9c69",
+   "t": "Israeli activist takes a stand against occupation by refusing army service",
+   "ko": "이스라엘 활동가, 군 복무 거부로 점령 반대 입장 표명",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
+   "at": "2026-12-14T11:43:37.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "dfd0cf52a373",
+   "t": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+   "ko": "Eisenkot, 10월 7일 보안 실패에 대한 이스라엘 조사 발표",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+   "at": "2026-12-14T11:27:56.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "2b742fae3608",
+   "t": "Israel's new government approves long-awaited October 7 inquiry",
+   "ko": "이스라엘 새 정부, 오랫동안 기다려온 10월 7일 조사 승인",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry",
+   "at": "2026-12-14T11:21:53.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "50347acfd374",
+   "t": "Iran says oil tankers hit naval mines in Strait of Hormuz",
+   "ko": "이란 \"유조선이 호르무즈 해협 기뢰 공격했다\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
+   "at": "2026-12-14T11:18:37.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "815415a781e7",
+   "t": "Israeli cabinet approves state inquiry into October 7 attack failures",
+   "ko": "이스라엘 내각, 10월 7일 공격 실패에 대한 국가 조사 승인",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+   "at": "2026-12-14T11:05:12.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "3182cbd1e111",
+   "t": "Suspicions of Russian sabotage: What caused the deadly Serbian factory blast?",
+   "ko": "러시아 파괴 행위 의혹: 치명적인 세르비아 공장 폭발의 원인은 무엇입니까?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast",
+   "at": "2026-12-14T11:05:10.000Z",
+   "ev": [],
+   "cc": [
+    "Russia",
+    "Serbia"
+   ]
+  },
+  {
+   "id": "0ca72054445e",
+   "t": "Six killed in military helicopter crash in Indonesia",
+   "ko": "인도네시아 군용헬기 추락해 6명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
+   "at": "2026-12-14T11:00:20.000Z",
+   "ev": [],
+   "cc": [
+    "Indonesia"
+   ]
+  },
+  {
+   "id": "ceeb5f99aa5e",
+   "t": "Why has Iran struck Kuwait’s airbase again?",
+   "ko": "이란이 쿠웨이트 공군기지를 또 공격한 이유는 무엇일까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+   "at": "2026-12-14T10:38:50.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Kuwait",
+    "United States"
+   ]
+  },
+  {
+   "id": "04c2a787451f",
+   "t": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+   "ko": "엔지니어들은 이스라엘의 가자 전쟁으로 피해를 입은 병원을 재건하기 위해 고군분투하고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
+   "at": "2026-12-14T10:31:36.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "48fc7bf0d334",
+   "t": "Burnham says he will call out Putin if he joins G20 via video",
+   "ko": "번햄은 푸틴이 영상을 통해 G20에 합류하면 그를 부를 것이라고 말했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T09:15:49.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "e32c28cd3e54",
+   "t": "Race to find survivors as dozens feared trapped in India coal mine",
+   "ko": "인도 탄광에 갇힌 수십 명의 생존자를 찾기 위한 경쟁",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T06:57:45.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "f35fb8fc7af7",
+   "t": "Organ donation: Why Germany excludes potential donors",
+   "ko": "장기 기증: 독일이 잠재적 기증자를 제외하는 이유",
+   "src": "DW",
+   "u": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-14T05:25:00.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "cb82f0e65c04",
+   "t": "Trump to host new Israeli PM in Florida next week",
+   "ko": "트럼프, 다음주 플로리다에서 새 이스라엘 총리 초청",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T05:17:58.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "United States"
+   ]
+  },
+  {
+   "id": "0d5c54438ac3",
+   "t": "Bondi surf lifesavers reflect on first anniversary of shooting",
+   "ko": "본다이 서핑 인명구조원들이 촬영 1주년을 회상하다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T01:45:17.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
   {
    "id": "c6ece48ceda2",
    "t": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
@@ -248,6 +758,18 @@
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
    "at": "2026-12-13T19:38:50.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "cf05319969f8",
+   "t": "Serbian prosecutors probe deadly blast at explosives factory",
+   "ko": "세르비아 검찰, 폭발물 공장에서 발생한 치명적인 폭발 조사",
+   "src": "DW",
+   "u": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-13T19:29:00.000Z",
    "ev": [],
    "cc": [
     "Serbia"
@@ -907,287 +1429,6 @@
    "cc": [
     "Yemen"
    ]
-  },
-  {
-   "id": "efc2eab4f11c",
-   "t": "Serbia factory blast: What we know about the disaster and its implications",
-   "ko": "세르비아 공장 폭발: 재난과 그 영향에 대해 우리가 알고 있는 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
-   "at": "2026-12-12T16:09:54.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "1c2d241ef018",
-   "t": "Several killed in Serbia explosions",
-   "ko": "세르비아 폭발로 여러 명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
-   "at": "2026-12-12T15:28:31.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "9162caa6466f",
-   "t": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
-   "ko": "헤즈볼라와 레바논 정부 사이의 긴장이 고조되는 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
-   "at": "2026-12-12T15:05:46.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "257ae1b49f14",
-   "t": "Houthis say 55 killed in prison strike",
-   "ko": "후티 반군, 교도소 파업으로 55명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
-   "at": "2026-12-12T15:01:57.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "41e119d095a4",
-   "t": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-   "ko": "가자지구 의료진, 이스라엘 공습으로 숨진 산모의 자궁에서 아기 구출",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
-   "at": "2026-12-12T14:45:27.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "fbe95150dab6",
-   "t": "Deadly blast hits Serbian factory, injuring hundreds of people",
-   "ko": "세르비아 공장에서 치명적인 폭발이 일어나 수백 명이 부상당했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
-   "at": "2026-12-12T14:28:02.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "aa10e84e6671",
-   "t": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "ko": "밀워키 모스크서 '무슬림 공동체 표적 공격'으로 1명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-12T14:21:38.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "5a38b4913f3e",
-   "t": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
-   "ko": "인도와 캐나다, 2023년 살해와 외교적 갈등 이후 관계 재건 모색",
-   "src": "DW",
-   "u": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-12T14:06:00.000Z",
-   "ev": [],
-   "cc": [
-    "India",
-    "Canada"
-   ]
-  },
-  {
-   "id": "3ffd7c1a2ef4",
-   "t": "What we know: The Serbian factory blast devastating an entire town",
-   "ko": "우리가 알고 있는 것: 마을 전체를 파괴한 세르비아 공장 폭발",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
-   "at": "2026-12-12T13:57:56.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "11fa03b33c97",
-   "t": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "ko": "가자지구 의사들, 이스라엘 공습으로 사망한 엄마에게서 태어난 아기 구출",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-12T12:44:39.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "0c6ebfd92e0c",
-   "t": "Bringing war-torn Gaza’s historic Firas Market back to life",
-   "ko": "전쟁으로 피폐해진 가자지구의 역사적인 피라스 시장을 되살리세요",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-   "at": "2026-12-12T12:00:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "2c24a87895a6",
-   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "ko": "'재앙이다': 순간 폭발로 세르비아 폭발물 공장이 찢어졌다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-12T11:33:13.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "cd883a71f068",
-   "t": "Putin agrees to holiday ceasefire",
-   "ko": "푸틴, '휴전' 합의",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
-   "at": "2026-12-12T09:21:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "France"
-   ]
-  },
-  {
-   "id": "3e1f12fe6d9e",
-   "t": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-   "ko": "세르비아 폭발물 공장에서 대형 폭발이 발생해 최소 11명이 사망하고 1,700명 이상이 부상당했습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-   "at": "2026-12-12T09:18:01.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "12d147fe2e70",
-   "t": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-   "ko": "세르비아 폭발물 공장에서 엄청난 폭발이 발생해 수백 명이 사망하고 부상을 입었습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-   "at": "2026-12-12T08:36:07.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "88f50e94ead3",
-   "t": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
-   "ko": "편히 쉬세요, 펀치: 일본은 사랑하는 아기 원숭이에게 눈물을 흘리며 작별을 고합니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
-   "at": "2026-12-12T07:45:29.000Z",
-   "ev": [],
-   "cc": [
-    "Japan"
-   ]
-  },
-  {
-   "id": "342fe266116d",
-   "t": "Massive blast at Serbian explosives factory kills at least 11, injuring over 1,700",
-   "ko": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 최소 11명이 사망하고 1,700명 이상이 부상당했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-   "at": "2026-12-12T07:26:13.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "e8b5b48c6257",
-   "t": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "ko": "우크라이나와 러시아는 트럼프가 지원하는 크리스마스와 신년 휴전을 지지한다는 신호를 보냈습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-12T06:02:14.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "a5e9440eba77",
-   "t": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-   "ko": "UN 요구에도 불구하고 이스라엘이 UNRWA 학교 폐쇄를 계속하는 이유",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-   "at": "2026-12-12T04:48:51.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "ae3f0d9ec9f2",
-   "t": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
-   "ko": "밀워키 모스크 공격: 총잡이로 의심되는 피해자에 대해 우리가 알고 있는 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-   "at": "2026-12-12T03:41:25.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "fec82f8e078f",
-   "t": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-   "ko": "미국 상원, 크리스마스 셧다운을 막기 위해 임시 자금 법안 통과",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
-   "at": "2026-12-12T02:07:26.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "301c2edd47d3",
-   "t": "Eyewitness recounts surviving the Milwaukee mosque shooting",
-   "ko": "목격자, 밀워키 모스크 총격 사건에서 살아남았다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
-   "at": "2026-12-12T01:35:57.000Z",
-   "ev": [],
-   "cc": []
   }
  ]
 }
