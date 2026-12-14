@@ -1,7 +1,62 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "news": {
   "ukraine": [
+   {
+    "date": "2026-12-14",
+    "text": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
+    "ko": "트럼프, 영국이 G20에서 러시아 지도자와 대결하겠다고 약속하자 푸틴에 '존중' 촉구",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Are altered allegiances affecting the Ukraine war?",
+    "ko": "변경된 충성이 우크라이나 전쟁에 영향을 미치고 있습니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Ukrainian steel town in dire straits as Russia's war grinds on",
+    "ko": "러시아 전쟁이 계속되면서 심각한 위기에 처한 우크라이나 철강 도시",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+    "ko": "트럼프의 G20, 푸틴과 '줌' 출연, 시과 만찬 예정 - 젤렌스키는 제외",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+    "ko": "키예프에 대한 공격이 증가함에 따라 러시아는 외교관들이 여전히 위험에 처해 있다고 말했습니다.",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
+     }
+    ]
+   },
    {
     "date": "2026-12-12",
     "text": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
@@ -76,61 +131,6 @@
      {
       "t": "BBC",
       "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
-    "ko": "젤렌스키는 제안된 휴가 휴전이 '지속적인 평화 협상'의 기회라고 말했습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-    "ko": "푸틴과 젤렌스키는 러시아-우크라이나 휴일 휴전 제안을 지지한다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-    "ko": "러시아, 우크라이나 자포리지아에서 버스 공격으로 20명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-    "ko": "우크라이나 전쟁: 러시아의 자포리자(Zaporizhzhia) 버스에 대한 '미친, 잔혹한' 공격으로 최소 25명 사망",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-    "ko": "우크라이나 군 수뇌부가 사망한 키예프 차량폭탄 공격 현장",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -271,6 +271,98 @@
   ],
   "iran": [
    {
+    "date": "2026-12-14",
+    "text": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+    "ko": "트럼프, 다음 주 마라라고 호텔에서 가디 아이젠코트 이스라엘 총리 접대",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+    "ko": "이란 전쟁 라이브: 아라그치는 테헤란이 미국의 압력에 결코 항복하지 않을 것이라고 말했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Israel's Eisenkot expected to meet Trump in Florida later this month",
+    "ko": "이스라엘 아이젠코트, 이달 말 플로리다에서 트럼프 만날 예정",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "HAYI terror group, active in Europe, believed to be linked to Iran",
+    "ko": "유럽에서 활동하는 HAYI 테러단체, 이란과 연계된 것으로 추정",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+    "ko": "트럼프의 G20, 푸틴과 '줌' 출연, 시과 만찬 예정 - 젤렌스키는 제외",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh",
+    "ko": "이란 전쟁 생중계: 더 많은 유조선이 지뢰를 공격했습니다. 후티 드론이 리야드 인근에서 격추됐다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+    "sources": [
+     {
+      "t": "Dawn",
+      "u": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
+     },
+     {
+      "t": "Middle East Monitor",
+      "u": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc"
+     }
+    ],
+    "ko": "이란 이슬람혁명수비대(ISIS)는 200만 배럴이 넘는 원유를 싣고 있던 초대형 유조선이 호르무즈 해협 남부에서 승인되지 않은 항로를 택하다 해군 기뢰를 공격해 화재가 발생해 엔진실이 심하게 손상돼 버려졌다고 밝혔다."
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+    "ko": "후티 반군, 예멘에서의 치명적인 공격 이후 사우디아라비아에서 새로운 공격 주장",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+     }
+    ]
+   },
+   {
     "date": "2026-12-12",
     "text": "Houthis say 55 killed in prison strike",
     "ko": "후티 반군, 교도소 파업으로 55명 사망",
@@ -313,97 +405,64 @@
       "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals"
      }
     ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-    "ko": "'반쪽 나라': 알리예프의 미국 방문으로 이란-아제르바이잔 관계가 악화됨",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-    "ko": "이란 전쟁 생중계: 트럼프는 미국이 '승리'하고 있으며 이란과의 전쟁을 '끝낼 수' 없다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Iran declares public holiday, govt shutdown amid energy shortages",
-    "ko": "이란, 에너지 부족으로 공휴일 선포, 정부 폐쇄",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthis strike iconic Saudi skyscraper, second hit in less than a week",
-    "ko": "후티 반군이 사우디의 상징적인 초고층 건물을 공습하고 일주일도 채 안 되어 두 번째 공격을 받았습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "ko": "후티 반군 발사체가 리야드 고층빌딩을 강타해 최소 13명이 부상했다고 사우디 관리들이 밝혔습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-    "ko": "이란 지원 후티 반군, 사우디 수도 초고층 건물 공습",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-    "ko": "이란 전쟁 라이브: 미국이 제재를 강화합니다. 후티 미사일이 리야드 타워에 충돌",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
-    "ko": "라이브: 헤즈볼라 지지자들, 폭발물 사건으로 베이루트에서 경찰과 충돌",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-14",
+    "text": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+    "ko": "이란 전쟁 라이브: 아라그치는 테헤란이 미국의 압력에 결코 항복하지 않을 것이라고 말했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "2026: The year in pictures",
+    "ko": "2026년: 사진으로 보는 해",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "What the Houthis really want",
+    "ko": "후티 반군이 정말로 원하는 것",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh",
+    "ko": "이란 전쟁 생중계: 더 많은 유조선이 지뢰를 공격했습니다. 후티 드론이 리야드 인근에서 격추됐다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+    "ko": "후티 반군, 예멘에서의 치명적인 공격 이후 사우디아라비아에서 새로운 공격 주장",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+     }
+    ]
+   },
    {
     "date": "2026-12-12",
     "text": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
@@ -480,64 +539,75 @@
       "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral"
      }
     ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthis 'sending very powerful message' with strike on landmark Saudi tower",
-    "ko": "후티 반군, 사우디 랜드마크 타워 공격으로 '매우 강력한 메시지 전달'",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261209-houthis-sending-very-powerful-message-with-strike-on-landmark-saudi-tower"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthis strike iconic Saudi skyscraper, second hit in less than a week",
-    "ko": "후티 반군이 사우디의 상징적인 초고층 건물을 공습하고 일주일도 채 안 되어 두 번째 공격을 받았습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthis strike Riyadh's iconic Kingdom Tower",
-    "ko": "후티 반군이 리야드의 상징적인 킹덤 타워를 공격했습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261209-houthis-strike-riyadh-s-iconic-kingdom-tower"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "ko": "후티 반군 발사체가 리야드 고층빌딩을 강타해 최소 13명이 부상했다고 사우디 관리들이 밝혔습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-    "ko": "이란 지원 후티 반군, 사우디 수도 초고층 건물 공습",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-14",
+    "text": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+    "ko": "트럼프, 다음 주 마라라고 호텔에서 가디 아이젠코트 이스라엘 총리 접대",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+    "ko": "이란 전쟁 라이브: 아라그치는 테헤란이 미국의 압력에 결코 항복하지 않을 것이라고 말했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Israel's Eisenkot expected to meet Trump in Florida later this month",
+    "ko": "이스라엘 아이젠코트, 이달 말 플로리다에서 트럼프 만날 예정",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Israel to probe October 7 failures",
+    "ko": "이스라엘, 10월 7일 실패 조사",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/israel-to-probe-october-7-failures"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
+    "ko": "뉴 이스라엘 FM, 외교 관계 회복 및 팔레스타인 고통 해결 약속",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "2026: The year in pictures",
+    "ko": "2026년: 사진으로 보는 해",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-12",
     "text": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
@@ -603,72 +673,6 @@
      }
     ],
     "ko": "이스라엘의 공격으로 가자지구에서 8명이 사망하고 18명이 부상을 입었습니다."
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-    "ko": "맘다니는 네타냐후의 퇴진을 환영하고 가자지구 학살 종식을 촉구",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "How strong is Hamas in Gaza after years of war?",
-    "ko": "수년간의 전쟁 이후 가자지구의 하마스는 얼마나 강해졌습니까?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
-    "ko": "가디 아이젠코트가 베냐민 네타냐후를 몰아내고 이스라엘 총리가 되었습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-    "ko": "나비 필레이(Navi Pillay)는 노벨 평화상을 받으면서 가자지구 대학살 보고서를 옹호했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-    "ko": "'NAZA' 영화제작자들, 이스라엘군의 가자지구 민간인 학살 폭로",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Gaza war: Could a new Israeli government improve Palestinians' lives?",
-    "ko": "가자 전쟁: 새로운 이스라엘 정부가 팔레스타인 사람들의 삶을 개선할 수 있을까요?",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives"
-     }
-    ]
    }
   ],
   "delhi": [
@@ -807,6 +811,28 @@
   ],
   "westbank": [
    {
+    "date": "2026-12-13",
+    "text": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
+    "ko": "뉴 이스라엘 FM, 외교 관계 회복 및 팔레스타인 고통 해결 약속",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+    "ko": "허커비: 서안지구에서 팔레스타인인들이 이스라엘인보다 더 많은 폭력을 행사한다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-09",
     "text": "Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement.",
     "sources": [
@@ -913,28 +939,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-01",
-    "text": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-    "ko": "이스라엘 극단주의자들이 미국 특사의 '역겨운 행위'를 비난하자 서안 지구 교회에 불을 질렀습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-01",
-    "text": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-    "ko": "이스라엘 퇴역 장군들이 서안지구 정착민 공격으로부터 팔레스타인인들을 보호하고 있다",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -1060,28 +1064,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/features/2026/11/3/darfur-survivors-vow-to-tell-story-of-those-killed-after-sudan-camp-attacks?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-29",
-    "text": "World News in Brief: 5 children killed in Sudan, Haiti hunger emergency, Yemen war update",
-    "ko": "세계 뉴스 요약: 수단에서 어린이 5명 사망, 아이티 기아 긴급 상황, 예멘 전쟁 업데이트",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/10/1168703"
-     }
-    ]
-   },
-   {
-    "date": "2026-10-29",
-    "text": "Strikes on Darfur market in Sudan killed more than 100, rights group says",
-    "ko": "수단 다르푸르 시장 공습으로 100명 이상 사망 인권단체",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/10/29/strikes-on-darfur-market-in-sudan-kill-more-than-100-rights-group-says?traffic_source=rss"
      }
     ]
    }
@@ -1222,6 +1204,17 @@
   ],
   "haiti": [
    {
+    "date": "2026-12-13",
+    "text": "Haiti evacuates thousands from city near capital as forces battle gangs",
+    "ko": "아이티, 갱단과의 전투로 수도 인근 도시에서 수천명 대피",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-11",
     "text": "Fight against Haitian gangs causes hundreds to flee their homes",
     "ko": "아이티 갱단과의 싸움으로 수백 명이 고향을 떠나다",
@@ -1339,17 +1332,6 @@
      {
       "t": "The Guardian",
       "u": "https://www.theguardian.com/world/2026/nov/21/excitement-unease-haiti-el-salvador-troops-gangs-war-bukele"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Three Salvadoran soldiers killed in Haiti while handling explosives",
-    "ko": "아이티에서 폭발물 취급 중 엘살바도르 군인 3명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/20/two-salvadoran-soldiers-killed-in-haiti-while-handling-explosives?traffic_source=rss"
      }
     ]
    }
@@ -1703,6 +1685,39 @@
   ],
   "lebanon": [
    {
+    "date": "2026-12-13",
+    "text": "2024 pagers explosives victims turn to theatre",
+    "ko": "2024년 호출기 폭발물 피해자들이 극장으로 향하다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+    "ko": "사진으로 보는 한 주: 헤즈볼라 지지자들의 시위, 새로운 이스라엘 총리, 세르비아 공장 폭발",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Hezbollah supporters protest in Lebanon for 12th straight day",
+    "ko": "헤즈볼라 지지자들, 레바논에서 12일 연속 시위",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-12",
     "text": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
     "ko": "헤즈볼라와 레바논 정부 사이의 긴장이 고조되는 이유는 무엇입니까?",
@@ -1798,39 +1813,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
-    "ko": "헤즈볼라는 아운 대통령이 폭발물 사건을 추적하겠다고 다짐하자 전국적인 파업을 촉구했다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-    "ko": "베이루트에서 혼란스러운 헤즈볼라 시위: 또 다른 레바논 내전?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Lebanese gov’t doubles down on Hezbollah case, as protests intensify",
-    "ko": "레바논 정부는 시위가 격화됨에 따라 헤즈볼라 사건을 두 배로 늘리지 않습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss"
      }
     ]
    }
@@ -2243,6 +2225,17 @@
   ],
   "colombia": [
    {
+    "date": "2026-12-13",
+    "text": "A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia. Separate attacks in Bolívar and Nariño departments injure eleven additional people, including five civilians.",
+    "sources": [
+     {
+      "t": "AFP",
+      "u": "https://www.afp.com/en/six-soldiers-killed-drone-attack-colombia-army"
+     }
+    ],
+    "ko": "콜롬비아 노르테데산탄데르 주 아브레고에서 드론 공격으로 군인 6명이 사망하고 4명이 부상을 입었습니다. 볼리바르와 나리뇨 지역에 대한 별도의 공격으로 민간인 5명을 포함해 11명이 추가로 부상을 입었습니다."
+   },
+   {
     "date": "2026-12-11",
     "text": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
     "ko": "콜롬비아 대통령, 갱단 캠프 파업으로 FARC 반군 20명 사망 발표",
@@ -2362,17 +2355,6 @@
      }
     ],
     "ko": "콜롬비아 노르테데산탄데르주 아브레고의 시골 지역에서 여성 인질이 숨진 채 발견됐다. 인질은 올해 8월 여행 중 납치돼 경찰 3명과 함께 붙잡혀 100일 넘게 감금됐다."
-   },
-   {
-    "date": "2026-11-26",
-    "text": "A drone strike against a police station in Condoto, Chocó Department, leaves one officer killed and two more wounded, marking the second drone attack in an urban area in the last week.",
-    "sources": [
-     {
-      "t": "Cambio Colombia in Spanish",
-      "u": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/11/ataque-con-dron-en-condoto-choco-dejo-un-policia-muerto-y-dos-heridos-de-la-espriella-ordeno-perseguir-a-los-responsables"
-     }
-    ],
-    "ko": "초코주 콘도토 경찰서에 대한 드론 공격으로 경찰관 1명이 사망하고 2명이 부상해 지난주 도시 지역에서 두 번째 드론 공격이 발생했다."
    }
   ],
   "niger": [
