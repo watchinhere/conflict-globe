@@ -1,141 +1,174 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "news": {
   "ukraine": [
    {
-    "date": "2026-12-14",
-    "text": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
-    "ko": "트럼프, 영국이 G20에서 러시아 지도자와 대결하겠다고 약속하자 푸틴에 '존중' 촉구",
+    "date": "2026-12-15",
+    "text": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "ko": "트럼프 \"푸틴, G20 연설 후 우크라이나 전쟁 종식하려면 두 사람이 필요하다\"",
     "sources": [
      {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "date": "2026-12-13",
-    "text": "Are altered allegiances affecting the Ukraine war?",
-    "ko": "변경된 충성이 우크라이나 전쟁에 영향을 미치고 있습니까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Ukrainian steel town in dire straits as Russia's war grinds on",
-    "ko": "러시아 전쟁이 계속되면서 심각한 위기에 처한 우크라이나 철강 도시",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
-    "ko": "트럼프의 G20, 푸틴과 '줌' 출연, 시과 만찬 예정 - 젤렌스키는 제외",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-12",
-    "text": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-    "ko": "키예프에 대한 공격이 증가함에 따라 러시아는 외교관들이 여전히 위험에 처해 있다고 말했습니다.",
+    "date": "2026-12-15",
+    "text": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+    "ko": "푸틴 대통령은 영상 연설을 통해 G20 정상회담에서 러시아는 우크라이나와 평화를 맺을 의지가 있다고 밝혔습니다.",
     "sources": [
      {
       "t": "NPR",
-      "u": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
+      "u": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
      }
     ]
    },
    {
-    "date": "2026-12-12",
-    "text": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-    "ko": "트럼프 “푸틴, 우크라이나 전쟁 격화 중단할 것”…젤렌스키에 모스크바로 회담 촉구",
+    "date": "2026-12-15",
+    "text": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+    "ko": "결석에 대한 질책, 우크라이나를 둘러싼 충돌: G20 1일차의 핵심 시사점",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "text": "European leaders confront Putin over Ukraine war at G20 summit",
+    "ko": "유럽 ​​지도자들은 G20 정상회담에서 우크라이나 전쟁 문제로 푸틴 대통령과 맞붙는다",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+      "u": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
      }
     ]
    },
    {
-    "date": "2026-12-12",
-    "text": "Putin agrees to holiday ceasefire",
-    "ko": "푸틴, '휴전' 합의",
+    "date": "2026-12-14",
+    "text": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+    "ko": "푸틴, G20 연설에서 러시아의 우크라이나 침공 부인",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
+      "u": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
      }
     ]
    },
    {
-    "date": "2026-12-11",
-    "text": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
-    "ko": "라이브: 키예프 중심부에서 차량 폭발로 4명이 사망하고 러시아가 우크라이나 여러 지역을 공격했습니다.",
+    "date": "2026-12-14",
+    "text": "Russia agrees additional holiday pause in hostilities against Ukraine",
+    "ko": "러시아, 우크라이나에 대한 적대 행위의 추가 휴가 중단에 동의",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Russia confirms three holiday ceasefires in Ukraine",
+    "ko": "러시아, 우크라이나 3차례 휴전 확정",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+      "u": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"
      }
     ]
    },
    {
-    "date": "2026-12-11",
-    "text": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+    "date": "2026-12-14",
+    "text": "War in Ukraine: The underground battle inside abandoned gas pipelines",
+    "ko": "우크라이나 전쟁: 버려진 가스관 내부의 지하 전투",
     "sources": [
      {
-      "t": "BBC News",
-      "u": "https://www.bbc.com/news/articles/cm782y0v445do"
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines"
      }
-    ],
-    "ko": "러시아가 우크라이나 자포리지아에서 버스 두 대를 공격해 25명이 사망했습니다."
+    ]
    },
    {
-    "date": "2026-12-11",
-    "text": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
-    "sources": [
-     {
-      "t": "BBC News",
-      "u": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
-     }
-    ],
-    "ko": "우크라이나 키예프에서 차량 폭탄이 터져 우크라이나군 고위 장교 3명을 포함해 4명이 사망했습니다."
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-    "ko": "젤렌스키, 우크라이나에서 버스 공격으로 29명 사망한 러시아의 '미친' 공격 규탄",
+    "date": "2026-12-14",
+    "text": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+    "ko": "러시아가 유럽을 상대로 하이브리드 전쟁을 강화할 가능성이 있다고 영국군 참모총장이 경고",
     "sources": [
      {
       "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "date": "2026-12-11",
-    "text": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "ko": "우크라이나와 러시아는 트럼프가 지원하는 크리스마스와 신년 휴전을 지지한다는 신호를 보냈습니다.",
+    "date": "2026-12-14",
+    "text": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+    "ko": "세계 뉴스 요약: '민간인을 대상으로 한 우크라이나 전쟁', 콩고민주공화국의 전투로 의료 서비스 중단, 아프가니스탄의 겨울 고난",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169001"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Security Council LIVE: Ukraine under fire",
+    "ko": "안보리 라이브: 총격을 받는 우크라이나",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168998"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Burnham says he will call out Putin if he joins G20 via video",
+    "ko": "번햄은 푸틴이 영상을 통해 G20에 합류하면 그를 부를 것이라고 말했습니다.",
     "sources": [
      {
       "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
   ],
   "sudan": [
+   {
+    "date": "2026-12-15",
+    "text": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+    "ko": "수단군, 니알라에 있는 RSF 준군사 본부를 폭격",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Drone attack on Sudan’s capital Khartoum kills one",
+    "ko": "수단 수도 하르툼에 드론 공격, 1명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+    "ko": "수단의 블루나일강에서 폭력사태가 심화되어 수천 명의 이재민 발생",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1168997"
+     }
+    ]
+   },
    {
     "date": "2026-12-11",
     "text": "Huge medieval church unearthed in Sudan after centuries",
@@ -234,42 +267,42 @@
       "u": "https://news.un.org/feed/view/en/story/2026/12/1168962"
      }
     ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
-    "ko": "UAE, 수단 RSF 민병대와 싸우기 위해 콜롬비아 용병 훈련",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.",
-    "sources": [
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/"
-     }
-    ],
-    "ko": "휴먼라이츠워치(Human Rights Watch)는 수단 내전 중에 아랍에미리트가 콜롬비아 용병과 신속지원군 전사들을 훈련시키고 작전 지침을 내렸다는 증거를 발견했다고 보고했습니다."
-   },
-   {
-    "date": "2026-12-07",
-    "text": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-    "ko": "세계 뉴스 요약: 가자지구의 폭우, 예멘의 기아 악화, 수단의 드론 공격",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168951"
-     }
-    ]
    }
   ],
   "iran": [
+   {
+    "date": "2026-12-14",
+    "text": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
+    "ko": "유럽연합(EU), 유럽 슈퍼마켓 냉동고 공격에 이란 사이버부대 제재",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Iran says oil tankers hit naval mines in Strait of Hormuz",
+    "ko": "이란 \"유조선이 호르무즈 해협 기뢰 공격했다\"",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Why has Iran struck Kuwait’s airbase again?",
+    "ko": "이란이 쿠웨이트 공군기지를 또 공격한 이유는 무엇일까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-14",
     "text": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
@@ -372,42 +405,31 @@
       "u": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike"
      }
     ]
-   },
-   {
-    "date": "2026-12-12",
-    "text": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-    "ko": "미국 상원, 크리스마스 셧다운을 막기 위해 임시 자금 법안 통과",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-    "ko": "이란 전쟁 생중계: 예멘의 전투가 격화되면서 후티 미사일이 리야드를 표적으로 삼았습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-    "ko": "FRANCE 24는 엘론 머스크의 스타링크가 이란군 손에서 발견됐다고 밝혔습니다.",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-15",
+    "text": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+    "ko": "시위가 베이루트를 강타하면서 궁지에 몰린 헤즈볼라의 지역적 역할은 어떻게 전개되고 있습니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Hospital struck in Taiz as fighting intensifies across Yemen",
+    "ko": "예멘 전역에서 전투가 격화되면서 타이즈 병원이 공격을 받았습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-14",
     "text": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
@@ -517,31 +539,97 @@
       "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
-    "sources": [
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
-     }
-    ],
-    "ko": "후티 반군이 사우디아라비아 리야드의 킹덤 센터 건물에 미사일 공격을 가해 건물이 파손되고 13명이 부상을 입었습니다."
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
-    "ko": "후티 반군, 사우디아라비아 공습: 실제 공격을 담은 가짜 동영상이 급속도로 확산",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral"
-     }
-    ]
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-15",
+    "text": "Photographer tells stories of children’s realities in Gaza",
+    "ko": "사진작가는 가자 지구 어린이들의 현실에 대해 이야기합니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+    "ko": "결석에 대한 질책, 우크라이나를 둘러싼 충돌: G20 1일차의 핵심 시사점",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "text": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
+    "ko": "유럽연합(EU) 최고지도자는 이스라엘이 관계 개선을 위해 방문 시 '극단주의' 정책에서 전환한 것을 환영한다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "ko": "이스라엘 새 내각, 2023년 10월 7일 공격에 대한 조사 승인",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+    "ko": "이스라엘 새 정부, 네타냐후와 결별하고 10월 7일 조사 시작",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+    "ko": "Eisenkot, 10월 7일 보안 실패에 대한 이스라엘 조사 발표",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Israel's new government approves long-awaited October 7 inquiry",
+    "ko": "이스라엘 새 정부, 오랫동안 기다려온 10월 7일 조사 승인",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+    "ko": "엔지니어들은 이스라엘의 가자 전쟁으로 피해를 입은 병원을 재건하기 위해 고군분투하고 있습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-14",
     "text": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
@@ -585,94 +673,6 @@
       "u": "https://www.france24.com/en/israel-to-probe-october-7-failures"
      }
     ]
-   },
-   {
-    "date": "2026-12-13",
-    "text": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-    "ko": "뉴 이스라엘 FM, 외교 관계 회복 및 팔레스타인 고통 해결 약속",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-13",
-    "text": "2026: The year in pictures",
-    "ko": "2026년: 사진으로 보는 해",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
-     }
-    ],
-    "ko": "가자지구에서 이스라엘의 공격으로 알 마와시의 임산부와 남편, 칸 유니스, 자발리아의 여러 명을 포함해 최소 6명의 팔레스타인인이 사망했습니다."
-   },
-   {
-    "date": "2026-12-12",
-    "text": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
-    "ko": "가자지구에서 모로코는 이스라엘과의 관계와 팔레스타인 지원의 균형을 맞췄습니다.",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-    "ko": "가자지구 의료진, 이스라엘 공습으로 숨진 산모의 자궁에서 아기 구출",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "ko": "가자지구 의사들, 이스라엘 공습으로 사망한 엄마에게서 태어난 아기 구출",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Bringing war-torn Gaza’s historic Firas Market back to life",
-    "ko": "전쟁으로 피폐해진 가자지구의 역사적인 피라스 시장을 되살리세요",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168987"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Israeli attacks kill eight people and injure 18 others in Gaza.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://aje.news/vryjwf?update=5235178"
-     }
-    ],
-    "ko": "이스라엘의 공격으로 가자지구에서 8명이 사망하고 18명이 부상을 입었습니다."
    }
   ],
   "delhi": [
@@ -811,6 +811,17 @@
   ],
   "westbank": [
    {
+    "date": "2026-12-15",
+    "text": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
+    "ko": "유럽연합(EU) 최고지도자는 이스라엘이 관계 개선을 위해 방문 시 '극단주의' 정책에서 전환한 것을 환영한다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west"
+     }
+    ]
+   },
+   {
     "date": "2026-12-13",
     "text": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
     "ko": "뉴 이스라엘 FM, 외교 관계 회복 및 팔레스타인 고통 해결 약속",
@@ -928,17 +939,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-01",
-    "text": "Jerusalem Daily: Israeli settler pogroms target Palestinian Christian sites",
-    "ko": "예루살렘 데일리(Jerusalem Daily): 이스라엘 정착민 포그롬이 팔레스타인 기독교 유적지를 표적으로 삼았습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss"
      }
     ]
    }
@@ -1472,6 +1472,17 @@
   ],
   "ethiopia": [
    {
+    "date": "2026-12-14",
+    "text": "Drone attack on Sudan’s capital Khartoum kills one",
+    "ko": "수단 수도 하르툼에 드론 공격, 1명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-11",
     "text": "HRW urges probe into alleged war crimes in Tigray",
     "ko": "HRW, 티그레이 전쟁 범죄 혐의에 대한 조사 촉구",
@@ -1591,17 +1602,6 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/11/15/aid-agencies-struggle-to-help-more-than-50000-ethiopian-refugees-in-kenya?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-14",
-    "text": "Ethiopia blames Egypt, Eritrea for Tigray attacks",
-    "ko": "에티오피아, 티그레이 공격 배후로 이집트와 에리트레아 비난",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/11/14/ethiopia-blames-egypt-eritrea-for-tigray-attacks?traffic_source=rss"
-     }
-    ]
    }
   ],
   "sahel": [
@@ -1684,6 +1684,28 @@
    }
   ],
   "lebanon": [
+   {
+    "date": "2026-12-15",
+    "text": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+    "ko": "시위가 베이루트를 강타하면서 궁지에 몰린 헤즈볼라의 지역적 역할은 어떻게 전개되고 있습니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+    "ko": "레바논 판사, 베이루트 항구 폭발 관련 전 총리 등 수십명 소환",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "2024 pagers explosives victims turn to theatre",
@@ -1791,28 +1813,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
-    "ko": "헤즈볼라 시위 9일째이자 가장 큰 날 이후 베이루트 도로가 재개통됨",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
-    "ko": "라이브: 헤즈볼라 지지자들, 폭발물 사건으로 베이루트에서 경찰과 충돌",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
      }
     ]
    }
@@ -2091,6 +2091,28 @@
   ],
   "syria": [
    {
+    "date": "2026-12-15",
+    "text": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+    "ko": "시위가 베이루트를 강타하면서 궁지에 몰린 헤즈볼라의 지역적 역할은 어떻게 전개되고 있습니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+    "ko": "시리아, 화학폭탄으로 의심되는 2개 더 발견했다고 감시단체가 안보리에 통보",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169002"
+     }
+    ]
+   },
+   {
     "date": "2026-12-11",
     "text": "Security Council LIVE: Syria’s fragile progress",
     "ko": "안보리 라이브: 시리아의 취약한 진전",
@@ -2199,31 +2221,20 @@
       "u": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
      }
     ]
-   },
-   {
-    "date": "2026-12-04",
-    "text": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
-    "ko": "사우디아라비아에서 시리아 장교 사망 후 이란 전쟁 확대 우려 커져",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "text": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "ko": "시리아는 후티 반군이 공격을 주장하면서 해군 사령관이 사우디 훈련 중 사망했다고 밝혔습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "colombia": [
+   {
+    "date": "2026-12-14",
+    "text": "At least 13 killed in armed attack in Colombia, president says",
+    "ko": "콜롬비아 무장공격으로 최소 13명 사망",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia. Separate attacks in Bolívar and Nariño departments injure eleven additional people, including five civilians.",
@@ -2344,17 +2355,6 @@
      }
     ],
     "ko": "콜롬비아 발레 델 카우카 주의 칼리에 있는 라디오 카라콜 본사에서 급조된 장치가 폭발하여 심각한 물질적 피해를 입혔습니다."
-   },
-   {
-    "date": "2026-11-27",
-    "text": "A woman hostage is found dead in a rural area of Ábrego, Norte de Santander Department, Colombia. The hostage was kidnapped in August of this year, when she was traveling and was intercepted along with three members of the National Police, remaining in captivity for more 100 days.",
-    "sources": [
-     {
-      "t": "El Tiempo in Spanish",
-      "u": "https://www.eltiempo.com/colombia/otras-ciudades/hablo-hermana-de-anyi-jacome-hallada-muerta-tras-ser-secuestrada-por-el-eln-y-revelo-detalles-de-relacion-con-policias-trabajando-como-informante-3604975"
-     }
-    ],
-    "ko": "콜롬비아 노르테데산탄데르주 아브레고의 시골 지역에서 여성 인질이 숨진 채 발견됐다. 인질은 올해 8월 여행 중 납치돼 경찰 3명과 함께 붙잡혀 100일 넘게 감금됐다."
    }
   ],
   "niger": [
@@ -2495,6 +2495,39 @@
   ],
   "drc": [
    {
+    "date": "2026-12-14",
+    "text": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+    "ko": "콩고민주공화국 광물 밀매 혐의로 EU 최고 르완다 광산 CEO 제재",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Several killed as five-storey building collapses in DR Congo",
+    "ko": "콩고민주공화국 5층 건물 붕괴로 다수 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "text": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+    "ko": "세계 뉴스 요약: '민간인을 대상으로 한 우크라이나 전쟁', 콩고민주공화국의 전투로 의료 서비스 중단, 아프가니스탄의 겨울 고난",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169001"
+     }
+    ]
+   },
+   {
     "date": "2026-12-10",
     "text": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
     "ko": "'두바이 드레스는 이제 그만' - 콩고민주공화국 전쟁 속에서 매력을 찾은 고마",
@@ -2590,39 +2623,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-    "ko": "DR 콩고: 이투리 전투 중 평화 유지군이 민간인 보호 강화",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/11/1168883"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-26",
-    "text": "DR Congo demands answers over Ugandan general's threats",
-    "ko": "DR 콩고, 우간다 장군의 위협에 대한 답변 요구",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cwz0k90rgpm8o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-25",
-    "text": "Cape Town court shuts down Ramaphosa's Farmgate scandal",
-    "ko": "케이프타운 법원, 라마포사의 팜게이트 스캔들 종결",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/cape-town-court-shuts-down-ramaphosa-s-farmgate-scandal"
      }
     ]
    }
