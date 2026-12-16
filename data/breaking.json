@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T17:34:51.716Z",
+ "updated": "2026-12-16T23:34:17.634Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 10
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 10
   },
   "The Guardian": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "DW": {
    "ok": true,
-   "n": 2
+   "n": 4
   },
   "France 24": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "UN News": {
    "ok": true,
-   "n": 3
+   "n": 7
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,248 @@
   }
  },
  "items": [
+  {
+   "id": "ae7b38e93dd1",
+   "t": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+   "ko": "캐나다, 이란이 미국 영사관과 유대인 유적지 공격에 연루됐다고 비난",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+   "at": "2026-12-16T23:03:40.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Canada",
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "13d33dac64fe",
+   "t": "US to end temporary legal status for Sudan despite humanitarian disaster",
+   "ko": "미국, 인도주의적 재난에도 불구하고 수단에 대한 임시 법적 지위 종료",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+   "at": "2026-12-16T22:38:57.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "United States",
+    "Sudan"
+   ]
+  },
+  {
+   "id": "62d4b83197d5",
+   "t": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "ko": "헤즈볼라 시위대 봉쇄 속에 쓰레기로 베이루트 거리 가득",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "at": "2026-12-16T22:32:00.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "2e6e8fa70d2f",
+   "t": "Uganda arrests former army chief on subversion charges",
+   "ko": "우간다, 전복 혐의로 전 육군 참모총장 체포",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+   "at": "2026-12-16T21:33:18.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Uganda",
+    "Democratic Republic of the Congo",
+    "South Africa"
+   ]
+  },
+  {
+   "id": "052280b27011",
+   "t": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "ko": "BBC 검증은 치명적인 뉴욕 지하철 공격 직전의 순간을 보여주는 CCTV 영상을 분석합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-16T21:30:21.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "12a18afebfb0",
+   "t": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "ko": "미 국방부, 이란 전쟁 첫 양심적 병역거부자 전역 승인",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "at": "2026-12-16T21:04:10.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "cfaafca7ca93",
+   "t": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+   "ko": "하이브리드 전쟁: '우리는 러시아에 중요한 결과를 가져오야 한다'고 전직 CIA 장교가 말했다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
+   "at": "2026-12-16T20:52:44.000Z",
+   "ev": [],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "85d62c0eb5e4",
+   "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "ko": "시리아 남부에서 이스라엘 포격으로 유엔 평화유지군 4명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-16T20:46:34.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "2bf044e63a6d",
+   "t": "Ukraine wants to boost mobilization despite war fatigue",
+   "ko": "우크라이나, 전쟁 피로에도 동원 강화 원해",
+   "src": "DW",
+   "u": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-16T20:36:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "c97b0f67427e",
+   "t": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+   "ko": "🔴 이스라엘군, '실수로' 시리아 유엔기지 공격해 평화유지군 4명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+   "at": "2026-12-16T20:13:49.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "75a52138830e",
+   "t": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "ko": "이스라엘 공습으로 시리아 유엔 평화유지군 4명 사망: 우리가 알고 있는 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+   "at": "2026-12-16T20:08:52.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "510d12afe1d2",
+   "t": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+   "ko": "가자지구에서 힌드 라자브의 살해를 다룬 영화가 오스카상 후보에 올랐습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+   "at": "2026-12-16T19:53:55.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "97ecb8dc21bc",
+   "t": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
+   "ko": "하이브리드 전쟁에 맞서는 방법은 무엇입니까? 러시아의 허위 정보와 파괴 행위에 대한 답은 무엇입니까?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
+   "at": "2026-12-16T19:28:22.000Z",
+   "ev": [],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "570e49bd132b",
+   "t": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+   "ko": "알렉스 프레티 사망 혐의로 기소된 미국 이민국 직원, 계속해서 체포 회피",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-16T19:26:16.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "281c29c89b90",
+   "t": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+   "ko": "구테흐스 유엔 사무총장, 이스라엘 총격으로 사망한 평화유지군 2명 애도",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+   "at": "2026-12-16T18:22:32.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "8334d1be9c42",
+   "t": "Is Europe ready to fight a hybrid war?",
+   "ko": "유럽은 하이브리드 전쟁을 벌일 준비가 되어 있나요?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
+   "at": "2026-12-16T18:03:29.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "cfe151a71af9",
+   "t": "Florida couple charged after pet raccoon kills baby at nursery",
+   "ko": "애완 너구리가 보육원에서 아기를 죽인 플로리다 부부 기소",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-16T17:46:06.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "911994e6a09f",
+   "t": "Could US President Trump push for military intervention in Cuba?",
+   "ko": "트럼프 미국 대통령이 쿠바에 군사개입을 추진할 수 있을까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-16T17:22:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba",
+    "Venezuela"
+   ]
+  },
   {
    "id": "b9a4c24fa461",
    "t": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
@@ -40,21 +282,6 @@
    "at": "2026-12-16T17:19:06.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "85d62c0eb5e4",
-   "t": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-   "ko": "구테흐스 \"시리아 남부에서 이스라엘 포격으로 유엔 평화유지군 2명 사망\"",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T16:46:13.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
   },
   {
    "id": "50d9293d6f60",
@@ -77,25 +304,9 @@
    "cc": []
   },
   {
-   "id": "c97b0f67427e",
-   "t": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
-   "ko": "이스라엘 \"군, 실수로 시리아 유엔기지 공격해 평화유지군 2명 사망\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-   "at": "2026-12-16T16:24:39.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria",
-    "Nepal"
-   ]
-  },
-  {
    "id": "1706736af820",
-   "t": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-   "ko": "라이브: 이스라엘의 시리아 내 UN 사무소 포격으로 평화유지군 사망, 부상",
+   "t": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+   "ko": "업데이트: 이스라엘이 시리아 내 UN 사무소에 포격을 가해 평화유지군 4명이 사망",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
    "at": "2026-12-16T16:20:50.000Z",
@@ -278,18 +489,6 @@
    ]
   },
   {
-   "id": "cfe151a71af9",
-   "t": "Florida couple charged after pet raccoon kills baby at nursery",
-   "ko": "애완 너구리가 보육원에서 아기를 죽인 플로리다 부부 기소",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T14:08:06.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
    "id": "2270ea74b560",
    "t": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
    "ko": "Zelenskyy는 사임 제안: 러시아-우크라이나 전쟁을 끝내려면 무엇이 필요합니까?",
@@ -357,6 +556,54 @@
    "cc": [
     "Ukraine"
    ]
+  },
+  {
+   "id": "65696aa5cec5",
+   "t": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+   "ko": "아이티: 수도를 장악한 폭력사태로 2주 만에 30,000명 이상의 이재민 발생",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+   "at": "2026-12-16T12:00:00.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "e86688279da3",
+   "t": "Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+   "ko": "이스라엘군이 골란고원에 있는 UN 진지를 공격한 후 네팔 평화유지군 2명이 사망",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+   "at": "2026-12-16T12:00:00.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "aa322cce08a4",
+   "t": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+   "ko": "유엔 인권 최고 책임자는 AI 요원이 '자신의 흔적을 덮을' 위험이 있으므로 시행 가능한 글로벌 규칙을 촉구합니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+   "at": "2026-12-16T12:00:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "7bf1f1e53003",
+   "t": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+   "ko": "AI부터 글로벌 분쟁까지, 구테레스는 '극단적인 10년'을 성찰합니다.",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+   "at": "2026-12-16T12:00:00.000Z",
+   "ev": [],
+   "cc": []
   },
   {
    "id": "f5f827b7432d",
@@ -1056,72 +1303,6 @@
     "North Korea",
     "South Korea",
     "Japan"
-   ]
-  },
-  {
-   "id": "0e69bff3be67",
-   "t": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-   "ko": "남학생이 소녀를 살해한 후 정신 이상을 이유로 무죄 판결을 받았습니다. 지금 그 엄마가 소송을 걸고 있어요",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-14T23:08:01.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "8e6aa28f220d",
-   "t": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
-   "ko": "콩고민주공화국 광물 밀매 혐의로 EU 최고 르완다 광산 CEO 제재",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
-   "at": "2026-12-14T21:19:27.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo",
-    "Rwanda"
-   ]
-  },
-  {
-   "id": "7d00de8eda99",
-   "t": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
-   "ko": "푸틴, G20 연설에서 러시아의 우크라이나 침공 부인",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
-   "at": "2026-12-14T20:07:37.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "6c0877b1bafe",
-   "t": "Brazil mourns Amazon defender Chief Raoni ahead of village burial",
-   "ko": "브라질, 마을 장례식 앞두고 아마존 수비수 라오니 추장 추모",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261214-brazil-mourns-amazon-defender-chief-raoni-ahead-of-village-burial",
-   "at": "2026-12-14T19:17:28.000Z",
-   "ev": [],
-   "cc": [
-    "Brazil",
-    "France"
-   ]
-  },
-  {
-   "id": "86f3b1c17caf",
-   "t": "Satellite images reveal scale of Serbia blast damage",
-   "ko": "위성 이미지를 통해 세르비아 폭발 피해 규모 확인",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-14T18:07:22.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
    ]
   }
  ]
