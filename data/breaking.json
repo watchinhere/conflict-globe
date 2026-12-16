@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T13:00:22.846Z",
+ "updated": "2026-12-16T06:27:48.836Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 8
+   "n": 10
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,364 @@
   },
   "DW": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "France 24": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "UN News": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "ebfee5e362f4",
+   "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "ko": "트럼프, 푸틴 대통령과 합의 원해 G20 정상회담 종료했지만 젤렌스키는 그렇지 않다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-16T05:53:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "d08e02121170",
+   "t": "Death toll from India’s mine blast rises to at least 18",
+   "ko": "인도 지뢰 폭발 사망자 최소 18명으로 늘어",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+   "at": "2026-12-16T05:52:18.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "1e5aa2858a3e",
+   "t": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "ko": "아이티에서 반갱단 공세로 엘살바도르 군인 3명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+   "at": "2026-12-16T04:49:01.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "5260f22b3853",
+   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "ko": "기술 회사들은 우크라이나에서 러시아의 전쟁을 위한 모집 캠페인을 중단했다고 말했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+   "at": "2026-12-16T04:21:37.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "e2cc3c883e72",
+   "t": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+   "ko": "아이티에서 갱단과의 충돌로 엘살바도르 군인 3명이 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+   "at": "2026-12-16T03:18:17.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "e18cdc17ee0d",
+   "t": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+   "ko": "모스크 공격 후 미국 의원들은 동료들의 이슬람 혐오 발언을 비난했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
+   "at": "2026-12-16T03:06:25.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "1839f463cb11",
+   "t": "US Border Patrol agent charged with murder of Alex Pretti",
+   "ko": "알렉스 프레티 살해 혐의로 미국 국경순찰대원 기소",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+   "at": "2026-12-16T02:56:01.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "67be05da677b",
+   "t": "Barcelona team bus attacked by Zaragoza fans",
+   "ko": "사라고사 팬들에게 공격받은 바르셀로나 팀 버스",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
+   "at": "2026-12-16T02:37:15.000Z",
+   "ev": [],
+   "cc": [
+    "Spain"
+   ]
+  },
+  {
+   "id": "b34c32b1a379",
+   "t": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+   "ko": "포로 교환 중에 러시아의 치명적인 공습이 키예프를 강타했습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+   "at": "2026-12-16T02:09:22.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "25e32c3d61da",
+   "t": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+   "ko": "분리주의자, 파키스탄 발루치스탄 고속도로 공격, 민간인 10명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+   "at": "2026-12-16T01:56:16.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "53f28d5bcbda",
+   "t": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+   "ko": "고향을 위한 투쟁: 팔레스타인 활동가 모센 마흐다위가 미국 법원으로 복귀",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
+   "at": "2026-12-16T00:55:37.000Z",
+   "ev": [],
+   "cc": [
+    "Palestine",
+    "United States"
+   ]
+  },
+  {
+   "id": "41ac14bf10ee",
+   "t": "How is Sudan’s war testing regional alliances?",
+   "ko": "수단의 전쟁은 어떻게 지역 동맹을 시험하고 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+   "at": "2026-12-16T00:11:02.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "1cb31bbef157",
+   "t": "Apartment evictions spark violent clashes in Berlin",
+   "ko": "아파트 퇴거로 베를린 폭력 충돌 촉발",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+   "at": "2026-12-16T00:02:33.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "92d787f66c78",
+   "t": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+   "ko": "이란 전쟁 라이브: 테헤란은 명령이 내려지자 미국의 봉쇄를 '파괴'하기 위해 움직입니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+   "at": "2026-12-16T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "e3667b2c987d",
+   "t": "Protesters target British company with links to Israeli arms firm",
+   "ko": "시위대, 이스라엘 무기회사와 연계된 영국 기업 표적으로 삼아",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+   "at": "2026-12-15T23:38:09.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "b22dd64b91e4",
+   "t": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+   "ko": "라이브: 트럼프가 젤렌스키의 사임을 촉구하는 동안 러시아의 미사일 공격으로 우크라이나에서 7명이 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+   "at": "2026-12-15T23:02:39.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "b3385468a2e1",
+   "t": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "ko": "러시아와 우크라이나, 전쟁 중 최대 규모의 포로 교환 시작",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-15T21:32:38.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "Belarus"
+   ]
+  },
+  {
+   "id": "00c36cc534ab",
+   "t": "Zelensky says he is ready to step down if Russia ends the war",
+   "ko": "젤렌스키는 러시아가 전쟁을 끝내면 사임할 준비가 되어 있다고 말했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+   "at": "2026-12-15T21:25:25.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9d24481e0852",
+   "t": "UN decries Haiti raids that killed nearly 300 people",
+   "ko": "유엔, 300명 가까이 사망한 아이티 공습 비난",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-15T17:32:27.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "dcfe61596dc5",
+   "t": "Haiti’s population 'held hostage' by gangs, despite armed intervention",
+   "ko": "무장 개입에도 불구하고 아이티 주민들이 갱단에 의해 인질로 잡혀있다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention",
+   "at": "2026-12-15T17:30:11.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "61d3b91c29c1",
+   "t": "Israel and EU's top diplomats promise to repair strained relations",
+   "ko": "이스라엘과 EU 고위 외교관, 긴장된 관계 회복 약속",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-15T14:46:47.000Z",
+   "ev": [
+    "gaza",
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "dc1dfebbacc1",
+   "t": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+   "ko": "러시아와 우크라이나가 1차 대규모 포로 교환으로 각각 500명의 포로를 교환했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+   "at": "2026-12-15T14:38:06.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "1c66c4ce22d8",
+   "t": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+   "ko": "세르비아는 권력 공백 속에서 Baric 재난의 여파를 다루고 있습니다.",
+   "src": "DW",
+   "u": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-15T13:59:00.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "e07c772581c8",
+   "t": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "ko": "인도 구조대원, 지뢰 폭발 후 지하에 갇힌 수십명 구조 위해 분투",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "at": "2026-12-15T13:58:16.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "9ec7779a1974",
+   "t": "Three people injured after planes clip tails at JFK airport in New York",
+   "ko": "뉴욕 JFK 공항에서 비행기 추돌 사고로 3명 부상",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-15T12:51:18.000Z",
+   "ev": [],
+   "cc": []
+  },
   {
    "id": "7f14d9313177",
    "t": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
@@ -41,6 +383,21 @@
    "ev": [],
    "cc": [
     "South Africa"
+   ]
+  },
+  {
+   "id": "7989503265fd",
+   "t": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+   "ko": "우크라이나 점령: 러시아가 학교를 이용하여 아이들의 정체성을 침식했다고 유엔 조사 결과",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+   "at": "2026-12-15T12:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
    ]
   },
   {
@@ -182,6 +539,20 @@
    "at": "2026-12-15T09:19:24.000Z",
    "ev": [],
    "cc": []
+  },
+  {
+   "id": "999da4605599",
+   "t": "Trump says he is not 'corrupt' at G20 summit press conference",
+   "ko": "트럼프, G20 정상회담 기자회견서 \"나는 부패하지 않았다\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+   "at": "2026-12-15T08:57:31.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
   },
   {
    "id": "fa65baed7b4c",
@@ -890,378 +1261,6 @@
    "ev": [],
    "cc": [
     "India"
-   ]
-  },
-  {
-   "id": "f35fb8fc7af7",
-   "t": "Organ donation: Why Germany excludes potential donors",
-   "ko": "장기 기증: 독일이 잠재적 기증자를 제외하는 이유",
-   "src": "DW",
-   "u": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-14T05:25:00.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "514cc4bdb0d4",
-   "t": "How Germany's strict organ donation rules leave patients waiting",
-   "ko": "독일의 엄격한 장기 기증 규정으로 인해 환자들이 기다리게 된 이유",
-   "src": "DW",
-   "u": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-14T05:25:00.000Z",
-   "ev": [],
-   "cc": [
-    "Germany",
-    "United Kingdom",
-    "Italy"
-   ]
-  },
-  {
-   "id": "cb82f0e65c04",
-   "t": "Trump to host new Israeli PM in Florida next week",
-   "ko": "트럼프, 다음주 플로리다에서 새 이스라엘 총리 초청",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-14T05:17:58.000Z",
-   "ev": [],
-   "cc": [
-    "Israel",
-    "United States"
-   ]
-  },
-  {
-   "id": "0d5c54438ac3",
-   "t": "Bondi surf lifesavers reflect on first anniversary of shooting",
-   "ko": "본다이 서핑 인명구조원들이 촬영 1주년을 회상하다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-14T01:45:17.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "c6ece48ceda2",
-   "t": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
-   "ko": "EU 지도자들은 G20 정상회담을 앞두고 시진핑에게 '실질적이고 지속적인' 무역 결과를 요구했다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
-   "at": "2026-12-14T01:14:10.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "16d77d5b0da1",
-   "t": "Satellite images show devastation of Serbia blast",
-   "ko": "위성 이미지는 세르비아 폭발의 참상을 보여줍니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
-   "at": "2026-12-14T00:23:46.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "cb1cb982cc56",
-   "t": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
-   "ko": "트럼프, 영국이 G20에서 러시아 지도자와 대결하겠다고 약속하자 푸틴에 '존중' 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
-   "at": "2026-12-14T00:20:38.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United Kingdom",
-    "Russia",
-    "United States"
-   ]
-  },
-  {
-   "id": "252707e76a05",
-   "t": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-   "ko": "트럼프, 다음 주 마라라고 호텔에서 가디 아이젠코트 이스라엘 총리 접대",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-   "at": "2026-12-14T00:05:57.000Z",
-   "ev": [
-    "iran",
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "Iran"
-   ]
-  },
-  {
-   "id": "454c9374804d",
-   "t": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
-   "ko": "이란 전쟁 라이브: 아라그치는 테헤란이 미국의 압력에 결코 항복하지 않을 것이라고 말했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-   "at": "2026-12-14T00:00:00.000Z",
-   "ev": [
-    "iran",
-    "yemen",
-    "gaza"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "2e1798596fd7",
-   "t": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
-   "ko": "호주, 본다이 해변 총격 사건 1년 만에 반유대주의 '근절' 다짐",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
-   "at": "2026-12-13T23:37:12.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "07d941c432d1",
-   "t": "Should India's bank customers be worried about their money?",
-   "ko": "인도의 은행 고객은 돈에 대해 걱정해야 합니까?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-13T23:34:11.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "07fbbfa8d06d",
-   "t": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-   "ko": "인도 숲에서 8일 동안 램 위에서 탈출한 호랑이가 붙잡혔습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-   "at": "2026-12-13T22:28:54.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "4ad7460ac2e3",
-   "t": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
-   "ko": "로마에서 발생한 폭발과 폭탄으로 이탈리아 수도에서 범죄적 세력 다툼이 일어날 수 있다는 우려가 커졌습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
-   "at": "2026-12-13T22:01:47.000Z",
-   "ev": [],
-   "cc": [
-    "Italy"
-   ]
-  },
-  {
-   "id": "2e979788323d",
-   "t": "Indonesia military helicopter crash kills six soldiers, injures another",
-   "ko": "인도네시아 군용 헬기 추락, 군인 6명 사망, 1명 부상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-   "at": "2026-12-13T22:00:35.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "89b05d3ff2da",
-   "t": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-   "ko": "밀워키, 총격 사건으로 사망한 모스크 자원봉사자 데이비드 올스턴 애도",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-   "at": "2026-12-13T21:55:19.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "9e1f8a246424",
-   "t": "Israel's Eisenkot expected to meet Trump in Florida later this month",
-   "ko": "이스라엘 아이젠코트, 이달 말 플로리다에서 트럼프 만날 예정",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-   "at": "2026-12-13T21:07:59.000Z",
-   "ev": [
-    "iran",
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "52ca3cdf85a1",
-   "t": "About 40 Indian miners trapped after explosion in coal mine",
-   "ko": "탄광 폭발로 인도 광부 40여명 갇혀",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
-   "at": "2026-12-13T21:07:18.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "f08121e1250e",
-   "t": "Serbia explosion death toll rises to 14 as thousands still displaced",
-   "ko": "세르비아 폭발로 인한 사망자 수는 14명으로 증가, 여전히 수천명의 이재민 발생",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-13T20:59:41.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "521473315289",
-   "t": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
-   "ko": "온두라스, 반전 시위 중 팔레스타인 소녀 조각상 불태워",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss",
-   "at": "2026-12-13T20:22:18.000Z",
-   "ev": [],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "43a11596aaed",
-   "t": "Are altered allegiances affecting the Ukraine war?",
-   "ko": "변경된 충성이 우크라이나 전쟁에 영향을 미치고 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
-   "at": "2026-12-13T19:50:40.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States",
-    "Russia"
-   ]
-  },
-  {
-   "id": "b96958ec486c",
-   "t": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-   "ko": "Prva Iskra 폭발물 공장 폭발: 세르비아의 무기 거래를 주도하는 요인은 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-   "at": "2026-12-13T19:38:50.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "cf05319969f8",
-   "t": "Serbian prosecutors probe deadly blast at explosives factory",
-   "ko": "세르비아 검찰, 폭발물 공장에서 발생한 치명적인 폭발 조사",
-   "src": "DW",
-   "u": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-13T19:29:00.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "02ecface52ef",
-   "t": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-   "ko": "뉴욕 지하철 테러로 사망한 요리사 가족, 미국 전역에서 그를 추모하는 집회에서 단결 촉구",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-13T19:22:18.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "a3e8fe76a1e3",
-   "t": "Silence after the disaster: Looking for clues",
-   "ko": "재해 후의 침묵: 단서를 찾아서",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
-   "at": "2026-12-13T19:16:49.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "77d5f7f05391",
-   "t": "India and Canada strike landmark trade deal after years of tensions",
-   "ko": "인도와 캐나다, 수년간의 긴장 끝에 획기적인 무역 협정 체결",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
-   "at": "2026-12-13T16:55:58.000Z",
-   "ev": [],
-   "cc": [
-    "India",
-    "Canada"
-   ]
-  },
-  {
-   "id": "b94b10caca1d",
-   "t": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
-   "ko": "열 살 소녀, 홀로코스트 생존자: 본다이 비치 피해자",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims",
-   "at": "2026-12-13T16:05:24.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "c5f84b45f88e",
-   "t": "Israel to probe October 7 failures",
-   "ko": "이스라엘, 10월 7일 실패 조사",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/israel-to-probe-october-7-failures",
-   "at": "2026-12-13T13:46:15.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "a64bf638faf7",
-   "t": "Serbia: Death toll from factory blast rises to 13",
-   "ko": "세르비아: 공장 폭발로 인한 사망자 수 13명으로 증가",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-   "at": "2026-12-13T13:43:09.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "42f71e4612ce",
-   "t": "Japan's Royal succession debate",
-   "ko": "일본 왕위 계승 논쟁",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/japan-s-royal-succession-debate",
-   "at": "2026-12-13T13:38:22.000Z",
-   "ev": [],
-   "cc": [
-    "Japan"
    ]
   }
  ]
