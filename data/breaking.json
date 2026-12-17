@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:55:51.548Z",
+ "updated": "2026-12-17T20:59:45.570Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "France 24": {
    "ok": true,
-   "n": 7
+   "n": 4
   },
   "UN News": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,86 @@
   }
  },
  "items": [
+  {
+   "id": "c66bfe60f305",
+   "t": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "ko": "미국은 걸프만 호텔에 군대를 숨겨 전쟁법을 위반했을 가능성이 높다: 보고서",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+   "at": "2026-12-17T20:27:04.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "7553a9ad8ca7",
+   "t": "Iran attacks most tankers in single day since start of war",
+   "ko": "이란, 개전 이후 하루 만에 유조선 최다 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+   "at": "2026-12-17T19:44:09.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "50e11367e21b",
+   "t": "Israel-Syria security deal in high demand, but details still unclear",
+   "ko": "이스라엘-시리아 안보 거래에 대한 수요가 높지만 세부 사항은 아직 불분명",
+   "src": "DW",
+   "u": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-17T19:32:00.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "cac19b110408",
+   "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+   "ko": "이스라엘 정착민, 점령된 서안 지구 모스크 불태우려 시도",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+   "at": "2026-12-17T19:22:09.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "799db1da9249",
+   "t": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+   "ko": "'우리는 생명을 원한다': 튀니지인들이 봉기 기념일에 사이드에 맞서 집회를 벌이고 있다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+   "at": "2026-12-17T18:28:15.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "010770001882",
+   "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "ko": "유엔 평화유지군 공격: 이스라엘군이 시리아에 주둔하는 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "at": "2026-12-17T17:37:09.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
   {
    "id": "5802efb9ec76",
    "t": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
@@ -249,6 +329,20 @@
    ]
   },
   {
+   "id": "0e5d80d0ac1f",
+   "t": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+   "ko": "남수단: 유엔 평화유지 최고 책임자, 19억 달러 규모의 호소 개시에 구호 접근 촉구",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+   "at": "2026-12-17T12:00:00.000Z",
+   "ev": [
+    "southsudan"
+   ],
+   "cc": [
+    "South Sudan"
+   ]
+  },
+  {
    "id": "249115aabf48",
    "t": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
    "ko": "예멘군과 후티 반군이 타이즈에서 충돌; 사우디아라비아 상공에 미사일 격추",
@@ -261,21 +355,6 @@
    "cc": [
     "Yemen",
     "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "b51c2479aadb",
-   "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "ko": "유엔 평화유지군 공격: 이스라엘군이 시리아에 주둔하는 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-   "at": "2026-12-17T10:07:29.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
    ]
   },
   {
@@ -1428,34 +1507,6 @@
    "cc": [
     "Russia",
     "Ukraine"
-   ]
-  },
-  {
-   "id": "9d24481e0852",
-   "t": "UN decries Haiti raids that killed nearly 300 people",
-   "ko": "유엔, 300명 가까이 사망한 아이티 공습 비난",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T17:32:27.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
-   ]
-  },
-  {
-   "id": "dcfe61596dc5",
-   "t": "Haiti’s population 'held hostage' by gangs, despite armed intervention",
-   "ko": "무장 개입에도 불구하고 아이티 주민들이 갱단에 의해 인질로 잡혀있다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention",
-   "at": "2026-12-15T17:30:11.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
    ]
   }
  ]
