@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T23:34:17.634Z",
+ "updated": "2026-12-17T03:31:54.507Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
@@ -31,6 +31,123 @@
   }
  },
  "items": [
+  {
+   "id": "85d62c0eb5e4",
+   "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "ko": "시리아 남부에서 이스라엘 포격으로 유엔 평화유지군 4명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T01:00:52.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "e9db133c913b",
+   "t": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "ko": "러시아가 우크라이나 군인들을 독살하기 위해 길러낸 취약한 소녀들",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T00:30:57.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "c21e82b35801",
+   "t": "Israeli attack on UN troops raises questions over Syria mission",
+   "ko": "이스라엘의 유엔군 공격, 시리아 임무에 대한 의문 제기",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+   "at": "2026-12-17T00:24:27.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "f63375f613cd",
+   "t": "Outrage after Israeli strike on UN facility in Syria kills four",
+   "ko": "이스라엘, 시리아 유엔시설 공습에 분노…4명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+   "at": "2026-12-17T00:21:08.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "c7567ca66756",
+   "t": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+   "ko": "이란 전쟁 라이브: 사우디 발전소에 대한 후티 공격으로 인해 정전이 제한됨",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+   "at": "2026-12-17T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Iran",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "1a060f2aa017",
+   "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
+   "ko": "지부티 해역 공격으로 유조선 침몰, 승무원 4명 실종",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+   "at": "2026-12-16T23:57:32.000Z",
+   "ev": [],
+   "cc": [
+    "Djibouti",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "6032a1f51960",
+   "t": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+   "ko": "말리군, 광산에서 납치된 중국인 인질 18명 구출",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+   "at": "2026-12-16T23:52:44.000Z",
+   "ev": [
+    "sahel"
+   ],
+   "cc": [
+    "Mali",
+    "China"
+   ]
+  },
+  {
+   "id": "70fe992f87b9",
+   "t": "Cuba frees 700 prisoners as Trump turns up pressure",
+   "ko": "쿠바, 트럼프 압박에 수감자 700명 석방",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "at": "2026-12-16T23:35:16.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
   {
    "id": "ae7b38e93dd1",
    "t": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
@@ -126,21 +243,6 @@
    "ev": [],
    "cc": [
     "Russia"
-   ]
-  },
-  {
-   "id": "85d62c0eb5e4",
-   "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "ko": "시리아 남부에서 이스라엘 포격으로 유엔 평화유지군 4명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T20:46:34.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
    ]
   },
   {
@@ -573,8 +675,8 @@
   },
   {
    "id": "e86688279da3",
-   "t": "Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-   "ko": "이스라엘군이 골란고원에 있는 UN 진지를 공격한 후 네팔 평화유지군 2명이 사망",
+   "t": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+   "ko": "이스라엘군이 골란고원에 있는 유엔군 진지를 공습한 뒤 네팔 평화유지군 4명 사망",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1169017",
    "at": "2026-12-16T12:00:00.000Z",
@@ -1261,48 +1363,6 @@
    "cc": [
     "United States",
     "China"
-   ]
-  },
-  {
-   "id": "1732c4ccc440",
-   "t": "European leaders confront Putin over Ukraine war at G20 summit",
-   "ko": "유럽 ​​지도자들은 G20 정상회담에서 우크라이나 전쟁 문제로 푸틴 대통령과 맞붙는다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-   "at": "2026-12-15T00:55:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ]
-  },
-  {
-   "id": "28bf0a49e407",
-   "t": "How India became the world's 'protest capital'",
-   "ko": "인도는 어떻게 세계 '시위의 수도'가 되었나",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T00:31:52.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "a100272ff8ea",
-   "t": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-   "ko": "북한, 한·일 위협에 '핵태세 개선' 나선다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
-   "at": "2026-12-15T00:30:51.000Z",
-   "ev": [],
-   "cc": [
-    "North Korea",
-    "South Korea",
-    "Japan"
    ]
   }
  ]
