@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17T10:31:43.650Z",
+ "updated": "2026-12-17T16:55:51.548Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 5
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "The Guardian": {
    "ok": false,
@@ -15,22 +15,239 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "France 24": {
    "ok": true,
-   "n": 9
+   "n": 7
   },
   "UN News": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "5802efb9ec76",
+   "t": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+   "ko": "우간다, 전 육군 참모총장이자 야당 지도자 문투 체포",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
+   "at": "2026-12-17T15:53:31.000Z",
+   "ev": [],
+   "cc": [
+    "Uganda"
+   ]
+  },
+  {
+   "id": "02a4263cc6c8",
+   "t": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+   "ko": "DR 콩고: 전투가 격화되면서 Uvira 주민들은 점점 더 혼란에 직면해 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+   "at": "2026-12-17T15:51:49.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
+   "id": "3c162be16fcd",
+   "t": "ECB raises interest rates again amid Iran war energy inflation",
+   "ko": "ECB, 이란 전쟁 에너지 인플레이션 속에 금리 다시 인상",
+   "src": "DW",
+   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-17T14:54:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "803c706f1c02",
+   "t": "US Air Force officer first to be discharged for opposing Iran war",
+   "ko": "미 공군 장교, 이란 전쟁 반대 혐의로 첫 해임",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+   "at": "2026-12-17T14:47:50.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "47a4f77ca54a",
+   "t": "Deadly explosion at Turkish factory: 'Working conditions there are like hell'",
+   "ko": "터키공장 폭발사고…'근로조건은 지옥과 같다'",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-observers/20261217-deadly-blast-turkish-factory-working-conditions-hell",
+   "at": "2026-12-17T14:45:18.000Z",
+   "ev": [],
+   "cc": [
+    "Turkey"
+   ]
+  },
+  {
+   "id": "fab2d4342ea6",
+   "t": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "ko": "지부티 앞바다 유조선에서 화재 발생해 7명 실종",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T14:42:20.000Z",
+   "ev": [],
+   "cc": [
+    "Djibouti",
+    "India"
+   ]
+  },
+  {
+   "id": "b0ea234df0a6",
+   "t": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
+   "ko": "REPLAY: 프랑스는 홀로코스트 생존자 Ginette Kolinka에게 국가적 경의를 표합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
+   "at": "2026-12-17T14:28:15.000Z",
+   "ev": [],
+   "cc": [
+    "France",
+    "Germany"
+   ]
+  },
+  {
+   "id": "0b98ea440130",
+   "t": "'Harry Potter' stars gather for premiere as transgender rights activists protest",
+   "ko": "트랜스젠더 권리 운동가들이 항의하자 '해리포터' 스타들이 초연을 위해 모였다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261217-harry-potter-stars-gather-for-premiere-as-transgender-rights-activists-protest",
+   "at": "2026-12-17T14:20:46.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "f606b12200fd",
+   "t": "Zelensky gets EU show of support after Trump broadside",
+   "ko": "젤렌스키는 트럼프의 발언 이후 EU의 지지를 받았다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside",
+   "at": "2026-12-17T14:16:46.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States",
+    "Russia"
+   ]
+  },
+  {
+   "id": "afbdd51671fd",
+   "t": "Netanyahu calls for end to anti-Arab violence while urging mass protests",
+   "ko": "네타냐후, 반아랍 폭력 중단 촉구하며 대규모 시위 촉구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
+   "at": "2026-12-17T13:21:33.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "c2d875edef7f",
+   "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "ko": "유럽연합(EU)이 새로운 제재로 대응하자 러시아 공습으로 우크라이나 8명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+   "at": "2026-12-17T12:30:24.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "775bc936009d",
+   "t": "‘Streets on fire’: Political violence grips Israel for another night",
+   "ko": "'불길의 거리': 정치적 폭력이 이스라엘을 또 다른 밤으로 사로잡습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+   "at": "2026-12-17T12:27:16.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "838492e9adf2",
+   "t": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+   "ko": "내 형제, 슈타지 그리고 나: 가족의 배신과 감시 이야기",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+   "at": "2026-12-17T12:23:30.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "f9fcf6f8442a",
+   "t": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+   "ko": "블레어 총리는 9/11 이후 탈레반과의 전쟁이 불법일 가능성이 높다는 것을 알고 있었습니다: 영국 공식 신문",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+   "at": "2026-12-17T12:20:40.000Z",
+   "ev": [
+    "afpak"
+   ],
+   "cc": [
+    "United Kingdom",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "c731a2ed7f05",
+   "t": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "ko": "안보리 라이브: 골란에서 가자까지, 중동은 여전히 ​​불안하다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+   "at": "2026-12-17T12:00:00.000Z",
+   "ev": [
+    "gaza",
+    "westbank",
+    "syria"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "efe52a3f4d4a",
+   "t": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+   "ko": "유엔 인권 사무총장, 포위된 타이즈 지역의 인도주의적 재앙 경고",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+   "at": "2026-12-17T12:00:00.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
   {
    "id": "249115aabf48",
    "t": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
@@ -150,6 +367,19 @@
    "ko": "희망과 후회 사이: 미국 내 남아프리카 난민",
    "src": "DW",
    "u": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-17T07:28:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "South Africa"
+   ]
+  },
+  {
+   "id": "4ba46a091c62",
+   "t": "South African refugees in US live between hope and regret",
+   "ko": "미국에 있는 남아프리카 난민들은 희망과 후회 사이에서 살고 있습니다",
+   "src": "DW",
+   "u": "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-17T07:28:00.000Z",
    "ev": [],
    "cc": [
@@ -538,6 +768,20 @@
    "cc": [
     "United States",
     "Cuba",
+    "Venezuela"
+   ]
+  },
+  {
+   "id": "92719757a130",
+   "t": "Could Trump push for military intervention in Cuba?",
+   "ko": "트럼프가 쿠바에 군사 개입을 추진할 수 있을까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-16T17:22:00.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States",
     "Venezuela"
    ]
   },
@@ -1213,169 +1457,6 @@
    "cc": [
     "Haiti"
    ]
-  },
-  {
-   "id": "61d3b91c29c1",
-   "t": "Israel and EU's top diplomats promise to repair strained relations",
-   "ko": "이스라엘과 EU 고위 외교관, 긴장된 관계 회복 약속",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T14:46:47.000Z",
-   "ev": [
-    "gaza",
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "dc1dfebbacc1",
-   "t": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
-   "ko": "러시아와 우크라이나가 1차 대규모 포로 교환으로 각각 500명의 포로를 교환했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
-   "at": "2026-12-15T14:38:06.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "1c66c4ce22d8",
-   "t": "Serbia deals with aftermath of Baric disaster in a power vacuum",
-   "ko": "세르비아는 권력 공백 속에서 Baric 재난의 여파를 다루고 있습니다.",
-   "src": "DW",
-   "u": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-15T13:59:00.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "e07c772581c8",
-   "t": "Rescuers in India race to reach dozens trapped underground after mine blast",
-   "ko": "인도 구조대원, 지뢰 폭발 후 지하에 갇힌 수십명 구조 위해 분투",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-   "at": "2026-12-15T13:58:16.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "9ec7779a1974",
-   "t": "Three people injured after planes clip tails at JFK airport in New York",
-   "ko": "뉴욕 JFK 공항에서 비행기 추돌 사고로 3명 부상",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T12:51:18.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "7f14d9313177",
-   "t": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-   "ko": "G20은 눈에 띄는 부재로 시작됩니다. 그리고 리앙 살해 사건의 10대도 성인으로 기소될 예정이다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-   "at": "2026-12-15T12:31:01.000Z",
-   "ev": [],
-   "cc": [
-    "South Africa"
-   ]
-  },
-  {
-   "id": "7989503265fd",
-   "t": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-   "ko": "우크라이나 점령: 러시아가 학교를 이용하여 아이들의 정체성을 침식했다고 유엔 조사 결과",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-   "at": "2026-12-15T12:00:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "729afdf718e1",
-   "t": "Photographer tells stories of children’s realities in Gaza",
-   "ko": "사진작가는 가자 지구 어린이들의 현실에 대해 이야기합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
-   "at": "2026-12-15T11:58:16.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "2db910fce58f",
-   "t": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
-   "ko": "'딜 메이킹으로 위장한 봉쇄': 트럼프-시, 2026년 4차 회담 예정",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-   "at": "2026-12-15T11:48:47.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "b8fdabad16be",
-   "t": "South Africa's top court strikes down rape law in landmark ruling on consent",
-   "ko": "남아프리카공화국 최고법원, 동의에 대한 획기적인 판결로 강간법을 무효화하다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T11:32:52.000Z",
-   "ev": [],
-   "cc": [
-    "South Africa"
-   ]
-  },
-  {
-   "id": "ef4a3a05d1c3",
-   "t": "Venezuela pardons more than 1,000 people detained over political protests",
-   "ko": "베네수엘라, 정치적 시위로 구금된 1000명 이상 사면",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T11:21:45.000Z",
-   "ev": [],
-   "cc": [
-    "Venezuela"
-   ]
-  },
-  {
-   "id": "3dd5851abd48",
-   "t": "Massive search operation after mine explosion in West Bengal",
-   "ko": "서벵골에서 지뢰 폭발로 대규모 수색작전",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T11:15:07.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "59b232b01473",
-   "t": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
-   "ko": "폭발 36시간 만에 인도 탄광에 최소 50명의 광부 갇혀",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-   "at": "2026-12-15T10:53:25.000Z",
-   "ev": [],
-   "cc": []
   }
  ]
 }
