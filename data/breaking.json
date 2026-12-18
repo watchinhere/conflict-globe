@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T12:15:09.541Z",
+ "updated": "2026-12-18T17:45:28.255Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 5
   },
   "France 24": {
-   "ok": true,
-   "n": 12
+   "ok": false,
+   "err": "HTTP 403"
   },
   "UN News": {
    "ok": true,
-   "n": 3
+   "n": 4
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,238 @@
   }
  },
  "items": [
+  {
+   "id": "b23484d0e72b",
+   "t": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+   "ko": "독일, 우크라이나-이란 전쟁 속에서 '안전한 해상 항로' 요구",
+   "src": "DW",
+   "u": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-18T17:33:00.000Z",
+   "ev": [
+    "ukraine",
+    "iran"
+   ],
+   "cc": [
+    "Germany",
+    "Ukraine",
+    "Iran"
+   ]
+  },
+  {
+   "id": "00fb800999bd",
+   "t": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+   "ko": "이스라엘, 수개월 만에 팔레스타인 청소년 시신 반환",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+   "at": "2026-12-18T16:35:11.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "9842163666ae",
+   "t": "UK mosques warned to stay vigilant after bomb threats: What we know",
+   "ko": "영국 모스크, 폭탄 위협 이후 경계를 늦추지 말라고 경고하다: 우리가 알고 있는 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+   "at": "2026-12-18T16:34:30.000Z",
+   "ev": [],
+   "cc": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "03c63dd3fbdc",
+   "t": "We have never seen this many cyber-attacks. This is why they're happening",
+   "ko": "우리는 이렇게 많은 사이버 공격을 본 적이 없습니다. 이것이 바로 이런 일이 일어나는 이유입니다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T16:25:48.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "54358e75fde0",
+   "t": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+   "ko": "보트가 이탈리아 섬에서 바위에 부딪혀 최소 15명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T16:24:32.000Z",
+   "ev": [],
+   "cc": [
+    "Italy"
+   ]
+  },
+  {
+   "id": "3d1d4f0f46a7",
+   "t": "Russian strike sets wooden Ukrainian church ablaze",
+   "ko": "러시아의 공격으로 목조 우크라이나 교회에 불이 붙었다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+   "at": "2026-12-18T16:17:39.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "e4fa1d1a1176",
+   "t": "Roger becomes first chimp to get pacemaker, sanctuary says",
+   "ko": "로저, 심박조율기를 갖춘 최초의 침팬지 탄생",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T15:46:31.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "2cbdbba36776",
+   "t": "Argentine lawmaker tears UK flag during Falklands debate",
+   "ko": "아르헨티나 국회의원, 포클랜드 토론 중 영국 국기 찢어",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+   "at": "2026-12-18T15:38:16.000Z",
+   "ev": [],
+   "cc": [
+    "Argentina",
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "a23ede57b57a",
+   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "ko": "우크라이나, 크리미아로 가는 러시아 다리 공격",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T15:16:26.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "7395ebeae718",
+   "t": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+   "ko": "이탈리아 람페두사호에서 보트가 침몰해 이주민 최소 15명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+   "at": "2026-12-18T14:55:45.000Z",
+   "ev": [],
+   "cc": [
+    "Italy",
+    "Libya"
+   ]
+  },
+  {
+   "id": "0a871da25024",
+   "t": "China warns Japan to 'stop crossing the line' on Taiwan",
+   "ko": "중국, 일본에 대만에 '선 넘지 말라' 경고",
+   "src": "DW",
+   "u": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-18T14:51:00.000Z",
+   "ev": [],
+   "cc": [
+    "China",
+    "Japan",
+    "Taiwan"
+   ]
+  },
+  {
+   "id": "1bb6cba26660",
+   "t": "Garbage piles up in Beirut amid Hezbollah protests",
+   "ko": "헤즈볼라 시위로 인해 베이루트에 쓰레기가 쌓여 있다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+   "at": "2026-12-18T14:22:23.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "205b695c8110",
+   "t": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "ko": "미국 팬들은 '듄스데이'를 같은 날 개봉한 블록버스터 영화로 즐긴다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T14:21:37.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "889ef6d1b907",
+   "t": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+   "ko": "가자지구에서 아기의 죽음은 필수품에 대한 이스라엘의 제한을 강조합니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+   "at": "2026-12-18T13:54:52.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "03ef7c31ae7c",
+   "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "ko": "이스라엘의 시리아 평화유지군 공격: 지금까지의 조사 결과",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "at": "2026-12-18T13:45:57.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "8760d7e9a126",
+   "t": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "ko": "이란이 이란 전쟁에 대해 아랍 5개국에 보상을 요구하는 이유",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+   "at": "2026-12-18T13:38:16.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "d6bd0d573357",
+   "t": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "ko": "푸틴은 전쟁을 옹호한다. 며칠 후 우크라이나는 그의 소중한 크리미아 다리를 덮쳤습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+   "at": "2026-12-18T12:30:46.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
   {
    "id": "c74b5d574fc0",
    "t": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
@@ -59,12 +291,12 @@
    ]
   },
   {
-   "id": "03c63dd3fbdc",
-   "t": "We have never seen this many cyber-attacks. This is why they're happening",
-   "ko": "우리는 이렇게 많은 사이버 공격을 본 적이 없습니다. 이것이 바로 이런 일이 일어나는 이유입니다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T11:56:13.000Z",
+   "id": "322b73e613d4",
+   "t": "Anti-migrant sentiment growing worldwide: IOM chief",
+   "ko": "전 세계적으로 반이민 정서가 커지고 있다: IOM 국장",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+   "at": "2026-12-18T12:00:00.000Z",
    "ev": [],
    "cc": []
   },
@@ -126,21 +358,6 @@
    "ev": [],
    "cc": [
     "Israel"
-   ]
-  },
-  {
-   "id": "a23ede57b57a",
-   "t": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "ko": "우크라이나가 크리미아로 가는 러시아 교량을 공격했다고 모스크바 주재 관리가 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T10:55:10.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
    ]
   },
   {
@@ -1332,292 +1549,6 @@
    "ev": [],
    "cc": [
     "United States"
-   ]
-  },
-  {
-   "id": "911994e6a09f",
-   "t": "Could US President Trump push for military intervention in Cuba?",
-   "ko": "트럼프 미국 대통령이 쿠바에 군사개입을 추진할 수 있을까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-16T17:22:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba",
-    "Venezuela"
-   ]
-  },
-  {
-   "id": "92719757a130",
-   "t": "Could Trump push for military intervention in Cuba?",
-   "ko": "트럼프가 쿠바에 군사 개입을 추진할 수 있을까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-16T17:22:00.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States",
-    "Venezuela"
-   ]
-  },
-  {
-   "id": "b9a4c24fa461",
-   "t": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
-   "ko": "\"우리 미디어는 공격을 받고 있습니다. 특히 우리 브랜드가 가짜 신원으로 사칭될 때 더욱 그렇습니다.\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
-   "at": "2026-12-16T17:19:06.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "50d9293d6f60",
-   "t": "\"There are a lot of attacks and disinformation against gender equality\"",
-   "ko": "\"성평등에 대한 공격과 허위정보가 많다\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261216-there-are-a-lot-of-attacks-and-disinformation-against-gender-equality",
-   "at": "2026-12-16T16:45:47.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "2c538809c055",
-   "t": "\"Democracy is under attack both from outside and from inside the EU, we need to defend it\"",
-   "ko": "\"민주주의는 EU 외부와 내부 모두에서 공격을 받고 있습니다. 우리는 이를 방어해야 합니다.\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261216-democracy-is-under-attack-both-from-outside-and-from-inside-the-eu-we-need-to-defend-it",
-   "at": "2026-12-16T16:41:39.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "1706736af820",
-   "t": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
-   "ko": "업데이트: 이스라엘이 시리아 내 UN 사무소에 포격을 가해 평화유지군 4명이 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-   "at": "2026-12-16T16:20:50.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "9d4c579ec032",
-   "t": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-   "ko": "예루살렘 데일리: 이스라엘, 가자 여학교 근처 공습",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-   "at": "2026-12-16T16:15:23.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "d0972c5a9ed1",
-   "t": "Israeli forces raid school, detain students in occupied West Bank",
-   "ko": "이스라엘군, 학교 급습, 서안지구 점령 학생들 구금",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-   "at": "2026-12-16T16:07:43.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "078d750e68e0",
-   "t": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-   "ko": "이스라엘 총리, 반정부 시위에서 아랍인에 대한 '인종차별적' 공격 규탄",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T16:02:12.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "29aea61dbf50",
-   "t": "Hybrid warfare: What is it and who is being targeted?",
-   "ko": "하이브리드 전쟁: 그것이 무엇이며 누가 표적이 되는가?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261216-hybrid-warfare-what-is-it-and-who-is-being-targeted",
-   "at": "2026-12-16T15:58:47.000Z",
-   "ev": [],
-   "cc": [
-    "Russia",
-    "France"
-   ]
-  },
-  {
-   "id": "6826f98b662c",
-   "t": "What is Europe's Freya missile system for Ukraine?",
-   "ko": "우크라이나를 위한 유럽의 프레야 미사일 시스템은 무엇입니까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261216-what-is-europe-s-freya-missile-system-for-ukraine",
-   "at": "2026-12-16T15:49:21.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia",
-    "France"
-   ]
-  },
-  {
-   "id": "6871314154df",
-   "t": "Wolves in France: Howl about that? France's love-hate relationship with the wolf",
-   "ko": "프랑스의 늑대들: 그거 어때요? 프랑스와 늑대의 애증 관계",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/entre-nous/20261216-wolves-in-france-howl-about-that-france-s-love-hate-relationship-with-the-wolf",
-   "at": "2026-12-16T15:48:30.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "b42b4b187bd1",
-   "t": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-   "ko": "이스라엘군, 시리아 남부 유엔시설에 '실수' 사격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-   "at": "2026-12-16T15:42:52.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "ab749f103e3b",
-   "t": "Papuan protesters clash with Indonesian police after deadly riots",
-   "ko": "파푸아 시위대, 치명적인 폭동 이후 인도네시아 경찰과 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-   "at": "2026-12-16T14:55:08.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "9f2bd77a6e19",
-   "t": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
-   "ko": "이스라엘의 시리아 유엔본부 공격으로 평화유지군 최소 2명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-   "at": "2026-12-16T14:53:16.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "4080715d1956",
-   "t": "Iran: How war and poverty are militarizing classrooms",
-   "ko": "이란: 전쟁과 빈곤이 어떻게 교실을 군사화하고 있는가?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-16T14:31:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "09926e652ab2",
-   "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "ko": "미국 특사 쿠슈너와 위트코프, 최대 규모의 우크라이나-러시아 포로 교환에 참석",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T14:22:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States",
-    "Belarus",
-    "Russia"
-   ]
-  },
-  {
-   "id": "104371314a09",
-   "t": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
-   "ko": "Turkiye는 S-400 시스템에 대해 인도네시아와 협상 중이라고 Erdogan은 말합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
-   "at": "2026-12-16T14:16:44.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Turkey",
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "2270ea74b560",
-   "t": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-   "ko": "Zelenskyy는 사임 제안: 러시아-우크라이나 전쟁을 끝내려면 무엇이 필요합니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-   "at": "2026-12-16T14:04:07.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0329ed7aa153",
-   "t": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-   "ko": "이란 국경 근처에서 국가와 연계된 무슬림 지도자들을 살해한 배경은 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
-   "at": "2026-12-16T13:09:47.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Pakistan",
-    "Iraq"
-   ]
-  },
-  {
-   "id": "3a4d88ca5c6b",
-   "t": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-   "ko": "알렉스 프레티를 살해한 경찰관이 살인 혐의로 기소됐다. 그리고 G20에서 얻은 교훈",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-   "at": "2026-12-16T12:21:39.000Z",
-   "ev": [],
-   "cc": [
-    "China"
    ]
   }
  ]
