@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T00:24:57.739Z",
+ "updated": "2026-12-18T05:54:20.682Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 4
+   "n": 6
   },
   "UN News": {
    "ok": true,
@@ -32,6 +32,132 @@
  },
  "items": [
   {
+   "id": "e53ffe2366d7",
+   "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "ko": "트럼프는 의회가 엡스타인의 거부권을 무시한 후 '숨길 것이 없다'고 말했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T05:44:39.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "2a8f6c518cd7",
+   "t": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+   "ko": "루이지 맨지오네(Luigi Mangione) 미국 보건장관 살해 혐의로 선고될 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+   "at": "2026-12-18T04:54:09.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "40dfc4e1e1e8",
+   "t": "Australia inquiry finds no intelligence failure before Bondi attack",
+   "ko": "호주 조사 결과 본다이 공격 이전에는 정보 실패가 발견되지 않았습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+   "at": "2026-12-18T04:16:03.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "0ab5dc825778",
+   "t": "Israelis block roads in violent anti-government protests",
+   "ko": "이스라엘, 폭력적인 반정부 시위로 도로 봉쇄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+   "at": "2026-12-18T03:53:14.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "e947a187dbed",
+   "t": "Cuba strengthens defences as US military pressure mounts",
+   "ko": "쿠바, 미국의 군사적 압력 강화로 국방력 강화",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+   "at": "2026-12-18T03:46:28.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "da283c3cb857",
+   "t": "Romania says it foiled multiple Russian-linked sabotage attempts",
+   "ko": "루마니아는 러시아와 연관된 여러 건의 방해 행위 시도를 좌절시켰다고 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+   "at": "2026-12-18T03:39:16.000Z",
+   "ev": [],
+   "cc": [
+    "Romania"
+   ]
+  },
+  {
+   "id": "18a695fb61bd",
+   "t": "Canada suggests Iran link to Toronto shootings, offers few details",
+   "ko": "캐나다는 이란이 토론토 총격 사건과 연관되어 있다고 제안했지만 세부 사항은 거의 제공하지 않았습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+   "at": "2026-12-18T01:28:51.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Canada",
+    "Iran"
+   ]
+  },
+  {
+   "id": "6b132e68ad69",
+   "t": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+   "ko": "젤렌스키 \"트럼프, EU 정상회담 뒤 러시아 편 들었다\" 비난",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+   "at": "2026-12-18T01:12:50.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "United States"
+   ]
+  },
+  {
+   "id": "03c63dd3fbdc",
+   "t": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "ko": "'사이버 보안의 혼란스러운 단계가 왔습니다' - 하나의 AI 도구가 해킹을 강화하는 방법",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T00:32:48.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "96bff36a4352",
+   "t": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "ko": "'그의 죽음은 아직도 내 마음속에 있다' - 생존자들은 나이지리아 집단 공격의 공포를 이야기한다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T00:17:57.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
    "id": "3b7adc77c943",
    "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "ko": "이란 전쟁 생방송: 유조선 8척이 호르무즈에서 하루 동안 기록적인 피해를 입었습니다.",
@@ -43,18 +169,6 @@
    ],
    "cc": [
     "Iran"
-   ]
-  },
-  {
-   "id": "e53ffe2366d7",
-   "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "ko": "미국 의회가 트럼프 거부권을 무시한 후 새로운 Epstein 파일 법안이 법이 됨",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T23:57:19.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
    ]
   },
   {
@@ -1339,164 +1453,6 @@
    ],
    "cc": [
     "Lebanon"
-   ]
-  },
-  {
-   "id": "ebfee5e362f4",
-   "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "ko": "트럼프, 푸틴 대통령과 합의 원해 G20 정상회담 종료했지만 젤렌스키는 그렇지 않다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T05:53:15.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "d08e02121170",
-   "t": "Death toll from India’s mine blast rises to at least 18",
-   "ko": "인도 지뢰 폭발 사망자 최소 18명으로 늘어",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-   "at": "2026-12-16T05:52:18.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "2d3e6f339180",
-   "t": "Five dead after eating anthrax-infected hippo meat in Kenya",
-   "ko": "케냐에서 탄저병에 감염된 하마 고기 먹은 뒤 5명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T05:41:11.000Z",
-   "ev": [],
-   "cc": [
-    "Kenya"
-   ]
-  },
-  {
-   "id": "1e5aa2858a3e",
-   "t": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-   "ko": "아이티에서 반갱단 공세로 엘살바도르 군인 3명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-   "at": "2026-12-16T04:49:01.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
-   ]
-  },
-  {
-   "id": "5260f22b3853",
-   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-   "ko": "기술 회사들은 우크라이나에서 러시아의 전쟁을 위한 모집 캠페인을 중단했다고 말했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-   "at": "2026-12-16T04:21:37.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "e2cc3c883e72",
-   "t": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
-   "ko": "아이티에서 갱단과의 충돌로 엘살바도르 군인 3명이 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
-   "at": "2026-12-16T03:18:17.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
-   ]
-  },
-  {
-   "id": "e18cdc17ee0d",
-   "t": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-   "ko": "모스크 공격 후 미국 의원들은 동료들의 이슬람 혐오 발언을 비난했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
-   "at": "2026-12-16T03:06:25.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "1839f463cb11",
-   "t": "US Border Patrol agent charged with murder of Alex Pretti",
-   "ko": "알렉스 프레티 살해 혐의로 미국 국경순찰대원 기소",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-   "at": "2026-12-16T02:56:01.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "67be05da677b",
-   "t": "Barcelona team bus attacked by Zaragoza fans",
-   "ko": "사라고사 팬들에게 공격받은 바르셀로나 팀 버스",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
-   "at": "2026-12-16T02:37:15.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "b34c32b1a379",
-   "t": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-   "ko": "포로 교환 중에 러시아의 치명적인 공습이 키예프를 강타했습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-   "at": "2026-12-16T02:09:22.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "25e32c3d61da",
-   "t": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-   "ko": "분리주의자, 파키스탄 발루치스탄 고속도로 공격, 민간인 10명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-   "at": "2026-12-16T01:56:16.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "53f28d5bcbda",
-   "t": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-   "ko": "고향을 위한 투쟁: 팔레스타인 활동가 모센 마흐다위가 미국 법원으로 복귀",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-   "at": "2026-12-16T00:55:37.000Z",
-   "ev": [],
-   "cc": [
-    "Palestine",
-    "United States"
    ]
   }
  ]
