@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T17:45:28.255Z",
+ "updated": "2026-12-18T21:43:06.616Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 7
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 4
   },
   "France 24": {
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": true,
+   "n": 7
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,179 @@
   }
  },
  "items": [
+  {
+   "id": "79d34ee0ad34",
+   "t": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+   "ko": "헬스케어 CEO 살해 혐의로 루이지 맨지오니(Luigi Mangione)에게 징역 35년 선고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+   "at": "2026-12-18T21:37:37.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "4082f42032da",
+   "t": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "ko": "'우리는 하나': 수백 명이 뉴욕에 모여 중국 이민자 Jacky Liang을 애도합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+   "at": "2026-12-18T21:29:35.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "029ccae4c659",
+   "t": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "ko": "칠레 소방관과 산림 노동자, 치명적인 화재를 일으킨 혐의로 장기 징역형을 선고 받음",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T21:18:24.000Z",
+   "ev": [],
+   "cc": [
+    "Chile"
+   ]
+  },
+  {
+   "id": "4dbfa0b17ed4",
+   "t": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+   "ko": "수만 명이 수단 분쟁을 피해 차드에 구호가 필요해졌습니다: UN",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+   "at": "2026-12-18T20:47:38.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Chad",
+    "Sudan"
+   ]
+  },
+  {
+   "id": "d7f7008ab8ea",
+   "t": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+   "ko": "아이젠코트: 이스라엘군은 가자지구에 주둔하고 하마스를 '해체'하겠다고 맹세",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+   "at": "2026-12-18T20:06:49.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "8a0dc16ff61c",
+   "t": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "ko": "레바논, 평화유지군 단계적 철수에 대한 유엔 결의안을 조심스럽게 환영",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+   "at": "2026-12-18T20:06:01.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "9b3776562e3e",
+   "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "ko": "지하철 테러로 사망한 중국 셰프 량제차이를 추모한 뉴욕 추모비",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T19:55:02.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "df6d998ff923",
+   "t": "Serbia raises death toll from arms factory explosions to 16 people",
+   "ko": "세르비아, 무기공장 폭발로 인한 사망자 수 16명으로 늘렸다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+   "at": "2026-12-18T19:47:42.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "5b81c42834cb",
+   "t": "The human cost of India’s growing coal industry",
+   "ko": "인도의 석탄 산업 성장에 따른 인적 비용",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
+   "at": "2026-12-18T19:27:44.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "13121e0b9fdd",
+   "t": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+   "ko": "모리셔스는 차고스 섬에 대해 영국과 '로드맵'에 동의합니다: PM",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+   "at": "2026-12-18T18:50:52.000Z",
+   "ev": [],
+   "cc": [
+    "Mauritius",
+    "United Kingdom",
+    "United States"
+   ]
+  },
+  {
+   "id": "eb137fd8d0cb",
+   "t": "Protesters rally outside Israeli Embassy in Kathmandu",
+   "ko": "카트만두 주재 이스라엘 대사관 밖에서 시위대 집회",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+   "at": "2026-12-18T18:46:43.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "95e3e9b94f1f",
+   "t": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+   "ko": "이스라엘군, 가자지구에 '아주 오랫동안' 주둔할 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+   "at": "2026-12-18T18:23:18.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "a23ede57b57a",
+   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "ko": "우크라이나, 크리미아로 가는 러시아 다리 공격",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T18:22:59.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
   {
    "id": "b23484d0e72b",
    "t": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
@@ -113,6 +286,36 @@
    ]
   },
   {
+   "id": "89e543c2938c",
+   "t": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
+   "ko": "동남아시아인들은 우크라이나에서 러시아를 위해 싸우도록 '속였다'",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+   "at": "2026-12-18T16:10:16.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "Philippines"
+   ]
+  },
+  {
+   "id": "b117fd461ad8",
+   "t": "Haiti: Gangs under pressure, residents still at their mercy",
+   "ko": "아이티: 갱단은 압박을 받고 있지만 주민들은 여전히 ​​자비를 베풀고 있습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
+   "at": "2026-12-18T16:09:43.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
    "id": "e4fa1d1a1176",
    "t": "Roger becomes first chimp to get pacemaker, sanctuary says",
    "ko": "로저, 심박조율기를 갖춘 최초의 침팬지 탄생",
@@ -121,6 +324,23 @@
    "at": "2026-12-18T15:46:31.000Z",
    "ev": [],
    "cc": []
+  },
+  {
+   "id": "6003bcede722",
+   "t": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
+   "ko": "G7, 에티오피아-수단 국경 병력 증강 보고 후 '긴장 완화' 촉구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border",
+   "at": "2026-12-18T15:42:44.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sweden",
+    "Ethiopia",
+    "Sudan"
+   ]
   },
   {
    "id": "2cbdbba36776",
@@ -133,21 +353,6 @@
    "cc": [
     "Argentina",
     "United Kingdom"
-   ]
-  },
-  {
-   "id": "a23ede57b57a",
-   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "ko": "우크라이나, 크리미아로 가는 러시아 다리 공격",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T15:16:26.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
    ]
   },
   {
@@ -201,6 +406,20 @@
    "ev": [],
    "cc": [
     "United States"
+   ]
+  },
+  {
+   "id": "f7c98398c87e",
+   "t": "\"Music heals, explosions kill\": Raving in a warzone",
+   "ko": "\"음악은 치유되고 폭발은 죽인다\": 전쟁터에서 열광하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
+   "at": "2026-12-18T14:16:54.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
    ]
   },
   {
@@ -261,6 +480,20 @@
    "cc": [
     "Ukraine",
     "Russia"
+   ]
+  },
+  {
+   "id": "822163f4d75f",
+   "t": "Houthi rebels tighten siege of key Yemeni city, Taiz",
+   "ko": "후티 반군, 예멘의 주요 도시 타이즈 포위 강화",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+   "at": "2026-12-18T12:30:26.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
    ]
   },
   {
@@ -1381,174 +1614,6 @@
    ],
    "cc": [
     "Lebanon"
-   ]
-  },
-  {
-   "id": "2e6e8fa70d2f",
-   "t": "Uganda arrests former army chief on subversion charges",
-   "ko": "우간다, 전복 혐의로 전 육군 참모총장 체포",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
-   "at": "2026-12-16T21:33:18.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Uganda",
-    "Democratic Republic of the Congo",
-    "South Africa"
-   ]
-  },
-  {
-   "id": "052280b27011",
-   "t": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "ko": "BBC 검증은 치명적인 뉴욕 지하철 공격 직전의 순간을 보여주는 CCTV 영상을 분석합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T21:30:21.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "12a18afebfb0",
-   "t": "Pentagon approves first conscientious objector discharge of the Iran war",
-   "ko": "미 국방부, 이란 전쟁 첫 양심적 병역거부자 전역 승인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-   "at": "2026-12-16T21:04:10.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "cfaafca7ca93",
-   "t": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-   "ko": "하이브리드 전쟁: '우리는 러시아에 중요한 결과를 가져오야 한다'고 전직 CIA 장교가 말했다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
-   "at": "2026-12-16T20:52:44.000Z",
-   "ev": [],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "2bf044e63a6d",
-   "t": "Ukraine wants to boost mobilization despite war fatigue",
-   "ko": "우크라이나, 전쟁 피로에도 동원 강화 원해",
-   "src": "DW",
-   "u": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-16T20:36:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "c97b0f67427e",
-   "t": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
-   "ko": "🔴 이스라엘군, '실수로' 시리아 유엔기지 공격해 평화유지군 4명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-   "at": "2026-12-16T20:13:49.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "75a52138830e",
-   "t": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "ko": "이스라엘 공습으로 시리아 유엔 평화유지군 4명 사망: 우리가 알고 있는 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-   "at": "2026-12-16T20:08:52.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "510d12afe1d2",
-   "t": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-   "ko": "가자지구에서 힌드 라자브의 살해를 다룬 영화가 오스카상 후보에 올랐습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
-   "at": "2026-12-16T19:53:55.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "97ecb8dc21bc",
-   "t": "How to fight a hybrid war: What's the answer to Russian disinformation and sabotage?",
-   "ko": "하이브리드 전쟁에 맞서는 방법: 러시아의 허위 정보와 파괴 행위에 대한 답은 무엇입니까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
-   "at": "2026-12-16T19:28:22.000Z",
-   "ev": [],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "570e49bd132b",
-   "t": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-   "ko": "알렉스 프레티 사망 혐의로 기소된 미국 이민국 직원, 계속해서 체포 회피",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T19:26:16.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "281c29c89b90",
-   "t": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-   "ko": "구테흐스 유엔 사무총장, 이스라엘 총격으로 사망한 평화유지군 2명 애도",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
-   "at": "2026-12-16T18:22:32.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "8334d1be9c42",
-   "t": "Is Europe ready to fight a hybrid war?",
-   "ko": "유럽은 하이브리드 전쟁을 벌일 준비가 되어 있나요?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
-   "at": "2026-12-16T18:03:29.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "cfe151a71af9",
-   "t": "Florida couple charged after pet raccoon kills baby at nursery",
-   "ko": "애완 너구리가 보육원에서 아기를 죽인 플로리다 부부 기소",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T17:46:06.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
    ]
   }
  ]
