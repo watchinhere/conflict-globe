@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17T20:59:45.570Z",
+ "updated": "2026-12-18T00:24:57.739Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 5
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "DW": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "France 24": {
    "ok": true,
@@ -31,6 +31,97 @@
   }
  },
  "items": [
+  {
+   "id": "3b7adc77c943",
+   "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "ko": "이란 전쟁 생방송: 유조선 8척이 호르무즈에서 하루 동안 기록적인 피해를 입었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "at": "2026-12-18T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "e53ffe2366d7",
+   "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "ko": "미국 의회가 트럼프 거부권을 무시한 후 새로운 Epstein 파일 법안이 법이 됨",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T23:57:19.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "75eef53bd9ed",
+   "t": "Members of Cuba’s government seek US help to leave country, official says",
+   "ko": "쿠바 정부 구성원들이 쿠바를 떠나기 위해 미국의 도움을 구하고 있다고 관리가 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+   "at": "2026-12-17T22:46:56.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "4e1e4b04a5ec",
+   "t": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+   "ko": "튀니지인, 아랍의 봄 16주년 맞아 사이드 반대 행진",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+   "at": "2026-12-17T22:40:03.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "f4261a808291",
+   "t": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+   "ko": "Hind Rajab의 살해에 관한 Al Jazeera 영화가 오스카상 후보에 올랐습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "at": "2026-12-17T22:31:11.000Z",
+   "ev": [],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "ee5d220d359f",
+   "t": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+   "ko": "튀니지인, 상황 악화에 항의하며 봉기 기념일 기념",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
+   "at": "2026-12-17T21:24:19.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "f2af1bbb1067",
+   "t": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "ko": "유엔 특사, 평화유지군 사살 후 시리아에서 이스라엘 철수 요구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "at": "2026-12-17T20:39:15.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
   {
    "id": "c66bfe60f305",
    "t": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
@@ -368,6 +459,19 @@
    "cc": [
     "United States",
     "Cuba"
+   ]
+  },
+  {
+   "id": "8db76492da73",
+   "t": "Is Cuba next? Trump ramps up pressure on Havana",
+   "ko": "다음은 쿠바인가? 트럼프, 아바나에 압박 강화",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+   "at": "2026-12-17T09:21:11.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
    ]
   },
   {
@@ -1393,120 +1497,6 @@
    "cc": [
     "Palestine",
     "United States"
-   ]
-  },
-  {
-   "id": "41ac14bf10ee",
-   "t": "How is Sudan’s war testing regional alliances?",
-   "ko": "수단의 전쟁은 어떻게 지역 동맹을 시험하고 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-   "at": "2026-12-16T00:11:02.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "a74e7a38afa2",
-   "t": "US immigration agent charged with murder over Alex Pretti shooting",
-   "ko": "미국 이민요원, 알렉스 프레티 총격 사건 혐의로 기소",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T00:07:01.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "1cb31bbef157",
-   "t": "Apartment evictions spark violent clashes in Berlin",
-   "ko": "아파트 퇴거로 베를린 폭력 충돌 촉발",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-   "at": "2026-12-16T00:02:33.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "92d787f66c78",
-   "t": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-   "ko": "이란 전쟁 라이브: 테헤란은 명령이 내려지자 미국의 봉쇄를 '파괴'하기 위해 움직입니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-   "at": "2026-12-16T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "e3667b2c987d",
-   "t": "Protesters target British company with links to Israeli arms firm",
-   "ko": "시위대, 이스라엘 무기회사와 연계된 영국 기업 표적으로 삼아",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
-   "at": "2026-12-15T23:38:09.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "b22dd64b91e4",
-   "t": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-   "ko": "라이브: 트럼프가 젤렌스키의 사임을 촉구하는 동안 러시아의 미사일 공격으로 우크라이나에서 7명이 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-   "at": "2026-12-15T23:02:39.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "b3385468a2e1",
-   "t": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "ko": "러시아와 우크라이나, 전쟁 중 최대 규모의 포로 교환 시작",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T21:32:38.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "Belarus"
-   ]
-  },
-  {
-   "id": "00c36cc534ab",
-   "t": "Zelensky says he is ready to step down if Russia ends the war",
-   "ko": "젤렌스키는 러시아가 전쟁을 끝내면 사임할 준비가 되어 있다고 말했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
-   "at": "2026-12-15T21:25:25.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
    ]
   }
  ]
