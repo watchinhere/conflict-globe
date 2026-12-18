@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T05:54:20.682Z",
+ "updated": "2026-12-18T12:15:09.541Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -15,31 +15,309 @@
   },
   "DW": {
    "ok": true,
-   "n": 6
+   "n": 3
   },
   "France 24": {
    "ok": true,
-   "n": 6
+   "n": 12
   },
   "UN News": {
    "ok": true,
-   "n": 9
+   "n": 3
   },
   "NPR": {
    "ok": true,
-   "n": 4
+   "n": 2
   }
  },
  "items": [
+  {
+   "id": "c74b5d574fc0",
+   "t": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "ko": "UN이 평화유지군 퇴출 조건을 투표합니다. 레바논에 대한 의미",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+   "at": "2026-12-18T12:07:17.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "eee88a98d070",
+   "t": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+   "ko": "풀려난 포로, '내전'과 '증오' 이유로 이스라엘 떠나",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+   "at": "2026-12-18T12:06:21.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "03c63dd3fbdc",
+   "t": "We have never seen this many cyber-attacks. This is why they're happening",
+   "ko": "우리는 이렇게 많은 사이버 공격을 본 적이 없습니다. 이것이 바로 이런 일이 일어나는 이유입니다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T11:56:13.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "edf3e4e39bd7",
+   "t": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+   "ko": "트럼프에서 레이건, 닉슨에서 루즈벨트까지: 미국의 거부권이 무시된 역사",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
+   "at": "2026-12-18T11:35:05.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "0c0fa94c3a86",
+   "t": "Mangione faces sentencing over killing of US health care boss",
+   "ko": "Mangione, 미국 보건의료 책임자 살해 혐의로 징역형 선고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
+   "at": "2026-12-18T11:12:37.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "e100cb077db6",
+   "t": "France braces for fresh cost-of-living protests last weekend ​before ‌Christmas",
+   "ko": "프랑스, 크리스마스 전 지난 주말 새로운 생활비 시위에 대비",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261218-france-braces-for-fresh-cost-of-living-protests-last-weekend-before-christmas",
+   "at": "2026-12-18T11:11:27.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "fe5df4fddd89",
+   "t": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+   "ko": "본다이 공격 이후에도 호주 유대인들은 여전히 ​​위험에 처해 있다는 조사 결과가 나왔습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
+   "at": "2026-12-18T11:08:17.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "24a62ae5d3f2",
+   "t": "Right-wing Israelis protest against Eisenkot's new government",
+   "ko": "아이젠코트의 새 정부에 반대하는 이스라엘 우파 시위",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261218-right-wing-israelis-protest-against-eisenkot-s-new-government",
+   "at": "2026-12-18T11:03:22.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "a23ede57b57a",
+   "t": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "ko": "우크라이나가 크리미아로 가는 러시아 교량을 공격했다고 모스크바 주재 관리가 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T10:55:10.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
   {
    "id": "e53ffe2366d7",
    "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
    "ko": "트럼프는 의회가 엡스타인의 거부권을 무시한 후 '숨길 것이 없다'고 말했습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T05:44:39.000Z",
+   "at": "2026-12-18T10:44:25.000Z",
    "ev": [],
    "cc": []
+  },
+  {
+   "id": "d14ee1d2d08d",
+   "t": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "ko": "이란이 봉쇄에 반발하는 가운데 미국은 호르무즈에서 얼마나 오래 버틸 수 있을까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "at": "2026-12-18T10:35:35.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "a4543183ef2f",
+   "t": "Ukraine strikes key bridge that connects Russia with Crimea",
+   "ko": "우크라이나, 러시아와 크림 반도를 연결하는 주요 다리 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+   "at": "2026-12-18T10:34:43.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "5b0080ee08eb",
+   "t": "‘I want my brother back’: Families of missing Indian coal miners despair",
+   "ko": "'내 동생을 되찾고 싶다': 실종된 인도 석탄 광부 가족들은 절망에 빠졌다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+   "at": "2026-12-18T10:32:27.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "933de1b306ce",
+   "t": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+   "ko": "이스라엘 새 정부, 우익 시위 도중 공격 받은 언론인 보호하겠다고 다짐",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
+   "at": "2026-12-18T10:11:35.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "1ce89ae9fbcb",
+   "t": "India mine blast exposes safety lapses as death toll climbs",
+   "ko": "인도 지뢰 폭발, 사망자 증가로 안전 허점 노출",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+   "at": "2026-12-18T09:45:03.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "60661d3abd17",
+   "t": "Ukraine: Raving in the face of war",
+   "ko": "우크라이나: 전쟁에 열광하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
+   "at": "2026-12-18T09:26:18.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "51c024831352",
+   "t": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+   "ko": "우익 친네타냐후 시위가 폭력적으로 변했다. 이스라엘, 11명 체포",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+   "at": "2026-12-18T09:12:12.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "89d7209eb0dd",
+   "t": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "ko": "반유대주의 조사에 따르면 추가 대테러 자원으로는 본다이 공격을 막을 수 없었을 것이라고 합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T08:22:27.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "956f94d92afe",
+   "t": "UN envoys demand accountability over Israeli killing of peacekeepers",
+   "ko": "유엔 특사, 이스라엘의 평화유지군 살해에 책임을 요구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "at": "2026-12-18T07:49:13.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "1b6af5a801dd",
+   "t": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
+   "ko": "세르비아의 폭발에 대해 활성화된 EU 시민 보호 메커니즘은 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+   "at": "2026-12-18T07:47:21.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "834888860263",
+   "t": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+   "ko": "인도 탄광 폭발로 수십명 사망, 구조대원들 여전히 생존자 수색 중",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+   "at": "2026-12-18T07:36:07.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "a39a6a71f253",
+   "t": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+   "ko": "비니시우스 주니어의 골로 레알 마드리드가 코파 델 레이 16강 진출",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+   "at": "2026-12-18T07:31:21.000Z",
+   "ev": [],
+   "cc": [
+    "Spain"
+   ]
+  },
+  {
+   "id": "add6f837064e",
+   "t": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+   "ko": "라이브: 우크라이나가 크리미아로 향하는 러시아 다리를 공격했다고 모스크바 주재 관리가 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+   "at": "2026-12-18T06:57:24.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
   },
   {
    "id": "2a8f6c518cd7",
@@ -103,6 +381,18 @@
    ]
   },
   {
+   "id": "bdf4f48a5c3b",
+   "t": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+   "ko": "뉴욕지하철 테러 용의자 체포된 15세 소녀 석방 명령",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T01:30:09.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
    "id": "18a695fb61bd",
    "t": "Canada suggests Iran link to Toronto shootings, offers few details",
    "ko": "캐나다는 이란이 토론토 총격 사건과 연관되어 있다고 제안했지만 세부 사항은 거의 제공하지 않았습니다.",
@@ -132,16 +422,6 @@
     "Ukraine",
     "United States"
    ]
-  },
-  {
-   "id": "03c63dd3fbdc",
-   "t": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-   "ko": "'사이버 보안의 혼란스러운 단계가 왔습니다' - 하나의 AI 도구가 해킹을 강화하는 방법",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T00:32:48.000Z",
-   "ev": [],
-   "cc": []
   },
   {
    "id": "96bff36a4352",
@@ -1338,121 +1618,6 @@
    "ev": [],
    "cc": [
     "China"
-   ]
-  },
-  {
-   "id": "e6a43f039dc0",
-   "t": "Security Council LIVE: How do we make peace last?",
-   "ko": "안보리 라이브: 어떻게 평화를 지속시킬 수 있나요?",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-   "at": "2026-12-16T12:00:00.000Z",
-   "ev": [],
-   "cc": [
-    "Liberia"
-   ]
-  },
-  {
-   "id": "395b207edafe",
-   "t": "Ukraine: War and cold forced nearly 4 million to flee",
-   "ko": "우크라이나: 전쟁과 추위로 인해 거의 400만 명이 피난을 떠났습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-   "at": "2026-12-16T12:00:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "65696aa5cec5",
-   "t": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-   "ko": "아이티: 수도를 장악한 폭력사태로 2주 만에 30,000명 이상의 이재민 발생",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-   "at": "2026-12-16T12:00:00.000Z",
-   "ev": [
-    "haiti"
-   ],
-   "cc": [
-    "Haiti"
-   ]
-  },
-  {
-   "id": "e86688279da3",
-   "t": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-   "ko": "이스라엘군이 골란고원에 있는 유엔군 진지를 공습한 뒤 네팔 평화유지군 4명 사망",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-   "at": "2026-12-16T12:00:00.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "aa322cce08a4",
-   "t": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-   "ko": "유엔 인권 최고 책임자는 AI 요원이 '자신의 흔적을 덮을' 위험이 있으므로 시행 가능한 글로벌 규칙을 촉구합니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-   "at": "2026-12-16T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "7bf1f1e53003",
-   "t": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-   "ko": "AI부터 글로벌 분쟁까지, 구테레스는 '극단적인 10년'을 성찰합니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-   "at": "2026-12-16T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "570c853f82e9",
-   "t": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-   "ko": "케냐: 탄저병에 감염된 하마 고기로 인해 5명이 사망하고 수십 명이 감염됨",
-   "src": "DW",
-   "u": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-16T11:11:00.000Z",
-   "ev": [],
-   "cc": [
-    "Kenya"
-   ]
-  },
-  {
-   "id": "f5f827b7432d",
-   "t": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-   "ko": "러시아와 우크라이나는 양측에서 포로 500명을 교환했다고 밝혔습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-   "at": "2026-12-16T06:48:18.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "286a0c28ab56",
-   "t": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-   "ko": "불안으로 인해 레바논 정부의 헤즈볼라 무장 해제 약속에 도전",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T06:09:13.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
    ]
   }
  ]
