@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T06:28:40.927Z",
+ "updated": "2026-12-19T12:45:43.193Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 10
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -19,18 +19,319 @@
   },
   "France 24": {
    "ok": true,
-   "n": 6
+   "n": 10
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 1
   },
   "NPR": {
    "ok": true,
-   "n": 2
+   "n": 1
   }
  },
  "items": [
+  {
+   "id": "4b2a87261479",
+   "t": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+   "ko": "카타이브 헤즈볼라가 철수함에 따라 피난민 이라크인들이 고국으로 돌아왔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+   "at": "2026-12-19T12:10:09.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "4e7248e72d1d",
+   "t": "French protests: 70,000 officers deployed amid fears of violence",
+   "ko": "프랑스 시위: 폭력 우려 속에 경찰 7만 명 배치",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
+   "at": "2026-12-19T11:44:13.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "57c8f2d7a1e9",
+   "t": "Why is the world fighting over AI chips?",
+   "ko": "전 세계가 AI 칩을 두고 싸우는 이유는 무엇일까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+   "at": "2026-12-19T11:30:48.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "95f4249cd08e",
+   "t": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+   "ko": "UNIFIL의 레바논에서의 48년: UN의 가장 치명적인 임무의 역사",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+   "at": "2026-12-19T11:20:58.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "06be18c4abf0",
+   "t": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
+   "ko": "러시아-우크라이나 전쟁에 참전한 외국 전사들: 우크라이나에서 훈련하는 콜롬비아 군인들",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
+   "at": "2026-12-19T11:10:31.000Z",
+   "ev": [
+    "ukraine",
+    "colombia"
+   ],
+   "cc": [
+    "Colombia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ef9c316ab4fd",
+   "t": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+   "ko": "점령된 서안지구에서 이스라엘의 '작전' 규모는 어느 정도인가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+   "at": "2026-12-19T11:08:04.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "3c427d54976c",
+   "t": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+   "ko": "우크라이나 전쟁: 오해의 소지가 있는 일자리가 동남아시아인들을 러시아의 최전선으로 유인합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
+   "at": "2026-12-19T11:04:31.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia",
+    "Philippines"
+   ]
+  },
+  {
+   "id": "7fc78469c152",
+   "t": "Luigi Mangione sentenced to 35 years for the killing of Brian Thompson",
+   "ko": "브라이언 톰슨 살해 혐의로 루이지 맨지오네에게 징역 35년 선고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson",
+   "at": "2026-12-19T10:48:27.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "b9ede1a99412",
+   "t": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+   "ko": "이스라엘 가자지구 공습으로 어머니와 10대 딸 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+   "at": "2026-12-19T10:35:14.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "66227142906c",
+   "t": "France faces a new day of protests amid Christmas shopping rush",
+   "ko": "프랑스, 크리스마스 쇼핑 러시 속에 새로운 시위 날 직면",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+   "at": "2026-12-19T10:18:49.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "8b8480485e62",
+   "t": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "ko": "트럼프, 무역적자 이유로 주한미군 철수 위협",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+   "at": "2026-12-19T08:55:02.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "South Korea"
+   ]
+  },
+  {
+   "id": "eba9c2f45636",
+   "t": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+   "ko": "'우리에게는 정의가 필요하다': 시리아에서 이스라엘이 살해한 네팔 군인들을 애도하는 가족들",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+   "at": "2026-12-19T08:53:59.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Nepal",
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "38cd991c4d5a",
+   "t": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+   "ko": "이스라엘, 서안지구에 대규모 '군사작전' 개시",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+   "at": "2026-12-19T08:41:21.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "d91c0f7995ca",
+   "t": "'You have to keep dancing': In Ukraine, raving in the face of war",
+   "ko": "'계속 춤을 춰야 한다': 우크라이나, 전쟁에 열광하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+   "at": "2026-12-19T08:33:13.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "864fab89a0bc",
+   "t": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+   "ko": "'음악은 투쟁에 기쁨을 가져올 수 있다': 프랑스 학생 시위에 힘을 실어주는 파리 오케스트라",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+   "at": "2026-12-19T08:32:07.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "daec24ee5a6a",
+   "t": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+   "ko": "이스라엘군, 도로 폐쇄하고 요르단강 서안지구에 대한 통제 강화",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+   "at": "2026-12-19T08:31:49.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "68181ab1376b",
+   "t": "Somali refugees in the US face deportation under new plans",
+   "ko": "미국 내 소말리아 난민, 새로운 계획으로 추방 위기 직면",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "at": "2026-12-19T08:27:11.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia",
+    "United States"
+   ]
+  },
+  {
+   "id": "d14375036150",
+   "t": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+   "ko": "잔해 속에서 가자지구의 '붉은 금' 딸기가 다시 자랍니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+   "at": "2026-12-19T08:11:10.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "c37139b02532",
+   "t": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+   "ko": "라이브: 프랑스, ​​10월 17일 소요사태 재발 우려로 경찰 7만 명 배치",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+   "at": "2026-12-19T07:29:50.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "309b41b52f86",
+   "t": "US says thousands of Somali refugees could be deported",
+   "ko": "미국 \"소말리아 난민 수천명 추방될 수도 있다\"",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T07:27:23.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "United States",
+    "Somalia"
+   ]
+  },
+  {
+   "id": "c980b4c356a4",
+   "t": "‘I just want my son’: Families of Indian miners reject compensation offer",
+   "ko": "'나는 단지 내 아들을 원한다': 인도 광부 가족, 보상 제안 거부",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
+   "at": "2026-12-19T07:07:34.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "db63d76daf8c",
+   "t": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+   "ko": "'내 아들이 숨을 쉬기 힘들다': 수단의 난민 얼굴 의약품 부족",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+   "at": "2026-12-19T06:52:02.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
   {
    "id": "a23ede57b57a",
    "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -1337,258 +1638,6 @@
    "ev": [],
    "cc": [
     "Israel"
-   ]
-  },
-  {
-   "id": "c2d875edef7f",
-   "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "ko": "유럽연합(EU)이 새로운 제재로 대응하자 러시아 공습으로 우크라이나 8명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "at": "2026-12-17T12:30:24.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "775bc936009d",
-   "t": "‘Streets on fire’: Political violence grips Israel for another night",
-   "ko": "'불길의 거리': 정치적 폭력이 이스라엘을 또 다른 밤으로 사로잡습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-   "at": "2026-12-17T12:27:16.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "838492e9adf2",
-   "t": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-   "ko": "내 형제, 슈타지 그리고 나: 가족의 배신과 감시 이야기",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
-   "at": "2026-12-17T12:23:30.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "f9fcf6f8442a",
-   "t": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-   "ko": "블레어 총리는 9/11 이후 탈레반과의 전쟁이 불법일 가능성이 높다는 것을 알고 있었습니다: 영국 공식 신문",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
-   "at": "2026-12-17T12:20:40.000Z",
-   "ev": [
-    "afpak"
-   ],
-   "cc": [
-    "United Kingdom",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "c731a2ed7f05",
-   "t": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "ko": "안보리 라이브: 골란에서 가자까지, 중동은 여전히 ​​불안하다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-   "at": "2026-12-17T12:00:00.000Z",
-   "ev": [
-    "gaza",
-    "westbank",
-    "syria"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "efe52a3f4d4a",
-   "t": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-   "ko": "유엔 인권 사무총장, 포위된 타이즈 지역의 인도주의적 재앙 경고",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-   "at": "2026-12-17T12:00:00.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "0e5d80d0ac1f",
-   "t": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-   "ko": "남수단: 유엔 평화유지 최고 책임자, 19억 달러 규모의 호소 개시에 구호 접근 촉구",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-   "at": "2026-12-17T12:00:00.000Z",
-   "ev": [
-    "southsudan"
-   ],
-   "cc": [
-    "South Sudan"
-   ]
-  },
-  {
-   "id": "249115aabf48",
-   "t": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-   "ko": "예멘군과 후티 반군이 타이즈에서 충돌; 사우디아라비아 상공에 미사일 격추",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-   "at": "2026-12-17T10:20:38.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "39fc22df8001",
-   "t": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-   "ko": "미국의 압력 속에 쿠바는 700명 이상의 포로를 석방하기로 합의했다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
-   "at": "2026-12-17T09:21:11.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "8db76492da73",
-   "t": "Is Cuba next? Trump ramps up pressure on Havana",
-   "ko": "다음은 쿠바인가? 트럼프, 아바나에 압박 강화",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
-   "at": "2026-12-17T09:21:11.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "b08b03fb37bb",
-   "t": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-   "ko": "네팔, 이스라엘의 공격으로 시리아에서 유엔 평화유지군 사망 후 조사 요구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-   "at": "2026-12-17T08:35:06.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Nepal",
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "fea521a5f72e",
-   "t": "US House rejects $1.15 trillion defence bill for third time",
-   "ko": "미국 하원, 1조 1500억 달러 규모 국방비 청구서 세 번째 거부",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-   "at": "2026-12-17T08:28:33.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "36450e47b58c",
-   "t": "Lebanon: Restoring sovereignty and securing justice",
-   "ko": "레바논: 주권 회복과 정의 수호",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
-   "at": "2026-12-17T08:09:15.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "956570181df3",
-   "t": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-   "ko": "뉴질랜드 시장, 언론인 살해 위협 후 분쟁 해결 훈련 받아야",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T07:58:48.000Z",
-   "ev": [],
-   "cc": [
-    "New Zealand",
-    "China"
-   ]
-  },
-  {
-   "id": "59e18d853663",
-   "t": "Death toll rises to 33 in India coal mine explosion",
-   "ko": "인도 탄광 폭발로 사망자 33명으로 늘어",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
-   "at": "2026-12-17T07:29:23.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "6dbf45ddad3a",
-   "t": "Between hope and regret: South African refugees in the US",
-   "ko": "희망과 후회 사이: 미국 내 남아프리카 난민",
-   "src": "DW",
-   "u": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-17T07:28:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "South Africa"
-   ]
-  },
-  {
-   "id": "4ba46a091c62",
-   "t": "South African refugees in US live between hope and regret",
-   "ko": "미국에 있는 남아프리카 난민들은 희망과 후회 사이에서 살고 있습니다",
-   "src": "DW",
-   "u": "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-17T07:28:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "South Africa"
-   ]
-  },
-  {
-   "id": "a637acbb2a24",
-   "t": "Live: Zelensky meets EU chiefs after saying Trump is 'taking Russia's side'",
-   "ko": "라이브: 젤렌스키는 트럼프가 '러시아 편을 든다'고 말한 후 EU 수장들을 만난다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine",
-   "at": "2026-12-17T06:57:08.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "United States"
    ]
   }
  ]
