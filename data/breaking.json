@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:30:42.968Z",
+ "updated": "2026-12-19T23:30:14.927Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "The Guardian": {
    "ok": false,
@@ -18,8 +18,8 @@
    "n": 3
   },
   "France 24": {
-   "ok": true,
-   "n": 13
+   "ok": false,
+   "err": "HTTP 403"
   },
   "UN News": {
    "ok": true,
@@ -27,10 +27,99 @@
   },
   "NPR": {
    "ok": true,
-   "n": 1
+   "n": 2
   }
  },
  "items": [
+  {
+   "id": "85b987025d77",
+   "t": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "ko": "그의 놀라운 시험 결과는 AI 부정행위 의혹을 불러일으켰고, 그는 죽은 채 발견됐다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T23:05:29.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "400c5bc88330",
+   "t": "Rare reporting from inside Sudan's Darfur region amid civil war",
+   "ko": "내전 중인 수단 다르푸르 지역 내부 보도는 드물다",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+   "at": "2026-12-19T22:27:10.000Z",
+   "ev": [
+    "sudan",
+    "darfur"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "edd9c559bac1",
+   "t": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+   "ko": "방글라데시군, 셰이크 하시나 친정부 시위로 5명 사망, 61명 부상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+   "at": "2026-12-19T22:00:39.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "253e9fc2dbde",
+   "t": "Police fire tear gas as anti-government protests sweep France",
+   "ko": "프랑스 반정부 시위에 경찰이 최루탄 발사",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+   "at": "2026-12-19T21:53:46.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "b5963100d97b",
+   "t": "Three survivors rescued after US boat strike in Pacific",
+   "ko": "태평양에서 미국 보트 공격 후 생존자 3명 구조",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "at": "2026-12-19T21:10:29.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "1dc4d457724d",
+   "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+   "ko": "쿠바 지도자, 미국의 긴장 고조로 공격당하면 '지옥' 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+   "at": "2026-12-19T20:56:48.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "f3cd52df5937",
+   "t": "Israel imposes sweeping movement restrictions across West Bank",
+   "ko": "이스라엘, 서안지구 전역에 전면적인 이동 제한 조치",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+   "at": "2026-12-19T20:52:16.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
   {
    "id": "3946919c35a4",
    "t": "Houthis claim strikes on Saudi power stations, urge port evacuations",
@@ -1710,71 +1799,6 @@
    ],
    "cc": [
     "Iran"
-   ]
-  },
-  {
-   "id": "75eef53bd9ed",
-   "t": "Members of Cuba’s government seek US help to leave country, official says",
-   "ko": "쿠바 정부 구성원들이 쿠바를 떠나기 위해 미국의 도움을 구하고 있다고 관리가 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
-   "at": "2026-12-17T22:46:56.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "4e1e4b04a5ec",
-   "t": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-   "ko": "튀니지인, 아랍의 봄 16주년 맞아 사이드 반대 행진",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-   "at": "2026-12-17T22:40:03.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "f4261a808291",
-   "t": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-   "ko": "Hind Rajab의 살해에 관한 Al Jazeera 영화가 오스카상 후보에 올랐습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-   "at": "2026-12-17T22:31:11.000Z",
-   "ev": [],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "ee5d220d359f",
-   "t": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
-   "ko": "튀니지인, 상황 악화에 항의하며 봉기 기념일 기념",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
-   "at": "2026-12-17T21:24:19.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "f2af1bbb1067",
-   "t": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "ko": "유엔 특사, 평화유지군 사살 후 시리아에서 이스라엘 철수 요구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "at": "2026-12-17T20:39:15.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
    ]
   }
  ]
