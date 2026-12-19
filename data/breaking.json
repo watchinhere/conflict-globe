@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T21:43:06.616Z",
+ "updated": "2026-12-19T01:04:08.828Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
@@ -31,6 +31,131 @@
   }
  },
  "items": [
+  {
+   "id": "8f922c9706e3",
+   "t": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+   "ko": "칠레 소방관과 산림 노동자, 치명적인 방화 혐의로 장기 징역형 선고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+   "at": "2026-12-19T00:43:17.000Z",
+   "ev": [],
+   "cc": [
+    "Chile"
+   ]
+  },
+  {
+   "id": "9d3aae27a893",
+   "t": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "ko": "'영혼이 내 몸에서 빠져나갔다' - 총격이 LA 자택을 강타했을 때 바닥에 기어다니는 리한나의 새로운 증언",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T00:33:50.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "7cf8e045a6bc",
+   "t": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+   "ko": "맨지오니, 유나이티드 헬스케어 CEO 살해 혐의로 35년형 선고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+   "at": "2026-12-19T00:22:17.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "3bdb2a355098",
+   "t": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "ko": "감정적 증언과 사과: 루이지 맨지오네의 선고 속으로",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T00:16:22.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "58c32d1bb870",
+   "t": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+   "ko": "이란 전쟁 생중계 : 테헤란은 미국이 반체제 무장 세력을 비난하고 무기를 압수했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+   "at": "2026-12-19T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "4b35dddc92d3",
+   "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "ko": "헬스케어 CEO를 살해한 루이지 맨지오네(Luigi Mangione)에게 35년 이상의 징역형이 선고됐다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T23:54:54.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "9358f3df794c",
+   "t": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+   "ko": "이탈리아에서는 유럽 국가들이 재무장하자 새로운 세대의 평화 운동가들이 반발하고 있습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+   "at": "2026-12-18T23:51:57.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Italy",
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "40461f6e91f9",
+   "t": "Drones hit three ships off Romania, leaving one captain missing",
+   "ko": "드론이 루마니아 해상에서 선박 3척을 공격해 선장 1명이 실종됐다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "at": "2026-12-18T23:24:58.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Romania",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "3dbb114480dd",
+   "t": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+   "ko": "브루클린 지하철역 폭행 피해자 '재키'를 추모하는 추모객들",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+   "at": "2026-12-18T22:59:22.000Z",
+   "ev": [],
+   "cc": [
+    "China"
+   ]
+  },
+  {
+   "id": "a23ede57b57a",
+   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "ko": "우크라이나, 크리미아로 가는 러시아 다리 공격",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T21:45:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
   {
    "id": "79d34ee0ad34",
    "t": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
@@ -187,21 +312,6 @@
    "cc": [
     "Israel",
     "Palestine"
-   ]
-  },
-  {
-   "id": "a23ede57b57a",
-   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "ko": "우크라이나, 크리미아로 가는 러시아 다리 공격",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T18:22:59.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
    ]
   },
   {
@@ -1467,153 +1577,6 @@
    "cc": [
     "Israel",
     "Syria"
-   ]
-  },
-  {
-   "id": "e9db133c913b",
-   "t": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-   "ko": "러시아가 우크라이나 군인들을 독살하기 위해 길러낸 취약한 소녀들",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T00:30:57.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "c21e82b35801",
-   "t": "Israeli attack on UN troops raises questions over Syria mission",
-   "ko": "이스라엘의 유엔군 공격, 시리아 임무에 대한 의문 제기",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-   "at": "2026-12-17T00:24:27.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "f63375f613cd",
-   "t": "Outrage after Israeli strike on UN facility in Syria kills four",
-   "ko": "이스라엘, 시리아 유엔시설 공습에 분노…4명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-   "at": "2026-12-17T00:21:08.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "c7567ca66756",
-   "t": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-   "ko": "이란 전쟁 라이브: 사우디 발전소에 대한 후티 공격으로 인해 정전이 제한됨",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-   "at": "2026-12-17T00:00:00.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Iran",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "1a060f2aa017",
-   "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
-   "ko": "지부티 해역 공격으로 유조선 침몰, 승무원 4명 실종",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-   "at": "2026-12-16T23:57:32.000Z",
-   "ev": [],
-   "cc": [
-    "Djibouti",
-    "United Kingdom"
-   ]
-  },
-  {
-   "id": "6032a1f51960",
-   "t": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-   "ko": "말리군, 광산에서 납치된 중국인 인질 18명 구출",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-   "at": "2026-12-16T23:52:44.000Z",
-   "ev": [
-    "sahel"
-   ],
-   "cc": [
-    "Mali",
-    "China"
-   ]
-  },
-  {
-   "id": "70fe992f87b9",
-   "t": "Cuba frees 700 prisoners as Trump turns up pressure",
-   "ko": "쿠바, 트럼프 압박에 수감자 700명 석방",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-   "at": "2026-12-16T23:35:16.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "ae7b38e93dd1",
-   "t": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
-   "ko": "캐나다, 이란이 미국 영사관과 유대인 유적지 공격에 연루됐다고 비난",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
-   "at": "2026-12-16T23:03:40.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Canada",
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "13d33dac64fe",
-   "t": "US to end temporary legal status for Sudan despite humanitarian disaster",
-   "ko": "미국, 인도주의적 재난에도 불구하고 수단에 대한 임시 법적 지위 종료",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-   "at": "2026-12-16T22:38:57.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "United States",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "62d4b83197d5",
-   "t": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-   "ko": "헤즈볼라 시위대 봉쇄 속에 쓰레기로 베이루트 거리 가득",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-   "at": "2026-12-16T22:32:00.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
    ]
   }
  ]
