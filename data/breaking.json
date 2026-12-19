@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T12:45:43.193Z",
+ "updated": "2026-12-19T17:29:21.686Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 8
+   "n": 10
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 16
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 10
+   "n": 12
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,312 @@
   }
  },
  "items": [
+  {
+   "id": "a37bd512ee04",
+   "t": "Gaza family mourns mother and daughter killed in Israeli strike",
+   "ko": "가자지구 가족, 이스라엘 공습으로 모녀 사망 애도",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+   "at": "2026-12-19T17:20:20.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "82eec8b8e662",
+   "t": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+   "ko": "사우디 주도 공습으로 사나 강타, 후티 반군이 사우디 발전소 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "at": "2026-12-19T17:19:35.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "88f1c8c0ea8b",
+   "t": "Sudan war still world's largest humanitarian crisis",
+   "ko": "수단 전쟁은 여전히 ​​세계 최대의 인도주의적 위기",
+   "src": "DW",
+   "u": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-19T16:49:00.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "2e60650162eb",
+   "t": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+   "ko": "팔레스타인 수감자들, 대사관 밖에서 이스라엘 사형법에 항의",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+   "at": "2026-12-19T16:46:55.000Z",
+   "ev": [],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "76e58dd9300a",
+   "t": "US says Somali refugees without permanent residence can be deported",
+   "ko": "미국, 영주권 없는 소말리아 난민 추방 가능",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+   "at": "2026-12-19T16:22:53.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "United States",
+    "Somalia"
+   ]
+  },
+  {
+   "id": "099878422194",
+   "t": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "ko": "우크라이나, 고위장성 살해한 키예프 차량폭탄 용의자 확인",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T15:59:59.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "2216d25cb2c5",
+   "t": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "ko": "이스라엘이 유엔 평화유지군 철수를 위해 레바논 남부를 공격해 2명이 사망했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "at": "2026-12-19T15:45:05.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "f2246d18e9e5",
+   "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "ko": "예루살렘 데일리: 이스라엘, 점령된 서안 지구에 대한 통제 강화",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "at": "2026-12-19T15:11:58.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "dc1e8b3588ab",
+   "t": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+   "ko": "리버풀 대 토트넘 홋스퍼 LIVE: 프리미어 리그",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+   "at": "2026-12-19T14:30:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "f13f9677829b",
+   "t": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+   "ko": "아이젠코트는 이스라엘이 '가까운 미래'에는 가자지구를 떠나지 않을 것이라고 말했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+   "at": "2026-12-19T14:15:42.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "bc1d4dea756f",
+   "t": "France deploys police and imposes restrictions ahead of cost of living protests",
+   "ko": "프랑스, 생계비 시위 앞두고 경찰 배치 및 제한 조치",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+   "at": "2026-12-19T14:08:11.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "2f0fd408457d",
+   "t": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "ko": "러시아 공습으로 우크라이나 자포리지아에서 어린이 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "at": "2026-12-19T14:07:34.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "18a0264133d0",
+   "t": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "ko": "루이지 맨지오네(Luigi Mangione), 건강보험 CEO 살해 혐의로 징역 35년 선고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+   "at": "2026-12-19T13:52:17.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "c7380be94068",
+   "t": "Fresh nationwide protests in France, thousands of police officers deployed",
+   "ko": "프랑스 전역에서 새로운 시위가 시작되고 수천 명의 경찰이 배치되었습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
+   "at": "2026-12-19T13:47:07.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "858f356960f9",
+   "t": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+   "ko": "EU 정상, 루마니아 해역 상선에 대한 '러시아 드론 공격' 규탄",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+   "at": "2026-12-19T13:42:54.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Romania"
+   ]
+  },
+  {
+   "id": "8baa9d08fa41",
+   "t": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+   "ko": "네팔, 시리아, 평화유지군 사망에 대한 책임을 이스라엘에 압박",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+   "at": "2026-12-19T13:41:45.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Nepal",
+    "Syria",
+    "Israel"
+   ]
+  },
+  {
+   "id": "216b8a7700e7",
+   "t": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "ko": "이스라엘은 가자 전쟁 범죄로 기소된 5개 팔레스타인 무장 단체에 자금을 지원하고 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+   "at": "2026-12-19T13:33:31.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "a42428ef5c95",
+   "t": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+   "ko": "프랑스, 생활비 시위를 앞두고 전국에 경찰 7만 명 배치",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+   "at": "2026-12-19T13:26:57.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "a18ac02f4d73",
+   "t": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+   "ko": "러시아, 우크라이나 자포리지아 공격으로 1명 사망, 3명 부상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+   "at": "2026-12-19T13:21:25.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "3050a938639f",
+   "t": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "ko": "하마스, 이스라엘 아이젠코트가 가자지구 휴전을 노골적으로 무시했다고 비난",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+   "at": "2026-12-19T13:03:35.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "060af2479c81",
+   "t": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "ko": "시드니, 2027년 윌리엄 환경 지구샷상(Earthshot Prize) 개최 예정",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T13:01:23.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "2ded4a5dae42",
+   "t": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+   "ko": "네팔, 시리아는 이스라엘 공습으로 평화유지군 사망 후 '책임' 요구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+   "at": "2026-12-19T12:27:30.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Nepal",
+    "Syria",
+    "Israel"
+   ]
+  },
   {
    "id": "4b2a87261479",
    "t": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
@@ -506,18 +812,6 @@
    "ev": [],
    "cc": [
     "China"
-   ]
-  },
-  {
-   "id": "79d34ee0ad34",
-   "t": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-   "ko": "헬스케어 CEO 살해 혐의로 루이지 맨지오니(Luigi Mangione)에게 징역 35년 선고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
-   "at": "2026-12-18T21:37:37.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
    ]
   },
   {
@@ -1506,138 +1800,6 @@
    "cc": [
     "Israel",
     "Syria"
-   ]
-  },
-  {
-   "id": "5802efb9ec76",
-   "t": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
-   "ko": "우간다, 전 육군 참모총장이자 야당 지도자 문투 체포",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
-   "at": "2026-12-17T15:53:31.000Z",
-   "ev": [],
-   "cc": [
-    "Uganda"
-   ]
-  },
-  {
-   "id": "02a4263cc6c8",
-   "t": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-   "ko": "DR 콩고: 전투가 격화되면서 Uvira 주민들은 점점 더 혼란에 직면해 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
-   "at": "2026-12-17T15:51:49.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo"
-   ]
-  },
-  {
-   "id": "3c162be16fcd",
-   "t": "ECB raises interest rates again amid Iran war energy inflation",
-   "ko": "ECB, 이란 전쟁 에너지 인플레이션 속에 금리 다시 인상",
-   "src": "DW",
-   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-17T14:54:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "803c706f1c02",
-   "t": "US Air Force officer first to be discharged for opposing Iran war",
-   "ko": "미 공군 장교, 이란 전쟁 반대 혐의로 첫 해임",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-   "at": "2026-12-17T14:47:50.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "47a4f77ca54a",
-   "t": "Deadly explosion at Turkish factory: 'Working conditions there are like hell'",
-   "ko": "터키공장 폭발사고…'근로조건은 지옥과 같다'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-observers/20261217-deadly-blast-turkish-factory-working-conditions-hell",
-   "at": "2026-12-17T14:45:18.000Z",
-   "ev": [],
-   "cc": [
-    "Turkey"
-   ]
-  },
-  {
-   "id": "fab2d4342ea6",
-   "t": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "ko": "지부티 앞바다 유조선에서 화재 발생해 7명 실종",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T14:42:20.000Z",
-   "ev": [],
-   "cc": [
-    "Djibouti",
-    "India"
-   ]
-  },
-  {
-   "id": "b0ea234df0a6",
-   "t": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-   "ko": "REPLAY: 프랑스는 홀로코스트 생존자 Ginette Kolinka에게 국가적 경의를 표합니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-   "at": "2026-12-17T14:28:15.000Z",
-   "ev": [],
-   "cc": [
-    "France",
-    "Germany"
-   ]
-  },
-  {
-   "id": "0b98ea440130",
-   "t": "'Harry Potter' stars gather for premiere as transgender rights activists protest",
-   "ko": "트랜스젠더 권리 운동가들이 항의하자 '해리포터' 스타들이 초연을 위해 모였다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261217-harry-potter-stars-gather-for-premiere-as-transgender-rights-activists-protest",
-   "at": "2026-12-17T14:20:46.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "f606b12200fd",
-   "t": "Zelensky gets EU show of support after Trump broadside",
-   "ko": "젤렌스키는 트럼프의 발언 이후 EU의 지지를 받았다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside",
-   "at": "2026-12-17T14:16:46.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United States",
-    "Russia"
-   ]
-  },
-  {
-   "id": "afbdd51671fd",
-   "t": "Netanyahu calls for end to anti-Arab violence while urging mass protests",
-   "ko": "네타냐후, 반아랍 폭력 중단 촉구하며 대규모 시위 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
-   "at": "2026-12-17T13:21:33.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
    ]
   }
  ]
