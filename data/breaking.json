@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T01:04:08.828Z",
+ "updated": "2026-12-19T06:28:40.927Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 7
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 14
+   "n": 10
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,72 @@
   }
  },
  "items": [
+  {
+   "id": "a23ede57b57a",
+   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "ko": "우크라이나, 크리미아로 가는 러시아 다리 공격",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T05:13:33.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "f5fa177c4d61",
+   "t": "Rubio clears way to deport Somali refugees without permanent residence",
+   "ko": "루비오, 영주권 없이 소말리아 난민을 추방할 방법 마련",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+   "at": "2026-12-19T04:57:37.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia",
+    "United States"
+   ]
+  },
+  {
+   "id": "e8563c870f16",
+   "t": "Bolivian teachers clash with police at rally against education reforms",
+   "ko": "볼리비아 교사, 교육 개혁 반대 집회서 경찰과 충돌",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+   "at": "2026-12-19T03:16:04.000Z",
+   "ev": [],
+   "cc": [
+    "Bolivia"
+   ]
+  },
+  {
+   "id": "f871817fe13c",
+   "t": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+   "ko": "두테르테 전 필리핀 부통령, 해임을 수락하고 추종자들에게 항의하지 말 것을 당부",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+   "at": "2026-12-19T02:44:29.000Z",
+   "ev": [],
+   "cc": [
+    "Philippines"
+   ]
+  },
+  {
+   "id": "d55555420e98",
+   "t": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "ko": "트럼프, 한국 지도자와 만나면 미군 철수 위협",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+   "at": "2026-12-19T00:52:41.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
   {
    "id": "8f922c9706e3",
    "t": "Chile firefighters, forestry workers get long jail terms for fatal arson",
@@ -139,21 +205,6 @@
    "ev": [],
    "cc": [
     "China"
-   ]
-  },
-  {
-   "id": "a23ede57b57a",
-   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "ko": "우크라이나, 크리미아로 가는 러시아 다리 공격",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T21:45:15.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
    ]
   },
   {
@@ -1538,45 +1589,6 @@
     "Russia",
     "Ukraine",
     "United States"
-   ]
-  },
-  {
-   "id": "a601ed24888b",
-   "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "ko": "인도와 EU는 트럼프가 세계 무역을 재편하면서 '모든 거래의 어머니'에 서명했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T06:22:05.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "cb2b1852f41c",
-   "t": "Luis Enrique claims 14th PSG trophy: 'We have to perform at the highest level'",
-   "ko": "루이스 엔리케, PSG 14번째 트로피 획득: '우리는 최고 수준에서 경기해야 한다'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level",
-   "at": "2026-12-17T06:18:44.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "85d62c0eb5e4",
-   "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "ko": "시리아 남부에서 이스라엘 포격으로 유엔 평화유지군 4명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T04:43:02.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
    ]
   }
  ]
