@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T17:29:21.686Z",
+ "updated": "2026-12-19T20:30:42.968Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 10
+   "n": 7
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 16
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "France 24": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,61 @@
   }
  },
  "items": [
+  {
+   "id": "3946919c35a4",
+   "t": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "ko": "후티 반군, 사우디 발전소 공격 주장하고 항구 대피 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "at": "2026-12-19T20:02:06.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "b308388adb95",
+   "t": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+   "ko": "리버풀은 각포 브레이스 덕분에 토트넘 홋스퍼를 2-1로 이겼습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+   "at": "2026-12-19T19:53:00.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "7e6b82e765ef",
+   "t": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+   "ko": "네팔, 시리아, 평화유지군 4명 사망한 이스라엘 공습에 대한 유엔의 독립적 조사 요구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+   "at": "2026-12-19T18:57:38.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Nepal",
+    "Syria",
+    "Israel"
+   ]
+  },
+  {
+   "id": "b117f0a8e69f",
+   "t": "Gas station explosion injures several and destroys cars in Nigeria",
+   "ko": "나이지리아 주유소 폭발로 여러 명이 부상을 입고 차량이 파손되었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+   "at": "2026-12-19T17:22:24.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
   {
    "id": "a37bd512ee04",
    "t": "Gaza family mourns mother and daughter killed in Israeli strike",
@@ -1714,86 +1769,6 @@
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
    "at": "2026-12-17T20:39:15.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "c66bfe60f305",
-   "t": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-   "ko": "미국은 걸프만 호텔에 군대를 숨겨 전쟁법을 위반했을 가능성이 높다: 보고서",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-   "at": "2026-12-17T20:27:04.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "7553a9ad8ca7",
-   "t": "Iran attacks most tankers in single day since start of war",
-   "ko": "이란, 개전 이후 하루 만에 유조선 최다 공격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-   "at": "2026-12-17T19:44:09.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "50e11367e21b",
-   "t": "Israel-Syria security deal in high demand, but details still unclear",
-   "ko": "이스라엘-시리아 안보 거래에 대한 수요가 높지만 세부 사항은 아직 불분명",
-   "src": "DW",
-   "u": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-17T19:32:00.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "cac19b110408",
-   "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-   "ko": "이스라엘 정착민, 점령된 서안 지구 모스크 불태우려 시도",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-   "at": "2026-12-17T19:22:09.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "799db1da9249",
-   "t": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-   "ko": "'우리는 생명을 원한다': 튀니지인들이 봉기 기념일에 사이드에 맞서 집회를 벌이고 있다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-   "at": "2026-12-17T18:28:15.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "010770001882",
-   "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "ko": "유엔 평화유지군 공격: 이스라엘군이 시리아에 주둔하는 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-   "at": "2026-12-17T17:37:09.000Z",
    "ev": [
     "syria"
    ],
