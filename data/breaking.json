@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T02:21:46.077Z",
+ "updated": "2026-12-20T08:46:22.883Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 7
+   "n": 11
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 14
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -18,8 +18,8 @@
    "n": 3
   },
   "France 24": {
-   "ok": true,
-   "n": 15
+   "ok": false,
+   "err": "HTTP 403"
   },
   "UN News": {
    "ok": true,
@@ -27,10 +27,133 @@
   },
   "NPR": {
    "ok": true,
-   "n": 2
+   "n": 3
   }
  },
  "items": [
+  {
+   "id": "ec3061e47405",
+   "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+   "at": "2026-12-20T06:27:11.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "e50a62df7837",
+   "t": "Dozens injured as Israel anti-government protests turn violent",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T05:48:41.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "aa4576b9b719",
+   "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T05:26:43.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "d87ebc543046",
+   "t": "US strike on alleged drug boat in Caribbean kills four",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+   "at": "2026-12-20T04:32:33.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "41b01f79cffc",
+   "t": "Vance calls out hecklers as he's booed at conservative conference",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T04:15:07.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "b7d67774d7ba",
+   "t": "Australia’s Department of Home Affairs hit by cyberattack",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "at": "2026-12-20T03:55:02.000Z",
+   "ev": [],
+   "cc": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "366fe76bde38",
+   "t": "US Vice President JD Vance jeered at conservative convention",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+   "at": "2026-12-20T03:47:48.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "644b809a54ee",
+   "t": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "at": "2026-12-20T02:47:23.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Libya"
+   ]
+  },
+  {
+   "id": "b805ec3b8a55",
+   "t": "Dozens injured at Israel’s biggest protest yet against new government",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "at": "2026-12-20T02:13:56.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "bf4e51de5e42",
+   "t": "Serbia seeks international help to investigate factory explosion",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T02:00:53.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia",
+    "United States",
+    "Russia"
+   ]
+  },
   {
    "id": "a3d901e6b0e4",
    "t": "Why are US servicemen leaving the military?",
@@ -62,8 +185,8 @@
   },
   {
    "id": "deb6eab46287",
-   "t": "Jordan to execute three men for deadly church attack, state media say",
-   "ko": "요르단, 교회 공격 용의자 3명 처형",
+   "t": "Jordan executes three men for deadly church attack",
+   "ko": null,
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
    "at": "2026-12-20T00:54:42.000Z",
@@ -71,6 +194,16 @@
    "cc": [
     "Jordan"
    ]
+  },
+  {
+   "id": "88eaac5f3c68",
+   "t": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T00:16:54.000Z",
+   "ev": [],
+   "cc": []
   },
   {
    "id": "d821d2248de9",
@@ -98,19 +231,17 @@
   },
   {
    "id": "6f60e5742801",
-   "t": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-   "ko": "이란 전쟁 생중계: 테헤란, 전투 재개 시 미국에 '더 큰' 위험 경고",
+   "t": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
+   "ko": null,
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
    "at": "2026-12-20T00:00:26.000Z",
    "ev": [
-    "iran",
-    "syria"
+    "iran"
    ],
    "cc": [
     "Iran",
-    "United States",
-    "Syria"
+    "United States"
    ]
   },
   {
@@ -1742,143 +1873,6 @@
    "ev": [],
    "cc": [
     "Israel"
-   ]
-  },
-  {
-   "id": "89d7209eb0dd",
-   "t": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "ko": "반유대주의 조사에 따르면 추가 대테러 자원으로는 본다이 공격을 막을 수 없었을 것이라고 합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T08:22:27.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "956f94d92afe",
-   "t": "UN envoys demand accountability over Israeli killing of peacekeepers",
-   "ko": "유엔 특사, 이스라엘의 평화유지군 살해에 책임을 요구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "at": "2026-12-18T07:49:13.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "1b6af5a801dd",
-   "t": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-   "ko": "세르비아의 폭발에 대해 활성화된 EU 시민 보호 메커니즘은 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-   "at": "2026-12-18T07:47:21.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "834888860263",
-   "t": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
-   "ko": "인도 탄광 폭발로 수십명 사망, 구조대원들 여전히 생존자 수색 중",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
-   "at": "2026-12-18T07:36:07.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "a39a6a71f253",
-   "t": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-   "ko": "비니시우스 주니어의 골로 레알 마드리드가 코파 델 레이 16강 진출",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-   "at": "2026-12-18T07:31:21.000Z",
-   "ev": [],
-   "cc": [
-    "Spain"
-   ]
-  },
-  {
-   "id": "add6f837064e",
-   "t": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
-   "ko": "라이브: 우크라이나가 크리미아로 향하는 러시아 다리를 공격했다고 모스크바 주재 관리가 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-   "at": "2026-12-18T06:57:24.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "2a8f6c518cd7",
-   "t": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-   "ko": "루이지 맨지오네(Luigi Mangione) 미국 보건장관 살해 혐의로 선고될 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-   "at": "2026-12-18T04:54:09.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "40dfc4e1e1e8",
-   "t": "Australia inquiry finds no intelligence failure before Bondi attack",
-   "ko": "호주 조사 결과 본다이 공격 이전에는 정보 실패가 발견되지 않았습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
-   "at": "2026-12-18T04:16:03.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "0ab5dc825778",
-   "t": "Israelis block roads in violent anti-government protests",
-   "ko": "이스라엘, 폭력적인 반정부 시위로 도로 봉쇄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-   "at": "2026-12-18T03:53:14.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "e947a187dbed",
-   "t": "Cuba strengthens defences as US military pressure mounts",
-   "ko": "쿠바, 미국의 군사적 압력 강화로 국방력 강화",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-   "at": "2026-12-18T03:46:28.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "da283c3cb857",
-   "t": "Romania says it foiled multiple Russian-linked sabotage attempts",
-   "ko": "루마니아는 러시아와 연관된 여러 건의 방해 행위 시도를 좌절시켰다고 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
-   "at": "2026-12-18T03:39:16.000Z",
-   "ev": [],
-   "cc": [
-    "Romania"
    ]
   }
  ]
