@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T08:46:22.883Z",
+ "updated": "2026-12-20T15:08:01.792Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 11
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -15,26 +15,412 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "France 24": {
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": true,
+   "n": 13
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 5
   }
  },
  "items": [
   {
+   "id": "daffa6237b6b",
+   "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "ko": "푸틴의 크림 다리에 대한 새로운 파업으로 철도 교통이 중단되었다고 우크라이나는 말합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T14:42:11.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "0f99f101285d",
+   "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "ko": "수만 명의 헤즈볼라 지지자들이 베이루트 중심부에서 대규모 시위를 벌이고 있습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T14:38:23.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "77f7a126462e",
+   "t": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+   "ko": "교황, 크리스마스에 쿠바 포로 석방과 우크라이나 휴전 계획 환영",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+   "at": "2026-12-20T14:12:40.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Cuba",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "875887ba451b",
+   "t": "Fire kills furniture factory workers in India",
+   "ko": "인도 가구공장 직원 화재로 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+   "at": "2026-12-20T14:04:24.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "0831dc0313aa",
+   "t": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "ko": "헤즈볼라 지지자들, 반정부 시위 위해 베이루트로 몰려들다",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "at": "2026-12-20T13:41:34.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "24d343da2090",
+   "t": "US border security chief vows to ramp up ICE arrests next year",
+   "ko": "미국 국경수비대 국장은 내년에 ICE 체포를 강화하겠다고 약속했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+   "at": "2026-12-20T13:35:36.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "72fb5afd0f5a",
+   "t": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+   "ko": "누녜스 프랑스 내무장관은 정치인과 언론 매체를 표적으로 한 공격이 실패했다고 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+   "at": "2026-12-20T13:32:18.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "0badc23fce4b",
+   "t": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+   "ko": "트럼프 행정부, 소말리아 난민 추방 움직임: 왜 경각심을 불러일으키나?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+   "at": "2026-12-20T13:13:48.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia"
+   ]
+  },
+  {
+   "id": "42911cac4fd0",
+   "t": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "ko": "Zaporizhzhia에 대한 러시아의 공격으로 4명이 사망; 우크라이나, 또 크림반도 다리 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+   "at": "2026-12-20T13:05:44.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "176334225e81",
+   "t": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+   "ko": "Eisenkot의 가자 전략은 트럼프 외교와 새로운 전쟁 위협을 혼합합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+   "at": "2026-12-20T12:46:41.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "656ded0cc474",
+   "t": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "ko": "수단에서 드론 공격으로 민간인 13명 사망, 인권단체 발표",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+   "at": "2026-12-20T12:33:11.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "fb7cfb84625d",
+   "t": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "ko": "레바논 권력 투쟁이 격화되자 헤즈볼라 정부 본부 근처 집회",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+   "at": "2026-12-20T11:22:57.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "e50a62df7837",
+   "t": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "ko": "아이젠코트 이스라엘 총리 \"시위가 폭력적으로 변해도 정부는 항복하지 않을 것\"",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T11:14:22.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "3f10748270a9",
+   "t": "73,000 people rallied across France amid heavy police presence",
+   "ko": "경찰의 과잉 진압 속에서 프랑스 전역에서 73,000명이 집회를 가졌습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
+   "at": "2026-12-20T11:11:09.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "932b02cfee60",
+   "t": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
+   "ko": "사진 속 일주일: 트럼프의 황금 우상, 우크라이나 포로 석방, 라호르의 크리스마스",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
+   "at": "2026-12-20T10:49:38.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United States",
+    "Brazil"
+   ]
+  },
+  {
+   "id": "c681c0252b76",
+   "t": "Bangladesh deploys thousands of security personnel after protest deaths",
+   "ko": "방글라데시, 시위 사망자 수천 명 배치",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+   "at": "2026-12-20T10:28:20.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "006ef8b641ad",
+   "t": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+   "ko": "우크라이나 전쟁: 러시아 드론이 크라마토르스크를 킬존으로 만들었습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+   "at": "2026-12-20T10:14:56.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "0d6a26ffccc8",
+   "t": "French foreign minister confronts unbridgeable gaps on fence-mending visit to Israel",
+   "ko": "프랑스 외무장관, 이스라엘 방문에서 메울 수 없는 격차에 직면",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
+   "at": "2026-12-20T10:11:37.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "France",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "baf2b5aee8ff",
+   "t": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "ko": "미국은 세르비아 폭발물 공장 폭발의 배후가 러시아라고 믿고 있다(NYT)",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+   "at": "2026-12-20T10:10:31.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Russia",
+    "Serbia"
+   ]
+  },
+  {
+   "id": "f289321b5208",
+   "t": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "ko": "루마니아 대통령, 흑해에서 선박 3척에 대한 드론 공격에 대해 러시아 비난",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+   "at": "2026-12-20T10:02:02.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "f0c5ebd315fe",
+   "t": "War and poverty put pregnant women’s lives at risk in Yemen",
+   "ko": "전쟁과 빈곤으로 인해 예멘에서는 임산부의 생명이 위험에 처해 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+   "at": "2026-12-20T10:01:03.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "908129be5244",
+   "t": "Israel PM vows no 'surrender' after violent anti-government protests",
+   "ko": "이스라엘 총리, 폭력적인 반정부 시위 이후 '항복하지 않을 것' 다짐",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+   "at": "2026-12-20T09:52:08.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "46059f3ab7a5",
+   "t": "Netanyahu supporters riot in Tel Aviv, wounding more than 40 police officers",
+   "ko": "네타냐후 지지자들이 텔아비브에서 폭동을 일으켜 경찰관 40명 이상이 부상당했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+   "at": "2026-12-20T09:35:40.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "b6ac62046952",
+   "t": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "ko": "사우디 주도 연합군, 후티 반군 드론이 제다 가스 시설 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "at": "2026-12-20T09:24:33.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "783e62e5d18b",
+   "t": "Belgian students protest police brutality and tuition fees",
+   "ko": "벨기에 학생들, 경찰의 만행과 등록금에 항의",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+   "at": "2026-12-20T09:20:18.000Z",
+   "ev": [
+    "belgium"
+   ],
+   "cc": [
+    "Belgium"
+   ]
+  },
+  {
+   "id": "5deca3aceee4",
+   "t": "Rhetoric vs reality: Israel’s new PR offensive",
+   "ko": "수사적 vs 현실: 이스라엘의 새로운 홍보 공세",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+   "at": "2026-12-20T09:08:59.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "c28143f9f31f",
+   "t": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+   "ko": "헤즈볼라는 베이루트에서 수만 명이 집회를 벌이면서 역대 최대 규모의 반정부 시위를 벌였습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+   "at": "2026-12-20T08:30:52.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "492336f45b1b",
+   "t": "Russian drones turn Ukrainian city into kill zone",
+   "ko": "러시아 드론, 우크라이나 도시를 킬존으로 만들다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
+   "at": "2026-12-20T08:11:49.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
    "id": "ec3061e47405",
    "t": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-   "ko": null,
+   "ko": "아이젠코트 총리 취임 이후 이스라엘 최대 규모 시위를 위해 수천 명이 모였다.",
    "src": "NPR",
    "u": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
    "at": "2026-12-20T06:27:11.000Z",
@@ -44,21 +430,9 @@
    ]
   },
   {
-   "id": "e50a62df7837",
-   "t": "Dozens injured as Israel anti-government protests turn violent",
-   "ko": null,
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-20T05:48:41.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
    "id": "aa4576b9b719",
    "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "ko": null,
+   "ko": "호주 내무부, 최신 사이버 공격에 타격",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-20T05:26:43.000Z",
@@ -70,7 +444,7 @@
   {
    "id": "d87ebc543046",
    "t": "US strike on alleged drug boat in Caribbean kills four",
-   "ko": null,
+   "ko": "미국, 카리브해 마약선 공격으로 4명 사망",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
    "at": "2026-12-20T04:32:33.000Z",
@@ -82,7 +456,7 @@
   {
    "id": "41b01f79cffc",
    "t": "Vance calls out hecklers as he's booed at conservative conference",
-   "ko": null,
+   "ko": "Vance는 보수 회의에서 야유를 하면서 야유하는 사람들을 불러냅니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-20T04:15:07.000Z",
@@ -94,7 +468,7 @@
   {
    "id": "b7d67774d7ba",
    "t": "Australia’s Department of Home Affairs hit by cyberattack",
-   "ko": null,
+   "ko": "호주 내무부가 사이버 공격을 당했습니다",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
    "at": "2026-12-20T03:55:02.000Z",
@@ -106,7 +480,7 @@
   {
    "id": "366fe76bde38",
    "t": "US Vice President JD Vance jeered at conservative convention",
-   "ko": null,
+   "ko": "JD 밴스 미국 부통령, 보수 전당대회에서 조롱",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
    "at": "2026-12-20T03:47:48.000Z",
@@ -118,7 +492,7 @@
   {
    "id": "644b809a54ee",
    "t": "Can a US military aircraft sale to Libya unite its rival forces?",
-   "ko": null,
+   "ko": "미국 군용기를 리비아에 판매하면 경쟁 세력을 통합할 수 있을까요?",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
    "at": "2026-12-20T02:47:23.000Z",
@@ -131,7 +505,7 @@
   {
    "id": "b805ec3b8a55",
    "t": "Dozens injured at Israel’s biggest protest yet against new government",
-   "ko": null,
+   "ko": "이스라엘 새 정부 반대 시위, 수십명 부상",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
    "at": "2026-12-20T02:13:56.000Z",
@@ -143,7 +517,7 @@
   {
    "id": "bf4e51de5e42",
    "t": "Serbia seeks international help to investigate factory explosion",
-   "ko": null,
+   "ko": "세르비아, 공장 폭발 조사를 위해 국제적 도움 요청",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-20T02:00:53.000Z",
@@ -186,7 +560,7 @@
   {
    "id": "deb6eab46287",
    "t": "Jordan executes three men for deadly church attack",
-   "ko": null,
+   "ko": "요르단, 교회 총격 테러 용의자 3명 처형",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
    "at": "2026-12-20T00:54:42.000Z",
@@ -198,7 +572,7 @@
   {
    "id": "88eaac5f3c68",
    "t": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-   "ko": null,
+   "ko": "보기: 수천 명의 시위대가 텔아비브 거리로 몰려든 이유",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-20T00:16:54.000Z",
@@ -232,7 +606,7 @@
   {
    "id": "6f60e5742801",
    "t": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
-   "ko": null,
+   "ko": "이란 전쟁 라이브: 루비오, 분쟁 종식은 더 이상 가까워지지 않는다고 말함, 호르무즈는 80%로 흐르고 있음",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
    "at": "2026-12-20T00:00:26.000Z",
@@ -1535,344 +1909,6 @@
    "cc": [
     "Argentina",
     "United Kingdom"
-   ]
-  },
-  {
-   "id": "7395ebeae718",
-   "t": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-   "ko": "이탈리아 람페두사호에서 보트가 침몰해 이주민 최소 15명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-   "at": "2026-12-18T14:55:45.000Z",
-   "ev": [],
-   "cc": [
-    "Italy",
-    "Libya"
-   ]
-  },
-  {
-   "id": "0a871da25024",
-   "t": "China warns Japan to 'stop crossing the line' on Taiwan",
-   "ko": "중국, 일본에 대만에 '선 넘지 말라' 경고",
-   "src": "DW",
-   "u": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-18T14:51:00.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "Japan",
-    "Taiwan"
-   ]
-  },
-  {
-   "id": "1bb6cba26660",
-   "t": "Garbage piles up in Beirut amid Hezbollah protests",
-   "ko": "헤즈볼라 시위로 인해 베이루트에 쓰레기가 쌓여 있다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-   "at": "2026-12-18T14:22:23.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "205b695c8110",
-   "t": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-   "ko": "미국 팬들은 '듄스데이'를 같은 날 개봉한 블록버스터 영화로 즐긴다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T14:21:37.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "f7c98398c87e",
-   "t": "\"Music heals, explosions kill\": Raving in a warzone",
-   "ko": "\"음악은 치유되고 폭발은 죽인다\": 전쟁터에서 열광하다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
-   "at": "2026-12-18T14:16:54.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "889ef6d1b907",
-   "t": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-   "ko": "가자지구에서 아기의 죽음은 필수품에 대한 이스라엘의 제한을 강조합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-   "at": "2026-12-18T13:54:52.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "03ef7c31ae7c",
-   "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-   "ko": "이스라엘의 시리아 평화유지군 공격: 지금까지의 조사 결과",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-   "at": "2026-12-18T13:45:57.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "8760d7e9a126",
-   "t": "Why Iran is demanding compensation from five Arab countries over Iran war",
-   "ko": "이란이 이란 전쟁에 대해 아랍 5개국에 보상을 요구하는 이유",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-   "at": "2026-12-18T13:38:16.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "d6bd0d573357",
-   "t": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-   "ko": "푸틴은 전쟁을 옹호한다. 며칠 후 우크라이나는 그의 소중한 크리미아 다리를 덮쳤습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-   "at": "2026-12-18T12:30:46.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "822163f4d75f",
-   "t": "Houthi rebels tighten siege of key Yemeni city, Taiz",
-   "ko": "후티 반군, 예멘의 주요 도시 타이즈 포위 강화",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
-   "at": "2026-12-18T12:30:26.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "c74b5d574fc0",
-   "t": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-   "ko": "UN이 평화유지군 퇴출 조건을 투표합니다. 레바논에 대한 의미",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-   "at": "2026-12-18T12:07:17.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "eee88a98d070",
-   "t": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-   "ko": "풀려난 포로, '내전'과 '증오' 이유로 이스라엘 떠나",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-   "at": "2026-12-18T12:06:21.000Z",
-   "ev": [],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "322b73e613d4",
-   "t": "Anti-migrant sentiment growing worldwide: IOM chief",
-   "ko": "전 세계적으로 반이민 정서가 커지고 있다: IOM 국장",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-   "at": "2026-12-18T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "edf3e4e39bd7",
-   "t": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-   "ko": "트럼프에서 레이건, 닉슨에서 루즈벨트까지: 미국의 거부권이 무시된 역사",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-   "at": "2026-12-18T11:35:05.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "0c0fa94c3a86",
-   "t": "Mangione faces sentencing over killing of US health care boss",
-   "ko": "Mangione, 미국 보건의료 책임자 살해 혐의로 징역형 선고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-   "at": "2026-12-18T11:12:37.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "e100cb077db6",
-   "t": "France braces for fresh cost-of-living protests last weekend ​before ‌Christmas",
-   "ko": "프랑스, 크리스마스 전 지난 주말 새로운 생활비 시위에 대비",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261218-france-braces-for-fresh-cost-of-living-protests-last-weekend-before-christmas",
-   "at": "2026-12-18T11:11:27.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "fe5df4fddd89",
-   "t": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-   "ko": "본다이 공격 이후에도 호주 유대인들은 여전히 ​​위험에 처해 있다는 조사 결과가 나왔습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
-   "at": "2026-12-18T11:08:17.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "24a62ae5d3f2",
-   "t": "Right-wing Israelis protest against Eisenkot's new government",
-   "ko": "아이젠코트의 새 정부에 반대하는 이스라엘 우파 시위",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261218-right-wing-israelis-protest-against-eisenkot-s-new-government",
-   "at": "2026-12-18T11:03:22.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "e53ffe2366d7",
-   "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "ko": "트럼프는 의회가 엡스타인의 거부권을 무시한 후 '숨길 것이 없다'고 말했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T10:44:25.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "d14ee1d2d08d",
-   "t": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-   "ko": "이란이 봉쇄에 반발하는 가운데 미국은 호르무즈에서 얼마나 오래 버틸 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-   "at": "2026-12-18T10:35:35.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "a4543183ef2f",
-   "t": "Ukraine strikes key bridge that connects Russia with Crimea",
-   "ko": "우크라이나, 러시아와 크림 반도를 연결하는 주요 다리 공격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-   "at": "2026-12-18T10:34:43.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "5b0080ee08eb",
-   "t": "‘I want my brother back’: Families of missing Indian coal miners despair",
-   "ko": "'내 동생을 되찾고 싶다': 실종된 인도 석탄 광부 가족들은 절망에 빠졌다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
-   "at": "2026-12-18T10:32:27.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "933de1b306ce",
-   "t": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
-   "ko": "이스라엘 새 정부, 우익 시위 도중 공격 받은 언론인 보호하겠다고 다짐",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
-   "at": "2026-12-18T10:11:35.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "1ce89ae9fbcb",
-   "t": "India mine blast exposes safety lapses as death toll climbs",
-   "ko": "인도 지뢰 폭발, 사망자 증가로 안전 허점 노출",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-   "at": "2026-12-18T09:45:03.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "60661d3abd17",
-   "t": "Ukraine: Raving in the face of war",
-   "ko": "우크라이나: 전쟁에 열광하다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
-   "at": "2026-12-18T09:26:18.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "51c024831352",
-   "t": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-   "ko": "우익 친네타냐후 시위가 폭력적으로 변했다. 이스라엘, 11명 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-   "at": "2026-12-18T09:12:12.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
    ]
   }
  ]
