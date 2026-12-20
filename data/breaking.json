@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:30:14.927Z",
+ "updated": "2026-12-20T02:21:46.077Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -18,8 +18,8 @@
    "n": 3
   },
   "France 24": {
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": true,
+   "n": 15
   },
   "UN News": {
    "ok": true,
@@ -32,6 +32,100 @@
  },
  "items": [
   {
+   "id": "a3d901e6b0e4",
+   "t": "Why are US servicemen leaving the military?",
+   "ko": "미군이 군대를 떠나는 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "at": "2026-12-20T01:12:41.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "36b9dab00ff9",
+   "t": "Iraqi militias protest government disarmament order",
+   "ko": "이라크 민병대, 정부 군축 명령에 항의",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "at": "2026-12-20T01:00:05.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "deb6eab46287",
+   "t": "Jordan to execute three men for deadly church attack, state media say",
+   "ko": "요르단, 교회 공격 용의자 3명 처형",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+   "at": "2026-12-20T00:54:42.000Z",
+   "ev": [],
+   "cc": [
+    "Jordan"
+   ]
+  },
+  {
+   "id": "d821d2248de9",
+   "t": "Cuban president warns of ‘Hell on Earth’ if US invades",
+   "ko": "쿠바 대통령, 미국 침공하면 '지옥' 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+   "at": "2026-12-20T00:05:33.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "0730e3cb5d33",
+   "t": "Anti-govt protests erupt in Israel",
+   "ko": "이스라엘에서 반정부 시위가 벌어졌습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+   "at": "2026-12-20T00:04:24.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "6f60e5742801",
+   "t": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "ko": "이란 전쟁 생중계: 테헤란, 전투 재개 시 미국에 '더 큰' 위험 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "at": "2026-12-20T00:00:26.000Z",
+   "ev": [
+    "iran",
+    "syria"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Syria"
+   ]
+  },
+  {
+   "id": "358158ca0366",
+   "t": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "ko": "하시나 지지자들과 방글라데시 보안군 충돌로 7명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+   "at": "2026-12-19T23:46:30.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
    "id": "85b987025d77",
    "t": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "ko": "그의 놀라운 시험 결과는 AI 부정행위 의혹을 불러일으켰고, 그는 죽은 채 발견됐다.",
@@ -40,6 +134,21 @@
    "at": "2026-12-19T23:05:29.000Z",
    "ev": [],
    "cc": []
+  },
+  {
+   "id": "835963c536ea",
+   "t": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+   "ko": "전쟁에 대한 열광: 우크라이나의 전시 테크노 현장 내부",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+   "at": "2026-12-19T22:56:56.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "France"
+   ]
   },
   {
    "id": "400c5bc88330",
@@ -81,6 +190,24 @@
    ]
   },
   {
+   "id": "6dbb46a53589",
+   "t": "Nigeria faces widespread electricity outage",
+   "ko": "나이지리아, 대규모 정전 사태 직면",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+   "at": "2026-12-19T21:17:44.000Z",
+   "ev": [
+    "sudan",
+    "niger",
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria",
+    "Sudan",
+    "Niger"
+   ]
+  },
+  {
    "id": "b5963100d97b",
    "t": "Three survivors rescued after US boat strike in Pacific",
    "ko": "태평양에서 미국 보트 공격 후 생존자 3명 구조",
@@ -118,6 +245,18 @@
    "cc": [
     "Israel",
     "Palestine"
+   ]
+  },
+  {
+   "id": "bbe69c2f415f",
+   "t": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+   "ko": "네타냐후는 텔아비브 시위대에게 '어디서나' 이스라엘 새 정부와 싸울 것을 촉구했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+   "at": "2026-12-19T20:17:34.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
    ]
   },
   {
@@ -274,6 +413,18 @@
    "cc": [
     "Israel",
     "Lebanon"
+   ]
+  },
+  {
+   "id": "efa2732f2678",
+   "t": "Small crowds in France defy bans on cost of living protests amid high police presence",
+   "ko": "프랑스의 소수 군중은 경찰이 많은 가운데 생활비 시위 금지를 거부합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+   "at": "2026-12-19T15:17:35.000Z",
+   "ev": [],
+   "cc": [
+    "France"
    ]
   },
   {
@@ -1728,77 +1879,6 @@
    "ev": [],
    "cc": [
     "Romania"
-   ]
-  },
-  {
-   "id": "bdf4f48a5c3b",
-   "t": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-   "ko": "뉴욕지하철 테러 용의자 체포된 15세 소녀 석방 명령",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T01:30:09.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "18a695fb61bd",
-   "t": "Canada suggests Iran link to Toronto shootings, offers few details",
-   "ko": "캐나다는 이란이 토론토 총격 사건과 연관되어 있다고 제안했지만 세부 사항은 거의 제공하지 않았습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-   "at": "2026-12-18T01:28:51.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Canada",
-    "Iran"
-   ]
-  },
-  {
-   "id": "6b132e68ad69",
-   "t": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-   "ko": "젤렌스키 \"트럼프, EU 정상회담 뒤 러시아 편 들었다\" 비난",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
-   "at": "2026-12-18T01:12:50.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "96bff36a4352",
-   "t": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-   "ko": "'그의 죽음은 아직도 내 마음속에 있다' - 생존자들은 나이지리아 집단 공격의 공포를 이야기한다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T00:17:57.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "3b7adc77c943",
-   "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "ko": "이란 전쟁 생방송: 유조선 8척이 호르무즈에서 하루 동안 기록적인 피해를 입었습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "at": "2026-12-18T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
    ]
   }
  ]
