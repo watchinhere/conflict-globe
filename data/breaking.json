@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:24:43.447Z",
+ "updated": "2026-12-20T22:49:34.764Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -31,6 +31,61 @@
   }
  },
  "items": [
+  {
+   "id": "daffa6237b6b",
+   "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "ko": "푸틴의 크림 다리에 대한 새로운 파업으로 철도 교통이 중단되었다고 우크라이나는 말합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-20T22:19:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "757914606eff",
+   "t": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+   "at": "2026-12-20T20:47:08.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "1523ff0b2337",
+   "t": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+   "at": "2026-12-20T20:05:02.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "France",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "4f50e7b151bd",
+   "t": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "at": "2026-12-20T19:32:57.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
   {
    "id": "b1be66a8b4b4",
    "t": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
@@ -199,20 +254,6 @@
    ]
   },
   {
-   "id": "daffa6237b6b",
-   "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "ko": "푸틴의 크림 다리에 대한 새로운 파업으로 철도 교통이 중단되었다고 우크라이나는 말합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-20T15:50:30.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
    "id": "1f895af9b5d2",
    "t": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
    "ko": "베이루트에서 헤즈볼라 지지자들에게 총격이 발생해 최소 1명이 사망했습니다.",
@@ -349,7 +390,7 @@
   {
    "id": "72fb5afd0f5a",
    "t": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
-   "ko": "누녜스 프랑스 내무장관은 정치인과 언론 매체를 겨냥한 공격이 실패했다고 밝혔습니다.",
+   "ko": null,
    "src": "France 24",
    "u": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
    "at": "2026-12-20T13:32:18.000Z",
@@ -1849,111 +1890,6 @@
    "ev": [],
    "cc": [
     "China"
-   ]
-  },
-  {
-   "id": "4082f42032da",
-   "t": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-   "ko": "'우리는 하나': 수백 명이 뉴욕에 모여 중국 이민자 Jacky Liang을 애도합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-   "at": "2026-12-18T21:29:35.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "029ccae4c659",
-   "t": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "ko": "칠레 소방관과 산림 노동자, 치명적인 화재를 일으킨 혐의로 장기 징역형을 선고 받음",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T21:18:24.000Z",
-   "ev": [],
-   "cc": [
-    "Chile"
-   ]
-  },
-  {
-   "id": "4dbfa0b17ed4",
-   "t": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-   "ko": "수만 명이 수단 분쟁을 피해 차드에 구호가 필요해졌습니다: UN",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-   "at": "2026-12-18T20:47:38.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Chad",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "d7f7008ab8ea",
-   "t": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-   "ko": "아이젠코트: 이스라엘군은 가자지구에 주둔하고 하마스를 '해체'하겠다고 맹세",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-   "at": "2026-12-18T20:06:49.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "8a0dc16ff61c",
-   "t": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-   "ko": "레바논, 평화유지군 단계적 철수에 대한 유엔 결의안을 조심스럽게 환영",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-   "at": "2026-12-18T20:06:01.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "9b3776562e3e",
-   "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "ko": "지하철 테러로 사망한 중국 셰프 량제차이를 추모한 뉴욕 추모비",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T19:55:02.000Z",
-   "ev": [],
-   "cc": [
-    "China"
-   ]
-  },
-  {
-   "id": "df6d998ff923",
-   "t": "Serbia raises death toll from arms factory explosions to 16 people",
-   "ko": "세르비아, 무기공장 폭발로 인한 사망자 수 16명으로 늘렸다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-   "at": "2026-12-18T19:47:42.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "5b81c42834cb",
-   "t": "The human cost of India’s growing coal industry",
-   "ko": "인도의 석탄 산업 성장에 따른 인적 비용",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-   "at": "2026-12-18T19:27:44.000Z",
-   "ev": [],
-   "cc": [
-    "India"
    ]
   }
  ]
