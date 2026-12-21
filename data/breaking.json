@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T22:49:34.764Z",
+ "updated": "2026-12-21T01:55:08.920Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "Al Jazeera": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "UN News": {
    "ok": true,
@@ -27,10 +27,63 @@
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "03ff89c4aab0",
+   "t": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "ko": "헤즈볼라 지도자 나임 카셈 \"이스라엘에 의해 1만명 사망\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "at": "2026-12-21T00:51:23.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "31721115eaa4",
+   "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "ko": "이란 전쟁 생중계: 아라그치 \"이란인들은 미국 제재에도 불구하고 무릎 꿇지 않을 것\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "at": "2026-12-21T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "e0cde62c8ec0",
+   "t": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+   "ko": "헤즈볼라 시위 도중 총격 사망한 레바논 총리 반응",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+   "at": "2026-12-20T23:32:15.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "42483f8405e5",
+   "t": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+   "ko": "구조가 마지막 단계에 접어들면서 인도 지뢰 폭발 사망자 수는 50명으로 증가",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+   "at": "2026-12-20T22:28:58.000Z",
+   "ev": [],
+   "cc": []
+  },
   {
    "id": "daffa6237b6b",
    "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -46,9 +99,25 @@
    ]
   },
   {
+   "id": "a1e3a88965c9",
+   "t": "Investigation reveals French students sent to help Israeli army",
+   "ko": "조사 결과, 이스라엘 군대를 돕기 위해 파견된 프랑스 학생들이 밝혀졌습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+   "at": "2026-12-20T20:53:13.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "France",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
    "id": "757914606eff",
    "t": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-   "ko": null,
+   "ko": "예루살렘 라틴 총대주교, 전쟁 중인 가자 지구에서 크리스마스 전 미사 집전",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
    "at": "2026-12-20T20:47:08.000Z",
@@ -62,7 +131,7 @@
   {
    "id": "1523ff0b2337",
    "t": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-   "ko": null,
+   "ko": "마크롱은 월요일 레바논에 있는 프랑스 유엔 평화유지군을 방문할 예정이다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
    "at": "2026-12-20T20:05:02.000Z",
@@ -77,7 +146,7 @@
   {
    "id": "4f50e7b151bd",
    "t": "Beirut shooting leaves one person dead after Hezbollah rally",
-   "ko": null,
+   "ko": "베이루트 총격으로 헤즈볼라 집회 후 1명 사망",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
    "at": "2026-12-20T19:32:57.000Z",
@@ -390,7 +459,7 @@
   {
    "id": "72fb5afd0f5a",
    "t": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
-   "ko": null,
+   "ko": "누녜스 프랑스 내무장관은 정치인과 언론 매체를 표적으로 한 공격이 실패했다고 밝혔습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
    "at": "2026-12-20T13:32:18.000Z",
@@ -1768,128 +1837,6 @@
    "ev": [],
    "cc": [
     "Philippines"
-   ]
-  },
-  {
-   "id": "d55555420e98",
-   "t": "Trump threatens to pull US troops in meeting with South Korean leader",
-   "ko": "트럼프, 한국 지도자와 만나면 미군 철수 위협",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-   "at": "2026-12-19T00:52:41.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "8f922c9706e3",
-   "t": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-   "ko": "칠레 소방관과 산림 노동자, 치명적인 방화 혐의로 장기 징역형 선고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-   "at": "2026-12-19T00:43:17.000Z",
-   "ev": [],
-   "cc": [
-    "Chile"
-   ]
-  },
-  {
-   "id": "9d3aae27a893",
-   "t": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "ko": "'영혼이 내 몸에서 빠져나갔다' - 총격이 LA 자택을 강타했을 때 바닥에 기어다니는 리한나의 새로운 증언",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-19T00:33:50.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "7cf8e045a6bc",
-   "t": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-   "ko": "맨지오니, 유나이티드 헬스케어 CEO 살해 혐의로 35년형 선고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-   "at": "2026-12-19T00:22:17.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "3bdb2a355098",
-   "t": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-   "ko": "감정적 증언과 사과: 루이지 맨지오네의 선고 속으로",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-19T00:16:22.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "58c32d1bb870",
-   "t": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-   "ko": "이란 전쟁 생중계 : 테헤란은 미국이 반체제 무장 세력을 비난하고 무기를 압수했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-   "at": "2026-12-19T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "4b35dddc92d3",
-   "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "ko": "헬스케어 CEO를 살해한 루이지 맨지오네(Luigi Mangione)에게 35년 이상의 징역형이 선고됐다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T23:54:54.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "9358f3df794c",
-   "t": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-   "ko": "이탈리아에서는 유럽 국가들이 재무장하자 새로운 세대의 평화 운동가들이 반발하고 있습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-   "at": "2026-12-18T23:51:57.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Italy",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "40461f6e91f9",
-   "t": "Drones hit three ships off Romania, leaving one captain missing",
-   "ko": "드론이 루마니아 해상에서 선박 3척을 공격해 선장 1명이 실종됐다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "at": "2026-12-18T23:24:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Romania",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "3dbb114480dd",
-   "t": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-   "ko": "브루클린 지하철역 폭행 피해자 '재키'를 추모하는 추모객들",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-   "at": "2026-12-18T22:59:22.000Z",
-   "ev": [],
-   "cc": [
-    "China"
    ]
   }
  ]
