@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T15:17:51.654Z",
+ "updated": "2026-12-22T20:54:29.488Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 11
+   "n": 13
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 16
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -19,11 +19,11 @@
   },
   "France 24": {
    "ok": true,
-   "n": 8
+   "n": 4
   },
   "UN News": {
    "ok": true,
-   "n": 3
+   "n": 4
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,243 @@
   }
  },
  "items": [
+  {
+   "id": "3208a9570d10",
+   "t": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "ko": "가자지구 평화위원회, 정치적 교착상태로 휴전 절차 중단",
+   "src": "DW",
+   "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-22T20:41:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "9cde53a75af8",
+   "t": "What we know about Ukraine's new ballistic missile",
+   "ko": "우크라이나의 새로운 탄도미사일에 대해 우리가 알고 있는 것",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-22T20:04:03.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "9f6df5a47f11",
+   "t": "Can the war in Sudan widen into a regional conflict?",
+   "ko": "수단 내전이 지역 갈등으로 확대될 수 있을까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+   "at": "2026-12-22T19:40:30.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "4736ddb72071",
+   "t": "Six members of Maradona's medical team guilty of contributing to his death",
+   "ko": "마라도나의 죽음에 기여한 혐의로 의료진 6명 유죄",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-22T17:58:06.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "1788f1b5aa85",
+   "t": "SpaceX completes historic Starship double-catch in major breakthrough",
+   "ko": "SpaceX, 역사적인 스타쉽 더블 캐치 완료",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+   "at": "2026-12-22T17:51:34.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "84768ddb1053",
+   "t": "Israeli attacks kill five Palestinians across Gaza",
+   "ko": "이스라엘, 가자지구에서 팔레스타인인 5명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "at": "2026-12-22T17:15:14.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "e7364bc5f19a",
+   "t": "Lebanon: French president has vowed to support government",
+   "ko": "레바논: 프랑스 대통령, 정부 지원 약속",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
+   "at": "2026-12-22T17:12:37.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "France",
+    "Israel"
+   ]
+  },
+  {
+   "id": "f66ae70404a6",
+   "t": "Houthis and Yemen government trade blame after strike kills 17",
+   "ko": "후티 반군과 예멘 정부, 파업으로 17명 사망 비난",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-22T17:11:51.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "b1c9d04afa91",
+   "t": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+   "ko": "레바논과 이스라엘이 군축을 추진함에 따라 헤즈볼라의 시위가 커지고 있습니다.",
+   "src": "DW",
+   "u": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-22T17:11:00.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "15de227fba85",
+   "t": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+   "ko": "수단과 에티오피아: 아프리카의 뿔(Horn of Africa)에서 더 큰 전쟁이 다가오고 있습니까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-22T16:42:00.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "5cea8a0e4f44",
+   "t": "Maradona doctors given prison terms of up to 10 years over his death",
+   "ko": "마라도나 사망, 의사들에 최대 10년 징역형 선고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+   "at": "2026-12-22T16:40:36.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "8b6144b4a26b",
+   "t": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "ko": "의문의 드론 공격으로 이라크인 1명, 이란인 3명 사망: 우리는 무엇을 알고 있나요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "at": "2026-12-22T16:35:18.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "4e883e5ef72a",
+   "t": "Knesset to probe claims of Iran strike",
+   "ko": "크네세트, 이란 공격 주장 조사",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+   "at": "2026-12-22T16:10:32.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Israel"
+   ]
+  },
+  {
+   "id": "7023e763f701",
+   "t": "India’s coal mine disaster: Families clash with government over delays",
+   "ko": "인도 탄광 참사: 지연을 놓고 가족들이 정부와 충돌",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+   "at": "2026-12-22T15:55:13.000Z",
+   "ev": [],
+   "cc": [
+    "India"
+   ]
+  },
+  {
+   "id": "3eb59a954884",
+   "t": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+   "ko": "'그들은 우리의 기억을 파괴하고 싶어한다': 러시아가 우크라이나에서 18세기 선박을 폭격했다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+   "at": "2026-12-22T15:48:05.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "80cd6461c4df",
+   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "ko": "러시아와 우크라이나, 크리스마스 휴전 앞두고 교량 공격 강화",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-22T15:18:27.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "27d47c3bffa9",
+   "t": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "ko": "미국, 사우디아라비아에 120억 달러 규모의 탄도경보시스템 판매 승인",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+   "at": "2026-12-22T15:06:08.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "United States",
+    "Saudi Arabia"
+   ]
+  },
   {
    "id": "8fb7f1b5d0ab",
    "t": "Grieving families receive bodies of miners killed in India blast",
@@ -94,20 +331,6 @@
    "ev": [],
    "cc": [
     "Israel"
-   ]
-  },
-  {
-   "id": "3208a9570d10",
-   "t": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-   "ko": "가자지구 평화위원회, 정치적 교착상태로 휴전 절차 중단",
-   "src": "DW",
-   "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-22T13:58:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
    ]
   },
   {
@@ -254,6 +477,21 @@
    "cc": [
     "Iran",
     "Iraq"
+   ]
+  },
+  {
+   "id": "aa1da4cbcadd",
+   "t": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "ko": "가자지구와 서안지구의 상황 악화로 46억 달러의 원조 필요: UN",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+   "at": "2026-12-22T12:00:00.000Z",
+   "ev": [
+    "gaza",
+    "westbank"
+   ],
+   "cc": [
+    "Palestine"
    ]
   },
   {
@@ -1418,269 +1656,6 @@
    "at": "2026-12-20T22:28:58.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "a1e3a88965c9",
-   "t": "Investigation reveals French students sent to help Israeli army",
-   "ko": "조사 결과, 이스라엘 군대를 돕기 위해 파견된 프랑스 학생들이 밝혀졌습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
-   "at": "2026-12-20T20:53:13.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "France",
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "757914606eff",
-   "t": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-   "ko": "예루살렘 라틴 총대주교, 전쟁 중인 가자 지구에서 크리스마스 전 미사 집전",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-   "at": "2026-12-20T20:47:08.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "1523ff0b2337",
-   "t": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-   "ko": "마크롱은 월요일 레바논에 있는 프랑스 유엔 평화유지군을 방문할 예정이다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-   "at": "2026-12-20T20:05:02.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "France",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "4f50e7b151bd",
-   "t": "Beirut shooting leaves one person dead after Hezbollah rally",
-   "ko": "베이루트 총격으로 헤즈볼라 집회 후 1명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-   "at": "2026-12-20T19:32:57.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "b1be66a8b4b4",
-   "t": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "ko": "우크라이나 홀로도모르 생존자 102세, 기근으로 가족을 잃은 기억",
-   "src": "DW",
-   "u": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-20T19:05:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "68ace975d258",
-   "t": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-   "ko": "우크라이나는 크리미아 다리에 대한 새로운 파업으로 수송이 완전히 중단되었다고 말했습니다.",
-   "src": "DW",
-   "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-20T19:04:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "37399e5f9fd4",
-   "t": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "ko": "이스라엘의 서안지구 공습으로 팔레스타인인 60명 이상 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "at": "2026-12-20T18:37:44.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "France"
-   ]
-  },
-  {
-   "id": "848450ad5b6c",
-   "t": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-   "ko": "예루살렘 데일리: 아이젠코트 정부에 반대하는 이스라엘 시위 격화",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-   "at": "2026-12-20T18:25:29.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "77cc1c0f8169",
-   "t": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-   "ko": "유엔 \"수단 난민캠프서 드론 공격으로 수십명 사망\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-   "at": "2026-12-20T17:53:47.000Z",
-   "ev": [
-    "sudan",
-    "darfur"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "c6b74a8689e1",
-   "t": "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "ko": "쿠바, 유엔대사 \"대화할 준비 됐다\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-   "at": "2026-12-20T17:46:07.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba"
-   ]
-  },
-  {
-   "id": "f9af39432e2a",
-   "t": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "ko": "러시아-우크라이나 전쟁 파급효과: 흑해에서 선박 공격이 급증하는 이유",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "at": "2026-12-20T16:46:28.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": []
-  },
-  {
-   "id": "04c3d567025f",
-   "t": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-   "ko": "헤즈볼라 지지자들, 레바논 정부와의 대치 속에 베이루트에서 시위",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-20T16:23:27.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "35e154b11af9",
-   "t": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-   "ko": "아이젠코트가 네타냐후의 정책을 이어가는 동안 이스라엘의 공격으로 가자지구에서 4명이 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-   "at": "2026-12-20T16:17:54.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "ec5eaab00a11",
-   "t": "Fourth baby dies from severe cold in Gaza",
-   "ko": "가자지구에서 네 번째 아기가 극심한 추위로 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-   "at": "2026-12-20T16:02:09.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "f866bbab4f4e",
-   "t": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-   "ko": "한국에 주둔하는 미군의 비용은 얼마입니까? 트럼프가 한국이 더 많은 돈을 지불하길 원하는 이유",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-   "at": "2026-12-20T15:55:49.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "South Korea"
-   ]
-  },
-  {
-   "id": "1f895af9b5d2",
-   "t": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-   "ko": "베이루트에서 헤즈볼라 지지자들에게 총격이 발생해 최소 1명이 사망했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-   "at": "2026-12-20T15:37:00.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "474a4e9018d3",
-   "t": "France holds teens on terror charges over suspected plot against hard-left",
-   "ko": "프랑스, 강경 좌파 반대 음모 혐의로 10대 테러 혐의로 기소",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
-   "at": "2026-12-20T15:35:27.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "7b58fe4596c2",
-   "t": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "ko": "쿠바, 미국 침공 경고: 트럼프가 공산주의 정부를 무너뜨릴 것인가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-   "at": "2026-12-20T15:29:28.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "41b01f79cffc",
-   "t": "Vance calls out hecklers as he's booed at conservative conference",
-   "ko": "Vance는 보수 회의에서 야유를 하면서 야유하는 사람들을 불러냅니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-20T15:29:13.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
   }
  ]
 }
