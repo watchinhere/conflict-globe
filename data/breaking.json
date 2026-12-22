@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T18:12:02.711Z",
+ "updated": "2026-12-22T00:48:47.366Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 9
+   "n": 11
   },
   "Al Jazeera": {
    "ok": true,
@@ -19,18 +19,223 @@
   },
   "France 24": {
    "ok": true,
-   "n": 11
+   "n": 9
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 3
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "494cc7c28dad",
+   "t": "Sirens sound as Kuwait comes under Iranian attack",
+   "ko": "쿠웨이트가 이란의 공격을 받는 가운데 사이렌 소리가 울린다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "at": "2026-12-22T00:20:07.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Kuwait",
+    "Iran"
+   ]
+  },
+  {
+   "id": "bd9e0ccb5ddb",
+   "t": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "ko": "이란 전쟁 라이브: IRGC는 쿠웨이트 공격을 주장합니다. 이라크 공습으로 이란인 3명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "at": "2026-12-22T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Kuwait",
+    "Iraq"
+   ]
+  },
+  {
+   "id": "39ae5c873cc5",
+   "t": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+   "ko": "리비아 동부의 새 군사령관인 사담 하프타르는 누구인가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+   "at": "2026-12-21T23:42:12.000Z",
+   "ev": [],
+   "cc": [
+    "Libya"
+   ]
+  },
+  {
+   "id": "73d81eb83151",
+   "t": "Iraq condemns drone strike amid suspicion of assassination",
+   "ko": "이라크, 암살 혐의로 드론 공격 규탄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+   "at": "2026-12-21T23:38:01.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "7fc669a7ff8e",
+   "t": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+   "ko": "이라크, '악명 높은 위반' 드론 공격으로 4명 사망 후 조사 지시",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+   "at": "2026-12-21T23:35:31.000Z",
+   "ev": [],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "5c8e64b890cf",
+   "t": "Why Canada is asking citizens to keep cash on hand",
+   "ko": "캐나다가 시민들에게 현금을 보관하라고 요구하는 이유",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-21T23:02:47.000Z",
+   "ev": [],
+   "cc": [
+    "Canada"
+   ]
+  },
+  {
+   "id": "7f0886fbf020",
+   "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "ko": "이스라엘군, 가자지구 공습으로 7명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-21T22:44:35.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "043d219208a5",
+   "t": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+   "ko": "프랑스의 극좌, 극우 시위가 테러 음모 혐의에 대해 어둠 속에 감춰져 있다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+   "at": "2026-12-21T21:46:20.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "6fe136c63a61",
+   "t": "Famine threatens South Sudan as millions face worsening hunger",
+   "ko": "수백만 명이 악화되는 기아에 직면함에 따라 기근이 남수단을 위협하고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+   "at": "2026-12-21T21:41:29.000Z",
+   "ev": [
+    "southsudan"
+   ],
+   "cc": [
+    "South Sudan"
+   ]
+  },
+  {
+   "id": "be252988664b",
+   "t": "South Africa border plans take shape",
+   "ko": "남아프리카공화국 국경 계획이 구체화되다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/south-africa-border-plans-take-shape",
+   "at": "2026-12-21T21:20:22.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "South Africa",
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "d2902cb2ff05",
+   "t": "Four people killed in drone attack on Iraq highway",
+   "ko": "이라크 고속도로서 드론 공격으로 4명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+   "at": "2026-12-21T21:05:29.000Z",
+   "ev": [],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "5ad3f5f4ec38",
+   "t": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "ko": "RSF 수중독 혐의로 생존자들이 수단 마을로 돌아옴",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+   "at": "2026-12-21T19:35:52.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "da43421a0250",
+   "t": "Two polar bears killed in Iceland after rare sighting in country",
+   "ko": "아이슬란드에서 드물게 목격된 북극곰 두 마리가 사망했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-21T18:58:37.000Z",
+   "ev": [],
+   "cc": [
+    "Iceland"
+   ]
+  },
+  {
+   "id": "ce5fc3b5a31f",
+   "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "ko": "고통받는 도시의 우크라이나인들은 러시아의 공습으로 삶이 뒤바뀌는 것을 본다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-21T18:35:49.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "0231cf20f03a",
+   "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "ko": "트럼프, 국방부 자금 지원 법안 실패 후 이란에 '희망 증서' 제공",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "at": "2026-12-21T18:26:21.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
   {
    "id": "33114252f385",
    "t": "Sudan gold mine collapse kills at least 30 people",
@@ -72,6 +277,22 @@
    "cc": [
     "Israel",
     "Palestine"
+   ]
+  },
+  {
+   "id": "6557f794d852",
+   "t": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+   "ko": "마크롱, 유엔 평화유지군 방문 중 이스라엘, 레바논에서 철수 촉구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+   "at": "2026-12-21T16:13:33.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon",
+    "France"
    ]
   },
   {
@@ -117,6 +338,20 @@
    ],
    "cc": [
     "Sudan"
+   ]
+  },
+  {
+   "id": "dfed6c786a17",
+   "t": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+   "ko": "🔴 레바논 판사의 표적이 된 고위 관리 중 아운 전 대통령, 2020년 베이루트 항구 폭발 관련 기소",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+   "at": "2026-12-21T15:11:15.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
    ]
   },
   {
@@ -278,6 +513,36 @@
    ]
   },
   {
+   "id": "360a7ddb8c9d",
+   "t": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+   "ko": "세계 뉴스 요약: Zaporizhzhia에 대한 치명적인 공격, 다르푸르의 드론 공격, 중국의 MERS 사망에 대한 우려",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+   "at": "2026-12-21T12:00:00.000Z",
+   "ev": [
+    "ukraine",
+    "darfur"
+   ],
+   "cc": [
+    "China",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "26b4787947cd",
+   "t": "Famine projected in three areas of South Sudan by March",
+   "ko": "3월까지 남수단 3개 지역에 기근 예상",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+   "at": "2026-12-21T12:00:00.000Z",
+   "ev": [
+    "southsudan"
+   ],
+   "cc": [
+    "South Sudan"
+   ]
+  },
+  {
    "id": "da69fb834200",
    "t": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
    "ko": "수천 명이 집회하고 한 명 사망: 레바논의 헤즈볼라 시위에 경각심을 불러일으킴",
@@ -339,20 +604,6 @@
    "ev": [],
    "cc": [
     "United States"
-   ]
-  },
-  {
-   "id": "dfed6c786a17",
-   "t": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
-   "ko": "2020년 베이루트 항구 폭발 기소 대상 공무원 중 아운 전 레바논 대통령",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-   "at": "2026-12-21T09:50:55.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
    ]
   },
   {
@@ -1398,242 +1649,6 @@
    "ev": [],
    "cc": [
     "Jordan"
-   ]
-  },
-  {
-   "id": "88eaac5f3c68",
-   "t": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-   "ko": "보기: 수천 명의 시위대가 텔아비브 거리로 몰려든 이유",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-20T00:16:54.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "d821d2248de9",
-   "t": "Cuban president warns of ‘Hell on Earth’ if US invades",
-   "ko": "쿠바 대통령, 미국 침공하면 '지옥' 경고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-   "at": "2026-12-20T00:05:33.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "0730e3cb5d33",
-   "t": "Anti-govt protests erupt in Israel",
-   "ko": "이스라엘에서 반정부 시위가 벌어졌습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-   "at": "2026-12-20T00:04:24.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "6f60e5742801",
-   "t": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
-   "ko": "이란 전쟁 라이브: 루비오, 분쟁 종식은 더 이상 가까워지지 않는다고 말함, 호르무즈는 80%로 흐르고 있음",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-   "at": "2026-12-20T00:00:26.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "358158ca0366",
-   "t": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-   "ko": "하시나 지지자들과 방글라데시 보안군 충돌로 7명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-   "at": "2026-12-19T23:46:30.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "85b987025d77",
-   "t": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "ko": "그의 놀라운 시험 결과는 AI 부정행위 의혹을 불러일으켰고, 그는 죽은 채 발견됐다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-19T23:05:29.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "835963c536ea",
-   "t": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-   "ko": "전쟁에 대한 열광: 우크라이나의 전시 테크노 현장 내부",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
-   "at": "2026-12-19T22:56:56.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "France"
-   ]
-  },
-  {
-   "id": "400c5bc88330",
-   "t": "Rare reporting from inside Sudan's Darfur region amid civil war",
-   "ko": "내전 중인 수단 다르푸르 지역 내부 보도는 드물다",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-   "at": "2026-12-19T22:27:10.000Z",
-   "ev": [
-    "sudan",
-    "darfur"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "edd9c559bac1",
-   "t": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-   "ko": "방글라데시군, 셰이크 하시나 친정부 시위로 5명 사망, 61명 부상",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-   "at": "2026-12-19T22:00:39.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "253e9fc2dbde",
-   "t": "Police fire tear gas as anti-government protests sweep France",
-   "ko": "프랑스 반정부 시위에 경찰이 최루탄 발사",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-   "at": "2026-12-19T21:53:46.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "6dbb46a53589",
-   "t": "Nigeria faces widespread electricity outage",
-   "ko": "나이지리아, 대규모 정전 사태 직면",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-   "at": "2026-12-19T21:17:44.000Z",
-   "ev": [
-    "sudan",
-    "niger",
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria",
-    "Sudan",
-    "Niger"
-   ]
-  },
-  {
-   "id": "b5963100d97b",
-   "t": "Three survivors rescued after US boat strike in Pacific",
-   "ko": "태평양에서 미국 보트 공격 후 생존자 3명 구조",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-   "at": "2026-12-19T21:10:29.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "1dc4d457724d",
-   "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-   "ko": "쿠바 지도자, 미국의 긴장 고조로 공격당하면 '지옥' 경고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-   "at": "2026-12-19T20:56:48.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "f3cd52df5937",
-   "t": "Israel imposes sweeping movement restrictions across West Bank",
-   "ko": "이스라엘, 서안지구 전역에 전면적인 이동 제한 조치",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-   "at": "2026-12-19T20:52:16.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "bbe69c2f415f",
-   "t": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-   "ko": "네타냐후는 텔아비브 시위대에게 '어디서나' 이스라엘 새 정부와 싸울 것을 촉구했다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-   "at": "2026-12-19T20:17:34.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "3946919c35a4",
-   "t": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "ko": "후티 반군, 사우디 발전소 공격 주장하고 항구 대피 촉구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "at": "2026-12-19T20:02:06.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "b308388adb95",
-   "t": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-   "ko": "리버풀은 각포 브레이스 덕분에 토트넘 홋스퍼를 2-1로 이겼습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-   "at": "2026-12-19T19:53:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "7e6b82e765ef",
-   "t": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-   "ko": "네팔, 시리아, 평화유지군 4명 사망한 이스라엘 공습에 대한 유엔의 독립적 조사 요구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-   "at": "2026-12-19T18:57:38.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Nepal",
-    "Syria",
-    "Israel"
    ]
   }
  ]
