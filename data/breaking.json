@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T01:08:39.426Z",
+ "updated": "2026-12-23T07:23:07.677Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 6
+   "n": 10
   },
   "UN News": {
    "ok": true,
@@ -27,14 +27,258 @@
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 4
   }
  },
  "items": [
   {
+   "id": "af5ddbcad48b",
+   "t": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "ko": "러시아, 크리스마스 휴전 전날 우크라이나 공습으로 최소 10명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T07:21:26.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "0e5c82cca33d",
+   "t": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "ko": "미군, 카리브해에서 마약선 공격으로 2명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+   "at": "2026-12-23T06:49:52.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "be64ebbf4466",
+   "t": "Mexican fisherman says SpaceX is hurting his catch",
+   "ko": "멕시코 어부 \"SpaceX로 인해 어획물이 손상되고 있다\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+   "at": "2026-12-23T06:43:04.000Z",
+   "ev": [
+    "mexico"
+   ],
+   "cc": [
+    "Mexico",
+    "United States"
+   ]
+  },
+  {
+   "id": "41a266b5923b",
+   "t": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+   "ko": "'음악은 치유한다; 폭발로 사망': 우크라이나 군인, 키예프 레이브에서 바텐더로 최전선 교체",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+   "at": "2026-12-23T06:21:32.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "1888f7095f9b",
+   "t": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+   "ko": "아르헨티나: 디에고 마라도나 사형 재판에서 중형 선고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+   "at": "2026-12-23T06:18:28.000Z",
+   "ev": [],
+   "cc": [
+    "Argentina"
+   ]
+  },
+  {
+   "id": "2751d19d40d6",
+   "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "ko": "트럼프, 아이젠콧 회담 후 이란에 추가 군사행동 즉각 계획 없어",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T06:15:28.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "e68818173bc1",
+   "t": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "ko": "트럼프 \"자신과 이스라엘 아이젠코트, 이란에 대한 새로운 군사행동 즉각적인 계획 없다\"",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "at": "2026-12-23T06:11:14.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "a9cc4a860bd0",
+   "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "ko": "러시아-우크라이나 크리스마스 휴전이 휴전 기간을 연장할 수 있을까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-23T06:02:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "410ad6b1677c",
+   "t": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+   "ko": "독일, 드론 부품 회사를 상대로 방화 음모 혐의로 라트비아인 2명 체포",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+   "at": "2026-12-23T05:14:58.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Germany",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9afa1bd91fef",
+   "t": "US says all Somali refugees must leave by February 15 or face deportation",
+   "ko": "미국, 모든 소말리아 난민은 2월 15일까지 떠나지 않으면 추방될 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+   "at": "2026-12-23T04:54:18.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "United States",
+    "Somalia"
+   ]
+  },
+  {
+   "id": "f1ea774dc797",
+   "t": "Clint Eastwood dead at 96",
+   "ko": "클린트 이스트우드가 96세의 나이로 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+   "at": "2026-12-23T04:34:14.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "530dd95df4fc",
+   "t": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+   "ko": "하바나에 대한 압력이 가중됨에 따라 미군은 쿠바 근처에서 군사 훈련을 실시합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+   "at": "2026-12-23T02:22:24.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "cd32eda75427",
+   "t": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "ko": "트럼프, 이스라엘 아이젠코트 만나 이란 문제에 \"즉시 계획 없다\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+   "at": "2026-12-23T01:49:45.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Israel",
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "bc1a8e3b7598",
+   "t": "Anti-Eisenkot government protests in Israel",
+   "ko": "이스라엘의 아이젠코트 정부 반대 시위",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+   "at": "2026-12-23T01:48:47.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "bb55c0946b52",
+   "t": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "ko": "하시나가 복귀 신호를 보내면서 인도-방글라데시 긴장이 고조되고 있습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T01:18:57.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "77b1dbb4795e",
+   "t": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+   "ko": "베이루트 폭탄테러 살인 혐의로 기소된 50명 이상 중 레바논 전 총리도 포함",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+   "at": "2026-12-23T01:08:42.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "646bde56db6d",
+   "t": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+   "ko": "라이브: 러시아 탄도 미사일이 휴일 휴전을 앞두고 키예프와 자포리지아를 공격합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+   "at": "2026-12-23T00:52:58.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "bda235693d37",
+   "t": "SpaceX completes historic double-catch of orbital rocket",
+   "ko": "SpaceX, 역사적인 궤도 로켓 이중 포착 완료",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+   "at": "2026-12-23T00:47:26.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
    "id": "d63bc2f661c6",
-   "t": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-   "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉각적 계획 없다\"",
+   "t": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+   "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉시 계획 없어\"",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
    "at": "2026-12-23T00:39:40.000Z",
@@ -67,8 +311,8 @@
   },
   {
    "id": "0a0abff074ce",
-   "t": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-   "ko": "이란 전쟁 생중계: IRGC, 이라크 공격으로 이란인 4명 사망, 대응 다짐",
+   "t": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+   "ko": "이란 전쟁 생중계: 트럼프, 미국은 이란에 대한 즉각적인 계획이 없다고 말했다",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
    "at": "2026-12-23T00:00:00.000Z",
@@ -77,7 +321,6 @@
    ],
    "cc": [
     "Iran",
-    "Iraq",
     "United States"
    ]
   },
@@ -197,21 +440,6 @@
    ],
    "cc": [
     "Palestine"
-   ]
-  },
-  {
-   "id": "a9cc4a860bd0",
-   "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "ko": "러시아-우크라이나 크리스마스 휴전이 휴전 기간을 연장할 수 있을까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-22T20:38:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
    ]
   },
   {
@@ -1676,111 +1904,6 @@
    "cc": [
     "Australia"
    ]
-  },
-  {
-   "id": "8d48a80bc4a6",
-   "t": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-   "ko": "먼 전쟁의 총격에 휘말린 카슈미르의 종이로 만든 크리스마스 공예품",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-   "at": "2026-12-21T06:15:49.000Z",
-   "ev": [],
-   "cc": [
-    "Kashmir"
-   ]
-  },
-  {
-   "id": "3ae4a879c85f",
-   "t": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
-   "ko": "'여기, 당신은 이 순간에 살고 있습니다': 키예프에서 열광하는 부상병 올레",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
-   "at": "2026-12-21T06:11:38.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "3db22ab373e2",
-   "t": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
-   "ko": "포시즌스 가수 프랭키 발리(Frankie Valli), 92세로 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
-   "at": "2026-12-21T06:07:33.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "6c077ec310de",
-   "t": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-   "ko": "채팅 GPT-6.3 Astra: AI가 프라이버시를 영원히 없앴습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-   "at": "2026-12-21T06:05:33.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "02b9bf31ba8e",
-   "t": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-   "ko": "부룬디, 콩고민주공화국 동부 드론 공격에 대한 반군 주장 일축",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T05:29:11.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Burundi",
-    "Democratic Republic of the Congo"
-   ]
-  },
-  {
-   "id": "0f99f101285d",
-   "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "ko": "수만 명의 헤즈볼라 지지자들이 베이루트 중심부에서 대규모 시위를 벌이고 있습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T03:20:39.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "854d27f8460d",
-   "t": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-   "ko": "라이브: 긴장이 고조되는 가운데 마크롱, 레바논의 프랑스 평화유지군 방문",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-   "at": "2026-12-21T03:15:25.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "France",
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "3ee55328289b",
-   "t": "Saudi-led coalition releases video of Houthi missile interceptions",
-   "ko": "사우디 주도 연합군, 후티 미사일 요격 영상 공개",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-   "at": "2026-12-21T02:25:07.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": []
   }
  ]
 }
