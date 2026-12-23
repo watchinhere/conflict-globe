@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:12:09.123Z",
+ "updated": "2026-12-23T20:50:08.373Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -23,7 +23,7 @@
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "NPR": {
    "ok": true,
@@ -32,11 +32,277 @@
  },
  "items": [
   {
+   "id": "3c0fd56f8d6d",
+   "t": "‘Toyflation’ hits Christmas gift prices in US",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+   "at": "2026-12-23T20:01:07.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "846c8d8bec98",
+   "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+   "at": "2026-12-23T19:50:40.000Z",
+   "ev": [],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "34169620f78c",
+   "t": "US confirms death of Mahmood Habibi after more than four years missing",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+   "at": "2026-12-23T19:40:49.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "fd54150e4613",
+   "t": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+   "at": "2026-12-23T19:34:01.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "a00064fdf49d",
+   "t": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+   "at": "2026-12-23T19:10:14.000Z",
+   "ev": [],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "af5ddbcad48b",
+   "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T18:43:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "ee0a3a895ba7",
+   "t": "IBU ban on Russian athletes remains in place after CAS ruling",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
+   "at": "2026-12-23T18:39:31.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "1d843f69fed2",
+   "t": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+   "at": "2026-12-23T17:55:11.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "13ac37f5a915",
+   "t": "Is NATO still fit for purpose? Military chief on a changing threat",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+   "at": "2026-12-23T17:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "a025a662466d",
+   "t": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T16:56:28.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "ac10cc2686df",
+   "t": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T16:54:36.000Z",
+   "ev": [],
+   "cc": [
+    "Finland",
+    "Russia"
+   ]
+  },
+  {
+   "id": "9e0f807bdf7c",
+   "t": "People in Lebanon adapt to protests and road closures",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+   "at": "2026-12-23T16:38:11.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "7d7aef8b871a",
+   "t": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+   "at": "2026-12-23T16:34:23.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "37296451a26e",
+   "t": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+   "at": "2026-12-23T16:23:33.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "9acd6ed2620f",
+   "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T16:02:19.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "d16b82a08f4b",
+   "t": "Iran’s strategy for a wider war and building economic resilience",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "at": "2026-12-23T15:43:05.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "2751d19d40d6",
+   "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "ko": "트럼프, 아이젠콧 회담 후 이란에 추가 군사행동 즉각 계획 없어",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T15:26:37.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "881996770cd5",
+   "t": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+   "at": "2026-12-23T15:03:08.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": []
+  },
+  {
+   "id": "96d0a234504e",
+   "t": "\"Carol of the bells\" returns to Kyiv",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
+   "at": "2026-12-23T14:58:39.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
    "id": "e8e373963ad1",
    "t": "Violent unrest hampers Pakistan's mineral ambitions",
    "ko": "폭력적인 소요로 인해 파키스탄의 광물 야망이 방해를 받음",
    "src": "DW",
    "u": "https://www.dw.com/en/violent-unrest-hampers-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-23T14:15:00.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "ee67cc0eb8c4",
+   "t": "Pakistan's mineral ambitions hampered by division, violence",
+   "ko": null,
+   "src": "DW",
+   "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-23T14:15:00.000Z",
    "ev": [
     "balochistan"
@@ -63,8 +329,8 @@
   },
   {
    "id": "568ed86c03a4",
-   "t": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-   "ko": "키예프에 대한 러시아의 치명적인 공격으로 주거용 건물과 학교가 손상됨",
+   "t": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+   "ko": null,
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-23T14:08:12.000Z",
@@ -101,21 +367,6 @@
    ]
   },
   {
-   "id": "af5ddbcad48b",
-   "t": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-   "ko": "러시아, 크리스마스 휴전 전날 우크라이나 공습으로 최소 14명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T13:37:26.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
    "id": "6295dc93b1b5",
    "t": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
    "ko": "헤즈볼라 지지자들, 도로 봉쇄 시위로 베이루트 교통 방해",
@@ -126,6 +377,21 @@
     "lebanon"
    ],
    "cc": []
+  },
+  {
+   "id": "a9cc4a860bd0",
+   "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "ko": "러시아-우크라이나 크리스마스 휴전이 휴전 기간을 연장할 수 있을까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-23T13:17:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
   },
   {
    "id": "2bb10ec53e76",
@@ -259,20 +525,14 @@
    ]
   },
   {
-   "id": "2751d19d40d6",
-   "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "ko": "트럼프, 아이젠콧 회담 후 이란에 추가 군사행동 즉각 계획 없어",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T10:59:03.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Israel"
-   ]
+   "id": "be4005ef9027",
+   "t": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+   "at": "2026-12-23T12:00:00.000Z",
+   "ev": [],
+   "cc": []
   },
   {
    "id": "8063f6c120fc",
@@ -504,21 +764,6 @@
    "cc": [
     "Israel",
     "Iran"
-   ]
-  },
-  {
-   "id": "a9cc4a860bd0",
-   "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "ko": "러시아-우크라이나 크리스마스 휴전이 휴전 기간을 연장할 수 있을까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-23T06:02:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
    ]
   },
   {
@@ -1758,178 +2003,6 @@
    "ev": [],
    "cc": [
     "Iraq"
-   ]
-  },
-  {
-   "id": "5ad3f5f4ec38",
-   "t": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-   "ko": "RSF 수중독 혐의로 생존자들이 수단 마을로 돌아옴",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-   "at": "2026-12-21T19:35:52.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "da43421a0250",
-   "t": "Two polar bears killed in Iceland after rare sighting in country",
-   "ko": "아이슬란드에서 드물게 목격된 북극곰 두 마리가 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T18:58:37.000Z",
-   "ev": [],
-   "cc": [
-    "Iceland"
-   ]
-  },
-  {
-   "id": "ce5fc3b5a31f",
-   "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "ko": "고통받는 도시의 우크라이나인들은 러시아의 공습으로 삶이 뒤바뀌는 것을 본다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T18:35:49.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0231cf20f03a",
-   "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-   "ko": "트럼프, 국방부 자금 지원 법안 실패 후 이란에 '희망 증서' 제공",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-   "at": "2026-12-21T18:26:21.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "c6f867a01400",
-   "t": "Beirut port blast judge issues new arrest warrants for former senior officials",
-   "ko": "베이루트 항구 폭발 판사, 전직 고위 관리들에 대한 새로운 체포 영장 발부",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T17:38:19.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "33114252f385",
-   "t": "Sudan gold mine collapse kills at least 30 people",
-   "ko": "수단 금광 붕괴로 최소 30명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-   "at": "2026-12-21T17:32:06.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "a0ed191912ab",
-   "t": "Russia accused of involvement in deadly Serbia factory blasts",
-   "ko": "러시아, 세르비아 공장 폭발 사건 연루 혐의로 기소",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-   "at": "2026-12-21T17:08:05.000Z",
-   "ev": [],
-   "cc": [
-    "Russia",
-    "Serbia",
-    "United States"
-   ]
-  },
-  {
-   "id": "00c7544eba17",
-   "t": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-   "ko": "예루살렘 데일리: 이스라엘 10대들이 약국 앞에서 '아랍인들에게 죽음을'을 외쳤다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
-   "at": "2026-12-21T16:51:09.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "6557f794d852",
-   "t": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
-   "ko": "마크롱, 유엔 평화유지군 방문 중 이스라엘, 레바논에서 철수 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
-   "at": "2026-12-21T16:13:33.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon",
-    "France"
-   ]
-  },
-  {
-   "id": "15fa4e7ee4b9",
-   "t": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-   "ko": "네타냐후 “이스라엘, 미국 유무와 상관없이 이란 공격해야”",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
-   "at": "2026-12-21T16:08:03.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Israel",
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "668a290e7559",
-   "t": "At least three killed after Israel shells UNRWA building in Gaza",
-   "ko": "이스라엘, 가자 지구 UNRWA 건물 폭격으로 최소 3명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
-   "at": "2026-12-21T16:01:21.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "941c0b1acb4e",
-   "t": "Sudan drone attack kills more than 40 civilians, says MSF",
-   "ko": "국경없는의사회, 수단 드론 공격으로 민간인 40명 이상 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-   "at": "2026-12-21T15:48:12.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
    ]
   }
  ]
