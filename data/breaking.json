@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T07:23:07.677Z",
+ "updated": "2026-12-23T15:12:09.123Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 15
+   "n": 11
   },
   "Al Jazeera": {
    "ok": true,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 7
   },
   "France 24": {
    "ok": true,
-   "n": 10
+   "n": 14
   },
   "UN News": {
    "ok": true,
-   "n": 5
+   "n": 4
   },
   "NPR": {
    "ok": true,
@@ -32,18 +32,410 @@
  },
  "items": [
   {
+   "id": "e8e373963ad1",
+   "t": "Violent unrest hampers Pakistan's mineral ambitions",
+   "ko": "폭력적인 소요로 인해 파키스탄의 광물 야망이 방해를 받음",
+   "src": "DW",
+   "u": "https://www.dw.com/en/violent-unrest-hampers-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-23T14:15:00.000Z",
+   "ev": [
+    "balochistan"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "611c4ec22a19",
+   "t": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+   "ko": "세르비아의 치명적인 공장 폭발로 러시아와의 복잡한 관계가 주목을 받고 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+   "at": "2026-12-23T14:13:34.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Serbia",
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "568ed86c03a4",
+   "t": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "ko": "키예프에 대한 러시아의 치명적인 공격으로 주거용 건물과 학교가 손상됨",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T14:08:12.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "42804f890fc7",
+   "t": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+   "ko": "마라도나 팬들은 의사들이 징역형을 선고받은 아르헨티나 아이콘의 죽음을 다시 경험합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
+   "at": "2026-12-23T14:03:25.000Z",
+   "ev": [],
+   "cc": [
+    "Argentina"
+   ]
+  },
+  {
+   "id": "a92122444f93",
+   "t": "French students from Jewish schools ‘volunteered at Israeli bases’",
+   "ko": "프랑스 유대인 학교 학생들, '이스라엘 기지에서 자원봉사'",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
+   "at": "2026-12-23T13:47:47.000Z",
+   "ev": [],
+   "cc": [
+    "France",
+    "Israel"
+   ]
+  },
+  {
    "id": "af5ddbcad48b",
-   "t": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "ko": "러시아, 크리스마스 휴전 전날 우크라이나 공습으로 최소 10명 사망",
+   "t": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+   "ko": "러시아, 크리스마스 휴전 전날 우크라이나 공습으로 최소 14명 사망",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T07:21:26.000Z",
+   "at": "2026-12-23T13:37:26.000Z",
    "ev": [
     "ukraine"
    ],
    "cc": [
     "Russia",
     "Ukraine"
+   ]
+  },
+  {
+   "id": "6295dc93b1b5",
+   "t": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+   "ko": "헤즈볼라 지지자들, 도로 봉쇄 시위로 베이루트 교통 방해",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+   "at": "2026-12-23T13:27:48.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "2bb10ec53e76",
+   "t": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+   "ko": "네팔은 시리아에서 이스라엘에 의해 살해된 UN 평화유지군의 시신을 인수합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+   "at": "2026-12-23T12:58:12.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Nepal",
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "498e3bd34db3",
+   "t": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "ko": "이스라엘군, 점령된 서안지구 공습 강화, 수십명 체포",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+   "at": "2026-12-23T12:42:18.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "814476ddf10b",
+   "t": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "ko": "트럼프와 아이젠코트는 전쟁에 대한 새로운 접근 방식을 제시한다. 그리고, 휴가 여행에서 기대할 수 있는 것",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "at": "2026-12-23T12:14:37.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "f91c2b93a785",
+   "t": "US forces stage exercises near Cuba",
+   "ko": "미군, 쿠바 인근에서 훈련",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
+   "at": "2026-12-23T12:12:35.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "e6c3d53bbdb3",
+   "t": "US President: \"No immediate plan\" for more stikres on Iran",
+   "ko": "美대통령 \"이란에 추가 비난할 즉각적인 계획은 없다\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+   "at": "2026-12-23T12:11:20.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran",
+    "Israel"
+   ]
+  },
+  {
+   "id": "2348da44e798",
+   "t": "Can the US and China preserve their brittle truce in 2027?",
+   "ko": "미국과 중국은 2027년에도 불안정한 휴전을 유지할 수 있을까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-23T12:09:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "China",
+    "Taiwan"
+   ]
+  },
+  {
+   "id": "fe0e27a8bf9c",
+   "t": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+   "ko": "우크라이나: 자원봉사자들이 '요새 벨트' 도시에서 주민들을 대피시키고 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+   "at": "2026-12-23T12:03:51.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "a1b89af4986b",
+   "t": "Iran: Repression intensifies a year after protest crackdown",
+   "ko": "이란: 시위 진압 1년 만에 탄압 심화",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+   "at": "2026-12-23T12:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "65eb12f4b770",
+   "t": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+   "ko": "수단: '엄청난' 필요로 인해 확대되는 난민 사태로 인해 현재 380,000명의 이재민이 발생함",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+   "at": "2026-12-23T12:00:00.000Z",
+   "ev": [
+    "sudan",
+    "darfur"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "2751d19d40d6",
+   "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "ko": "트럼프, 아이젠콧 회담 후 이란에 추가 군사행동 즉각 계획 없어",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T10:59:03.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "8063f6c120fc",
+   "t": "Israeli attacks kill at least five people in Gaza",
+   "ko": "이스라엘, 가자지구 공격으로 최소 5명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+   "at": "2026-12-23T10:39:05.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "524f57ac58f6",
+   "t": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+   "ko": "탈레반 \"파키스탄, 아프가니스탄 공격으로 어린이 사망\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+   "at": "2026-12-23T10:27:45.000Z",
+   "ev": [
+    "afpak"
+   ],
+   "cc": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "83f9fd2d978f",
+   "t": "Are the US and Israel shifting strategy in the war on Iran?",
+   "ko": "미국과 이스라엘은 이란과의 전쟁에서 전략을 바꾸고 있는가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+   "at": "2026-12-23T10:07:28.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "a56f41fe7181",
+   "t": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+   "ko": "미국, 하마스에서 이스라엘 지원: 트럼프-아이젠콧 회의의 핵심 내용",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+   "at": "2026-12-23T10:06:54.000Z",
+   "ev": [
+    "iran",
+    "gaza"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "ad310d4628af",
+   "t": "Trump and Eisenkot meet at Mar-a-Lago",
+   "ko": "트럼프와 아이젠코트가 마라라고에서 만난다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+   "at": "2026-12-23T09:42:02.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Israel",
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "45bb2463faf4",
+   "t": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+   "ko": "우크라이나: 휴일 휴전 몇 시간 전에 러시아 미사일이 발사됐다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+   "at": "2026-12-23T09:39:50.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "8d73c9b4cfaa",
+   "t": "Russia strikes Ukraine ahead of truce",
+   "ko": "러시아, 휴전 앞두고 우크라이나 공습",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+   "at": "2026-12-23T09:22:55.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "France"
+   ]
+  },
+  {
+   "id": "a8bbcfcfd313",
+   "t": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+   "ko": "러시아, 크리스마스 휴전 앞두고 우크라이나에 치명적인 공습",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "at": "2026-12-23T09:22:23.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "0df600a2ba66",
+   "t": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+   "ko": "Jake Paul은 Doumbe 충돌 전에 미늘이 날아가면서 '티타늄 턱'을 테스트하겠다고 약속합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+   "at": "2026-12-23T09:11:30.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "63798b8e3427",
+   "t": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+   "ko": "잔해 속의 빛: 가자지구에서 크리스마스를 준비하는 난민 기독교인",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+   "at": "2026-12-23T08:33:21.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "b5800fcf2343",
+   "t": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+   "ko": "헤즈볼라 지지자들, 베이루트에서 확대되는 반정부 시위에서 도로 봉쇄",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+   "at": "2026-12-23T08:10:13.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
    ]
   },
   {
@@ -97,22 +489,6 @@
    "ev": [],
    "cc": [
     "Argentina"
-   ]
-  },
-  {
-   "id": "2751d19d40d6",
-   "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "ko": "트럼프, 아이젠콧 회담 후 이란에 추가 군사행동 즉각 계획 없어",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T06:15:28.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Israel"
    ]
   },
   {
@@ -252,8 +628,8 @@
   },
   {
    "id": "646bde56db6d",
-   "t": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-   "ko": "라이브: 러시아 탄도 미사일이 휴일 휴전을 앞두고 키예프와 자포리지아를 공격합니다",
+   "t": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
+   "ko": "라이브: Zelensky는 휴전 전 포격 이후 러시아의 '사악한 사악함'과 '생명을 파괴하려는 욕망'을 폭파했습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
    "at": "2026-12-23T00:52:58.000Z",
@@ -1554,355 +1930,6 @@
    ],
    "cc": [
     "Sudan"
-   ]
-  },
-  {
-   "id": "dfed6c786a17",
-   "t": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-   "ko": "🔴 레바논 판사의 표적이 된 고위 관리 중 아운 전 대통령, 2020년 베이루트 항구 폭발 관련 기소",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-   "at": "2026-12-21T15:11:15.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "0e008d2ddb05",
-   "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
-   "ko": "러시아는 EU 조사관이 조사를 시작함에 따라 세르비아 폭발과의 연관성을 거부했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "at": "2026-12-21T14:34:22.000Z",
-   "ev": [],
-   "cc": [
-    "Russia",
-    "Serbia",
-    "United States"
-   ]
-  },
-  {
-   "id": "097b179cab6b",
-   "t": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-   "ko": "사담 하프타르가 아버지로부터 리비아 동부군 사령관 자리를 물려받았습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
-   "at": "2026-12-21T14:01:14.000Z",
-   "ev": [],
-   "cc": [
-    "Libya"
-   ]
-  },
-  {
-   "id": "ad8cde063f48",
-   "t": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
-   "ko": "프랑스의 바로(Barrot)가 전쟁 이후 처음으로 외무장관에게 구호품을 전달하기 위해 가자지구에 들어섰습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
-   "at": "2026-12-21T13:47:40.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "France",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "e269e36c6de8",
-   "t": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-   "ko": "인도 국경군, 파키스탄인 살해로 외교적 긴장 고조",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-   "at": "2026-12-21T13:40:58.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan",
-    "India"
-   ]
-  },
-  {
-   "id": "2ecccf2756c8",
-   "t": "Iranian teen becomes symbol of defiance after pitch invasion",
-   "ko": "이란 10대, 경기장 난입 후 저항의 상징이 되다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
-   "at": "2026-12-21T13:31:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "9496bb545203",
-   "t": "French foreign minister Barrot briefly enters Gaza",
-   "ko": "바로 프랑스 외무장관, 가자지구 잠시 입국",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
-   "at": "2026-12-21T13:29:45.000Z",
-   "ev": [
-    "gaza",
-    "westbank"
-   ],
-   "cc": [
-    "France",
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "143a2ec0a704",
-   "t": "European investigators to help Serbia establish cause of deadly explosion",
-   "ko": "세르비아가 치명적인 폭발의 원인을 규명하도록 돕는 유럽 조사관",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T13:08:30.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "8458cab13fea",
-   "t": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
-   "ko": "폴란드 당국은 러시아를 대신하여 파괴 행위 혐의로 4명을 체포했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
-   "at": "2026-12-21T12:52:04.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "Latvia"
-   ]
-  },
-  {
-   "id": "f5fc6c5af73a",
-   "t": "North Korea’s growing nuclear and missile arsenal, visualised",
-   "ko": "점점 늘어나는 북한의 핵·미사일 무기고를 시각화하다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-   "at": "2026-12-21T12:12:28.000Z",
-   "ev": [],
-   "cc": [
-    "North Korea",
-    "United States"
-   ]
-  },
-  {
-   "id": "09dc7d4505e2",
-   "t": "French FM enters Gaza, calls on Israel to lift blockade",
-   "ko": "프랑스 FM, 가자지구 진입, 이스라엘에 봉쇄 해제 촉구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-   "at": "2026-12-21T12:12:28.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "France",
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "7e1a5094fc29",
-   "t": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-   "ko": "안보리 라이브: 드론, 난민, 수단 내 전쟁 확대",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-   "at": "2026-12-21T12:00:00.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "360a7ddb8c9d",
-   "t": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-   "ko": "세계 뉴스 요약: Zaporizhzhia에 대한 치명적인 공격, 다르푸르의 드론 공격, 중국의 MERS 사망에 대한 우려",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-   "at": "2026-12-21T12:00:00.000Z",
-   "ev": [
-    "ukraine",
-    "darfur"
-   ],
-   "cc": [
-    "China",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "26b4787947cd",
-   "t": "Famine projected in three areas of South Sudan by March",
-   "ko": "3월까지 남수단 3개 지역에 기근 예상",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-   "at": "2026-12-21T12:00:00.000Z",
-   "ev": [
-    "southsudan"
-   ],
-   "cc": [
-    "South Sudan"
-   ]
-  },
-  {
-   "id": "da69fb834200",
-   "t": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-   "ko": "수천 명이 집회하고 한 명 사망: 레바논의 헤즈볼라 시위에 경각심을 불러일으킴",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "at": "2026-12-21T11:59:08.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "639fc9e5c2b6",
-   "t": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-   "ko": "네타냐후의 전략: 폭력적인 시위를 권력 회복의 길로 전환",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
-   "at": "2026-12-21T11:25:43.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "50127d2083a8",
-   "t": "France's Barrot first FM to enter Gaza since war",
-   "ko": "전쟁 이후 가자지구에 진입한 프랑스의 바로(Barrot) 최초의 FM",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
-   "at": "2026-12-21T11:18:34.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "France",
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "0dba65d184cc",
-   "t": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-   "ko": "UAE 샤르자 고속도로에서 트럭이 버스를 들이받아 12명이 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T10:43:28.000Z",
-   "ev": [],
-   "cc": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "2e370a2f9e4f",
-   "t": "3 people survive U.S. strike on boat in Eastern Pacific",
-   "ko": "미국 동태평양 보트 공격에서 3명 생존",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-   "at": "2026-12-21T09:51:22.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "18197c2e0b3b",
-   "t": "France's Barrot says enters Gaza briefly, first foreign minister since war",
-   "ko": "프랑스 바로트 \"가자지구 잠시 입국\"…전쟁 이후 첫 외무장관",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
-   "at": "2026-12-21T09:45:32.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "France",
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "daffa6237b6b",
-   "t": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "ko": "우크라이나, 푸틴 대통령 크림대교 공습으로 철도 운행 중단",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T09:41:29.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "ada90bdaa8bc",
-   "t": "Ukraine strikes Crimea bridge again",
-   "ko": "우크라이나, 크리미아 다리 또 공습",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-   "at": "2026-12-21T09:26:57.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "b634b7fc6823",
-   "t": "French school pupils volunteering on Israeli military bases, investigation finds",
-   "ko": "이스라엘 군사 기지에서 자원 봉사하는 프랑스 학교 학생들, 조사 결과",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds",
-   "at": "2026-12-21T09:23:40.000Z",
-   "ev": [],
-   "cc": [
-    "France",
-    "Israel"
-   ]
-  },
-  {
-   "id": "8b8ecb735bb5",
-   "t": "Jordan executes nine convicted of terrorism offences",
-   "ko": "요르단, 테러 혐의로 유죄판결 받은 9명 처형",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
-   "at": "2026-12-21T07:41:45.000Z",
-   "ev": [],
-   "cc": [
-    "Jordan",
-    "Greece"
-   ]
-  },
-  {
-   "id": "133f4f7fe269",
-   "t": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-   "ko": "호주 최대 감기 사건의 중심에 있는 유아가 사망, 검시관 판결",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T07:25:04.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
    ]
   }
  ]
