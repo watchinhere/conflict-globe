@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T20:54:29.488Z",
+ "updated": "2026-12-23T01:08:39.426Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "Al Jazeera": {
    "ok": true,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 4
+   "n": 6
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,160 @@
   }
  },
  "items": [
+  {
+   "id": "d63bc2f661c6",
+   "t": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+   "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉각적 계획 없다\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+   "at": "2026-12-23T00:39:40.000Z",
+   "ev": [
+    "iran",
+    "gaza",
+    "lebanon",
+    "syria"
+   ],
+   "cc": [
+    "Iran",
+    "Israel",
+    "United States"
+   ]
+  },
+  {
+   "id": "33aa4ce00b05",
+   "t": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "ko": "러시아, 크리스마스 휴전 앞두고 우크라이나 키예프·자포리지아 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "at": "2026-12-23T00:18:25.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "0a0abff074ce",
+   "t": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "ko": "이란 전쟁 생중계: IRGC, 이라크 공격으로 이란인 4명 사망, 대응 다짐",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "at": "2026-12-23T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Iraq",
+    "United States"
+   ]
+  },
+  {
+   "id": "6198be67f685",
+   "t": "Mexico’s president condemns death of another Mexican in US ICE custody",
+   "ko": "멕시코 대통령, 미국 ICE에 구금된 또 다른 멕시코인의 사망을 규탄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+   "at": "2026-12-22T22:13:39.000Z",
+   "ev": [
+    "mexico"
+   ],
+   "cc": [
+    "Mexico",
+    "United States"
+   ]
+  },
+  {
+   "id": "44d64a081d4b",
+   "t": "Nigeria partially shuts Niger border over refugee influx",
+   "ko": "나이지리아, 난민 유입으로 니제르 국경 부분 폐쇄",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "at": "2026-12-22T21:45:24.000Z",
+   "ev": [
+    "drc",
+    "niger",
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria",
+    "Niger"
+   ]
+  },
+  {
+   "id": "80cd6461c4df",
+   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "ko": "러시아와 우크라이나, 크리스마스 휴전 앞두고 교량 공격 강화",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-22T21:32:03.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "07643f7d679d",
+   "t": "Father tries to build a life in Spain after Israel killed his wife and son",
+   "ko": "이스라엘이 아내와 아들을 죽인 후 아버지는 스페인에서 삶을 꾸리려 한다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+   "at": "2026-12-22T21:31:52.000Z",
+   "ev": [],
+   "cc": [
+    "Spain",
+    "Israel"
+   ]
+  },
+  {
+   "id": "1966da3f2998",
+   "t": "Are Hezbollah protests an existential fight?",
+   "ko": "헤즈볼라 시위는 실존적 투쟁인가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+   "at": "2026-12-22T21:26:19.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "168131cf45f2",
+   "t": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "ko": "이스라엘 장벽으로 인해 비용이 인상됨에 따라 UN, 팔레스타인 지원 호소 제기",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+   "at": "2026-12-22T21:09:30.000Z",
+   "ev": [
+    "gaza",
+    "westbank"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "4fc0532a17c4",
+   "t": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "ko": "민주당이 상원을 장악할 때 이란 전쟁에 대한 답변을 위해 헤그세스가 소환되었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "at": "2026-12-22T20:57:23.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
   {
    "id": "3208a9570d10",
    "t": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
@@ -44,6 +198,31 @@
    "cc": [
     "Palestine"
    ]
+  },
+  {
+   "id": "a9cc4a860bd0",
+   "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "ko": "러시아-우크라이나 크리스마스 휴전이 휴전 기간을 연장할 수 있을까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-22T20:38:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "7ea072646dc4",
+   "t": "SpaceX makes historic double catch of Starship rocket",
+   "ko": "SpaceX, 역사적인 우주선 로켓 더블 캐치",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-22T20:13:34.000Z",
+   "ev": [],
+   "cc": []
   },
   {
    "id": "9cde53a75af8",
@@ -230,21 +409,6 @@
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
    "at": "2026-12-22T15:48:05.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "80cd6461c4df",
-   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "ko": "러시아와 우크라이나, 크리스마스 휴전 앞두고 교량 공격 강화",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T15:18:27.000Z",
    "ev": [
     "ukraine"
    ],
@@ -492,6 +656,20 @@
    ],
    "cc": [
     "Palestine"
+   ]
+  },
+  {
+   "id": "566f2c62cbd6",
+   "t": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+   "ko": "전면전의 다섯 번째 크리스마스가 다가오면서 우크라이나의 어린 시절은 지하로 가라앉습니다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+   "at": "2026-12-22T12:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
    ]
   },
   {
@@ -1602,59 +1780,6 @@
    "ev": [
     "yemen"
    ],
-   "cc": []
-  },
-  {
-   "id": "03ff89c4aab0",
-   "t": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-   "ko": "헤즈볼라 지도자 나임 카셈 \"이스라엘에 의해 1만명 사망\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-   "at": "2026-12-21T00:51:23.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "31721115eaa4",
-   "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "ko": "이란 전쟁 생중계: 아라그치 \"이란인들은 미국 제재에도 불구하고 무릎 꿇지 않을 것\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "at": "2026-12-21T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "e0cde62c8ec0",
-   "t": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-   "ko": "헤즈볼라 시위 도중 총격 사망한 레바논 총리 반응",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-   "at": "2026-12-20T23:32:15.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "42483f8405e5",
-   "t": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-   "ko": "구조가 마지막 단계에 접어들면서 인도 지뢰 폭발 사망자 수는 50명으로 증가",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-   "at": "2026-12-20T22:28:58.000Z",
-   "ev": [],
    "cc": []
   }
  ]
