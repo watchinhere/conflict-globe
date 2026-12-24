@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T15:06:35.977Z",
+ "updated": "2026-12-24T20:43:39.325Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 13
+   "n": 12
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "The Guardian": {
    "ok": false,
@@ -15,15 +15,15 @@
   },
   "DW": {
    "ok": true,
-   "n": 6
+   "n": 3
   },
   "France 24": {
    "ok": true,
-   "n": 15
+   "n": 16
   },
   "UN News": {
    "ok": true,
-   "n": 5
+   "n": 7
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,271 @@
   }
  },
  "items": [
+  {
+   "id": "f93aa5e6ce4a",
+   "t": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+   "ko": "우크라이나와 러시아는 양측이 보고한 위반에도 불구하고 크리스마스 휴전을 대체로 유지했다고 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+   "at": "2026-12-24T19:54:09.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "0fe9731065d9",
+   "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+   "ko": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 전하고 있다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+   "at": "2026-12-24T19:52:23.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "21948a84fcfb",
+   "t": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+   "ko": "이라크 카타이브 헤즈볼라 거점에서 차량 폭발…",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+   "at": "2026-12-24T19:36:19.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "1d21dfdbfde2",
+   "t": "Why talk of US military action against Cuba is growing",
+   "ko": "쿠바에 대한 미국의 군사 행동에 대한 이야기가 커지는 이유",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T19:30:36.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "308684d3e53e",
+   "t": "Three killed, several injured in Damascus taxi explosion",
+   "ko": "다마스커스에서 택시 폭발로 3명이 숨지고 여러 명이 부상당했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+   "at": "2026-12-24T19:28:18.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": []
+  },
+  {
+   "id": "cb0da918fb60",
+   "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "ko": "헤즈볼라, 레바논 총리가 폭도 비난하자 크리스마스 시위 중단",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+   "at": "2026-12-24T18:38:02.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "a0741be7b35f",
+   "t": "Where's Santa? Follow his sleigh with US military's annual tracker",
+   "ko": "산타는 어디 있나요? 미군의 연간 추적기로 그의 썰매를 따라가세요",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T18:08:52.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "b36e78c4ec73",
+   "t": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+   "ko": "에티오피아의 아비, 수단의 준군사 RSF에 국경을 피하라고 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+   "at": "2026-12-24T18:01:52.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Ethiopia",
+    "Sudan"
+   ]
+  },
+  {
+   "id": "c30ee9c7f252",
+   "t": "Yemen’s children take on the burden of feeding families as war rages",
+   "ko": "전쟁이 격화되면서 예멘 어린이들이 가족을 부양해야 하는 부담을 떠맡게 되었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+   "at": "2026-12-24T17:38:04.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "f9f1d2396496",
+   "t": "Christmas: What do Ukrainians and Russians think about the truce?",
+   "ko": "크리스마스: 우크라이나인과 러시아인은 휴전에 대해 어떻게 생각하나요?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+   "at": "2026-12-24T17:15:11.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "66ac60b62caa",
+   "t": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "ko": "젤렌스키와 푸틴은 우크라이나와 동맹국들이 연장을 요구함에 따라 대부분 휴전을 유지했다고 말했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T17:14:35.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "13abaee8d6c3",
+   "t": "Ukraine: Is there any chance of an extension to the ceasefire?",
+   "ko": "우크라이나: 휴전 연장 가능성이 있나요?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+   "at": "2026-12-24T17:01:11.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia",
+    "France"
+   ]
+  },
+  {
+   "id": "6d9ff1e839c1",
+   "t": "Two Indian crew missing after tankers struck off Oman coast",
+   "ko": "오만 해안에서 유조선 공격으로 인도 선원 2명 실종",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "at": "2026-12-24T16:04:11.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Oman",
+    "Iran"
+   ]
+  },
+  {
+   "id": "4268b720ef85",
+   "t": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "ko": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대한 무역 비난을 받고 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+   "at": "2026-12-24T15:54:34.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "2fe05d0d328b",
+   "t": "How to navigate hot-button debates during the Christmas holidays",
+   "ko": "크리스마스 연휴 동안 핫 버튼 토론을 탐색하는 방법",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
+   "at": "2026-12-24T15:53:37.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "07d0ae7128c1",
+   "t": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+   "ko": "프랑스 대선: 선거 기간이 짧을수록 \"유명한 후보에게 유리하다\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+   "at": "2026-12-24T15:51:46.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "931b582cb4d3",
+   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "ko": "파키스탄 장례식서 자살폭탄테러로 최소 19명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T15:31:12.000Z",
+   "ev": [
+    "afpak"
+   ],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "dccc0f8c06c3",
+   "t": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+   "ko": "우크라이나: 며칠간 격렬한 파업 끝에 크리스마스 휴전 발효",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+   "at": "2026-12-24T15:27:23.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "ac9768d64ad7",
+   "t": "Three killed, seven injured in car explosion in Syria’s Damascus",
+   "ko": "시리아 다마스쿠스에서 차량 폭발로 3명이 숨지고 7명이 부상당했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+   "at": "2026-12-24T15:00:34.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Syria"
+   ]
+  },
   {
    "id": "fc309d1e2d3f",
    "t": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -74,22 +339,6 @@
    ]
   },
   {
-   "id": "66ac60b62caa",
-   "t": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "ko": "우크라이나와 유럽 동맹국, 48시간 휴전 1월까지 연장 촉구",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T13:27:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "United Kingdom",
-    "France"
-   ]
-  },
-  {
    "id": "f6ef7a89ad7c",
    "t": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
    "ko": "크렘린궁, 우크라이나 48시간 휴전 연장 요청 기각",
@@ -105,8 +354,8 @@
   },
   {
    "id": "7dde755e4b8e",
-   "t": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
-   "ko": "베들레헴은 점령된 서안지구에서 더 나은 미래를 바라며 크리스마스를 축하합니다",
+   "t": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+   "ko": "베들레헴은 점령된 서안지구의 더 나은 미래를 바라며 크리스마스를 축하합니다",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
    "at": "2026-12-24T13:07:40.000Z",
@@ -219,6 +468,35 @@
    ],
    "cc": [
     "Sudan"
+   ]
+  },
+  {
+   "id": "1172a9602ffd",
+   "t": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+   "ko": "유엔 인권대표, 미국의 소말리아 난민 추방 계획에 '경악'",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+   "at": "2026-12-24T12:00:00.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "United States",
+    "Somalia"
+   ]
+  },
+  {
+   "id": "996529db433a",
+   "t": "Making Christmas miracles possible in Ukraine’s frontline communities",
+   "ko": "우크라이나의 최전선 커뮤니티에서 크리스마스 기적을 가능하게 만들기",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+   "at": "2026-12-24T12:00:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
    ]
   },
   {
@@ -1827,223 +2105,6 @@
    ],
    "cc": [
     "Iran"
-   ]
-  },
-  {
-   "id": "3208a9570d10",
-   "t": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-   "ko": "가자지구 평화위원회, 정치적 교착상태로 휴전 절차 중단",
-   "src": "DW",
-   "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-22T20:41:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "7ea072646dc4",
-   "t": "SpaceX makes historic double catch of Starship rocket",
-   "ko": "SpaceX, 역사적인 우주선 로켓 더블 캐치",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T20:13:34.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "9cde53a75af8",
-   "t": "What we know about Ukraine's new ballistic missile",
-   "ko": "우크라이나의 새로운 탄도미사일에 대해 우리가 알고 있는 것",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T20:04:03.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "9f6df5a47f11",
-   "t": "Can the war in Sudan widen into a regional conflict?",
-   "ko": "수단 내전이 지역 갈등으로 확대될 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-   "at": "2026-12-22T19:40:30.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "4736ddb72071",
-   "t": "Six members of Maradona's medical team guilty of contributing to his death",
-   "ko": "마라도나의 죽음에 기여한 혐의로 의료진 6명 유죄",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T17:58:06.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "1788f1b5aa85",
-   "t": "SpaceX completes historic Starship double-catch in major breakthrough",
-   "ko": "SpaceX, 역사적인 스타쉽 더블 캐치 완료",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-   "at": "2026-12-22T17:51:34.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "84768ddb1053",
-   "t": "Israeli attacks kill five Palestinians across Gaza",
-   "ko": "이스라엘, 가자지구에서 팔레스타인인 5명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-   "at": "2026-12-22T17:15:14.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "e7364bc5f19a",
-   "t": "Lebanon: French president has vowed to support government",
-   "ko": "레바논: 프랑스 대통령, 정부 지원 약속",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-   "at": "2026-12-22T17:12:37.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "France",
-    "Israel"
-   ]
-  },
-  {
-   "id": "f66ae70404a6",
-   "t": "Houthis and Yemen government trade blame after strike kills 17",
-   "ko": "후티 반군과 예멘 정부, 파업으로 17명 사망 비난",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T17:11:51.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "b1c9d04afa91",
-   "t": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-   "ko": "레바논과 이스라엘이 군축을 추진함에 따라 헤즈볼라의 시위가 커지고 있습니다.",
-   "src": "DW",
-   "u": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-22T17:11:00.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "15de227fba85",
-   "t": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
-   "ko": "수단과 에티오피아: 아프리카의 뿔(Horn of Africa)에서 더 큰 전쟁이 다가오고 있습니까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-22T16:42:00.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "5cea8a0e4f44",
-   "t": "Maradona doctors given prison terms of up to 10 years over his death",
-   "ko": "마라도나 사망, 의사들에 최대 10년 징역형 선고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-   "at": "2026-12-22T16:40:36.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "8b6144b4a26b",
-   "t": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-   "ko": "의문의 드론 공격으로 이라크인 1명, 이란인 3명 사망: 우리는 무엇을 알고 있나요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-   "at": "2026-12-22T16:35:18.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "4e883e5ef72a",
-   "t": "Knesset to probe claims of Iran strike",
-   "ko": "크네세트, 이란 공격 주장 조사",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "at": "2026-12-22T16:10:32.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Israel"
-   ]
-  },
-  {
-   "id": "7023e763f701",
-   "t": "India’s coal mine disaster: Families clash with government over delays",
-   "ko": "인도 탄광 참사: 지연을 놓고 가족들이 정부와 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-   "at": "2026-12-22T15:55:13.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "3eb59a954884",
-   "t": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-   "ko": "'그들은 우리의 기억을 파괴하고 싶어한다': 러시아가 우크라이나에서 18세기 선박을 폭격했다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-   "at": "2026-12-22T15:48:05.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
    ]
   }
  ]
