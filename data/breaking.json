@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:50:08.373Z",
+ "updated": "2026-12-24T01:15:17.894Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 14
   },
   "The Guardian": {
    "ok": false,
@@ -19,11 +19,11 @@
   },
   "France 24": {
    "ok": true,
-   "n": 14
+   "n": 13
   },
   "UN News": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "NPR": {
    "ok": true,
@@ -32,9 +32,215 @@
  },
  "items": [
   {
+   "id": "eadea7c79a73",
+   "t": "US and China extend trade truce by six months, freezing tariffs until July",
+   "ko": "미국과 중국이 무역 휴전을 6개월 연장하고 관세를 7월까지 동결한다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+   "at": "2026-12-24T00:54:09.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "China"
+   ]
+  },
+  {
+   "id": "46d73c7ec340",
+   "t": "US-China trade truce extended by six months",
+   "ko": "미중 무역 휴전 6개월 연장",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T00:39:29.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "b851bbaa2a37",
+   "t": "US and China extend trade truce by 6 months, Trump administration says",
+   "ko": "트럼프 행정부 \"미·중 무역 휴전 6개월 연장\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "at": "2026-12-24T00:30:20.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "China"
+   ]
+  },
+  {
+   "id": "8432b03c8189",
+   "t": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "ko": "이란 전쟁 라이브: 후티(Houthi) 드론이 리야드(Riyadh)를 표적으로 삼았습니다. 호르무즈에서 유조선 4척 불타",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "at": "2026-12-24T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "c585becafe0e",
+   "t": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "ko": "머스크의 SpaceX는 드론 사용으로 인해 우크라이나의 Starlink를 제한했다고 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T23:54:02.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "fd2d4fd5232e",
+   "t": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+   "ko": "러시아의 치명적인 공습 이후 우크라이나에서 불안정한 크리스마스 휴전이 시작되었습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+   "at": "2026-12-23T23:38:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "010692455c46",
+   "t": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "ko": "미얀마, 크리스마스 공습 중단… 공습 계속",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+   "at": "2026-12-23T23:37:15.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "2597498aac53",
+   "t": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "ko": "젤렌스키, 크리스마스 휴전 앞두고 러시아 공습 비난",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "at": "2026-12-23T23:23:27.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "6a30f94fa2b8",
+   "t": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "ko": "셰이크 하시나의 복귀 서약이 방글라데시를 분열시키는 이유",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-23T23:00:48.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "6ee90131d11a",
+   "t": "South Korean students protest ousting of Supreme Court chief justice",
+   "ko": "한국 학생들, 대법원장 축출에 항의",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+   "at": "2026-12-23T21:43:40.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "e093e3533be0",
+   "t": "Beirut port blast: Are victims’ families closer to justice?",
+   "ko": "베이루트 항구 폭발: 피해자 가족은 정의에 더 가까워졌는가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+   "at": "2026-12-23T21:33:30.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "62261359f4fd",
+   "t": "Is Trump planning to invade Cuba? What we know",
+   "ko": "트럼프가 쿠바를 침공할 계획인가? 우리가 아는 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+   "at": "2026-12-23T21:33:27.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "af21fb0ade82",
+   "t": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+   "ko": "러시아, 우크라이나 크리스마스 휴전 앞두고 타협 거부",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+   "at": "2026-12-23T20:45:07.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "212924ad6ff6",
+   "t": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+   "ko": "러시아, 크리스마스 휴전 전 우크라이나 공습으로 최소 20명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+   "at": "2026-12-23T20:42:49.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "Canada"
+   ]
+  },
+  {
+   "id": "13e1fd402bc6",
+   "t": "Is Iran’s influence in the Middle East waning?",
+   "ko": "중동에서 이란의 영향력이 줄어들고 있는가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+   "at": "2026-12-23T20:29:35.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Iraq"
+   ]
+  },
+  {
    "id": "3c0fd56f8d6d",
    "t": "‘Toyflation’ hits Christmas gift prices in US",
-   "ko": null,
+   "ko": "'토이플레이션'으로 미국 크리스마스 선물 가격 폭등",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
    "at": "2026-12-23T20:01:07.000Z",
@@ -49,7 +255,7 @@
   {
    "id": "846c8d8bec98",
    "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-   "ko": null,
+   "ko": "이라크 바스라 인근 유조선 3척을 드론 공격해 석유 수출 중단",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
    "at": "2026-12-23T19:50:40.000Z",
@@ -61,7 +267,7 @@
   {
    "id": "34169620f78c",
    "t": "US confirms death of Mahmood Habibi after more than four years missing",
-   "ko": null,
+   "ko": "미국, 실종 4년 만에 마흐무드 하비비 사망 확인",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
    "at": "2026-12-23T19:40:49.000Z",
@@ -73,7 +279,7 @@
   {
    "id": "fd54150e4613",
    "t": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-   "ko": null,
+   "ko": "Q&A: 워싱턴 주재 쿠바 외교관, 미국의 위협에 대해 논의",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
    "at": "2026-12-23T19:34:01.000Z",
@@ -86,7 +292,7 @@
   {
    "id": "a00064fdf49d",
    "t": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-   "ko": null,
+   "ko": "'아랍 사냥': 친네타냐후 시위 가운데 표적이 된 팔레스타인",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
    "at": "2026-12-23T19:10:14.000Z",
@@ -99,7 +305,7 @@
   {
    "id": "af5ddbcad48b",
    "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "ko": null,
+   "ko": "크리스마스 휴전이 다가옴에 따라 러시아의 공습으로 우크라이나에서 최소 14명이 사망했습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-23T18:43:15.000Z",
@@ -114,7 +320,7 @@
   {
    "id": "ee0a3a895ba7",
    "t": "IBU ban on Russian athletes remains in place after CAS ruling",
-   "ko": null,
+   "ko": "CAS 판결 이후에도 러시아 선수에 대한 IBU 금지 조치는 그대로 유지됩니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
    "at": "2026-12-23T18:39:31.000Z",
@@ -129,7 +335,7 @@
   {
    "id": "1d843f69fed2",
    "t": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
-   "ko": null,
+   "ko": "'그는 마체테를 그렸다': 혁명 후 2년여 동안 방글라데시 긴장 고조",
    "src": "France 24",
    "u": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
    "at": "2026-12-23T17:55:11.000Z",
@@ -141,7 +347,7 @@
   {
    "id": "13ac37f5a915",
    "t": "Is NATO still fit for purpose? Military chief on a changing threat",
-   "ko": null,
+   "ko": "NATO는 여전히 목적에 적합합니까? 변화하는 위협에 맞서는 군 수장",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
    "at": "2026-12-23T17:00:00.000Z",
@@ -153,7 +359,7 @@
   {
    "id": "a025a662466d",
    "t": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "ko": null,
+   "ko": "시위가 격화되자 헤즈볼라 지지자들, 베이루트 공항 접근 방해",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-23T16:56:28.000Z",
@@ -165,7 +371,7 @@
   {
    "id": "ac10cc2686df",
    "t": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "ko": null,
+   "ko": "핀란드 \"러시아 동부 국경 넘어 무인 물체 격추됐다\"",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-23T16:54:36.000Z",
@@ -178,7 +384,7 @@
   {
    "id": "9e0f807bdf7c",
    "t": "People in Lebanon adapt to protests and road closures",
-   "ko": null,
+   "ko": "레바논 사람들은 시위와 도로 폐쇄에 적응하고 있습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
    "at": "2026-12-23T16:38:11.000Z",
@@ -192,7 +398,7 @@
   {
    "id": "7d7aef8b871a",
    "t": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-   "ko": null,
+   "ko": "이스라엘이 '대예루살렘'을 추진함에 따라 정착민 습격과 철거가 증가하고 있습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
    "at": "2026-12-23T16:34:23.000Z",
@@ -207,7 +413,7 @@
   {
    "id": "37296451a26e",
    "t": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-   "ko": null,
+   "ko": "프랑스 2027년 대선은 메이데이 이후 투표를 피하기 위해 앞당겨진다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
    "at": "2026-12-23T16:23:33.000Z",
@@ -219,7 +425,7 @@
   {
    "id": "9acd6ed2620f",
    "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "ko": null,
+   "ko": "할리우드는 96세의 나이로 세상을 떠난 클린트 이스트우드를 '특별한' 기억한다",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-23T16:02:19.000Z",
@@ -229,7 +435,7 @@
   {
    "id": "d16b82a08f4b",
    "t": "Iran’s strategy for a wider war and building economic resilience",
-   "ko": null,
+   "ko": "더 넓은 전쟁과 경제적 회복력 구축을 위한 이란의 전략",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
    "at": "2026-12-23T15:43:05.000Z",
@@ -260,7 +466,7 @@
   {
    "id": "881996770cd5",
    "t": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-   "ko": null,
+   "ko": "크리스마스 휴전 전 키예프 지하철역에 대피한 우크라이나인",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
    "at": "2026-12-23T15:03:08.000Z",
@@ -272,7 +478,7 @@
   {
    "id": "96d0a234504e",
    "t": "\"Carol of the bells\" returns to Kyiv",
-   "ko": null,
+   "ko": "\"종의 캐롤\"이 키예프로 돌아왔습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
    "at": "2026-12-23T14:58:39.000Z",
@@ -300,7 +506,7 @@
   {
    "id": "ee67cc0eb8c4",
    "t": "Pakistan's mineral ambitions hampered by division, violence",
-   "ko": null,
+   "ko": "분열과 폭력으로 인해 방해를 받는 파키스탄의 광물 야망",
    "src": "DW",
    "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
    "at": "2026-12-23T14:15:00.000Z",
@@ -330,7 +536,7 @@
   {
    "id": "568ed86c03a4",
    "t": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-   "ko": null,
+   "ko": "휴전 앞두고 키예프에 대한 치명적인 공격으로 집과 학교 피해",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-23T14:08:12.000Z",
@@ -527,12 +733,30 @@
   {
    "id": "be4005ef9027",
    "t": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-   "ko": null,
+   "ko": "유엔 사무총장: 이번 휴가철에 수백만 명이 전쟁에 직면할 때 '평화를 선택하라'",
    "src": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1169064",
    "at": "2026-12-23T12:00:00.000Z",
    "ev": [],
    "cc": []
+  },
+  {
+   "id": "e9a1ace825a3",
+   "t": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+   "ko": "세계 뉴스 요약: 우크라이나의 치명적인 공격, 아프가니스탄 공습으로 민간인 사망, 아이티 호소, 기록적인 서안 지구 정착민 공격",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+   "at": "2026-12-23T12:00:00.000Z",
+   "ev": [
+    "ukraine",
+    "westbank",
+    "haiti"
+   ],
+   "cc": [
+    "Ukraine",
+    "Afghanistan",
+    "Haiti"
+   ]
   },
   {
    "id": "8063f6c120fc",
@@ -1842,167 +2066,6 @@
    "ev": [],
    "cc": [
     "Turkey"
-   ]
-  },
-  {
-   "id": "494cc7c28dad",
-   "t": "Sirens sound as Kuwait comes under Iranian attack",
-   "ko": "쿠웨이트가 이란의 공격을 받는 가운데 사이렌 소리가 울린다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-   "at": "2026-12-22T00:20:07.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Kuwait",
-    "Iran"
-   ]
-  },
-  {
-   "id": "bd9e0ccb5ddb",
-   "t": "Iran war live: Rezaei vows ‘painful revenge’ after deadly strike in Iraq",
-   "ko": "이란 전쟁 라이브: 레자에이는 이라크에서 치명적인 공격을 가한 후 '고통스러운 복수'를 다짐했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "at": "2026-12-22T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Iraq",
-    "Kuwait"
-   ]
-  },
-  {
-   "id": "39ae5c873cc5",
-   "t": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-   "ko": "리비아 동부의 새 군사령관인 사담 하프타르는 누구인가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-   "at": "2026-12-21T23:42:12.000Z",
-   "ev": [],
-   "cc": [
-    "Libya"
-   ]
-  },
-  {
-   "id": "73d81eb83151",
-   "t": "Iraq condemns drone strike amid suspicion of assassination",
-   "ko": "이라크, 암살 혐의로 드론 공격 규탄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-   "at": "2026-12-21T23:38:01.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "7fc669a7ff8e",
-   "t": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
-   "ko": "이라크, 드론 공격으로 이라크 전투기와 이란인 3명 사망 후 조사 지시",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-   "at": "2026-12-21T23:35:31.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "5c8e64b890cf",
-   "t": "Why Canada is asking citizens to keep cash on hand",
-   "ko": "캐나다가 시민들에게 현금을 보관하라고 요구하는 이유",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T23:02:47.000Z",
-   "ev": [],
-   "cc": [
-    "Canada"
-   ]
-  },
-  {
-   "id": "7f0886fbf020",
-   "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "ko": "이스라엘군, 가자지구 공습으로 7명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T22:44:35.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "9c9fb2d64fe2",
-   "t": "SpaceX successfully catches booster after Starship rocket launch",
-   "ko": "SpaceX는 우주선 로켓 발사 후 부스터를 성공적으로 포착했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-21T22:13:31.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "043d219208a5",
-   "t": "French hard left, far right protest at being kept in the dark about alleged terror plot",
-   "ko": "프랑스의 극좌, 극우 시위가 테러 음모 혐의에 대해 어둠 속에 감춰져 있다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
-   "at": "2026-12-21T21:46:20.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "6fe136c63a61",
-   "t": "Famine threatens South Sudan as millions face worsening hunger",
-   "ko": "수백만 명이 악화되는 기아에 직면함에 따라 기근이 남수단을 위협하고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-   "at": "2026-12-21T21:41:29.000Z",
-   "ev": [
-    "southsudan"
-   ],
-   "cc": [
-    "South Sudan"
-   ]
-  },
-  {
-   "id": "be252988664b",
-   "t": "South Africa border plans take shape",
-   "ko": "남아프리카공화국 국경 계획이 구체화되다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/south-africa-border-plans-take-shape",
-   "at": "2026-12-21T21:20:22.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "South Africa",
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "d2902cb2ff05",
-   "t": "Four people killed in drone attack on Iraq highway",
-   "ko": "이라크 고속도로서 드론 공격으로 4명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-   "at": "2026-12-21T21:05:29.000Z",
-   "ev": [],
-   "cc": [
-    "Iraq"
    ]
   }
  ]
