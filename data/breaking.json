@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T01:15:17.894Z",
+ "updated": "2026-12-24T07:33:16.966Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 14
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "UN News": {
    "ok": true,
@@ -27,10 +27,201 @@
   },
   "NPR": {
    "ok": true,
-   "n": 4
+   "n": 5
   }
  },
  "items": [
+  {
+   "id": "9173797059f2",
+   "t": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T07:09:37.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "37933290294a",
+   "t": "Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+   "at": "2026-12-24T06:56:59.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "c2d1bac3842d",
+   "t": "Chilean police clash with protestors over copper mine spill",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+   "at": "2026-12-24T06:55:16.000Z",
+   "ev": [],
+   "cc": [
+    "Chile"
+   ]
+  },
+  {
+   "id": "e1c3c650b21e",
+   "t": "Why I find little comfort in the Christmas truce in Ukraine",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+   "at": "2026-12-24T06:46:27.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "b01d64456f7e",
+   "t": "U.S. and China agree to extend their trade truce for 6 months until July",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "at": "2026-12-24T06:33:05.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "China"
+   ]
+  },
+  {
+   "id": "a3fd1884a1cd",
+   "t": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+   "at": "2026-12-24T05:45:04.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "46d73c7ec340",
+   "t": "US and China agree to extend trade truce by six months",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T04:50:47.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "China"
+   ]
+  },
+  {
+   "id": "25128d90dc5e",
+   "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "at": "2026-12-24T04:36:40.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "f313105260d6",
+   "t": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+   "at": "2026-12-24T04:19:44.000Z",
+   "ev": [
+    "afpak"
+   ],
+   "cc": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "71de4d8021d9",
+   "t": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T04:06:39.000Z",
+   "ev": [],
+   "cc": [
+    "Singapore"
+   ]
+  },
+  {
+   "id": "53919108320c",
+   "t": "Finland shoots down flying object, probes suspected airspace violation",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+   "at": "2026-12-24T03:46:57.000Z",
+   "ev": [],
+   "cc": [
+    "Finland"
+   ]
+  },
+  {
+   "id": "f203b8491676",
+   "t": "Dozens killed by El Niño-fueled heavy rain in Peru",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+   "at": "2026-12-24T03:31:05.000Z",
+   "ev": [],
+   "cc": [
+    "Peru"
+   ]
+  },
+  {
+   "id": "811785d70b2e",
+   "t": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+   "at": "2026-12-24T02:10:17.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "d15e94afcbd2",
+   "t": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "at": "2026-12-24T01:12:41.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "United States",
+    "Somalia"
+   ]
+  },
   {
    "id": "eadea7c79a73",
    "t": "US and China extend trade truce by six months, freezing tariffs until July",
@@ -45,21 +236,9 @@
    ]
   },
   {
-   "id": "46d73c7ec340",
-   "t": "US-China trade truce extended by six months",
-   "ko": "미중 무역 휴전 6개월 연장",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T00:39:29.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
    "id": "b851bbaa2a37",
-   "t": "US and China extend trade truce by 6 months, Trump administration says",
-   "ko": "트럼프 행정부 \"미·중 무역 휴전 6개월 연장\"",
+   "t": "US and China extend trade truce by 6 months",
+   "ko": null,
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
    "at": "2026-12-24T00:30:20.000Z",
@@ -71,8 +250,8 @@
   },
   {
    "id": "8432b03c8189",
-   "t": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "ko": "이란 전쟁 라이브: 후티(Houthi) 드론이 리야드(Riyadh)를 표적으로 삼았습니다. 호르무즈에서 유조선 4척 불타",
+   "t": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
+   "ko": null,
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
    "at": "2026-12-24T00:00:00.000Z",
@@ -81,7 +260,8 @@
     "yemen"
    ],
    "cc": [
-    "Iran"
+    "Iran",
+    "Saudi Arabia"
    ]
   },
   {
@@ -1886,186 +2066,6 @@
    "ev": [],
    "cc": [
     "India"
-   ]
-  },
-  {
-   "id": "35b6c3e2e50f",
-   "t": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-   "ko": "이스라엘의 극우 언론 매체와 국가법이 공격을 받고 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-   "at": "2026-12-22T07:02:18.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "9a63b8bed479",
-   "t": "Argentine court to rule if Maradona killed by negligent doctors",
-   "ko": "아르헨티나 법원은 마라도나가 부주의한 의사에 의해 살해됐을 경우 판결을 내릴 예정이다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-   "at": "2026-12-22T06:40:02.000Z",
-   "ev": [],
-   "cc": [
-    "Argentina"
-   ]
-  },
-  {
-   "id": "b9cd67f4404e",
-   "t": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-   "ko": "'우리는 춤추다가 죽는다는 농담을 한다': 키예프의 테크노 씬이 Daryna가 전쟁 속에서 살아가는 데 어떻게 도움이 되었는지",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
-   "at": "2026-12-22T06:16:48.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "e798ff816214",
-   "t": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "ko": "'그들은 한 세대에 충격을 주고 싶어한다': 이란인들은 점점 늘어나는 고문과 처형에 대해 말한다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T06:00:17.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "3264c90cecc0",
-   "t": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-   "ko": "팔레스타인 주간: 새로운 이스라엘 정부의 대화가 바뀌었지만 공격은 계속됩니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-   "at": "2026-12-22T05:30:27.000Z",
-   "ev": [],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "90ca6902b08f",
-   "t": "Palestinian man saves puppy after Israeli demolition",
-   "ko": "팔레스타인 남자, 이스라엘 철거 후 강아지 구해",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
-   "at": "2026-12-22T03:58:42.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "a1070f80637e",
-   "t": "New York mass shooter convicted of hate crimes, may face death penalty",
-   "ko": "뉴욕 총기 난사범, 증오범죄로 유죄 판결, 사형 선고될 수도",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-   "at": "2026-12-22T03:40:06.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "a1ef9dabe74d",
-   "t": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
-   "ko": "호주, 사이버 공격 위협 증가와 점점 더 정교해지는 전술 경고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
-   "at": "2026-12-22T03:29:42.000Z",
-   "ev": [],
-   "cc": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "e24bfe292296",
-   "t": "US passes bill to ban prediction market bets on death and war",
-   "ko": "미국, 죽음과 전쟁에 대한 예측 시장 베팅을 금지하는 법안 통과",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T02:55:57.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "d472a7c01335",
-   "t": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-   "ko": "카빌라가 이끄는 반군, 우비라(Uvira) 인근 콩고민주공화국 주요 마을 점령",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-   "at": "2026-12-22T02:17:27.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo",
-    "Burundi"
-   ]
-  },
-  {
-   "id": "c5ac10780afa",
-   "t": "SpaceX launches world's largest rocket, successfully catches booster",
-   "ko": "SpaceX, 세계 최대 로켓 발사, 부스터 포착 성공",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
-   "at": "2026-12-22T02:16:08.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "4b22e57b360d",
-   "t": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-   "ko": "이스라엘 아이젠코트, 처음으로 트럼프와 만나 네타냐후 이후 관계 재설정 모색",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-   "at": "2026-12-22T02:05:19.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "United States",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "282361975453",
-   "t": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-   "ko": "투옥된 아제르바이잔 언론인, 구금 중 사망 검찰, 수사 착수",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-   "at": "2026-12-22T02:00:14.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "c294bf106a32",
-   "t": "Six-storey building collapses in Konya, Turkiye",
-   "ko": "터키 코냐에서 6층 건물이 무너졌습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
-   "at": "2026-12-22T01:31:01.000Z",
-   "ev": [],
-   "cc": [
-    "Turkey"
    ]
   }
  ]
