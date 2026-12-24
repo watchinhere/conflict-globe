@@ -1,141 +1,152 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "news": {
   "ukraine": [
    {
     "date": "2026-12-23",
-    "text": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-    "ko": "러시아, 크리스마스 휴전 앞두고 우크라이나 키예프·자포리지아 공격",
+    "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "ko": "머스크의 SpaceX는 드론 사용으로 인해 우크라이나의 Starlink를 제한했다고 밝혔습니다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+    "ko": "러시아의 치명적인 공습 이후 우크라이나에서 불안정한 크리스마스 휴전이 시작되었습니다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+    "ko": "젤렌스키, 크리스마스 휴전 앞두고 러시아 공습 비난",
     "sources": [
      {
       "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "ko": "러시아와 우크라이나, 크리스마스 휴전 앞두고 교량 공격 강화",
+    "date": "2026-12-23",
+    "text": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+    "ko": "러시아, 우크라이나 크리스마스 휴전 앞두고 타협 거부",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+    "ko": "러시아, 크리스마스 휴전 전 우크라이나 공습으로 최소 20명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "ko": "크리스마스 휴전이 다가옴에 따라 러시아의 공습으로 우크라이나에서 최소 14명이 사망했습니다.",
     "sources": [
      {
       "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-    "ko": "러시아-우크라이나 크리스마스 휴전이 휴전 기간을 연장할 수 있을까?",
+    "date": "2026-12-23",
+    "text": "IBU ban on Russian athletes remains in place after CAS ruling",
+    "ko": "CAS 판결 이후에도 러시아 선수에 대한 IBU 금지 조치는 그대로 유지됩니다.",
     "sources": [
      {
-      "t": "DW",
-      "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "What we know about Ukraine's new ballistic missile",
-    "ko": "우크라이나의 새로운 탄도미사일에 대해 우리가 알고 있는 것",
+    "date": "2026-12-23",
+    "text": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+    "ko": "크리스마스 휴전 전 키예프 지하철역에 대피한 우크라이나인",
     "sources": [
      {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-    "ko": "'그들은 우리의 기억을 파괴하고 싶어한다': 러시아가 우크라이나에서 18세기 선박을 폭격했다",
+    "date": "2026-12-23",
+    "text": "\"Carol of the bells\" returns to Kyiv",
+    "ko": "\"종의 캐롤\"이 키예프로 돌아왔습니다.",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island"
+      "u": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-    "ko": "전면전의 다섯 번째 크리스마스가 다가오면서 우크라이나의 어린 시절은 지하로 가라앉습니다",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1169054"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-    "ko": "'우리는 춤추다가 죽는다는 농담을 한다': 키예프의 테크노 씬이 Daryna가 전쟁 속에서 살아가는 데 어떻게 도움이 되었는지",
+    "date": "2026-12-23",
+    "text": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+    "ko": "세르비아의 치명적인 공장 폭발로 러시아와의 복잡한 관계가 주목을 받고 있습니다.",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna"
+      "u": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia"
      }
     ]
    },
    {
-    "date": "2026-12-21",
-    "text": "Two people are killed and fourteen others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
-    "sources": [
-     {
-      "t": "Ukrainska Pravda",
-      "u": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
-     }
-    ],
-    "ko": "우크라이나 자포리지아에서 러시아의 드론 공격으로 2명이 숨지고 14명이 부상했다."
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-    "ko": "고통받는 도시의 우크라이나인들은 러시아의 공습으로 삶이 뒤바뀌는 것을 본다",
+    "date": "2026-12-23",
+    "text": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+    "ko": "휴전 앞두고 키예프에 대한 치명적인 공격으로 집과 학교 피해",
     "sources": [
      {
       "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "date": "2026-12-21",
-    "text": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
-    "ko": "폴란드 당국은 러시아를 대신하여 파괴 행위 혐의로 4명을 체포했습니다.",
+    "date": "2026-12-23",
+    "text": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+    "ko": "우크라이나: 자원봉사자들이 '요새 벨트' 도시에서 주민들을 대피시키고 있습니다.",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-    "ko": "세계 뉴스 요약: Zaporizhzhia에 대한 치명적인 공격, 다르푸르의 드론 공격, 중국의 MERS 사망에 대한 우려",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1169043"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-    "ko": "우크라이나, 푸틴 대통령 크림대교 공습으로 철도 운행 중단",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities"
      }
     ]
    }
   ],
   "sudan": [
+   {
+    "date": "2026-12-23",
+    "text": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+    "ko": "수단: '엄청난' 필요로 인해 확대되는 난민 사태로 인해 현재 380,000명의 이재민이 발생함",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169061"
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Can the war in Sudan widen into a regional conflict?",
@@ -260,154 +271,198 @@
       "u": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war"
      }
     ]
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Sudan war still world's largest humanitarian crisis",
-    "ko": "수단 전쟁은 여전히 ​​세계 최대의 인도주의적 위기",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
    }
   ],
   "iran": [
    {
+    "date": "2026-12-24",
+    "text": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "ko": "이란 전쟁 라이브: 후티(Houthi) 드론이 리야드(Riyadh)를 표적으로 삼았습니다. 호르무즈에서 유조선 4척 불타",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-23",
-    "text": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-    "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉각적 계획 없다\"",
+    "text": "The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
     "sources": [
      {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+      "t": "Al Jazeera",
+      "u": "https://aje.news/uocksi?update=5271828"
+     }
+    ],
+    "ko": "이슬람 혁명수비대 해군은 유조선 4척이 호르무즈 해협 인근 해군 기뢰에 부딪힌 뒤 불이 붙었다고 밝혔습니다."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal. The Basra Provincial Council reports that the attacks did not originate in Iraqi territory.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://aje.news/uocksi?update=5271730"
+     }
+    ],
+    "ko": "이라크 바스라 석유터미널 인근 영해에서 유조선 3척이 발사체 공격을 받았습니다. 바스라 지방 의회는 이번 공격이 이라크 영토에서 시작된 것이 아니라고 보고했습니다."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Is Iran’s influence in the Middle East waning?",
+    "ko": "중동에서 이란의 영향력이 줄어들고 있는가?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
      }
     ]
    },
    {
     "date": "2026-12-23",
-    "text": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-    "ko": "이란 전쟁 생중계: IRGC, 이라크 공격으로 이란인 4명 사망, 대응 다짐",
+    "text": "‘Toyflation’ hits Christmas gift prices in US",
+    "ko": "'토이플레이션'으로 미국 크리스마스 선물 가격 폭등",
     "sources": [
      {
       "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-    "ko": "민주당이 상원을 장악할 때 이란 전쟁에 대한 답변을 위해 헤그세스가 소환되었습니다.",
+    "date": "2026-12-23",
+    "text": "Iran’s strategy for a wider war and building economic resilience",
+    "ko": "더 넓은 전쟁과 경제적 회복력 구축을 위한 이란의 전략",
     "sources": [
      {
       "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss"
+      "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-    "ko": "레바논과 이스라엘이 군축을 추진함에 따라 헤즈볼라의 시위가 커지고 있습니다.",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-    "ko": "의문의 드론 공격으로 이라크인 1명, 이란인 3명 사망: 우리는 무엇을 알고 있나요?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Knesset to probe claims of Iran strike",
-    "ko": "크네세트, 이란 공격 주장 조사",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Iran-US conflict: Will tensions escalate again in 2027?",
-    "ko": "이란-미국 갈등: 2027년에도 긴장이 다시 고조될 것인가?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Iran blames US for deadly drone strike in Iraq",
-    "ko": "이란, 이라크 드론 공격에 미국 비난",
+    "date": "2026-12-23",
+    "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "ko": "트럼프, 아이젠콧 회담 후 이란에 추가 군사행동 즉각 계획 없어",
     "sources": [
      {
       "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+      "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "Bodies of Iranians killed in drone strike arrive in Iran",
-    "ko": "드론 공격으로 사망한 이란인 시신 이란 도착",
+    "date": "2026-12-23",
+    "text": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+    "ko": "트럼프와 아이젠코트는 전쟁에 대한 새로운 접근 방식을 제시한다. 그리고, 휴가 여행에서 기대할 수 있는 것",
     "sources": [
      {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
      }
     ]
    },
    {
-    "date": "2026-12-22",
-    "text": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-    "ko": "이란은 이라크 공격으로 이란인 3명과 이라크인 1명이 사망했다고 미국을 비난했다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-    "ko": "이란, 파업 주장에 대해 UAE를 유엔 안전보장이사회에 회부",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Gadi Eisenkot to meet with Trump in Florida",
-    "ko": "가디 아이젠코트, 플로리다에서 트럼프와 만날 예정",
+    "date": "2026-12-23",
+    "text": "US President: \"No immediate plan\" for more stikres on Iran",
+    "ko": "美대통령 \"이란에 추가 비난할 즉각적인 계획은 없다\"",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+      "u": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Iran: Repression intensifies a year after protest crackdown",
+    "ko": "이란: 시위 진압 1년 만에 탄압 심화",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169062"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Are the US and Israel shifting strategy in the war on Iran?",
+    "ko": "미국과 이스라엘은 이란과의 전쟁에서 전략을 바꾸고 있는가?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+    "ko": "미국, 하마스에서 이스라엘 지원: 트럼프-아이젠콧 회의의 핵심 내용",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
      }
     ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-24",
+    "text": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "ko": "이란 전쟁 라이브: 후티(Houthi) 드론이 리야드(Riyadh)를 표적으로 삼았습니다. 호르무즈에서 유조선 4척 불타",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Five civilians are injured by shelling in Taiz, Yemen.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://aje.news/uocksi?update=5271627"
+     }
+    ],
+    "ko": "예멘 타이즈에서 포격으로 민간인 5명이 부상당했다."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Houthi-led government spokesman Yahya Saree says that Saudi warplanes have launched 156 airstrikes and missile attacks in the past 24 hours, including at Sanaa, causing \"dozens\" of casualties.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://aje.news/uocksi?update=5272045"
+     }
+    ],
+    "ko": "후티 반군이 이끄는 정부 대변인 야히야 사리(Yahya Saree)는 사우디 전투기가 지난 24시간 동안 사나를 포함해 156차례의 공습과 미사일 공격을 감행해 수십 명의 사상자가 발생했다고 말했습니다."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Saudi Arabia intercepts four drones launched by the Houthis towards the Riyadh Governorate.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://aje.news/uocksi?update=5272238"
+     }
+    ],
+    "ko": "사우디아라비아는 후티 반군이 리야드 주를 향해 발사한 드론 4대를 요격합니다."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations.",
+    "sources": [
+     {
+      "t": "Middle East Eye",
+      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+     }
+    ],
+    "ko": "국제적으로 인정받는 예멘 정부는 최근 작전으로 후티 반군 649명이 제거되고 장비 116대가 파괴되었다고 밝혔습니다."
+   },
    {
     "date": "2026-12-22",
     "text": "At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa, in the Houthi-controlled territory of Yemen. The Houthis accuse Saudi Arabia of the attack; Yemen's internationally-recognized government accuses the Houthis.",
@@ -484,64 +539,64 @@
      }
     ],
     "ko": "사우디 공습으로 호데이다 주에서 4명이 사망하고 예멘 후티 반군이 통치하는 사나에서 1명이 사망했습니다."
-   },
-   {
-    "date": "2026-12-20",
-    "text": "War and poverty put pregnant women’s lives at risk in Yemen",
-    "ko": "전쟁과 빈곤으로 인해 예멘에서는 임산부의 생명이 위험에 처해 있습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-20",
-    "text": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-    "ko": "사우디 주도 연합군, 후티 반군 드론이 제다 가스 시설 공격",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Seven people are killed and 20 others are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-     }
-    ],
-    "ko": "예멘 후티 반군이 장악한 사나에서 사우디의 공습으로 7명이 사망하고 20명이 부상했다."
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling weapons to the Houthis.",
-    "sources": [
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
-     }
-    ],
-    "ko": "사우디아라비아가 예멘 해역에서 후티 반군에 무기를 밀수했다는 혐의로 선박 3척에 대해 \"조치를 취했다\"고 밝혔다."
-   },
-   {
-    "date": "2026-12-19",
-    "text": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-     }
-    ],
-    "ko": "후티 반군은 알 마다야(Al Madaya)를 포함해 사우디아라비아 자잔(Jazan) 지역의 발전소 3곳을 공격했습니다."
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-23",
+    "text": "At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://aje.news/uocksi?update=5271436"
+     }
+    ],
+    "ko": "가자지구 보건부에 따르면 지난 24시간 동안 이스라엘의 공습으로 최소 6명의 팔레스타인인이 사망했다고 한다."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Israeli attacks kill at least five people in Gaza",
+    "ko": "이스라엘, 가자지구 공격으로 최소 5명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+    "ko": "미국, 하마스에서 이스라엘 지원: 트럼프-아이젠콧 회의의 핵심 내용",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+    "ko": "잔해 속의 빛: 가자지구에서 크리스마스를 준비하는 난민 기독교인",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+    "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉시 계획 없어\"",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
@@ -620,61 +675,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-    "ko": "'미디어 스턴트': 프랑스 FM의 가자지구 '방문'이 이스라엘 연석 속에서 정밀 조사 중",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-    "ko": "아이젠코트가 미국에서 트럼프를 만날 예정인 가운데 가자지구에 대한 이스라엘의 치명적인 공격 급증",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-    "ko": "가자지구와 서안지구의 상황 악화로 46억 달러의 원조 필요: UN",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1169046"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Gadi Eisenkot to meet with Trump in Florida",
-    "ko": "가디 아이젠코트, 플로리다에서 트럼프와 만날 예정",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-    "ko": "이스라엘 아이젠코트, 처음으로 트럼프와 만나 네타냐후 이후 관계 재설정 모색",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
      }
     ]
    }
@@ -770,6 +770,39 @@
    }
   ],
   "westbank": [
+   {
+    "date": "2026-12-23",
+    "text": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+    "ko": "이스라엘이 '대예루살렘'을 추진함에 따라 정착민 습격과 철거가 증가하고 있습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+    "ko": "이스라엘군, 점령된 서안지구 공습 강화, 수십명 체포",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+    "ko": "세계 뉴스 요약: 우크라이나의 치명적인 공격, 아프가니스탄 공습으로 민간인 사망, 아이티 호소, 기록적인 서안 지구 정착민 공격",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169066"
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
@@ -868,39 +901,6 @@
       "u": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza"
      }
     ]
-   },
-   {
-    "date": "2026-12-20",
-    "text": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-    "ko": "이스라엘의 서안지구 공습으로 팔레스타인인 60명 이상 체포",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-20",
-    "text": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel",
-    "ko": "프랑스 외무장관, 이스라엘 방문에 대한 외교적 이견에 직면",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Israel imposes sweeping movement restrictions across West Bank",
-    "ko": "이스라엘, 서안지구 전역에 전면적인 이동 제한 조치",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
-     }
-    ]
    }
   ],
   "belgium": [
@@ -973,6 +973,17 @@
   ],
   "darfur": [
    {
+    "date": "2026-12-23",
+    "text": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+    "ko": "수단: '엄청난' 필요로 인해 확대되는 난민 사태로 인해 현재 380,000명의 이재민이 발생함",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169061"
+     }
+    ]
+   },
+   {
     "date": "2026-12-21",
     "text": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
     "ko": "세계 뉴스 요약: Zaporizhzhia에 대한 치명적인 공격, 다르푸르의 드론 공격, 중국의 MERS 사망에 대한 우려",
@@ -1037,20 +1048,20 @@
       "u": "https://www.aljazeera.com/features/2026/11/22/displaced-from-darfur-sudan-families-face-volatile-winter-as-aid-cuts-loom?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-11-08",
-    "text": "Former National Congress Party politician Ahmed Haroun, who is wanted by the International Criminal Court for genocide in Sudan's Darfur region during war, is detained by the Sudanese army.",
-    "sources": [
-     {
-      "t": "Arab News",
-      "u": "https://www.arabnews.com/middle-east/sudan-detains-chairman-of-former-ruling-party-ahmed-haroun-two-party-officials-say-3010516"
-     }
-    ],
-    "ko": "전쟁 중 수단 다르푸르 지역에서 집단 학살을 저지른 혐의로 국제형사재판소에서 수배 중인 전 국민회의당 정치인 아흐메드 하룬이 수단군에 의해 구금됐다."
    }
   ],
   "myanmar": [
+   {
+    "date": "2026-12-23",
+    "text": "Myanmar to pause offensives over Christmas as air strikes continue",
+    "ko": "미얀마, 크리스마스 공습 중단… 공습 계속",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-12",
     "text": "Myanmar nationals returned from Malaysia despite risks of persecution",
@@ -1171,20 +1182,20 @@
       "u": "https://news.un.org/feed/view/en/story/2026/12/1168915"
      }
     ]
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Bus carrying students and school staff crashes in Myanmar, killing 24",
-    "ko": "미얀마에서 학생과 교직원을 태운 버스가 추락해 24명이 사망했다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss"
-     }
-    ]
    }
   ],
   "haiti": [
+   {
+    "date": "2026-12-23",
+    "text": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+    "ko": "세계 뉴스 요약: 우크라이나의 치명적인 공격, 아프가니스탄 공습으로 민간인 사망, 아이티 호소, 기록적인 서안 지구 정착민 공격",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169066"
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Haiti: Gangs under pressure, residents still at their mercy",
@@ -1305,20 +1316,20 @@
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-04",
-    "text": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-    "ko": "아이티의 엘살바도르 군대가 갱단으로부터 주요 기반 시설을 탈취했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss"
-     }
-    ]
    }
   ],
   "nigeria": [
+   {
+    "date": "2026-12-22",
+    "text": "Fourteen insurgents are killed in an airstrike in Adamawa State, Nigeria conducted by state forces as part of the Hadin Kai counterterrorism operation.",
+    "sources": [
+     {
+      "t": "PunchNG",
+      "u": "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/"
+     }
+    ],
+    "ko": "하딘 카이 대테러 작전의 일환으로 나이지리아 아다마와 주에서 정부군이 실시한 공습으로 반군 14명이 사망했습니다."
+   },
    {
     "date": "2026-12-22",
     "text": "Nigeria partially shuts Niger border over refugee influx",
@@ -1437,17 +1448,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Dozens killed in attacks in Nigerian plateau, local group says",
-    "ko": "나이지리아 고원에서 공격으로 수십 명이 사망했다고 현지 단체가 밝혔습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -1679,6 +1679,83 @@
   "lebanon": [
    {
     "date": "2026-12-23",
+    "text": "Beirut port blast: Are victims’ families closer to justice?",
+    "ko": "베이루트 항구 폭발: 피해자 가족은 정의에 더 가까워졌는가?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "ko": "시위가 격화되자 헤즈볼라 지지자들, 베이루트 공항 접근 방해",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "People in Lebanon adapt to protests and road closures",
+    "ko": "레바논 사람들은 시위와 도로 폐쇄에 적응하고 있습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+    "ko": "헤즈볼라 지지자들, 도로 봉쇄 시위로 베이루트 교통 방해",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+    "ko": "헤즈볼라 지지자들, 베이루트에서 확대되는 반정부 시위에서 도로 봉쇄",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+    "ko": "베이루트 폭탄테러 살인 혐의로 기소된 50명 이상 중 레바논 전 총리도 포함",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+    "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉시 계획 없어\"",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
     "text": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
     "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉각적 계획 없다\"",
     "sources": [
@@ -1729,83 +1806,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Emmanuel Macron visits French troops in Lebanon",
-    "ko": "에마뉘엘 마크롱, 레바논 주둔 프랑스군 방문",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "ko": "베이루트 항구 폭발 판사, 전직 고위 관리들에 대한 새로운 체포 영장 발부",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Iraq condemns drone strike amid suspicion of assassination",
-    "ko": "이라크, 암살 혐의로 드론 공격 규탄",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
-    "ko": "마크롱, 유엔 평화유지군 방문 중 이스라엘, 레바논에서 철수 촉구",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-    "ko": "🔴 레바논 판사의 표적이 된 고위 관리 중 아운 전 대통령, 2020년 베이루트 항구 폭발 관련 기소",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-    "ko": "수천 명이 집회하고 한 명 사망: 레바논의 헤즈볼라 시위에 경각심을 불러일으킴",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-    "ko": "라이브: 긴장이 고조되는 가운데 마크롱, 레바논의 프랑스 평화유지군 방문",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
      }
     ]
    }
@@ -1950,6 +1950,17 @@
   ],
   "somalia": [
    {
+    "date": "2026-12-23",
+    "text": "US says all Somali refugees must leave by February 15 or face deportation",
+    "ko": "미국, 모든 소말리아 난민은 2월 15일까지 떠나지 않으면 추방될 것",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-20",
     "text": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
     "ko": "트럼프 행정부, 소말리아 난민 추방 움직임: 왜 경각심을 불러일으키나?",
@@ -2069,20 +2080,31 @@
      }
     ],
     "ko": "소말리아 남서부 바이도아에서 정부군과 압디아지즈 라프타가린 전 주 대통령의 충성파 사이에 충돌이 이틀 연속 계속되고 있으며 약 100명의 사망자가 보고되었습니다."
-   },
-   {
-    "date": "2026-12-06",
-    "text": "One person is killed and 28 others are wounded in fighting between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia.",
-    "sources": [
-     {
-      "t": "AP",
-      "u": "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776"
-     }
-    ],
-    "ko": "소말리아 남서부 주 바이도아에서 정부군과 압디아지즈 라프타가린 전 주 대통령의 충성세력 사이에 교전이 벌어져 1명이 사망하고 28명이 부상했습니다."
    }
   ],
   "syria": [
+   {
+    "date": "2026-12-23",
+    "text": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+    "ko": "네팔은 시리아에서 이스라엘에 의해 살해된 UN 평화유지군의 시신을 인수합니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+    "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉시 계획 없어\"",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
@@ -2190,28 +2212,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-17",
-    "text": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "ko": "안보리 라이브: 골란에서 가자까지, 중동은 여전히 ​​불안하다",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1169019"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-17",
-    "text": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-    "ko": "네팔, 이스라엘의 공격으로 시리아에서 유엔 평화유지군 사망 후 조사 요구",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss"
      }
     ]
    }
@@ -2430,6 +2430,17 @@
    }
   ],
   "southsudan": [
+   {
+    "date": "2026-12-22",
+    "text": "Around 20 people are killed in clashes in South Sudan's Warrap state.",
+    "sources": [
+     {
+      "t": "The New Arab",
+      "u": "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"
+     }
+    ],
+    "ko": "남수단 와라프 주에서 충돌로 약 20명이 사망했습니다."
+   },
    {
     "date": "2026-12-22",
     "text": "As famine looms, the people of the world's youngest nation are losing hope",
@@ -2688,6 +2699,17 @@
   ],
   "mexico": [
    {
+    "date": "2026-12-23",
+    "text": "Mexican fisherman says SpaceX is hurting his catch",
+    "ko": "멕시코 어부 \"SpaceX로 인해 어획물이 손상되고 있다\"",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-22",
     "text": "Mexico’s president condemns death of another Mexican in US ICE custody",
     "ko": "멕시코 대통령, 미국 ICE에 구금된 또 다른 멕시코인의 사망을 규탄",
@@ -2807,20 +2829,31 @@
      }
     ],
     "ko": "멕시코 시날로아주 마사틀란에서 당국을 상대로 총격전을 벌인 뒤 무장괴한 4명이 사망했다."
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-    "ko": "홍역 사망자는 사상 최저치를 기록했지만 미국, 멕시코, 볼리비아는 퇴치 상태를 잃었습니다.",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/11/1168894"
-     }
-    ]
    }
   ],
   "afpak": [
+   {
+    "date": "2026-12-23",
+    "text": "At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants. The Afghan Taliban government says that most of the victims were women and children.",
+    "sources": [
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+     }
+    ],
+    "ko": "유엔에 따르면 파키스탄의 아프가니스탄 공습으로 최소 8명의 민간인이 사망하고 19명이 부상했다고 파키스탄은 밝혔습니다. 아프가니스탄 탈레반 정부는 희생자 대부분이 여성과 어린이였다고 밝혔습니다."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+    "ko": "탈레반 \"파키스탄, 아프가니스탄 공격으로 어린이 사망\"",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
@@ -2930,28 +2963,6 @@
       "u": "https://www.theguardian.com/us-news/2026/nov/14/afghan-deportations-trump-administration"
      }
     ]
-   },
-   {
-    "date": "2026-11-13",
-    "text": "Crossing Afghanistan along the 'highway of death'",
-    "ko": "'죽음의 고속도로' 아프가니스탄 횡단",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/tv-shows/revisited/20261113-crossing-afghanistan-along-the-highway-of-death"
-     }
-    ]
-   },
-   {
-    "date": "2026-11-11",
-    "text": "Pakistani Taliban carries out an ambush against police personnel in Kohat District, Khyber Pakhtunkhwa, Pakistan, killing ten officers. Eighteen gunmen are also killed in the ensuing shootout.",
-    "sources": [
-     {
-      "t": "AP",
-      "u": "https://apnews.com/article/pakistan-militants-attack-kohat-afghanistan-police-ttp-260c8876601c767a4111b17fa9dd255c"
-     }
-    ],
-    "ko": "파키스탄 탈레반이 파키스탄 키베르 파크툰크와주 코하트 지역에서 경찰을 향해 매복 공격을 가해 경찰관 10명이 사망했다. 이어진 총격전에서 총격범 18명도 사망했다."
    }
   ],
   "mozambique": [
@@ -3051,6 +3062,28 @@
    }
   ],
   "balochistan": [
+   {
+    "date": "2026-12-23",
+    "text": "Violent unrest hampers Pakistan's mineral ambitions",
+    "ko": "폭력적인 소요로 인해 파키스탄의 광물 야망이 방해를 받음",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/violent-unrest-hampers-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Pakistan's mineral ambitions hampered by division, violence",
+    "ko": "분열과 폭력으로 인해 방해를 받는 파키스탄의 광물 야망",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes.",
@@ -3160,41 +3193,19 @@
       "u": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
      }
     ]
-   },
-   {
-    "date": "2026-12-05",
-    "text": "Nine killed in Baloch separatist attack on Pakistan mine",
-    "ko": "파키스탄 광산에 대한 발로흐족 분리주의자 공격으로 9명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-05",
-    "text": "At least five killed in Pakistan mine attack, dozens still held hostage",
-    "ko": "파키스탄 지뢰 공격으로 최소 5명 사망, 수십 명 여전히 인질로 잡혀",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
-     }
-    ]
    }
   ]
  },
  "tallies": {
   "ukraine": {
    "cum": "369,028–989,000+",
-   "cur": "56,251",
+   "cur": "57,817",
    "year": "2026",
    "page": "Russo-Ukrainian war"
   },
   "sudan": {
    "cum": "1,521,000+",
-   "cur": "14,518",
+   "cur": "14,790",
    "year": "2026",
    "page": "Sudanese Civil War"
   },
@@ -3206,115 +3217,115 @@
   },
   "yemen": {
    "cum": "385,000+",
-   "cur": "13,876",
+   "cur": "14,751",
    "year": "2026",
    "page": "Yemeni civil war (2014–present)"
   },
   "myanmar": {
    "cum": "214,000+",
-   "cur": "10,451",
+   "cur": "10,594",
    "year": "2026",
    "page": "Myanmar conflict"
   },
   "drc": {
    "cum": "219,700+",
-   "cur": "4,510",
+   "cur": "4,577",
    "year": "2026",
    "page": "Congolese Civil War (disambiguation)"
   },
   "afpak": {
    "cum": "380,000–2,805,000+",
-   "cur": "6,427",
+   "cur": "6,442",
    "year": "2026",
    "page": "Afghan conflict"
   },
   "ethiopia": {
    "cum": "500,000–616,300+",
-   "cur": "7,293",
+   "cur": "7,417",
    "year": "2026",
    "page": "Ethiopian civil war (disambiguation)"
   },
   "sahel": {
    "cum": "488,500+",
-   "cur": "23,528",
+   "cur": "23,959",
    "year": "2026",
    "page": "War in the Sahel"
   },
   "gaza": {
    "cum": "254,000–263,000+",
-   "cur": "12,169",
+   "cur": "12,205",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "lebanon": {
    "cum": "254,000–263,000+",
-   "cur": "12,169",
+   "cur": "12,205",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "haiti": {
    "cum": "26,300+",
-   "cur": "3,415",
+   "cur": "3,698",
    "year": "2026",
    "page": "Haitian crisis"
   },
   "somalia": {
    "cum": "376,200–1,000,000+",
-   "cur": "7,616",
+   "cur": "7,699",
    "year": "2026",
    "page": "Somali Civil War"
   },
   "nigeria": {
    "cum": "107,300+",
-   "cur": "3,650",
+   "cur": "3,670",
    "year": "2026",
    "page": "Communal conflicts in Nigeria"
   },
   "syria": {
    "cum": "664,800+",
-   "cur": "1,891",
+   "cur": "1,909",
    "year": "2026",
    "page": "Aftermath of the Syrian civil war"
   },
   "westbank": {
    "cum": "254,000–263,000+",
-   "cur": "12,169",
+   "cur": "12,205",
    "year": "2026",
    "page": "Arab–Israeli conflict"
   },
   "mexico": {
    "cum": "358,000–417,000",
-   "cur": "7,116",
+   "cur": "7,155",
    "year": "2026",
    "page": "Mexican drug war"
   },
   "colombia": {
    "cum": "460,300+",
-   "cur": "1,966",
+   "cur": "2,022",
    "year": "2026",
    "page": "Colombian conflict"
   },
   "mozambique": {
    "cum": "7,800+",
-   "cur": "638",
+   "cur": "673",
    "year": "2026",
    "page": "Insurgency in Cabo Delgado"
   },
   "southsudan": {
    "cum": "1,521,000+",
-   "cur": "14,518",
+   "cur": "14,790",
    "year": "2026",
    "page": "Sudanese Civil War"
   },
   "cameroon": {
    "cum": "11,000+",
-   "cur": "1,853",
+   "cur": "1,887",
    "year": "2026",
    "page": "Cameroonian Civil War (disambiguation)"
   },
   "balochistan": {
    "cum": "23,100+",
-   "cur": "2,365",
+   "cur": "2,543",
    "year": "2026",
    "page": "Terrorism in Pakistan"
   },
