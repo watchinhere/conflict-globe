@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T07:33:16.966Z",
+ "updated": "2026-12-24T15:06:35.977Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -15,26 +15,456 @@
   },
   "DW": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "France 24": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "UN News": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 6
   }
  },
  "items": [
   {
+   "id": "fc309d1e2d3f",
+   "t": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "ko": "러시아와 우크라이나가 크리스마스 휴전협정을 위반했다고 서로 비난했다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "at": "2026-12-24T14:40:34.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "8d012382775b",
+   "t": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+   "ko": "머스크, 우크라이나 Starlink 둔화 확인: 키예프가 SpaceX 계약을 위반했나요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+   "at": "2026-12-24T14:36:36.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "46d73c7ec340",
+   "t": "US and China agree to extend trade truce by six months",
+   "ko": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T14:25:11.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "China"
+   ]
+  },
+  {
+   "id": "66ac60b62caa",
+   "t": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "ko": "우크라이나와 유럽 동맹국, 48시간 휴전 1월까지 연장 촉구",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T13:27:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "United Kingdom",
+    "France"
+   ]
+  },
+  {
+   "id": "f6ef7a89ad7c",
+   "t": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+   "ko": "크렘린궁, 우크라이나 48시간 휴전 연장 요청 기각",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T13:22:27.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "7dde755e4b8e",
+   "t": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
+   "ko": "베들레헴은 점령된 서안지구에서 더 나은 미래를 바라며 크리스마스를 축하합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+   "at": "2026-12-24T13:07:40.000Z",
+   "ev": [
+    "iran",
+    "gaza",
+    "westbank"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "c585becafe0e",
+   "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "ko": "머스크의 SpaceX는 드론 전쟁으로 인해 우크라이나의 위성 속도를 제한했다고 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T12:52:12.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "6a30f94fa2b8",
+   "t": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "ko": "셰이크 하시나의 복귀 서약이 방글라데시를 분열시키는 이유",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T12:46:02.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "b1f7504df537",
+   "t": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+   "ko": "짐바브웨의 제재 반대 운동가가 남아프리카공화국에서 총에 맞아 사망했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T12:35:23.000Z",
+   "ev": [],
+   "cc": [
+    "South Africa",
+    "Zimbabwe"
+   ]
+  },
+  {
+   "id": "92acdd42c604",
+   "t": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "ko": "'우리는 그것이 더 오래 지속되기를 바랍니다' - 우크라이나인들은 휴전 기간 동안 평온함을 즐깁니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T12:22:55.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "03c6ab9e92d4",
+   "t": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
+   "ko": "나이지리아 고원주에서 발생한 폭력 사태: '난민들은 충격에 빠졌습니다'",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
+   "at": "2026-12-24T12:21:48.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "581adb547ee6",
+   "t": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+   "ko": "부르키나파소, 말리, 니제르, AES 동맹을 '불안정화'하려는 음모에 대해 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+   "at": "2026-12-24T12:00:14.000Z",
+   "ev": [
+    "sahel",
+    "burkina",
+    "niger"
+   ],
+   "cc": [
+    "Burkina Faso",
+    "Mali",
+    "Niger"
+   ]
+  },
+  {
+   "id": "e970f73067ac",
+   "t": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "ko": "전쟁으로 피폐해진 수단, 12개 주에서 소아마비 백신 캠페인 시작",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "at": "2026-12-24T12:00:00.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "943e1c41dd7a",
+   "t": "Turkiye begins transfer of Russian S-400 missile systems",
+   "ko": "Turkiye, 러시아 S-400 미사일 시스템 이전 시작",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+   "at": "2026-12-24T11:43:44.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Turkey",
+    "Russia",
+    "United States"
+   ]
+  },
+  {
+   "id": "13209b9bc59a",
+   "t": "Bangladesh: Hasina plans return despite death sentence",
+   "ko": "방글라데시: 하시나, 사형 선고에도 불구하고 귀국 계획",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+   "at": "2026-12-24T11:37:09.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "32fc7d70982e",
+   "t": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "ko": "휴가 여행은 큰 혼란에 직면해 있습니다. 그리고 우크라이나와 러시아도 임시 휴전을 시작합니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "at": "2026-12-24T11:30:18.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "db990cb9e309",
+   "t": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "ko": "파키스탄 북서부의 장례식에서 자살폭탄테러가 발생해 27명이 사망하고 20여 명이 부상당했다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "at": "2026-12-24T11:13:06.000Z",
+   "ev": [],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "6724c085e752",
+   "t": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "ko": "SpaceX는 무단 드론 사용으로 인해 우크라이나의 Starlink 속도를 늦췄다고 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+   "at": "2026-12-24T11:08:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "7503fdb05904",
+   "t": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+   "ko": "우크라이나: 러시아의 치명적인 공격 이후 크리스마스 휴전 시작",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+   "at": "2026-12-24T11:03:44.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ]
+  },
+  {
+   "id": "cfa6f378082f",
+   "t": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+   "ko": "이스라엘, 가자지구 어린이병원 발전기 고장으로 2명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+   "at": "2026-12-24T10:46:42.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "43c9f8add8c8",
+   "t": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "ko": "러시아-우크라이나 휴전이 시작됩니다. 역사에 따르면 이러한 거래는 거의 이루어지지 않습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+   "at": "2026-12-24T10:34:32.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "5467c00f2d44",
+   "t": "At least 27 killed in suicide bombing in northwest Pakistan",
+   "ko": "파키스탄 북서부서 자살폭탄테러로 최소 27명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+   "at": "2026-12-24T10:07:41.000Z",
+   "ev": [
+    "afpak"
+   ],
+   "cc": [
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "775f3d4d2346",
+   "t": "Ukraine: Foster families offer children a new home amid war",
+   "ko": "우크라이나: 위탁 가정은 전쟁 중에 아이들에게 새로운 집을 제공합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
+   "at": "2026-12-24T10:01:22.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "b3e8a0ebd0e4",
+   "t": "Bethlehem: Christians fear for their future amid regional tensions",
+   "ko": "베들레헴: 기독교인들은 지역적 긴장 속에 미래에 대한 두려움을 느끼고 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
+   "at": "2026-12-24T09:55:54.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "c11b7f3348bb",
+   "t": "Christmas truce takes effect in war-weary Ukraine",
+   "ko": "전쟁에 지친 우크라이나, 크리스마스 휴전 발효",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+   "at": "2026-12-24T09:53:20.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "440873416a16",
+   "t": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+   "ko": "노벨 평화상 수상자, 전쟁 중인 우크라이나의 크리스마스에 대해 논하다",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+   "at": "2026-12-24T09:46:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "f8c0958d2b76",
+   "t": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+   "ko": "유엔, 아이티 34만명에 '긴급 지원' 필요 경고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
+   "at": "2026-12-24T09:34:10.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "e5bef8caa3c8",
+   "t": "Suicide attack kills several at funeral in Pakistan",
+   "ko": "파키스탄 장례식장에서 자살공격으로 여러 명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "at": "2026-12-24T08:46:50.000Z",
+   "ev": [],
+   "cc": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "a2f306590831",
+   "t": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+   "ko": "우크라이나 최초의 국산 탄도 미사일인 FP-7은 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "at": "2026-12-24T08:25:13.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "dc2a27544de2",
+   "t": "South Korean students protest against chief justice’s impeachment",
+   "ko": "한국 학생들이 대법원장 탄핵 반대 시위를 벌이고 있다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+   "at": "2026-12-24T08:07:24.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
    "id": "9173797059f2",
    "t": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "ko": null,
+   "ko": "대규모 폭격 이후 우크라이나와 러시아 간의 이틀 간의 크리스마스 휴전이 발효되었습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-24T07:09:37.000Z",
@@ -48,8 +478,8 @@
   },
   {
    "id": "37933290294a",
-   "t": "Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce",
-   "ko": null,
+   "t": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
+   "ko": "라이브: EU, 유럽 지도자들, 1월 8일까지 계속 휴전을 요구하는 우크라이나의 요구 지지",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
    "at": "2026-12-24T06:56:59.000Z",
@@ -57,14 +487,13 @@
     "ukraine"
    ],
    "cc": [
-    "Ukraine",
-    "Russia"
+    "Ukraine"
    ]
   },
   {
    "id": "c2d1bac3842d",
    "t": "Chilean police clash with protestors over copper mine spill",
-   "ko": null,
+   "ko": "칠레 경찰, 구리 광산 유출 시위대와 충돌",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
    "at": "2026-12-24T06:55:16.000Z",
@@ -76,7 +505,7 @@
   {
    "id": "e1c3c650b21e",
    "t": "Why I find little comfort in the Christmas truce in Ukraine",
-   "ko": null,
+   "ko": "우크라이나의 크리스마스 휴전이 별로 위안이 되지 않는 이유",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
    "at": "2026-12-24T06:46:27.000Z",
@@ -89,8 +518,8 @@
   },
   {
    "id": "b01d64456f7e",
-   "t": "U.S. and China agree to extend their trade truce for 6 months until July",
-   "ko": null,
+   "t": "U.S. and China agree to extend their trade truce for 6 months",
+   "ko": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했다.",
    "src": "NPR",
    "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
    "at": "2026-12-24T06:33:05.000Z",
@@ -103,7 +532,7 @@
   {
    "id": "a3fd1884a1cd",
    "t": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "ko": null,
+   "ko": "러시아, 우크라이나, 하루 동안 치명적인 공습 이후 크리스마스 휴전 시작",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
    "at": "2026-12-24T05:45:04.000Z",
@@ -116,22 +545,9 @@
    ]
   },
   {
-   "id": "46d73c7ec340",
-   "t": "US and China agree to extend trade truce by six months",
-   "ko": null,
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T04:50:47.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "China"
-   ]
-  },
-  {
    "id": "25128d90dc5e",
    "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "ko": null,
+   "ko": "사우디군, 후티 반군이 에너지 시설 공격 주장하자 미사일과 드론 격추",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
    "at": "2026-12-24T04:36:40.000Z",
@@ -145,7 +561,7 @@
   {
    "id": "f313105260d6",
    "t": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-   "ko": null,
+   "ko": "국경 간 전투가 격화되는 가운데 아프가니스탄에서 파키스탄 공습으로 여러 명이 사망했습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
    "at": "2026-12-24T04:19:44.000Z",
@@ -160,7 +576,7 @@
   {
    "id": "71de4d8021d9",
    "t": "Singapore bus driver shot dead by police after dramatic expressway chase",
-   "ko": null,
+   "ko": "극적인 고속도로 추격전을 벌인 싱가포르 버스 운전사가 경찰의 총에 맞아 사망했습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-24T04:06:39.000Z",
@@ -172,7 +588,7 @@
   {
    "id": "53919108320c",
    "t": "Finland shoots down flying object, probes suspected airspace violation",
-   "ko": null,
+   "ko": "핀란드, 비행 물체 격추, 영공 침해 의심 조사",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
    "at": "2026-12-24T03:46:57.000Z",
@@ -184,7 +600,7 @@
   {
    "id": "f203b8491676",
    "t": "Dozens killed by El Niño-fueled heavy rain in Peru",
-   "ko": null,
+   "ko": "페루 엘니뇨로 인한 폭우로 수십명 사망",
    "src": "France 24",
    "u": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
    "at": "2026-12-24T03:31:05.000Z",
@@ -194,23 +610,9 @@
    ]
   },
   {
-   "id": "811785d70b2e",
-   "t": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-   "ko": null,
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-   "at": "2026-12-24T02:10:17.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
    "id": "d15e94afcbd2",
    "t": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "ko": null,
+   "ko": "미국 판사, 소말리아 난민 추방을 위한 트럼프 행정부의 시도 중단",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
    "at": "2026-12-24T01:12:41.000Z",
@@ -238,7 +640,7 @@
   {
    "id": "b851bbaa2a37",
    "t": "US and China extend trade truce by 6 months",
-   "ko": null,
+   "ko": "미국과 중국이 무역 휴전을 6개월 연장했다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
    "at": "2026-12-24T00:30:20.000Z",
@@ -251,7 +653,7 @@
   {
    "id": "8432b03c8189",
    "t": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
-   "ko": null,
+   "ko": "이란 전쟁 라이브: 사우디아라비아, 전투 격노로 후티 미사일과 드론 격추",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
    "at": "2026-12-24T00:00:00.000Z",
@@ -265,23 +667,9 @@
    ]
   },
   {
-   "id": "c585becafe0e",
-   "t": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "ko": "머스크의 SpaceX는 드론 사용으로 인해 우크라이나의 Starlink를 제한했다고 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T23:54:02.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
    "id": "fd2d4fd5232e",
-   "t": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-   "ko": "러시아의 치명적인 공습 이후 우크라이나에서 불안정한 크리스마스 휴전이 시작되었습니다",
+   "t": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
+   "ko": "러시아의 치명적인 공습이 있은 후 우크라이나에서 불안정한 크리스마스 휴전이 시작되었습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
    "at": "2026-12-23T23:38:15.000Z",
@@ -320,18 +708,6 @@
    "cc": [
     "Russia",
     "Ukraine"
-   ]
-  },
-  {
-   "id": "6a30f94fa2b8",
-   "t": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "ko": "셰이크 하시나의 복귀 서약이 방글라데시를 분열시키는 이유",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T23:00:48.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
    ]
   },
   {
@@ -1668,404 +2044,6 @@
    "cc": [
     "Russia",
     "Ukraine"
-   ]
-  },
-  {
-   "id": "27d47c3bffa9",
-   "t": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-   "ko": "미국, 사우디아라비아에 120억 달러 규모의 탄도경보시스템 판매 승인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-   "at": "2026-12-22T15:06:08.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "United States",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "8fb7f1b5d0ab",
-   "t": "Grieving families receive bodies of miners killed in India blast",
-   "ko": "인도 폭발로 사망한 광부 시신을 슬픔에 잠긴 가족들",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
-   "at": "2026-12-22T14:58:17.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "1163a364e21e",
-   "t": "Chilean police use water cannons against river pollution protesters",
-   "ko": "칠레 경찰, 하천 오염 시위대에 물대포 발사",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-   "at": "2026-12-22T14:46:32.000Z",
-   "ev": [],
-   "cc": [
-    "Chile"
-   ]
-  },
-  {
-   "id": "4b3c4539978c",
-   "t": "As famine looms, the people of the world's youngest nation are losing hope",
-   "ko": "기근이 닥치면서 세계 최연소 국가의 사람들은 희망을 잃고 있습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "at": "2026-12-22T14:43:21.000Z",
-   "ev": [
-    "southsudan"
-   ],
-   "cc": [
-    "South Sudan"
-   ]
-  },
-  {
-   "id": "7dbdffd371cd",
-   "t": "Iran-US conflict: Will tensions escalate again in 2027?",
-   "ko": "이란-미국 갈등: 2027년에도 긴장이 다시 고조될 것인가?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-22T14:39:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "f470d0da8646",
-   "t": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-   "ko": "아이젠코트는 이스라엘의 친구가 아닌 적에 대한 합의를 물려받았습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-   "at": "2026-12-22T14:37:56.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "ff1048009acc",
-   "t": "Israeli drone strike kills three in central Gaza",
-   "ko": "이스라엘 드론 공격으로 가자지구 중심부 3명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-   "at": "2026-12-22T13:36:01.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "7b6fdb0306be",
-   "t": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-   "ko": "'미디어 스턴트': 프랑스 FM의 가자지구 '방문'이 이스라엘 연석 속에서 정밀 조사 중",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-   "at": "2026-12-22T13:31:45.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "France",
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "d25097bba9e9",
-   "t": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-   "ko": "김 위원장, 2027년 핵무력 추가 확충 촉구",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-   "at": "2026-12-22T13:13:23.000Z",
-   "ev": [],
-   "cc": [
-    "South Korea",
-    "Japan"
-   ]
-  },
-  {
-   "id": "c2f5d7cac87b",
-   "t": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-   "ko": "아이젠코트가 미국에서 트럼프를 만날 예정인 가운데 가자지구에 대한 이스라엘의 치명적인 공격 급증",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-   "at": "2026-12-22T13:00:55.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine",
-    "United States"
-   ]
-  },
-  {
-   "id": "383858a8ea58",
-   "t": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-   "ko": "세르비아 폭발, 러시아가 개입 부인하면서 사망자 20명으로 늘어",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-   "at": "2026-12-22T12:58:29.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia",
-    "Russia"
-   ]
-  },
-  {
-   "id": "27cd38fd1743",
-   "t": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "ko": "러시아가 계속해서 개입을 부인함에 따라 세르비아 폭발 사망자 수는 20명으로 증가했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T12:57:35.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia",
-    "Russia"
-   ]
-  },
-  {
-   "id": "ac09f95f0680",
-   "t": "Iran blames US for deadly drone strike in Iraq",
-   "ko": "이란, 이라크 드론 공격에 미국 비난",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T12:47:13.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Iraq"
-   ]
-  },
-  {
-   "id": "87fbc56b2efd",
-   "t": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-   "ko": "예멘 전장의 적들, 전화로 사랑하는 형제들",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-   "at": "2026-12-22T12:13:59.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "43655d2e7af7",
-   "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-   "ko": "이스라엘군, 발라타 수용소 포위, 서안지구 공습으로 수십명 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
-   "at": "2026-12-22T12:12:37.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "0f638a08fb00",
-   "t": "Bodies of Iranians killed in drone strike arrive in Iran",
-   "ko": "드론 공격으로 사망한 이란인 시신 이란 도착",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
-   "at": "2026-12-22T12:12:33.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Iraq"
-   ]
-  },
-  {
-   "id": "aa1da4cbcadd",
-   "t": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-   "ko": "가자지구와 서안지구의 상황 악화로 46억 달러의 원조 필요: UN",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-   "at": "2026-12-22T12:00:00.000Z",
-   "ev": [
-    "gaza",
-    "westbank"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "566f2c62cbd6",
-   "t": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-   "ko": "전면전의 다섯 번째 크리스마스가 다가오면서 우크라이나의 어린 시절은 지하로 가라앉습니다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-   "at": "2026-12-22T12:00:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "20cd143c6193",
-   "t": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
-   "ko": "인도, 반정부 시위에 '해외 시민'·외국인 입국 금지",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
-   "at": "2026-12-22T11:52:13.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "6d43bbd0907e",
-   "t": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-   "ko": "이란은 이라크 공격으로 이란인 3명과 이라크인 1명이 사망했다고 미국을 비난했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-   "at": "2026-12-22T10:54:11.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Iraq"
-   ]
-  },
-  {
-   "id": "7ac0765c0607",
-   "t": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-   "ko": "일본의 4,100억 달러 규모의 국방 정비는 중국에 맞서기 위한 것입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-   "at": "2026-12-22T10:24:45.000Z",
-   "ev": [],
-   "cc": [
-    "Japan",
-    "China"
-   ]
-  },
-  {
-   "id": "78f09e7ae7de",
-   "t": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-   "ko": "이란, 파업 주장에 대해 UAE를 유엔 안전보장이사회에 회부",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-   "at": "2026-12-22T10:18:30.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "9dcbd4168138",
-   "t": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-   "ko": "아르헨티나 법원, 2020년 마라도나 사망에 대한 재판에서 판결 발표",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-   "at": "2026-12-22T09:56:59.000Z",
-   "ev": [],
-   "cc": [
-    "Argentina"
-   ]
-  },
-  {
-   "id": "4571b06ec876",
-   "t": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-   "ko": "캐나다 회사, 치명적인 공격 후 파키스탄 광산에 불가항력 선언",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-   "at": "2026-12-22T09:51:07.000Z",
-   "ev": [
-    "afpak"
-   ],
-   "cc": [
-    "Pakistan",
-    "India",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "624cf7ba384a",
-   "t": "Gadi Eisenkot to meet with Trump in Florida",
-   "ko": "가디 아이젠코트, 플로리다에서 트럼프와 만날 예정",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-   "at": "2026-12-22T09:27:48.000Z",
-   "ev": [
-    "iran",
-    "gaza",
-    "westbank"
-   ],
-   "cc": [
-    "United States",
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "74e1f056d083",
-   "t": "Prominent arrests over 2020 Beirut blast",
-   "ko": "2020년 베이루트 폭발 사건으로 주요 체포",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
-   "at": "2026-12-22T09:26:53.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "adb2d0dd5b70",
-   "t": "Emmanuel Macron visits French troops in Lebanon",
-   "ko": "에마뉘엘 마크롱, 레바논 주둔 프랑스군 방문",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
-   "at": "2026-12-22T09:25:38.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "France",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "0c399b49a98a",
-   "t": "India bans foreigners from joining anti-government protests",
-   "ko": "인도, 외국인 반정부 시위 참여 금지",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T07:46:08.000Z",
-   "ev": [],
-   "cc": [
-    "India"
    ]
   }
  ]
