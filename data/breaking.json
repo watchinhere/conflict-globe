@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T15:33:22.435Z",
+ "updated": "2026-12-25T20:51:25.412Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 13
+   "n": 11
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 10
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -19,11 +19,11 @@
   },
   "France 24": {
    "ok": true,
-   "n": 14
+   "n": 13
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,112 @@
   }
  },
  "items": [
+  {
+   "id": "5f0261c5d874",
+   "t": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+   "ko": "프랑스 슈퍼스타 웸바야마(Wembanyama)가 41득점으로 NBA 결승전 재대결에서 스퍼스가 닉스를 제압했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+   "at": "2026-12-25T20:29:56.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "15ff652b47f2",
+   "t": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "ko": "우크라이나인들은 크리스마스 휴전이 끝나자 공격이 다시 시작될 것을 우려하고 있다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "at": "2026-12-25T20:18:38.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "f24a7744e4a7",
+   "t": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "ko": "트럼프가 다시 이란을 위협하는 가운데 2027년 전쟁 전망은 어떻게 될까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "at": "2026-12-25T20:12:52.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "387062d5072c",
+   "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "ko": "남아프리카공화국 인플루언서 스발레 음피사네(33)가 요하네스버그에서 숨진 채 발견됐다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T19:26:38.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "0b071b09790c",
+   "t": "Israeli strikes leave widespread destruction across Gaza",
+   "ko": "이스라엘 공습으로 가자지구 전역에 광범위한 파괴 초래",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "at": "2026-12-25T19:15:44.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "666f666d4667",
+   "t": "Stampede at Nigeria Christmas charity event kills 19",
+   "ko": "나이지리아 크리스마스 자선 행사에서 스탬피드 사건으로 19명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "at": "2026-12-25T17:57:12.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "9b23b41a22f0",
+   "t": "Air attack kills two at Yemen fuel port",
+   "ko": "예멘 연료항에서 공습으로 2명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "at": "2026-12-25T17:51:58.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "f86f3b883f88",
+   "t": "Ex-PM Hasina plans to enter Bangladesh",
+   "ko": "하시나 전 총리, 방글라데시 입국 예정",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+   "at": "2026-12-25T16:42:59.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India"
+   ]
+  },
   {
    "id": "ed31524a70ae",
    "t": "Finland says it likely shot down an armed Russian cruise missile",
@@ -216,6 +322,20 @@
    ],
    "cc": [
     "Yemen"
+   ]
+  },
+  {
+   "id": "2c222c84706f",
+   "t": "Christmas in Gaza: Wishes of peace and justice for all",
+   "ko": "가자지구의 크리스마스: 모두를 위한 평화와 정의를 기원합니다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+   "at": "2026-12-25T12:00:00.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
    ]
   },
   {
@@ -851,8 +971,8 @@
   },
   {
    "id": "fc309d1e2d3f",
-   "t": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "ko": "러시아와 우크라이나가 크리스마스 휴전협정을 위반했다고 서로 비난했다.",
+   "t": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+   "ko": "모스크바-키예프, 크리스마스 휴전 위반 혐의로 러시아 공격으로 2명 사망",
    "src": "NPR",
    "u": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
    "at": "2026-12-24T14:40:34.000Z",
@@ -860,8 +980,7 @@
     "ukraine"
    ],
    "cc": [
-    "Russia",
-    "Ukraine"
+    "Russia"
    ]
   },
   {
@@ -1575,262 +1694,6 @@
    "ev": [],
    "cc": [
     "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "af21fb0ade82",
-   "t": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-   "ko": "러시아, 우크라이나 크리스마스 휴전 앞두고 타협 거부",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-   "at": "2026-12-23T20:45:07.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "212924ad6ff6",
-   "t": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-   "ko": "러시아, 크리스마스 휴전 전 우크라이나 공습으로 최소 20명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-   "at": "2026-12-23T20:42:49.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "Canada"
-   ]
-  },
-  {
-   "id": "13e1fd402bc6",
-   "t": "Is Iran’s influence in the Middle East waning?",
-   "ko": "중동에서 이란의 영향력이 줄어들고 있는가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-   "at": "2026-12-23T20:29:35.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Iraq"
-   ]
-  },
-  {
-   "id": "3c0fd56f8d6d",
-   "t": "‘Toyflation’ hits Christmas gift prices in US",
-   "ko": "'토이플레이션'으로 미국 크리스마스 선물 가격 폭등",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-   "at": "2026-12-23T20:01:07.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "846c8d8bec98",
-   "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-   "ko": "이라크 바스라 인근 유조선 3척을 드론 공격해 석유 수출 중단",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "at": "2026-12-23T19:50:40.000Z",
-   "ev": [],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "34169620f78c",
-   "t": "US confirms death of Mahmood Habibi after more than four years missing",
-   "ko": "미국, 실종 4년 만에 마흐무드 하비비 사망 확인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-   "at": "2026-12-23T19:40:49.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "fd54150e4613",
-   "t": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-   "ko": "Q&A: 워싱턴 주재 쿠바 외교관, 미국의 위협에 대해 논의",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-   "at": "2026-12-23T19:34:01.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "a00064fdf49d",
-   "t": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-   "ko": "'아랍 사냥': 친네타냐후 시위 가운데 표적이 된 팔레스타인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-   "at": "2026-12-23T19:10:14.000Z",
-   "ev": [],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "af5ddbcad48b",
-   "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "ko": "크리스마스 휴전이 다가옴에 따라 러시아의 공습으로 우크라이나에서 최소 14명이 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T18:43:15.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "ee0a3a895ba7",
-   "t": "IBU ban on Russian athletes remains in place after CAS ruling",
-   "ko": "CAS 판결 이후에도 러시아 선수에 대한 IBU 금지 조치는 그대로 유지됩니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-   "at": "2026-12-23T18:39:31.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "1d843f69fed2",
-   "t": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
-   "ko": "'그는 마체테를 그렸다': 혁명 후 2년여 동안 방글라데시 긴장 고조",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
-   "at": "2026-12-23T17:55:11.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "13ac37f5a915",
-   "t": "Is NATO still fit for purpose? Military chief on a changing threat",
-   "ko": "NATO는 여전히 목적에 적합합니까? 변화하는 위협에 맞서는 군 수장",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-   "at": "2026-12-23T17:00:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "a025a662466d",
-   "t": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "ko": "시위가 격화되자 헤즈볼라 지지자들, 베이루트 공항 접근 방해",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T16:56:28.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "ac10cc2686df",
-   "t": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "ko": "핀란드 \"러시아 동부 국경 넘어 무인 물체 격추됐다\"",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T16:54:36.000Z",
-   "ev": [],
-   "cc": [
-    "Finland",
-    "Russia"
-   ]
-  },
-  {
-   "id": "9e0f807bdf7c",
-   "t": "People in Lebanon adapt to protests and road closures",
-   "ko": "레바논 사람들은 시위와 도로 폐쇄에 적응하고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-   "at": "2026-12-23T16:38:11.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "7d7aef8b871a",
-   "t": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-   "ko": "이스라엘이 '대예루살렘'을 추진함에 따라 정착민 습격과 철거가 증가하고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-   "at": "2026-12-23T16:34:23.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "37296451a26e",
-   "t": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-   "ko": "프랑스 2027년 대선은 메이데이 이후 투표를 피하기 위해 앞당겨진다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-   "at": "2026-12-23T16:23:33.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "9acd6ed2620f",
-   "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "ko": "할리우드는 96세의 나이로 세상을 떠난 클린트 이스트우드를 '특별한' 기억한다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T16:02:19.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "d16b82a08f4b",
-   "t": "Iran’s strategy for a wider war and building economic resilience",
-   "ko": "더 넓은 전쟁과 경제적 회복력 구축을 위한 이란의 전략",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "at": "2026-12-23T15:43:05.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
     "United States"
    ]
   }
