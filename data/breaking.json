@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T01:09:12.596Z",
+ "updated": "2026-12-25T07:44:59.641Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -31,6 +31,156 @@
   }
  },
  "items": [
+  {
+   "id": "b22756cb77fc",
+   "t": "Iraq’s prime minister says army to be deployed across country",
+   "ko": "이라크 총리 \"군은 전국에 배치될 것\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+   "at": "2026-12-25T06:40:04.000Z",
+   "ev": [],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "79017db440bd",
+   "t": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+   "ko": "우크라이나 전쟁 생중계: 휴일 휴전에도 불구하고 24시간 만에 Zaporizhzhia에 대한 러시아의 공격으로 4명이 부상당했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+   "at": "2026-12-25T06:18:22.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "e83c15990146",
+   "t": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "ko": "교황, 우크라이나와 러시아의 휴전으로 '성탄절의 평화' 기도",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T05:56:40.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "0c9da7e26da4",
+   "t": "A Ukrainian soldier prays for peace on Christmas",
+   "ko": "크리스마스에 평화를 위해 기도하는 우크라이나 군인",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+   "at": "2026-12-25T05:47:58.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9f564cc6e624",
+   "t": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "ko": "하르툼의 기독교인들은 수년간의 수단 전쟁 이후 희망을 위해 교회를 찾습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+   "at": "2026-12-25T05:28:55.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "0cb452a4c367",
+   "t": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "ko": "트럼프, 러시아-우크라이나 크리스마스 휴전 환영",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "at": "2026-12-25T03:58:01.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "United States",
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "b3ed60b95411",
+   "t": "Pope Leo prays for peace as world celebrates Christmas",
+   "ko": "교황 레오, 전 세계가 성탄절을 기념하면서 평화를 위해 기도하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+   "at": "2026-12-25T03:25:43.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "a48d7a407b88",
+   "t": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+   "ko": "아랍 국회의원 자택에서 항의 위협, 군중들이 도시 입구 봉쇄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+   "at": "2026-12-25T02:37:00.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "e89b50929779",
+   "t": "Can Libya overcome its divisions and build a unified army?",
+   "ko": "리비아는 분열을 극복하고 통일군을 건설할 수 있을까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+   "at": "2026-12-25T02:30:16.000Z",
+   "ev": [],
+   "cc": [
+    "Libya"
+   ]
+  },
+  {
+   "id": "5be98e705ed1",
+   "t": "Gaza’s Christians mark fourth Christmas amid genocide",
+   "ko": "가자지구의 기독교인들은 대량 학살 속에서 네 번째 크리스마스를 기념합니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+   "at": "2026-12-25T01:19:07.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "2bbc65165110",
+   "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "ko": "축출된 방글라데시 지도자가 곧 돌아올 것이라고 말하자 사람들은 폭력을 두려워합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T00:22:28.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
   {
    "id": "f089590f2783",
    "t": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
@@ -1832,165 +1982,6 @@
    "cc": [
     "Lebanon"
    ]
-  },
-  {
-   "id": "0e5c82cca33d",
-   "t": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "ko": "미군, 카리브해에서 마약선 공격으로 2명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-   "at": "2026-12-23T06:49:52.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "be64ebbf4466",
-   "t": "Mexican fisherman says SpaceX is hurting his catch",
-   "ko": "멕시코 어부 \"SpaceX로 인해 어획물이 손상되고 있다\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-   "at": "2026-12-23T06:43:04.000Z",
-   "ev": [
-    "mexico"
-   ],
-   "cc": [
-    "Mexico",
-    "United States"
-   ]
-  },
-  {
-   "id": "41a266b5923b",
-   "t": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-   "ko": "'음악은 치유한다; 폭발로 사망': 우크라이나 군인, 키예프 레이브에서 바텐더로 최전선 교체",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
-   "at": "2026-12-23T06:21:32.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "1888f7095f9b",
-   "t": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
-   "ko": "아르헨티나: 디에고 마라도나 사형 재판에서 중형 선고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
-   "at": "2026-12-23T06:18:28.000Z",
-   "ev": [],
-   "cc": [
-    "Argentina"
-   ]
-  },
-  {
-   "id": "e68818173bc1",
-   "t": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "ko": "트럼프 \"자신과 이스라엘 아이젠코트, 이란에 대한 새로운 군사행동 즉각적인 계획 없다\"",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "at": "2026-12-23T06:11:14.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "410ad6b1677c",
-   "t": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-   "ko": "독일, 드론 부품 회사를 상대로 방화 음모 혐의로 라트비아인 2명 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-   "at": "2026-12-23T05:14:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Germany",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "9afa1bd91fef",
-   "t": "US says all Somali refugees must leave by February 15 or face deportation",
-   "ko": "미국, 모든 소말리아 난민은 2월 15일까지 떠나지 않으면 추방될 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-   "at": "2026-12-23T04:54:18.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "United States",
-    "Somalia"
-   ]
-  },
-  {
-   "id": "f1ea774dc797",
-   "t": "Clint Eastwood dead at 96",
-   "ko": "클린트 이스트우드가 96세의 나이로 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-   "at": "2026-12-23T04:34:14.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "530dd95df4fc",
-   "t": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-   "ko": "하바나에 대한 압력이 가중됨에 따라 미군은 쿠바 근처에서 군사 훈련을 실시합니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-   "at": "2026-12-23T02:22:24.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "cd32eda75427",
-   "t": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-   "ko": "트럼프, 이스라엘 아이젠코트 만나 이란 문제에 \"즉시 계획 없다\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-   "at": "2026-12-23T01:49:45.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Israel",
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "bc1a8e3b7598",
-   "t": "Anti-Eisenkot government protests in Israel",
-   "ko": "이스라엘의 아이젠코트 정부 반대 시위",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-   "at": "2026-12-23T01:48:47.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "bb55c0946b52",
-   "t": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "ko": "하시나가 복귀 신호를 보내면서 인도-방글라데시 긴장이 고조되고 있습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T01:18:57.000Z",
-   "ev": [],
-   "cc": []
   }
  ]
 }
