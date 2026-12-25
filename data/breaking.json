@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T07:44:59.641Z",
+ "updated": "2026-12-25T15:33:22.435Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 10
   },
   "The Guardian": {
    "ok": false,
@@ -19,18 +19,358 @@
   },
   "France 24": {
    "ok": true,
-   "n": 16
+   "n": 14
   },
   "UN News": {
    "ok": true,
-   "n": 7
+   "n": 4
   },
   "NPR": {
    "ok": true,
-   "n": 6
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "ed31524a70ae",
+   "t": "Finland says it likely shot down an armed Russian cruise missile",
+   "ko": "핀란드는 러시아 무장 순항미사일을 격추했을 가능성이 있다고 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "at": "2026-12-25T15:10:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Finland",
+    "Russia"
+   ]
+  },
+  {
+   "id": "151b67d0e904",
+   "t": "Why are tensions high between the US and Cuba right now?",
+   "ko": "지금 미국과 쿠바 사이에 긴장이 고조되고 있는 이유는 무엇입니까?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T14:55:53.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "22014902e884",
+   "t": "Myanmar: Tense Christmas in Karen region",
+   "ko": "미얀마: 카렌 지역의 긴장감 넘치는 크리스마스",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
+   "at": "2026-12-25T14:50:44.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "c768ae3bddbf",
+   "t": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+   "ko": "핀란드, 영공 침범 '심각하고 예외적' 러시아 대사 소환",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+   "at": "2026-12-25T14:42:36.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Finland",
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "90aff02431b9",
+   "t": "China warns of global economic chaos over US chip law",
+   "ko": "중국, 미국 칩법으로 인한 세계 경제 혼란 경고",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T14:01:20.000Z",
+   "ev": [],
+   "cc": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "8f07337c07a7",
+   "t": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+   "ko": "방글라데시, 셰이크 하시나 전 총리 복귀 가능성에 대비",
+   "src": "DW",
+   "u": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-25T13:34:00.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "eb95bf02432b",
+   "t": "Russia says ceasefire holding as both sides report thousands of violations",
+   "ko": "러시아는 양측이 수천 건의 위반 사항을 보고함에 따라 휴전을 선언했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+   "at": "2026-12-25T13:23:27.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "b337bc2bc0ae",
+   "t": "Iran: Victims without justice one year after protests",
+   "ko": "이란: 시위 1년 만에 피해자들 정의는 없어져",
+   "src": "DW",
+   "u": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-25T13:20:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "e83c15990146",
+   "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "ko": "러시아와 우크라이나는 크리스마스 휴전을 유지했지만 크렘린은 휴전 연장 요구에 거부했다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T13:03:48.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "eab06b4fdaba",
+   "t": "‘Somali refugees can seek other relief options against deportation,’ says U",
+   "ko": "U는 “소말리아 난민은 추방에 대비해 다른 구제 방안을 모색할 수 있다”고 말했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+   "at": "2026-12-25T12:20:19.000Z",
+   "ev": [
+    "somalia"
+   ],
+   "cc": [
+    "Somalia",
+    "United States"
+   ]
+  },
+  {
+   "id": "bbc496092de3",
+   "t": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+   "ko": "가자 지구의 미망인: 모성애, 트라우마, 끝없는 책임 사이",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+   "at": "2026-12-25T12:05:58.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "18b80cc2df61",
+   "t": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "ko": "수단, RSF가 에티오피아에서 공격 시작했다고 비난",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "at": "2026-12-25T12:05:27.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "d9fd5ad32c75",
+   "t": "Yemen: Women forced into roadside births amid funding cuts",
+   "ko": "예멘: 자금 삭감으로 인해 길가에서 출산을 강요당하는 여성들",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+   "at": "2026-12-25T12:00:00.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "9ae83cda3a53",
+   "t": "Santa visits war-torn Goma, DRC",
+   "ko": "산타가 전쟁으로 피폐해진 DRC 고마를 방문합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+   "at": "2026-12-25T11:37:59.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
+   "id": "e787e54dd13d",
+   "t": "Kyiv, Moscow trade blame over ceasefire violations",
+   "ko": "키예프-모스크바 무역, 휴전 위반 비난",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+   "at": "2026-12-25T11:33:43.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": []
+  },
+  {
+   "id": "b911b1bf1509",
+   "t": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "ko": "'우리는 전쟁을 멈추기를 기도합니다': 가자지구 기독교인들은 불확실성 속에서 크리스마스를 기념합니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+   "at": "2026-12-25T11:32:57.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "93ceaf3c49be",
+   "t": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "ko": "방글라데시 원전에서 러시아 노동자들이 사망한 이유는 무엇인가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+   "at": "2026-12-25T11:17:31.000Z",
+   "ev": [],
+   "cc": [
+    "Russia",
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "bdb40e09f7bb",
+   "t": "Georgia's surrogacy industry is booming, but at what cost?",
+   "ko": "조지아의 대리모 산업은 호황을 누리고 있지만 그 대가는 얼마나 됩니까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-25T10:51:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Georgia",
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "c2e61fca4cda",
+   "t": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "ko": "수단, 군대가 에티오피아에서 국경을 넘어온 RSF 전사들과 충돌했다고 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+   "at": "2026-12-25T10:04:12.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "7e3c3af9b212",
+   "t": "Israel finds its military most likely killed captive soldier in Gaza",
+   "ko": "이스라엘, 가자지구서 자국군 사망 가능성 높은 포로 군인 발견",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+   "at": "2026-12-25T09:54:06.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "1eb43dc94db5",
+   "t": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+   "ko": "하시나 전 총리가 사형 선고를 무시하고 방글라데시로 돌아갈 계획을 세웠기 때문에 알아야 할 사항",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+   "at": "2026-12-25T09:42:12.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "c0dfa00ba909",
+   "t": "Trump refuses to rule out military action against Cuba",
+   "ko": "트럼프, 쿠바에 대한 군사행동 가능성 배제 거부",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+   "at": "2026-12-25T09:37:54.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "4fbd752c4131",
+   "t": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+   "ko": "중국, 트럼프의 군사행동 검토에 미국에 쿠바에 대한 '무력 위협 중단' 촉구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+   "at": "2026-12-25T08:22:34.000Z",
+   "ev": [],
+   "cc": [
+    "China",
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "d892a6483faa",
+   "t": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "ko": "일본, 5년간 미군비 지출 늘려 102억5천만달러 기록",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+   "at": "2026-12-25T07:47:58.000Z",
+   "ev": [],
+   "cc": [
+    "Japan",
+    "United States"
+   ]
+  },
   {
    "id": "b22756cb77fc",
    "t": "Iraq’s prime minister says army to be deployed across country",
@@ -45,8 +385,8 @@
   },
   {
    "id": "79017db440bd",
-   "t": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-   "ko": "우크라이나 전쟁 생중계: 휴일 휴전에도 불구하고 24시간 만에 Zaporizhzhia에 대한 러시아의 공격으로 4명이 부상당했습니다.",
+   "t": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
+   "ko": "라이브: NATO 사무총장, 핀란드 영공 침해를 러시아-우크라이나 전쟁의 '위험한' 결과로 비난",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
    "at": "2026-12-25T06:18:22.000Z",
@@ -54,23 +394,9 @@
     "ukraine"
    ],
    "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "e83c15990146",
-   "t": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "ko": "교황, 우크라이나와 러시아의 휴전으로 '성탄절의 평화' 기도",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T05:56:40.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
+    "Finland",
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -220,8 +546,8 @@
   },
   {
    "id": "67eadb801ab6",
-   "t": "Trump says weighing whether Cuba military action necessary",
-   "ko": "트럼프 \"쿠바 군사행동 필요 여부 검토 중\"",
+   "t": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
+   "ko": "트럼프, '앞으로 몇 주 안에 쿠바 개입 결정'",
    "src": "France 24",
    "u": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
    "at": "2026-12-24T21:29:40.000Z",
@@ -1506,481 +1832,6 @@
    "cc": [
     "Iran",
     "United States"
-   ]
-  },
-  {
-   "id": "2751d19d40d6",
-   "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "ko": "트럼프, 아이젠콧 회담 후 이란에 추가 군사행동 즉각 계획 없어",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T15:26:37.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Israel"
-   ]
-  },
-  {
-   "id": "881996770cd5",
-   "t": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-   "ko": "크리스마스 휴전 전 키예프 지하철역에 대피한 우크라이나인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-   "at": "2026-12-23T15:03:08.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": []
-  },
-  {
-   "id": "96d0a234504e",
-   "t": "\"Carol of the bells\" returns to Kyiv",
-   "ko": "\"종의 캐롤\"이 키예프로 돌아왔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
-   "at": "2026-12-23T14:58:39.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "e8e373963ad1",
-   "t": "Violent unrest hampers Pakistan's mineral ambitions",
-   "ko": "폭력적인 소요로 인해 파키스탄의 광물 야망이 방해를 받음",
-   "src": "DW",
-   "u": "https://www.dw.com/en/violent-unrest-hampers-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-23T14:15:00.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "ee67cc0eb8c4",
-   "t": "Pakistan's mineral ambitions hampered by division, violence",
-   "ko": "분열과 폭력으로 인해 방해를 받는 파키스탄의 광물 야망",
-   "src": "DW",
-   "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-23T14:15:00.000Z",
-   "ev": [
-    "balochistan"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "611c4ec22a19",
-   "t": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
-   "ko": "세르비아의 치명적인 공장 폭발로 러시아와의 복잡한 관계가 주목을 받고 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
-   "at": "2026-12-23T14:13:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Serbia",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "568ed86c03a4",
-   "t": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-   "ko": "휴전 앞두고 키예프에 대한 치명적인 공격으로 집과 학교 피해",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-23T14:08:12.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "42804f890fc7",
-   "t": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-   "ko": "마라도나 팬들은 의사들이 징역형을 선고받은 아르헨티나 아이콘의 죽음을 다시 경험합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
-   "at": "2026-12-23T14:03:25.000Z",
-   "ev": [],
-   "cc": [
-    "Argentina"
-   ]
-  },
-  {
-   "id": "a92122444f93",
-   "t": "French students from Jewish schools ‘volunteered at Israeli bases’",
-   "ko": "프랑스 유대인 학교 학생들, '이스라엘 기지에서 자원봉사'",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-   "at": "2026-12-23T13:47:47.000Z",
-   "ev": [],
-   "cc": [
-    "France",
-    "Israel"
-   ]
-  },
-  {
-   "id": "6295dc93b1b5",
-   "t": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-   "ko": "헤즈볼라 지지자들, 도로 봉쇄 시위로 베이루트 교통 방해",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-   "at": "2026-12-23T13:27:48.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "a9cc4a860bd0",
-   "t": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "ko": "러시아-우크라이나 크리스마스 휴전이 휴전 기간을 연장할 수 있을까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-23T13:17:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "2bb10ec53e76",
-   "t": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-   "ko": "네팔은 시리아에서 이스라엘에 의해 살해된 UN 평화유지군의 시신을 인수합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-   "at": "2026-12-23T12:58:12.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Nepal",
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "498e3bd34db3",
-   "t": "Israeli forces intensify occupied West Bank raids, arrest dozens",
-   "ko": "이스라엘군, 점령된 서안지구 공습 강화, 수십명 체포",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
-   "at": "2026-12-23T12:42:18.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "814476ddf10b",
-   "t": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "ko": "트럼프와 아이젠코트는 전쟁에 대한 새로운 접근 방식을 제시한다. 그리고, 휴가 여행에서 기대할 수 있는 것",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "at": "2026-12-23T12:14:37.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "f91c2b93a785",
-   "t": "US forces stage exercises near Cuba",
-   "ko": "미군, 쿠바 인근에서 훈련",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
-   "at": "2026-12-23T12:12:35.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "e6c3d53bbdb3",
-   "t": "US President: \"No immediate plan\" for more stikres on Iran",
-   "ko": "美대통령 \"이란에 추가 비난할 즉각적인 계획은 없다\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
-   "at": "2026-12-23T12:11:20.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Iran",
-    "Israel"
-   ]
-  },
-  {
-   "id": "2348da44e798",
-   "t": "Can the US and China preserve their brittle truce in 2027?",
-   "ko": "미국과 중국은 2027년에도 불안정한 휴전을 유지할 수 있을까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-23T12:09:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "China",
-    "Taiwan"
-   ]
-  },
-  {
-   "id": "fe0e27a8bf9c",
-   "t": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
-   "ko": "우크라이나: 자원봉사자들이 '요새 벨트' 도시에서 주민들을 대피시키고 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
-   "at": "2026-12-23T12:03:51.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "a1b89af4986b",
-   "t": "Iran: Repression intensifies a year after protest crackdown",
-   "ko": "이란: 시위 진압 1년 만에 탄압 심화",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-   "at": "2026-12-23T12:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "65eb12f4b770",
-   "t": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-   "ko": "수단: '엄청난' 필요로 인해 확대되는 난민 사태로 인해 현재 380,000명의 이재민이 발생함",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-   "at": "2026-12-23T12:00:00.000Z",
-   "ev": [
-    "sudan",
-    "darfur"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "be4005ef9027",
-   "t": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-   "ko": "유엔 사무총장: 이번 휴가철에 수백만 명이 전쟁에 직면할 때 '평화를 선택하라'",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-   "at": "2026-12-23T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "e9a1ace825a3",
-   "t": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-   "ko": "세계 뉴스 요약: 우크라이나의 치명적인 공격, 아프가니스탄 공습으로 민간인 사망, 아이티 호소, 기록적인 서안 지구 정착민 공격",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-   "at": "2026-12-23T12:00:00.000Z",
-   "ev": [
-    "ukraine",
-    "westbank",
-    "haiti"
-   ],
-   "cc": [
-    "Ukraine",
-    "Afghanistan",
-    "Haiti"
-   ]
-  },
-  {
-   "id": "8063f6c120fc",
-   "t": "Israeli attacks kill at least five people in Gaza",
-   "ko": "이스라엘, 가자지구 공격으로 최소 5명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-   "at": "2026-12-23T10:39:05.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "524f57ac58f6",
-   "t": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-   "ko": "탈레반 \"파키스탄, 아프가니스탄 공격으로 어린이 사망\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-   "at": "2026-12-23T10:27:45.000Z",
-   "ev": [
-    "afpak"
-   ],
-   "cc": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "83f9fd2d978f",
-   "t": "Are the US and Israel shifting strategy in the war on Iran?",
-   "ko": "미국과 이스라엘은 이란과의 전쟁에서 전략을 바꾸고 있는가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-   "at": "2026-12-23T10:07:28.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "a56f41fe7181",
-   "t": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-   "ko": "미국, 하마스에서 이스라엘 지원: 트럼프-아이젠콧 회의의 핵심 내용",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-   "at": "2026-12-23T10:06:54.000Z",
-   "ev": [
-    "iran",
-    "gaza"
-   ],
-   "cc": [
-    "United States",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
-   "id": "ad310d4628af",
-   "t": "Trump and Eisenkot meet at Mar-a-Lago",
-   "ko": "트럼프와 아이젠코트가 마라라고에서 만난다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
-   "at": "2026-12-23T09:42:02.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Israel",
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "45bb2463faf4",
-   "t": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-   "ko": "우크라이나: 휴일 휴전 몇 시간 전에 러시아 미사일이 발사됐다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-   "at": "2026-12-23T09:39:50.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "8d73c9b4cfaa",
-   "t": "Russia strikes Ukraine ahead of truce",
-   "ko": "러시아, 휴전 앞두고 우크라이나 공습",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
-   "at": "2026-12-23T09:22:55.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "France"
-   ]
-  },
-  {
-   "id": "a8bbcfcfd313",
-   "t": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-   "ko": "러시아, 크리스마스 휴전 앞두고 우크라이나에 치명적인 공습",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "at": "2026-12-23T09:22:23.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0df600a2ba66",
-   "t": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-   "ko": "Jake Paul은 Doumbe 충돌 전에 미늘이 날아가면서 '티타늄 턱'을 테스트하겠다고 약속합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-   "at": "2026-12-23T09:11:30.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "63798b8e3427",
-   "t": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-   "ko": "잔해 속의 빛: 가자지구에서 크리스마스를 준비하는 난민 기독교인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-   "at": "2026-12-23T08:33:21.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "b5800fcf2343",
-   "t": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-   "ko": "헤즈볼라 지지자들, 베이루트에서 확대되는 반정부 시위에서 도로 봉쇄",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-   "at": "2026-12-23T08:10:13.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
    ]
   }
  ]
