@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T20:43:39.325Z",
+ "updated": "2026-12-25T01:09:12.596Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "Al Jazeera": {
    "ok": true,
@@ -32,6 +32,71 @@
  },
  "items": [
   {
+   "id": "f089590f2783",
+   "t": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "ko": "이란 전쟁 생중계: 미국은 이란이 호르무즈에서 유조선이 지뢰를 공격했다고 '거짓말'하고 있다고 말했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "at": "2026-12-25T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "00e860ad0f45",
+   "t": "Libya’s eastern commander hands military command to son in succession move",
+   "ko": "리비아 동부사령관, 아들에게 군 지휘권 잇달아 넘겨",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+   "at": "2026-12-24T23:28:18.000Z",
+   "ev": [],
+   "cc": [
+    "Libya"
+   ]
+  },
+  {
+   "id": "a0741be7b35f",
+   "t": "Where's Santa? Trump answers kids' calls to Norad tracker",
+   "ko": "산타는 어디 있나요? 트럼프는 Norad 추적기로 아이들의 전화에 응답합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T22:55:49.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "67eadb801ab6",
+   "t": "Trump says weighing whether Cuba military action necessary",
+   "ko": "트럼프 \"쿠바 군사행동 필요 여부 검토 중\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+   "at": "2026-12-24T21:29:40.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "ce86bfbe4218",
+   "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "ko": "'우리는 지속적인 전투 경보를 받고 있습니다': 휴전이 시작되면서 우크라이나 전선 근처의 불안한 크리스마스",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T20:56:02.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
    "id": "f93aa5e6ce4a",
    "t": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
    "ko": "우크라이나와 러시아는 양측이 보고한 위반에도 불구하고 크리스마스 휴전을 대체로 유지했다고 밝혔습니다.",
@@ -45,6 +110,18 @@
     "Ukraine",
     "Russia"
    ]
+  },
+  {
+   "id": "47ac43ffc1d9",
+   "t": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "ko": "'침묵이 우리를 두렵게 한다': 휴전은 우크라이나인들에게 불안한 크리스마스의 평온을 가져다준다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T19:53:56.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": []
   },
   {
    "id": "0fe9731065d9",
@@ -62,8 +139,8 @@
   },
   {
    "id": "21948a84fcfb",
-   "t": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-   "ko": "이라크 카타이브 헤즈볼라 거점에서 차량 폭발…",
+   "t": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "ko": "이라크의 옛 카타이브 헤즈볼라 거점에서 폭발이 발생했습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
    "at": "2026-12-24T19:36:19.000Z",
@@ -100,6 +177,18 @@
    "cc": []
   },
   {
+   "id": "0906188ab5b1",
+   "t": "Demand for cash jumps in Canada after cyber-attack warning",
+   "ko": "사이버 공격 경고 이후 캐나다에서 현금 급증 수요",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-24T19:16:27.000Z",
+   "ev": [],
+   "cc": [
+    "Canada"
+   ]
+  },
+  {
    "id": "cb0da918fb60",
    "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
    "ko": "헤즈볼라, 레바논 총리가 폭도 비난하자 크리스마스 시위 중단",
@@ -111,18 +200,6 @@
    ],
    "cc": [
     "Lebanon"
-   ]
-  },
-  {
-   "id": "a0741be7b35f",
-   "t": "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "ko": "산타는 어디 있나요? 미군의 연간 추적기로 그의 썰매를 따라가세요",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T18:08:52.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
    ]
   },
   {
@@ -1914,198 +1991,6 @@
    "at": "2026-12-23T01:18:57.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "77b1dbb4795e",
-   "t": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-   "ko": "베이루트 폭탄테러 살인 혐의로 기소된 50명 이상 중 레바논 전 총리도 포함",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-   "at": "2026-12-23T01:08:42.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "646bde56db6d",
-   "t": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
-   "ko": "라이브: Zelensky는 휴전 전 포격 이후 러시아의 '사악한 사악함'과 '생명을 파괴하려는 욕망'을 폭파했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
-   "at": "2026-12-23T00:52:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "bda235693d37",
-   "t": "SpaceX completes historic double-catch of orbital rocket",
-   "ko": "SpaceX, 역사적인 궤도 로켓 이중 포착 완료",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-   "at": "2026-12-23T00:47:26.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "d63bc2f661c6",
-   "t": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-   "ko": "트럼프, 아이젠콧 회담 후 이란 추가 공격 계획 \"즉시 계획 없어\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-   "at": "2026-12-23T00:39:40.000Z",
-   "ev": [
-    "iran",
-    "gaza",
-    "lebanon",
-    "syria"
-   ],
-   "cc": [
-    "Iran",
-    "Israel",
-    "United States"
-   ]
-  },
-  {
-   "id": "33aa4ce00b05",
-   "t": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-   "ko": "러시아, 크리스마스 휴전 앞두고 우크라이나 키예프·자포리지아 공격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "at": "2026-12-23T00:18:25.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0a0abff074ce",
-   "t": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-   "ko": "이란 전쟁 생중계: 트럼프, 미국은 이란에 대한 즉각적인 계획이 없다고 말했다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-   "at": "2026-12-23T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "6198be67f685",
-   "t": "Mexico’s president condemns death of another Mexican in US ICE custody",
-   "ko": "멕시코 대통령, 미국 ICE에 구금된 또 다른 멕시코인의 사망을 규탄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-   "at": "2026-12-22T22:13:39.000Z",
-   "ev": [
-    "mexico"
-   ],
-   "cc": [
-    "Mexico",
-    "United States"
-   ]
-  },
-  {
-   "id": "44d64a081d4b",
-   "t": "Nigeria partially shuts Niger border over refugee influx",
-   "ko": "나이지리아, 난민 유입으로 니제르 국경 부분 폐쇄",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-   "at": "2026-12-22T21:45:24.000Z",
-   "ev": [
-    "drc",
-    "niger",
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria",
-    "Niger"
-   ]
-  },
-  {
-   "id": "80cd6461c4df",
-   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "ko": "러시아와 우크라이나, 크리스마스 휴전 앞두고 교량 공격 강화",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-22T21:32:03.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "07643f7d679d",
-   "t": "Father tries to build a life in Spain after Israel killed his wife and son",
-   "ko": "이스라엘이 아내와 아들을 죽인 후 아버지는 스페인에서 삶을 꾸리려 한다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-   "at": "2026-12-22T21:31:52.000Z",
-   "ev": [],
-   "cc": [
-    "Spain",
-    "Israel"
-   ]
-  },
-  {
-   "id": "1966da3f2998",
-   "t": "Are Hezbollah protests an existential fight?",
-   "ko": "헤즈볼라 시위는 실존적 투쟁인가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-   "at": "2026-12-22T21:26:19.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "168131cf45f2",
-   "t": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-   "ko": "이스라엘 장벽으로 인해 비용이 인상됨에 따라 UN, 팔레스타인 지원 호소 제기",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-   "at": "2026-12-22T21:09:30.000Z",
-   "ev": [
-    "gaza",
-    "westbank"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "4fc0532a17c4",
-   "t": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-   "ko": "민주당이 상원을 장악할 때 이란 전쟁에 대한 답변을 위해 헤그세스가 소환되었습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-   "at": "2026-12-22T20:57:23.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
   }
  ]
 }
