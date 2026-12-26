@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T20:51:25.412Z",
+ "updated": "2026-12-26T00:58:51.283Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 11
+   "n": 10
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 8
   },
   "The Guardian": {
    "ok": false,
@@ -31,6 +31,63 @@
   }
  },
  "items": [
+  {
+   "id": "b5c8d942cae8",
+   "t": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "ko": "이란 전쟁 생방송: 공습으로 예멘 후티 반군이 운영하는 라스 이사(Ras Isa) 항구 선박 타격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "at": "2026-12-26T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Iran",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "c89fbb4aa13f",
+   "t": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "ko": "러시아, 크리스마스 휴전 만료 후 키예프에 미사일 공격 개시",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T23:21:36.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "1796e4ad86c8",
+   "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "ko": "이란은 전쟁이 재개되면 미국의 AI 인프라를 위협한다. 무엇이 위험에 처해 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "at": "2026-12-25T22:13:39.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "494b80f45ea0",
+   "t": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+   "ko": "알자지라, 작전 금지 이후 파키스탄의 언론자유 침해 '심각한 확대' 비난",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+   "at": "2026-12-25T22:07:57.000Z",
+   "ev": [],
+   "cc": [
+    "Pakistan"
+   ]
+  },
   {
    "id": "5f0261c5d874",
    "t": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
@@ -112,8 +169,8 @@
   },
   {
    "id": "9b23b41a22f0",
-   "t": "Air attack kills two at Yemen fuel port",
-   "ko": "예멘 연료항에서 공습으로 2명 사망",
+   "t": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+   "ko": "후티 반군이 타이즈에서 승리를 주장하자 공습으로 예멘 연료항 타격",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
    "at": "2026-12-25T17:51:58.000Z",
@@ -505,8 +562,8 @@
   },
   {
    "id": "79017db440bd",
-   "t": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
-   "ko": "라이브: NATO 사무총장, 핀란드 영공 침해를 러시아-우크라이나 전쟁의 '위험한' 결과로 비난",
+   "t": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
+   "ko": "핀란드가 새로운 영공 침입을 보고하면서 러시아와 우크라이나 간의 크리스마스 휴전이 종료되었습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
    "at": "2026-12-25T06:18:22.000Z",
@@ -514,9 +571,9 @@
     "ukraine"
    ],
    "cc": [
-    "Finland",
     "Russia",
-    "Ukraine"
+    "Ukraine",
+    "Finland"
    ]
   },
   {
@@ -1572,129 +1629,6 @@
    "cc": [
     "United States",
     "Somalia"
-   ]
-  },
-  {
-   "id": "eadea7c79a73",
-   "t": "US and China extend trade truce by six months, freezing tariffs until July",
-   "ko": "미국과 중국이 무역 휴전을 6개월 연장하고 관세를 7월까지 동결한다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-   "at": "2026-12-24T00:54:09.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "China"
-   ]
-  },
-  {
-   "id": "b851bbaa2a37",
-   "t": "US and China extend trade truce by 6 months",
-   "ko": "미국과 중국이 무역 휴전을 6개월 연장했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "at": "2026-12-24T00:30:20.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "China"
-   ]
-  },
-  {
-   "id": "8432b03c8189",
-   "t": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
-   "ko": "이란 전쟁 라이브: 사우디아라비아, 전투 격노로 후티 미사일과 드론 격추",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "at": "2026-12-24T00:00:00.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Iran",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "fd2d4fd5232e",
-   "t": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
-   "ko": "러시아의 치명적인 공습이 있은 후 우크라이나에서 불안정한 크리스마스 휴전이 시작되었습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-   "at": "2026-12-23T23:38:15.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "010692455c46",
-   "t": "Myanmar to pause offensives over Christmas as air strikes continue",
-   "ko": "미얀마, 크리스마스 공습 중단… 공습 계속",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-   "at": "2026-12-23T23:37:15.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "2597498aac53",
-   "t": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "ko": "젤렌스키, 크리스마스 휴전 앞두고 러시아 공습 비난",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "at": "2026-12-23T23:23:27.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "6ee90131d11a",
-   "t": "South Korean students protest ousting of Supreme Court chief justice",
-   "ko": "한국 학생들, 대법원장 축출에 항의",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-   "at": "2026-12-23T21:43:40.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "e093e3533be0",
-   "t": "Beirut port blast: Are victims’ families closer to justice?",
-   "ko": "베이루트 항구 폭발: 피해자 가족은 정의에 더 가까워졌는가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-   "at": "2026-12-23T21:33:30.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "62261359f4fd",
-   "t": "Is Trump planning to invade Cuba? What we know",
-   "ko": "트럼프가 쿠바를 침공할 계획인가? 우리가 아는 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-   "at": "2026-12-23T21:33:27.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
    ]
   }
  ]
