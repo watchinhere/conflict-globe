@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:58:51.283Z",
+ "updated": "2026-12-26T07:09:34.596Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 8
+   "n": 10
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "UN News": {
    "ok": true,
@@ -32,33 +32,187 @@
  },
  "items": [
   {
-   "id": "b5c8d942cae8",
-   "t": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "ko": "이란 전쟁 생방송: 공습으로 예멘 후티 반군이 운영하는 라스 이사(Ras Isa) 항구 선박 타격",
+   "id": "e5304bebb63e",
+   "t": "War and inflation define uncertain future prospects for Iranians",
+   "ko": "전쟁과 인플레이션은 이란인들의 미래 전망을 불확실하게 만듭니다",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "at": "2026-12-26T00:00:00.000Z",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "at": "2026-12-26T06:26:45.000Z",
    "ev": [
-    "iran",
-    "yemen"
+    "iran"
+   ],
+   "cc": []
+  },
+  {
+   "id": "bacffbe693f2",
+   "t": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+   "ko": "우크라이나 전쟁 생중계: 크리스마스 휴전 종료 후 러시아 미사일이 키예프를 강타했습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+   "at": "2026-12-26T06:05:34.000Z",
+   "ev": [
+    "ukraine"
    ],
    "cc": [
-    "Iran",
-    "Yemen"
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "f8ff97e1807b",
+   "t": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "ko": "브라질 남부 요양원 화재로 노인 최소 14명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T05:23:39.000Z",
+   "ev": [],
+   "cc": [
+    "Brazil"
+   ]
+  },
+  {
+   "id": "3c8f55b030eb",
+   "t": "US warship spotted near Cuba as military tensions escalate",
+   "ko": "군사적 긴장이 고조되면서 쿠바 근처에서 미국 군함이 발견됐다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "at": "2026-12-26T05:16:38.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "22a9bda61c38",
+   "t": "Japan's defence minister admits communication failures in soldier's death",
+   "ko": "일본 방위상, 병사 사망에 통신 실패 인정",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T05:10:00.000Z",
+   "ev": [],
+   "cc": [
+    "Japan"
+   ]
+  },
+  {
+   "id": "614765f9d071",
+   "t": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+   "ko": "Al Jazeera 독점: 팔레스타인 여성이 이스라엘 군대의 학대에 대해 발언합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+   "at": "2026-12-26T05:01:44.000Z",
+   "ev": [],
+   "cc": [
+    "Palestine",
+    "Israel"
    ]
   },
   {
    "id": "c89fbb4aa13f",
-   "t": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "ko": "러시아, 크리스마스 휴전 만료 후 키예프에 미사일 공격 개시",
+   "t": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "ko": "러시아 공습으로 크리스마스 휴전 종료 후 키예프 대부분 지역에 물 공급 중단",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T23:21:36.000Z",
+   "at": "2026-12-26T04:59:12.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "bf10a6de565a",
+   "t": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+   "ko": "아이젠코트, 야당 대표 네타냐후에 대한 정기 브리핑 재개",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+   "at": "2026-12-26T04:53:51.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "2cc85b7f8e4b",
+   "t": "Kyiv attacked by missiles as Christmas ceasefire ends",
+   "ko": "크리스마스 휴전 종료, 키예프 미사일 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+   "at": "2026-12-26T03:26:31.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9d028854a7c0",
+   "t": "US warship spotted off Cuban coast as fears of a strike grow",
+   "ko": "파업 우려 커지는 가운데 쿠바 해안에서 미국 군함 발견",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+   "at": "2026-12-26T02:38:16.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "b11f8a71fa22",
+   "t": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "ko": "러시아의 미사일 공격이 크리스마스 휴전 이후 키예프를 강타했다고 시장이 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "at": "2026-12-26T01:27:27.000Z",
    "ev": [
     "ukraine"
    ],
    "cc": [
     "Russia"
+   ]
+  },
+  {
+   "id": "15bab6bfe8ee",
+   "t": "Israeli military officer tells class to shoot four-year-old children",
+   "ko": "이스라엘 군 장교, 학급에 4세 어린이에게 총을 쏘라고 지시",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+   "at": "2026-12-26T01:08:32.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "80912da7a0c9",
+   "t": "Iranians mark Christmas amid war and economic hardship",
+   "ko": "이란, 전쟁과 경제적 어려움 속에 크리스마스 기념",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+   "at": "2026-12-26T01:01:03.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": []
+  },
+  {
+   "id": "b5c8d942cae8",
+   "t": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+   "ko": "이란 전쟁 생중계 : 테헤란은 휴전 회담에 대한 미국의 심각한 움직임을 보지 못했습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "at": "2026-12-26T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
    ]
   },
   {
@@ -1481,154 +1635,6 @@
    "cc": [
     "Ukraine",
     "Russia"
-   ]
-  },
-  {
-   "id": "37933290294a",
-   "t": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-   "ko": "라이브: EU, 유럽 지도자들, 1월 8일까지 계속 휴전을 요구하는 우크라이나의 요구 지지",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-   "at": "2026-12-24T06:56:59.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "c2d1bac3842d",
-   "t": "Chilean police clash with protestors over copper mine spill",
-   "ko": "칠레 경찰, 구리 광산 유출 시위대와 충돌",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-   "at": "2026-12-24T06:55:16.000Z",
-   "ev": [],
-   "cc": [
-    "Chile"
-   ]
-  },
-  {
-   "id": "e1c3c650b21e",
-   "t": "Why I find little comfort in the Christmas truce in Ukraine",
-   "ko": "우크라이나의 크리스마스 휴전이 별로 위안이 되지 않는 이유",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-   "at": "2026-12-24T06:46:27.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "b01d64456f7e",
-   "t": "U.S. and China agree to extend their trade truce for 6 months",
-   "ko": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "at": "2026-12-24T06:33:05.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "China"
-   ]
-  },
-  {
-   "id": "a3fd1884a1cd",
-   "t": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "ko": "러시아, 우크라이나, 하루 동안 치명적인 공습 이후 크리스마스 휴전 시작",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "at": "2026-12-24T05:45:04.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "25128d90dc5e",
-   "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "ko": "사우디군, 후티 반군이 에너지 시설 공격 주장하자 미사일과 드론 격추",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "at": "2026-12-24T04:36:40.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "f313105260d6",
-   "t": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-   "ko": "국경 간 전투가 격화되는 가운데 아프가니스탄에서 파키스탄 공습으로 여러 명이 사망했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-   "at": "2026-12-24T04:19:44.000Z",
-   "ev": [
-    "afpak"
-   ],
-   "cc": [
-    "Pakistan",
-    "Afghanistan"
-   ]
-  },
-  {
-   "id": "71de4d8021d9",
-   "t": "Singapore bus driver shot dead by police after dramatic expressway chase",
-   "ko": "극적인 고속도로 추격전을 벌인 싱가포르 버스 운전사가 경찰의 총에 맞아 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T04:06:39.000Z",
-   "ev": [],
-   "cc": [
-    "Singapore"
-   ]
-  },
-  {
-   "id": "53919108320c",
-   "t": "Finland shoots down flying object, probes suspected airspace violation",
-   "ko": "핀란드, 비행 물체 격추, 영공 침해 의심 조사",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-   "at": "2026-12-24T03:46:57.000Z",
-   "ev": [],
-   "cc": [
-    "Finland"
-   ]
-  },
-  {
-   "id": "f203b8491676",
-   "t": "Dozens killed by El Niño-fueled heavy rain in Peru",
-   "ko": "페루 엘니뇨로 인한 폭우로 수십명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
-   "at": "2026-12-24T03:31:05.000Z",
-   "ev": [],
-   "cc": [
-    "Peru"
-   ]
-  },
-  {
-   "id": "d15e94afcbd2",
-   "t": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "ko": "미국 판사, 소말리아 난민 추방을 위한 트럼프 행정부의 시도 중단",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-   "at": "2026-12-24T01:12:41.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "United States",
-    "Somalia"
    ]
   }
  ]
