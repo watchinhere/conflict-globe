@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:58:03.995Z",
+ "updated": "2026-12-26T22:44:38.725Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -18,8 +18,8 @@
    "n": 5
   },
   "France 24": {
-   "ok": false,
-   "err": "HTTP 403"
+   "ok": true,
+   "n": 19
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,107 @@
   }
  },
  "items": [
+  {
+   "id": "27d5609df9a7",
+   "t": "Halal butchery in France faces online Islamophobic attacks",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+   "at": "2026-12-26T21:44:53.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "9f92ca6717ab",
+   "t": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T21:38:10.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "b87fb1f27573",
+   "t": "Poland and Finland report new Russian military airspace violations",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "at": "2026-12-26T21:25:48.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Poland",
+    "Finland",
+    "Russia"
+   ]
+  },
+  {
+   "id": "d4f0c66d80d1",
+   "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+   "at": "2026-12-26T21:11:33.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "cc276c3a5525",
+   "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "ko": "나이지리아에서 음식과 크리스마스 선물을 기다리던 군중이 군중을 압도해 21명이 사망했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T20:45:16.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "b76f39a3635e",
+   "t": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+   "at": "2026-12-26T19:35:39.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "914a6acc6f11",
+   "t": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "at": "2026-12-26T18:44:12.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
   {
    "id": "836ed3c6ec27",
    "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
@@ -44,17 +145,18 @@
    "cc": []
   },
   {
-   "id": "cc276c3a5525",
-   "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "ko": "나이지리아에서 음식과 크리스마스 선물을 기다리던 군중이 군중을 압도해 21명이 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T18:18:43.000Z",
+   "id": "81a98a3a0a05",
+   "t": "Israeli strikes on Gaza kill at least 11, including child",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+   "at": "2026-12-26T18:17:40.000Z",
    "ev": [
-    "nigeria"
+    "gaza"
    ],
    "cc": [
-    "Nigeria"
+    "Israel",
+    "Palestine"
    ]
   },
   {
@@ -100,6 +202,47 @@
    "cc": [
     "United States",
     "Cuba"
+   ]
+  },
+  {
+   "id": "003735a07ed0",
+   "t": "Serbia to hold presidential election",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+   "at": "2026-12-26T17:00:48.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "5e7c7265fede",
+   "t": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+   "at": "2026-12-26T16:58:49.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "317b4cfc68ae",
+   "t": "Boko Haram attacks kill 56 in Chad",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+   "at": "2026-12-26T16:56:53.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Chad"
    ]
   },
   {
@@ -227,6 +370,36 @@
    ]
   },
   {
+   "id": "808cd471046a",
+   "t": "Russia restarts strikes across Ukraine",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+   "at": "2026-12-26T14:18:37.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "France"
+   ]
+  },
+  {
+   "id": "bf5f23734438",
+   "t": "South America is grappling with El Niño weather phenomenon",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+   "at": "2026-12-26T14:17:16.000Z",
+   "ev": [],
+   "cc": [
+    "Ecuador",
+    "Peru",
+    "Paraguay"
+   ]
+  },
+  {
    "id": "0b9b685c647c",
    "t": "South African fitness influencer Sbahle Mpisane found stabbed to death",
    "ko": "남아공 피트니스 인플루언서 스발레 음피사네(Sbahle Mpisane)가 칼에 찔려 숨진 채 발견",
@@ -238,8 +411,8 @@
   },
   {
    "id": "8893567b161f",
-   "t": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-   "ko": "이스라엘 가자지구 공격으로 팔레스타인인 최소 4명 사망, 소녀 부상",
+   "t": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+   "ko": null,
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
    "at": "2026-12-26T13:13:59.000Z",
@@ -459,6 +632,18 @@
    ]
   },
   {
+   "id": "09788570c373",
+   "t": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+   "at": "2026-12-26T09:27:39.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
    "id": "8473312d8a4c",
    "t": "Russia hits Kyiv with missiles after Christmas truce ends",
    "ko": "러시아, 크리스마스 휴전 종료 후 미사일로 키예프 공습",
@@ -582,8 +767,8 @@
   },
   {
    "id": "bacffbe693f2",
-   "t": "Ukraine war live: Russian strikes on Kyiv leave over 3,000 residential buildings without heating",
-   "ko": "우크라이나 전쟁 라이브: 키예프에 대한 러시아의 공격으로 3,000개 이상의 주거용 건물에 난방이 중단되었습니다",
+   "t": "Polish army says airspace breached by Russian drone",
+   "ko": null,
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
    "at": "2026-12-26T06:05:34.000Z",
@@ -591,8 +776,8 @@
     "ukraine"
    ],
    "cc": [
-    "Ukraine",
-    "Russia"
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -1357,126 +1542,6 @@
    "at": "2026-12-24T22:55:49.000Z",
    "ev": [],
    "cc": []
-  },
-  {
-   "id": "67eadb801ab6",
-   "t": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
-   "ko": "트럼프, '앞으로 몇 주 안에 쿠바 개입 결정'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-   "at": "2026-12-24T21:29:40.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "ce86bfbe4218",
-   "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "ko": "'우리는 지속적인 전투 경보를 받고 있습니다': 휴전이 시작되면서 우크라이나 전선 근처의 불안한 크리스마스",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T20:56:02.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "f93aa5e6ce4a",
-   "t": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-   "ko": "우크라이나와 러시아는 양측이 보고한 위반에도 불구하고 크리스마스 휴전을 대체로 유지했다고 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-   "at": "2026-12-24T19:54:09.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "47ac43ffc1d9",
-   "t": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-   "ko": "'침묵이 우리를 두렵게 한다': 휴전은 우크라이나인들에게 불안한 크리스마스의 평온을 가져다준다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T19:53:56.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": []
-  },
-  {
-   "id": "0fe9731065d9",
-   "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "ko": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 전하고 있다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-   "at": "2026-12-24T19:52:23.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "21948a84fcfb",
-   "t": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-   "ko": "이라크의 옛 카타이브 헤즈볼라 거점에서 폭발이 발생했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-   "at": "2026-12-24T19:36:19.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "1d21dfdbfde2",
-   "t": "Why talk of US military action against Cuba is growing",
-   "ko": "쿠바에 대한 미국의 군사 행동에 대한 이야기가 커지는 이유",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T19:30:36.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "308684d3e53e",
-   "t": "Three killed, several injured in Damascus taxi explosion",
-   "ko": "다마스커스에서 택시 폭발로 3명이 숨지고 여러 명이 부상당했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-   "at": "2026-12-24T19:28:18.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": []
-  },
-  {
-   "id": "0906188ab5b1",
-   "t": "Demand for cash jumps in Canada after cyber-attack warning",
-   "ko": "사이버 공격 경고 이후 캐나다에서 현금 급증 수요",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T19:16:27.000Z",
-   "ev": [],
-   "cc": [
-    "Canada"
-   ]
   }
  ]
 }
