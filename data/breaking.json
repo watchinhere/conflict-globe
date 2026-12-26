@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T14:17:31.932Z",
+ "updated": "2026-12-26T18:58:03.995Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 13
+   "n": 15
   },
   "Al Jazeera": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "France 24": {
-   "ok": true,
-   "n": 16
+   "ok": false,
+   "err": "HTTP 403"
   },
   "UN News": {
    "ok": true,
@@ -32,16 +32,198 @@
  },
  "items": [
   {
+   "id": "836ed3c6ec27",
+   "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "ko": "헤즈볼라 시위, 베이루트 크리스마스 휴지 이후 다시 공항 강타",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T18:27:47.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "cc276c3a5525",
+   "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "ko": "나이지리아에서 음식과 크리스마스 선물을 기다리던 군중이 군중을 압도해 21명이 사망했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T18:18:43.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "b4aae85d55a2",
+   "t": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "ko": "예멘 내전 격화, 리야드서 미사일 잔해로 여성 2명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "at": "2026-12-26T17:54:47.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "996780c19602",
+   "t": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "ko": "이스라엘 화재, 가자지구 최소 4명 사망 등 중동 뉴스",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "at": "2026-12-26T17:13:16.000Z",
+   "ev": [
+    "yemen",
+    "gaza",
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "151b67d0e904",
+   "t": "Why are tensions high between the US and Cuba right now?",
+   "ko": "지금 미국과 쿠바 사이에 긴장이 고조되고 있는 이유는 무엇입니까?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T17:10:46.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
    "id": "d8aad28a0ac3",
    "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
    "ko": "핀란드, 러시아가 미사일로 의심되는 것을 격추한 지 며칠 만에 새로운 영공 침해 혐의 비난",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T13:50:26.000Z",
+   "at": "2026-12-26T16:48:08.000Z",
    "ev": [],
    "cc": [
     "Finland",
     "Russia"
+   ]
+  },
+  {
+   "id": "8a31a8313cd4",
+   "t": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "ko": "미국 의원들은 트럼프에게 쿠바에서 군사 행동을 취하지 말라고 점점 더 경고하고 있다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+   "at": "2026-12-26T16:39:26.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "c01ece5839ee",
+   "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "ko": "셰이크 하시나의 귀국을 앞두고 방글라데시 국경 마을의 불안이 커지고 있습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T16:14:23.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "3abb946d60ba",
+   "t": "Russians snap up new homes built on Ukraine 'graveyard'",
+   "ko": "러시아, 우크라이나 '묘지'에 새 집을 짓다",
+   "src": "DW",
+   "u": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-26T16:03:00.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "fc6dc6f16905",
+   "t": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "ko": "나이지리아, 이틀 만에 두 번째 크리스마스 크러시로 최소 20명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "at": "2026-12-26T15:43:43.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "344715b4369d",
+   "t": "Hezbollah supporters block Beirut airport road as protests resume",
+   "ko": "헤즈볼라 지지자들, 시위 재개로 베이루트 공항 도로 봉쇄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+   "at": "2026-12-26T15:42:01.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "df10fb4b1c4a",
+   "t": "Ukrainian war widow joins border guards after husband’s death",
+   "ko": "남편 사망 후 우크라이나 전쟁 미망인, 국경수비대 합류",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+   "at": "2026-12-26T15:27:40.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "4d4bb7c82c98",
+   "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "ko": "보코하람, 니제르 국경 인근에서 차드군 56명 사살",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T15:19:58.000Z",
+   "ev": [
+    "niger",
+    "nigeria"
+   ],
+   "cc": [
+    "Chad",
+    "Niger"
+   ]
+  },
+  {
+   "id": "1a8361a973c5",
+   "t": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+   "ko": "남수단 난민, 케냐에서 '올해의 시인'으로 선정",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+   "at": "2026-12-26T15:04:20.000Z",
+   "ev": [
+    "southsudan"
+   ],
+   "cc": [
+    "Sudan",
+    "Kenya"
    ]
   },
   {
@@ -71,8 +253,8 @@
   },
   {
    "id": "c89fbb4aa13f",
-   "t": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "ko": "러시아, 휴전 종료 후 우크라이나 전역에 공습 재개",
+   "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "ko": "젤렌스키는 다음 휴전에 앞서 러시아의 '대규모' 공격 가능성을 경고했다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-26T13:05:14.000Z",
@@ -80,8 +262,7 @@
     "ukraine"
    ],
    "cc": [
-    "Russia",
-    "Ukraine"
+    "Russia"
    ]
   },
   {
@@ -180,8 +361,8 @@
   },
   {
    "id": "6432b58c1870",
-   "t": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-   "ko": "축출된 하시나 총리가 월요일 복귀를 계획함에 따라 방글라데시에서 수천 명이 항의",
+   "t": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+   "ko": "축출된 셰이크 하시나 총리는 치명적인 시위 속에서 방글라데시로 돌아갈 것을 맹세했습니다.",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
    "at": "2026-12-26T10:25:09.000Z",
@@ -303,22 +484,6 @@
    ],
    "cc": [
     "Chad"
-   ]
-  },
-  {
-   "id": "4d4bb7c82c98",
-   "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "ko": "보코하람, 니제르 국경 인근에서 차드군 56명 사살",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T08:34:20.000Z",
-   "ev": [
-    "niger",
-    "nigeria"
-   ],
-   "cc": [
-    "Chad",
-    "Niger"
    ]
   },
   {
@@ -706,19 +871,6 @@
    "cc": [
     "Finland",
     "Russia"
-   ]
-  },
-  {
-   "id": "151b67d0e904",
-   "t": "Why are tensions high between the US and Cuba right now?",
-   "ko": "지금 미국과 쿠바 사이에 긴장이 고조되고 있는 이유는 무엇입니까?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T14:55:53.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
    ]
   },
   {
@@ -1324,232 +1476,6 @@
    "ev": [],
    "cc": [
     "Canada"
-   ]
-  },
-  {
-   "id": "cb0da918fb60",
-   "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-   "ko": "헤즈볼라, 레바논 총리가 폭도 비난하자 크리스마스 시위 중단",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-   "at": "2026-12-24T18:38:02.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "b36e78c4ec73",
-   "t": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-   "ko": "에티오피아의 아비, 수단의 준군사 RSF에 국경을 피하라고 경고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-   "at": "2026-12-24T18:01:52.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Ethiopia",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "c30ee9c7f252",
-   "t": "Yemen’s children take on the burden of feeding families as war rages",
-   "ko": "전쟁이 격화되면서 예멘 어린이들이 가족을 부양해야 하는 부담을 떠맡게 되었습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-   "at": "2026-12-24T17:38:04.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "f9f1d2396496",
-   "t": "Christmas: What do Ukrainians and Russians think about the truce?",
-   "ko": "크리스마스: 우크라이나인과 러시아인은 휴전에 대해 어떻게 생각하나요?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-   "at": "2026-12-24T17:15:11.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "66ac60b62caa",
-   "t": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "ko": "젤렌스키와 푸틴은 우크라이나와 동맹국들이 연장을 요구함에 따라 대부분 휴전을 유지했다고 말했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T17:14:35.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "13abaee8d6c3",
-   "t": "Ukraine: Is there any chance of an extension to the ceasefire?",
-   "ko": "우크라이나: 휴전 연장 가능성이 있나요?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-   "at": "2026-12-24T17:01:11.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia",
-    "France"
-   ]
-  },
-  {
-   "id": "6d9ff1e839c1",
-   "t": "Two Indian crew missing after tankers struck off Oman coast",
-   "ko": "오만 해안에서 유조선 공격으로 인도 선원 2명 실종",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-   "at": "2026-12-24T16:04:11.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Oman",
-    "Iran"
-   ]
-  },
-  {
-   "id": "4268b720ef85",
-   "t": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "ko": "우크라이나와 러시아는 크리스마스 휴전이 시작되면서 위반에 대한 무역 비난을 받고 있습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "at": "2026-12-24T15:54:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "2fe05d0d328b",
-   "t": "How to navigate hot-button debates during the Christmas holidays",
-   "ko": "크리스마스 연휴 동안 핫 버튼 토론을 탐색하는 방법",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-   "at": "2026-12-24T15:53:37.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "07d0ae7128c1",
-   "t": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
-   "ko": "프랑스 대선: 선거 기간이 짧을수록 \"유명한 후보에게 유리하다\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-   "at": "2026-12-24T15:51:46.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "931b582cb4d3",
-   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "ko": "파키스탄 장례식서 자살폭탄테러로 최소 19명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T15:31:12.000Z",
-   "ev": [
-    "afpak"
-   ],
-   "cc": [
-    "Pakistan"
-   ]
-  },
-  {
-   "id": "dccc0f8c06c3",
-   "t": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-   "ko": "우크라이나: 며칠간 격렬한 파업 끝에 크리스마스 휴전 발효",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
-   "at": "2026-12-24T15:27:23.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "ac9768d64ad7",
-   "t": "Three killed, seven injured in car explosion in Syria’s Damascus",
-   "ko": "시리아 다마스쿠스에서 차량 폭발로 3명이 숨지고 7명이 부상당했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-   "at": "2026-12-24T15:00:34.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Syria"
-   ]
-  },
-  {
-   "id": "fc309d1e2d3f",
-   "t": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-   "ko": "모스크바-키예프, 크리스마스 휴전 위반 혐의로 러시아 공격으로 2명 사망",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "at": "2026-12-24T14:40:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "8d012382775b",
-   "t": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-   "ko": "머스크, 우크라이나 Starlink 둔화 확인: 키예프가 SpaceX 계약을 위반했나요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-   "at": "2026-12-24T14:36:36.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "46d73c7ec340",
-   "t": "US and China agree to extend trade truce by six months",
-   "ko": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T14:25:11.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "China"
    ]
   }
  ]
