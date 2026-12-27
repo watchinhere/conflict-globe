@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27T02:21:12.477Z",
+ "updated": "2026-12-27T09:25:57.799Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 14
+   "n": 16
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 9
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "France 24": {
    "ok": true,
-   "n": 19
+   "n": 21
   },
   "UN News": {
    "ok": true,
@@ -27,10 +27,252 @@
   },
   "NPR": {
    "ok": true,
-   "n": 3
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "836ed3c6ec27",
+   "t": "Beirut flights to resume after street protests stopped air travel",
+   "ko": "거리 시위로 인해 항공 여행이 중단된 후 베이루트 항공편이 재개됩니다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T09:18:03.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "f163061b81bb",
+   "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "ko": "네타냐후 지지 시위대, 이스라엘 경찰과 충돌로 부상자 다수",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T09:13:58.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "11729fd66730",
+   "t": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "ko": "이스라엘: 네타냐후 지지 시위대, 텔아비브에서 경찰과 충돌",
+   "src": "DW",
+   "u": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-27T08:44:00.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "373d5f6dcaa4",
+   "t": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+   "ko": "나이지리아 크리스마스 자선행사 군중 압살, 수십명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+   "at": "2026-12-27T08:36:45.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "e3bdc3359e01",
+   "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "ko": "미국 대사는 군사 활동이 주목을 받으면서 쿠바 정권이 흔들리고 있다고 말했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T08:33:11.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "7599b10f2e15",
+   "t": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "ko": "수천 명이 수단 갈라바트에서 군대를 이끌고 탈출, 에티오피아 국경 근처에서 RSF 전투",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "at": "2026-12-27T08:23:42.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "54cccd87b57a",
+   "t": "Polls open for Serbian presidential vote in wake of deadly factory blast",
+   "ko": "치명적인 공장 폭발로 세르비아 대선 투표가 시작되었습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+   "at": "2026-12-27T07:54:49.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "77a411f00231",
+   "t": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "ko": "티아콜라 콘서트 전 카메룬 경기장서 압사 사고로 9명 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T07:26:19.000Z",
+   "ev": [
+    "cameroon"
+   ],
+   "cc": [
+    "Cameroon"
+   ]
+  },
+  {
+   "id": "748405ef02b2",
+   "t": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+   "ko": "셰이크 하시나가 사형 선고에도 불구하고 방글라데시로 돌아가고 싶어하는 이유",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+   "at": "2026-12-27T07:17:03.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "6fb8eee9613a",
+   "t": "One killed as two trains collide in northern Egypt",
+   "ko": "이집트 북부서 열차 두 대 충돌해 1명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "at": "2026-12-27T06:59:13.000Z",
+   "ev": [],
+   "cc": [
+    "Egypt"
+   ]
+  },
+  {
+   "id": "9f92ca6717ab",
+   "t": "Hezbollah's top military commander killed in Israeli air strike",
+   "ko": "헤즈볼라 최고군사령관, 이스라엘 공습으로 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T06:48:17.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "9e9ed10ada8a",
+   "t": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+   "ko": "라이브: 헤즈볼라, 베이루트 인근 이스라엘 공습으로 고위 사령관 사망 확인",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+   "at": "2026-12-27T06:03:18.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "9dbf3fa7f698",
+   "t": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "ko": "아이젠코트가 선동에 대해 경고하자 새 정부에 반대하는 이스라엘 시위가 폭력적으로 변했습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+   "at": "2026-12-27T04:25:20.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "49709757522b",
+   "t": "Israel releases footage of deadly airstrike in southern Syria",
+   "ko": "이스라엘, 시리아 남부 공습 영상 공개",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "at": "2026-12-27T04:11:01.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "719fcdb6e15e",
+   "t": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "ko": "시위대, 샤룩 칸의 최신 영화 포스터 철거",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "at": "2026-12-27T03:44:05.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "2e3de16adc44",
+   "t": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "ko": "헤즈볼라 사령관을 겨냥한 이스라엘의 공격은 \"깨지기 쉬운\" 휴전을 위협합니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "at": "2026-12-27T03:21:40.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "d02be9b98875",
+   "t": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "ko": "이스라엘의 표적 공격으로 베이루트 인근 헤즈볼라 참모총장 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "at": "2026-12-27T03:11:59.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "a2200b6d0119",
+   "t": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+   "ko": "수단의 동부 전선이 에티오피아를 더 큰 분쟁으로 끌어들일 수 있을까요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "at": "2026-12-27T02:30:37.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
   {
    "id": "7ee653da6f2d",
    "t": "Clashes erupt at anti-government protests in Israel",
@@ -39,32 +281,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
    "at": "2026-12-27T01:37:04.000Z",
    "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "f163061b81bb",
-   "t": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "ko": "네타냐후 지지 시위대가 이스라엘 경찰과 충돌해 부상자 다수",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T00:40:13.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "9f92ca6717ab",
-   "t": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "ko": "이스라엘, 헤즈볼라 최고군사령관 공습 목표로 삼았다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T00:38:41.000Z",
-   "ev": [
-    "lebanon"
-   ],
    "cc": [
     "Israel"
    ]
@@ -83,19 +299,17 @@
   },
   {
    "id": "1dcdd691929a",
-   "t": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-   "ko": "이란 전쟁 라이브: 이스라엘은 헤즈볼라 관리를 살해했다고 주장합니다. 이라크에 비상이 걸렸다",
+   "t": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+   "ko": "이란 전쟁 라이브: 유조선이 사우디아라비아를 공격했습니다. 호르무즈에서 불타오르는 배들",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
    "at": "2026-12-27T00:00:00.000Z",
    "ev": [
-    "iran",
-    "lebanon"
+    "iran"
    ],
    "cc": [
     "Iran",
-    "Israel",
-    "Iraq"
+    "Saudi Arabia"
    ]
   },
   {
@@ -111,16 +325,17 @@
    ]
   },
   {
-   "id": "836ed3c6ec27",
-   "t": "Beirut suspends all flights as protests block roads again after Christmas pause",
-   "ko": "베이루트는 크리스마스 일시 중지 이후 시위로 인해 도로가 다시 차단됨에 따라 모든 항공편을 일시 중단합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T23:03:13.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
+   "id": "16a0a5b45f5a",
+   "t": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
+   "ko": "파업 우려 커져 쿠바 인근에 미군 항공기 배치",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+   "at": "2026-12-26T22:57:41.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
   },
   {
    "id": "27d5609df9a7",
@@ -1406,143 +1621,6 @@
    "cc": [
     "Cuba",
     "United States"
-   ]
-  },
-  {
-   "id": "4fbd752c4131",
-   "t": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
-   "ko": "중국, 트럼프의 군사행동 검토에 미국에 쿠바에 대한 '무력 위협 중단' 촉구",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
-   "at": "2026-12-25T08:22:34.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "d892a6483faa",
-   "t": "Japan boosts five-year spending on US troops to record $10.25bn",
-   "ko": "일본, 5년간 미군비 지출 늘려 102억5천만달러 기록",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-   "at": "2026-12-25T07:47:58.000Z",
-   "ev": [],
-   "cc": [
-    "Japan",
-    "United States"
-   ]
-  },
-  {
-   "id": "b22756cb77fc",
-   "t": "Iraq’s prime minister says army to be deployed across country",
-   "ko": "이라크 총리 \"군은 전국에 배치될 것\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-   "at": "2026-12-25T06:40:04.000Z",
-   "ev": [],
-   "cc": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "79017db440bd",
-   "t": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
-   "ko": "핀란드가 새로운 영공 침입을 보고하면서 러시아와 우크라이나 간의 크리스마스 휴전이 종료되었습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-   "at": "2026-12-25T06:18:22.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "Finland"
-   ]
-  },
-  {
-   "id": "0c9da7e26da4",
-   "t": "A Ukrainian soldier prays for peace on Christmas",
-   "ko": "크리스마스에 평화를 위해 기도하는 우크라이나 군인",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "at": "2026-12-25T05:47:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "9f564cc6e624",
-   "t": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "ko": "하르툼의 기독교인들은 수년간의 수단 전쟁 이후 희망을 위해 교회를 찾습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "at": "2026-12-25T05:28:55.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "0cb452a4c367",
-   "t": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "ko": "트럼프, 러시아-우크라이나 크리스마스 휴전 환영",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "at": "2026-12-25T03:58:01.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States",
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "b3ed60b95411",
-   "t": "Pope Leo prays for peace as world celebrates Christmas",
-   "ko": "교황 레오, 전 세계가 성탄절을 기념하면서 평화를 위해 기도하다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-   "at": "2026-12-25T03:25:43.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "a48d7a407b88",
-   "t": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-   "ko": "아랍 국회의원 자택에서 항의 위협, 군중들이 도시 입구 봉쇄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-   "at": "2026-12-25T02:37:00.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "e89b50929779",
-   "t": "Can Libya overcome its divisions and build a unified army?",
-   "ko": "리비아는 분열을 극복하고 통일군을 건설할 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
-   "at": "2026-12-25T02:30:16.000Z",
-   "ev": [],
-   "cc": [
-    "Libya"
    ]
   }
  ]
