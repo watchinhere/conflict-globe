@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T22:44:38.725Z",
+ "updated": "2026-12-27T02:21:12.477Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 11
+   "n": 9
   },
   "The Guardian": {
    "ok": false,
@@ -32,9 +32,100 @@
  },
  "items": [
   {
+   "id": "7ee653da6f2d",
+   "t": "Clashes erupt at anti-government protests in Israel",
+   "ko": "이스라엘 반정부 시위에 충돌 발생",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+   "at": "2026-12-27T01:37:04.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "f163061b81bb",
+   "t": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "ko": "네타냐후 지지 시위대가 이스라엘 경찰과 충돌해 부상자 다수",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T00:40:13.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "9f92ca6717ab",
+   "t": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "ko": "이스라엘, 헤즈볼라 최고군사령관 공습 목표로 삼았다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T00:38:41.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "03b63284f25b",
+   "t": "Arab bus driver attacked by group of yeshiva Jews",
+   "ko": "예시바 유대인 집단이 아랍 버스 운전사를 공격했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "at": "2026-12-27T00:12:17.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "1dcdd691929a",
+   "t": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+   "ko": "이란 전쟁 라이브: 이스라엘은 헤즈볼라 관리를 살해했다고 주장합니다. 이라크에 비상이 걸렸다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+   "at": "2026-12-27T00:00:00.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Iran",
+    "Israel",
+    "Iraq"
+   ]
+  },
+  {
+   "id": "9aa8572da230",
+   "t": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+   "ko": "네타냐후, 텔아비브에서 이스라엘 새 정부에 반대하는 수천명 집회",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+   "at": "2026-12-26T23:26:07.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "836ed3c6ec27",
+   "t": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "ko": "베이루트는 크리스마스 일시 중지 이후 시위로 인해 도로가 다시 차단됨에 따라 모든 항공편을 일시 중단합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T23:03:13.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
    "id": "27d5609df9a7",
    "t": "Halal butchery in France faces online Islamophobic attacks",
-   "ko": null,
+   "ko": "프랑스 할랄 정육점, 온라인 이슬람혐오 공격에 직면",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
    "at": "2026-12-26T21:44:53.000Z",
@@ -44,23 +135,9 @@
    ]
   },
   {
-   "id": "9f92ca6717ab",
-   "t": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "ko": null,
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T21:38:10.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
    "id": "b87fb1f27573",
    "t": "Poland and Finland report new Russian military airspace violations",
-   "ko": null,
+   "ko": "폴란드와 핀란드, 새로운 러시아 군사 영공 침해 보고",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
    "at": "2026-12-26T21:25:48.000Z",
@@ -76,7 +153,7 @@
   {
    "id": "d4f0c66d80d1",
    "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-   "ko": null,
+   "ko": "러시아, 크리스마스 휴전 종료 후 키예프 공습으로 1명 사망, 13명 부상",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
    "at": "2026-12-26T21:11:33.000Z",
@@ -105,7 +182,7 @@
   {
    "id": "b76f39a3635e",
    "t": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-   "ko": null,
+   "ko": "헤즈볼라 지지자들, 새로운 시위로 베이루트 공항 도로 봉쇄 계속",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
    "at": "2026-12-26T19:35:39.000Z",
@@ -120,7 +197,7 @@
   {
    "id": "914a6acc6f11",
    "t": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-   "ko": null,
+   "ko": "우크라이나, 러시아가 키예프 발전소에서 북한 미사일을 발사했다고 비난",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
    "at": "2026-12-26T18:44:12.000Z",
@@ -133,21 +210,9 @@
    ]
   },
   {
-   "id": "836ed3c6ec27",
-   "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "ko": "헤즈볼라 시위, 베이루트 크리스마스 휴지 이후 다시 공항 강타",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T18:27:47.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
    "id": "81a98a3a0a05",
    "t": "Israeli strikes on Gaza kill at least 11, including child",
-   "ko": null,
+   "ko": "이스라엘, 가자지구 공습으로 어린이 포함 최소 11명 사망",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
    "at": "2026-12-26T18:17:40.000Z",
@@ -207,7 +272,7 @@
   {
    "id": "003735a07ed0",
    "t": "Serbia to hold presidential election",
-   "ko": null,
+   "ko": "세르비아, 대선 실시",
    "src": "France 24",
    "u": "https://www.france24.com/en/serbia-to-hold-presidential-election",
    "at": "2026-12-26T17:00:48.000Z",
@@ -219,7 +284,7 @@
   {
    "id": "5e7c7265fede",
    "t": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-   "ko": null,
+   "ko": "우크라이나: 크리스마스 휴전 종료로 키예프에서 1명이 사망하고 13명이 부상당했습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
    "at": "2026-12-26T16:58:49.000Z",
@@ -234,7 +299,7 @@
   {
    "id": "317b4cfc68ae",
    "t": "Boko Haram attacks kill 56 in Chad",
-   "ko": null,
+   "ko": "보코하람, 차드서 공격해 56명 사망",
    "src": "France 24",
    "u": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
    "at": "2026-12-26T16:56:53.000Z",
@@ -372,7 +437,7 @@
   {
    "id": "808cd471046a",
    "t": "Russia restarts strikes across Ukraine",
-   "ko": null,
+   "ko": "러시아, 우크라이나 전역에 공습 재개",
    "src": "France 24",
    "u": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
    "at": "2026-12-26T14:18:37.000Z",
@@ -388,7 +453,7 @@
   {
    "id": "bf5f23734438",
    "t": "South America is grappling with El Niño weather phenomenon",
-   "ko": null,
+   "ko": "남미는 엘니뇨 기상 현상으로 어려움을 겪고 있습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
    "at": "2026-12-26T14:17:16.000Z",
@@ -412,7 +477,7 @@
   {
    "id": "8893567b161f",
    "t": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-   "ko": null,
+   "ko": "이스라엘 가자지구 공격, 어린이 포함 팔레스타인 최소 11명 사망",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
    "at": "2026-12-26T13:13:59.000Z",
@@ -634,7 +699,7 @@
   {
    "id": "09788570c373",
    "t": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-   "ko": null,
+   "ko": "방글라데시에서 축출된 하시나 총리가 망명 생활을 마치고 귀국하자 수천 명이 시위를 벌이고 있다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
    "at": "2026-12-26T09:27:39.000Z",
@@ -768,7 +833,7 @@
   {
    "id": "bacffbe693f2",
    "t": "Polish army says airspace breached by Russian drone",
-   "ko": null,
+   "ko": "폴란드군 \"러시아 드론이 영공 침범했다\"",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
    "at": "2026-12-26T06:05:34.000Z",
@@ -1479,69 +1544,6 @@
    "cc": [
     "Libya"
    ]
-  },
-  {
-   "id": "5be98e705ed1",
-   "t": "Gaza’s Christians mark fourth Christmas amid genocide",
-   "ko": "가자지구의 기독교인들은 대량 학살 속에서 네 번째 크리스마스를 기념합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-   "at": "2026-12-25T01:19:07.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "2bbc65165110",
-   "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "ko": "축출된 방글라데시 지도자가 곧 돌아올 것이라고 말하자 사람들은 폭력을 두려워합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T00:22:28.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "f089590f2783",
-   "t": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "ko": "이란 전쟁 생중계: 미국은 이란이 호르무즈에서 유조선이 지뢰를 공격했다고 '거짓말'하고 있다고 말했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "at": "2026-12-25T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "00e860ad0f45",
-   "t": "Libya’s eastern commander hands military command to son in succession move",
-   "ko": "리비아 동부사령관, 아들에게 군 지휘권 잇달아 넘겨",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-   "at": "2026-12-24T23:28:18.000Z",
-   "ev": [],
-   "cc": [
-    "Libya"
-   ]
-  },
-  {
-   "id": "a0741be7b35f",
-   "t": "Where's Santa? Trump answers kids' calls to Norad tracker",
-   "ko": "산타는 어디 있나요? 트럼프는 Norad 추적기로 아이들의 전화에 응답합니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-24T22:55:49.000Z",
-   "ev": [],
-   "cc": []
   }
  ]
 }
