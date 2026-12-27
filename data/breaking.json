@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27T16:37:37.057Z",
+ "updated": "2026-12-27T21:01:20.767Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 15
+   "n": 13
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 15
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 19
+   "n": 16
   },
   "UN News": {
    "ok": true,
@@ -32,17 +32,158 @@
  },
  "items": [
   {
+   "id": "6c783cdc5816",
+   "t": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "ko": "후티군, 예멘 타이즈 향해 탄도미사일 14기, 드론 발사",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "at": "2026-12-27T20:37:26.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "43e8a47252d6",
+   "t": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "ko": "수단, 에티오피아를 공격 혐의로 침략 국가로 선언",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "at": "2026-12-27T19:27:35.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "811616964591",
+   "t": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+   "ko": "CARICOM은 긴장이 고조되는 가운데 쿠바와 미국 간의 중재를 제안합니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+   "at": "2026-12-27T19:20:39.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "6931c4df3f2a",
+   "t": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "ko": "하시나의 귀환 계획을 놓고 방글라데시에서 라이벌 시위가 벌어졌습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "at": "2026-12-27T18:46:51.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "33c7c6815726",
+   "t": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "ko": "에티오피아, \"RSF는 에티오피아 영토에서 공격하지 않았다\" 주장",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "at": "2026-12-27T18:04:36.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "93c4d5ec1fb5",
+   "t": "Helicopter crash in Nepal kills all four on board",
+   "ko": "네팔에서 헬리콥터 추락으로 탑승자 4명 전원 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+   "at": "2026-12-27T17:59:10.000Z",
+   "ev": [],
+   "cc": [
+    "Nepal"
+   ]
+  },
+  {
    "id": "9f92ca6717ab",
-   "t": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "ko": "이스라엘 공습으로 사망한 헤즈볼라 사령관의 장례식이 거행되고 있다",
+   "t": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "ko": "이스라엘 공습으로 사망한 헤즈볼라 사령관 장례식 거행",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T16:28:24.000Z",
+   "at": "2026-12-27T17:51:10.000Z",
    "ev": [
     "lebanon"
    ],
    "cc": [
     "Israel"
+   ]
+  },
+  {
+   "id": "9027f02aff57",
+   "t": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "ko": "'이것은 저항의 표시': 헤즈볼라 사령관의 장례 행렬을 위해 군중이 모였습니다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T16:40:24.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "49eca4351e37",
+   "t": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "ko": "하르키우 야외 아이스링크에 설치된 드론 방지 그물",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "at": "2026-12-27T16:36:01.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "135d9442008d",
+   "t": "Gaza’s displaced children share their wishes for 2027",
+   "ko": "가자지구 난민 어린이들이 2027년에 대한 소망을 공유합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+   "at": "2026-12-27T16:31:03.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "72e809ec7e99",
+   "t": "Russian attacks kill at least 13 across Ukraine",
+   "ko": "러시아 공격으로 우크라이나 전역 최소 13명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "at": "2026-12-27T16:30:35.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -389,7 +530,7 @@
   {
    "id": "6f8d53d1327c",
    "t": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
-   "ko": "프랑스 래퍼 카메룬 콘서트 전 경기장 충돌로 최소 21명 사망",
+   "ko": "프랑스 래퍼 카메룬 콘서트 앞두고 경기장 충돌로 최소 21명 사망",
    "src": "France 24",
    "u": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
    "at": "2026-12-27T10:08:35.000Z",
@@ -1662,112 +1803,6 @@
    "ev": [],
    "cc": [
     "Pakistan"
-   ]
-  },
-  {
-   "id": "5f0261c5d874",
-   "t": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
-   "ko": "프랑스 슈퍼스타 웸바야마(Wembanyama)가 41득점으로 NBA 결승전 재대결에서 스퍼스가 닉스를 제압했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
-   "at": "2026-12-25T20:29:56.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "15ff652b47f2",
-   "t": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "ko": "우크라이나인들은 크리스마스 휴전이 끝나자 공격이 다시 시작될 것을 우려하고 있다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "at": "2026-12-25T20:18:38.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "f24a7744e4a7",
-   "t": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "ko": "트럼프가 다시 이란을 위협하는 가운데 2027년 전쟁 전망은 어떻게 될까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "at": "2026-12-25T20:12:52.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "387062d5072c",
-   "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "ko": "남아프리카공화국 인플루언서 스발레 음피사네(33)가 요하네스버그에서 숨진 채 발견됐다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T19:26:38.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "0b071b09790c",
-   "t": "Israeli strikes leave widespread destruction across Gaza",
-   "ko": "이스라엘 공습으로 가자지구 전역에 광범위한 파괴 초래",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-   "at": "2026-12-25T19:15:44.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "666f666d4667",
-   "t": "Stampede at Nigeria Christmas charity event kills 19",
-   "ko": "나이지리아 크리스마스 자선 행사에서 스탬피드 사건으로 19명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-   "at": "2026-12-25T17:57:12.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "9b23b41a22f0",
-   "t": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-   "ko": "후티 반군이 타이즈에서 승리를 주장하자 공습으로 예멘 연료항 타격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "at": "2026-12-25T17:51:58.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "f86f3b883f88",
-   "t": "Ex-PM Hasina plans to enter Bangladesh",
-   "ko": "하시나 전 총리, 방글라데시 입국 예정",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-   "at": "2026-12-25T16:42:59.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India"
    ]
   }
  ]
