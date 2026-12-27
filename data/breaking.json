@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T09:25:57.799Z",
+ "updated": "2026-12-27T16:37:37.057Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "Al Jazeera": {
    "ok": true,
@@ -19,18 +19,456 @@
   },
   "France 24": {
    "ok": true,
-   "n": 21
+   "n": 19
   },
   "UN News": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "NPR": {
    "ok": true,
-   "n": 4
+   "n": 5
   }
  },
  "items": [
+  {
+   "id": "9f92ca6717ab",
+   "t": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "ko": "이스라엘 공습으로 사망한 헤즈볼라 사령관의 장례식이 거행되고 있다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T16:28:24.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "3c48e3649227",
+   "t": "Hezbollah holds funeral for commander killed in Israeli strike",
+   "ko": "헤즈볼라, 이스라엘 공습으로 사망한 사령관 장례식 거행",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+   "at": "2026-12-27T16:17:30.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "c52a69ea0537",
+   "t": "Hasina faces arrest threat from Bangladeshi government",
+   "ko": "하시나, 방글라데시 정부로부터 체포 위협 직면",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+   "at": "2026-12-27T15:59:07.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India",
+    "France"
+   ]
+  },
+  {
+   "id": "77a411f00231",
+   "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "ko": "티아콜라 콘서트 전 카메룬 경기장서 충돌사고로 20명 이상 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T15:37:15.000Z",
+   "ev": [
+    "cameroon"
+   ],
+   "cc": [
+    "Cameroon"
+   ]
+  },
+  {
+   "id": "63b46aa47831",
+   "t": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+   "ko": "래퍼 티아콜라(Tiakola) 카메룬 콘서트 앞두고 군중 압살로 최소 21명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+   "at": "2026-12-27T15:21:37.000Z",
+   "ev": [
+    "cameroon"
+   ],
+   "cc": [
+    "Cameroon",
+    "Ivory Coast"
+   ]
+  },
+  {
+   "id": "89d465f94817",
+   "t": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "ko": "이란 전쟁이 호르무즈를 휩쓸면서 선원 사망과 기름 유출 증가",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+   "at": "2026-12-27T15:06:02.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "01c933298203",
+   "t": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+   "ko": "예루살렘 데일리: 이스라엘이 텔아비브에서 시위를 벌이던 중 헤즈볼라 지도자를 살해했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+   "at": "2026-12-27T15:00:43.000Z",
+   "ev": [
+    "gaza",
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "8e38cba3fd59",
+   "t": "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "ko": "이스라엘, 레바논 대규모 공격으로 헤즈볼라 군수장 사살",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+   "at": "2026-12-27T14:56:47.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "98c27c9a2328",
+   "t": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+   "ko": "'첫번째 소원은 안전함': 가자지구 젊은이들이 2027년 희망을 쓴다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+   "at": "2026-12-27T14:54:31.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "19d46ec234a7",
+   "t": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+   "ko": "Stampede는 프랑스 래퍼 Tiakola의 카메룬 쇼에서 콘서트 관객을 죽였습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+   "at": "2026-12-27T14:50:32.000Z",
+   "ev": [
+    "cameroon"
+   ],
+   "cc": [
+    "Cameroon"
+   ]
+  },
+  {
+   "id": "7a259e8067f8",
+   "t": "Hezbollah commander killed near Beirut",
+   "ko": "헤즈볼라 사령관 베이루트 근처에서 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+   "at": "2026-12-27T13:36:18.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "ed42235109f6",
+   "t": "Ex PM Hasina to return to Bangladesh",
+   "ko": "하시나 전 총리, 방글라데시로 복귀",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+   "at": "2026-12-27T13:17:31.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "e13b7a28d472",
+   "t": "Voting underway in Serbia",
+   "ko": "세르비아에서 투표가 진행 중입니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/voting-underway-in-serbia",
+   "at": "2026-12-27T13:16:36.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia",
+    "France"
+   ]
+  },
+  {
+   "id": "9d5ab581d837",
+   "t": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+   "ko": "쿠바에서 미국 군함 발견, 쿠바 대통령 \"항복하지 않겠다\" 약속",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+   "at": "2026-12-27T13:15:52.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "30e08324d10d",
+   "t": "Israeli forces bombard several areas of southern Syria",
+   "ko": "이스라엘군, 시리아 남부 여러 지역에 포격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+   "at": "2026-12-27T13:09:16.000Z",
+   "ev": [
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria"
+   ]
+  },
+  {
+   "id": "e6e93b252931",
+   "t": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+   "ko": "헤즈볼라 사령관의 살해로 레바논은 새로운 불확실성에 빠졌습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+   "at": "2026-12-27T13:03:18.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "109ee98725bf",
+   "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "ko": "리야드에서 후티 반군 미사일 잔해에 의해 여성 2명이 사망했다고 관리들이 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T12:01:12.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "bc5f4fa0c236",
+   "t": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+   "ko": "'내 아기는 밤낮으로 울다': 남수단의 기근으로 인해 엄마들은 배고프다",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+   "at": "2026-12-27T12:00:00.000Z",
+   "ev": [
+    "southsudan"
+   ],
+   "cc": [
+    "South Sudan"
+   ]
+  },
+  {
+   "id": "17b670dd278c",
+   "t": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "ko": "이스라엘, 헤즈볼라 최고 사령관 살해 후 레바논 베카 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+   "at": "2026-12-27T11:24:35.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "125abf5c5fbe",
+   "t": "El Nino to persist well into 2027",
+   "ko": "엘니뇨는 2027년까지 지속될 것",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
+   "at": "2026-12-27T11:17:39.000Z",
+   "ev": [],
+   "cc": [
+    "Bolivia",
+    "Paraguay"
+   ]
+  },
+  {
+   "id": "f35f95b48e11",
+   "t": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+   "ko": "이스라엘, 레바논 동부 베카 계곡에 공습 개시",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+   "at": "2026-12-27T11:16:44.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "a029c33ed801",
+   "t": "Serbia to choose a president",
+   "ko": "세르비아, 대통령 선출",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/serbia-to-choose-a-president",
+   "at": "2026-12-27T11:16:30.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "249fd04e76e4",
+   "t": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "ko": "'상황이 더 나빠질 수 없다고 생각하는군요': 이란 민간인들은 격동의 한 해를 보내고 있습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+   "at": "2026-12-27T11:11:06.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "c5497c1f92c7",
+   "t": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "ko": "이스라엘, 헤즈볼라 지도자 살해 후 레바논 동부 공격",
+   "src": "DW",
+   "u": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-27T10:53:00.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "b286c986a5bc",
+   "t": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+   "ko": "브라질 양로원에 화재가 발생해 주민 12명 이상 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+   "at": "2026-12-27T10:33:45.000Z",
+   "ev": [],
+   "cc": [
+    "Brazil"
+   ]
+  },
+  {
+   "id": "6f8d53d1327c",
+   "t": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
+   "ko": "프랑스 래퍼 카메룬 콘서트 전 경기장 충돌로 최소 21명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+   "at": "2026-12-27T10:08:35.000Z",
+   "ev": [
+    "cameroon"
+   ],
+   "cc": [
+    "France",
+    "Cameroon"
+   ]
+  },
+  {
+   "id": "ea10c2ef5793",
+   "t": "Israel: Gadi Eisenkot holds emergency meeting",
+   "ko": "이스라엘: Gadi Eisenkot가 긴급 회의를 개최합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+   "at": "2026-12-27T09:52:58.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "France"
+   ]
+  },
+  {
+   "id": "de93faf6a21b",
+   "t": "Pro-Netanyahu supporters clash with police, set fires",
+   "ko": "네타냐후 지지자들, 경찰과 충돌, 방화",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+   "at": "2026-12-27T09:51:51.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "66fcdf6d3f1d",
+   "t": "Serbia votes for president in shadow of factory blasts",
+   "ko": "세르비아, 공장 폭발로 대통령 당선",
+   "src": "DW",
+   "u": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-27T09:46:00.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "4fe1915883a5",
+   "t": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+   "ko": "예멘 정부군, 여러 지역 후티 반군 목표물에 공습 개시",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+   "at": "2026-12-27T09:41:08.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "584fed7518af",
+   "t": "Hezbollah confirms death of chief of staff in Israeli strike",
+   "ko": "헤즈볼라, 이스라엘 공습 참모총장 사망 확인",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+   "at": "2026-12-27T09:31:58.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
   {
    "id": "836ed3c6ec27",
    "t": "Beirut flights to resume after street protests stopped air travel",
@@ -111,29 +549,27 @@
    ]
   },
   {
+   "id": "f5212fcafaa6",
+   "t": "Police use stun grenades and water cannon on Tel Aviv protesters",
+   "ko": "경찰은 텔아비브 시위대에 섬광 수류탄과 물대포를 사용합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T07:58:57.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
+   ]
+  },
+  {
    "id": "54cccd87b57a",
-   "t": "Polls open for Serbian presidential vote in wake of deadly factory blast",
-   "ko": "치명적인 공장 폭발로 세르비아 대선 투표가 시작되었습니다",
+   "t": "Serbia votes for new president in wake of deadly arms factory blast",
+   "ko": "세르비아, 치명적인 무기 공장 폭발로 새 대통령 선출",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
    "at": "2026-12-27T07:54:49.000Z",
    "ev": [],
    "cc": [
     "Serbia"
-   ]
-  },
-  {
-   "id": "77a411f00231",
-   "t": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-   "ko": "티아콜라 콘서트 전 카메룬 경기장서 압사 사고로 9명 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T07:26:19.000Z",
-   "ev": [
-    "cameroon"
-   ],
-   "cc": [
-    "Cameroon"
    ]
   },
   {
@@ -162,23 +598,22 @@
    ]
   },
   {
-   "id": "9f92ca6717ab",
-   "t": "Hezbollah's top military commander killed in Israeli air strike",
-   "ko": "헤즈볼라 최고군사령관, 이스라엘 공습으로 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T06:48:17.000Z",
-   "ev": [
-    "lebanon"
-   ],
+   "id": "16b75969aaa9",
+   "t": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
+   "ko": "축출된 하시나 총리, 방글라데시 검찰 \"귀국하면 체포될 것\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
+   "at": "2026-12-27T06:49:40.000Z",
+   "ev": [],
    "cc": [
-    "Israel"
+    "Bangladesh",
+    "India"
    ]
   },
   {
    "id": "9e9ed10ada8a",
-   "t": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-   "ko": "라이브: 헤즈볼라, 베이루트 인근 이스라엘 공습으로 고위 사령관 사망 확인",
+   "t": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
+   "ko": "라이브: 헤즈볼라는 이스라엘이 사령관을 살해하면 '위험한 결과'를 초래할 것이라고 말했습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
    "at": "2026-12-27T06:03:18.000Z",
@@ -363,6 +798,18 @@
     "Poland",
     "Finland",
     "Russia"
+   ]
+  },
+  {
+   "id": "19d379c799ad",
+   "t": "Thousands rally against Israel's new government, sparking clashes with police",
+   "ko": "이스라엘 새 정부 반대 집회, 경찰과 충돌 촉발",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
+   "at": "2026-12-26T21:11:41.000Z",
+   "ev": [],
+   "cc": [
+    "Israel"
    ]
   },
   {
@@ -1321,306 +1768,6 @@
    "cc": [
     "Bangladesh",
     "India"
-   ]
-  },
-  {
-   "id": "ed31524a70ae",
-   "t": "Finland says it likely shot down an armed Russian cruise missile",
-   "ko": "핀란드는 러시아 무장 순항미사일을 격추했을 가능성이 있다고 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-   "at": "2026-12-25T15:10:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Finland",
-    "Russia"
-   ]
-  },
-  {
-   "id": "22014902e884",
-   "t": "Myanmar: Tense Christmas in Karen region",
-   "ko": "미얀마: 카렌 지역의 긴장감 넘치는 크리스마스",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-   "at": "2026-12-25T14:50:44.000Z",
-   "ev": [
-    "myanmar"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "c768ae3bddbf",
-   "t": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-   "ko": "핀란드, 영공 침범 '심각하고 예외적' 러시아 대사 소환",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-   "at": "2026-12-25T14:42:36.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Finland",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "90aff02431b9",
-   "t": "China warns of global economic chaos over US chip law",
-   "ko": "중국, 미국 칩법으로 인한 세계 경제 혼란 경고",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T14:01:20.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "United States"
-   ]
-  },
-  {
-   "id": "8f07337c07a7",
-   "t": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-   "ko": "방글라데시, 셰이크 하시나 전 총리 복귀 가능성에 대비",
-   "src": "DW",
-   "u": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-25T13:34:00.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "eb95bf02432b",
-   "t": "Russia says ceasefire holding as both sides report thousands of violations",
-   "ko": "러시아는 양측이 수천 건의 위반 사항을 보고함에 따라 휴전을 선언했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-   "at": "2026-12-25T13:23:27.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "e83c15990146",
-   "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "ko": "러시아와 우크라이나는 크리스마스 휴전을 유지했지만 크렘린은 휴전 연장 요구에 거부했다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-25T13:03:48.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "eab06b4fdaba",
-   "t": "‘Somali refugees can seek other relief options against deportation,’ says U",
-   "ko": "U는 “소말리아 난민은 추방에 대비해 다른 구제 방안을 모색할 수 있다”고 말했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-   "at": "2026-12-25T12:20:19.000Z",
-   "ev": [
-    "somalia"
-   ],
-   "cc": [
-    "Somalia",
-    "United States"
-   ]
-  },
-  {
-   "id": "bbc496092de3",
-   "t": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-   "ko": "가자 지구의 미망인: 모성애, 트라우마, 끝없는 책임 사이",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-   "at": "2026-12-25T12:05:58.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "18b80cc2df61",
-   "t": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "ko": "수단, RSF가 에티오피아에서 공격 시작했다고 비난",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-   "at": "2026-12-25T12:05:27.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "d9fd5ad32c75",
-   "t": "Yemen: Women forced into roadside births amid funding cuts",
-   "ko": "예멘: 자금 삭감으로 인해 길가에서 출산을 강요당하는 여성들",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-   "at": "2026-12-25T12:00:00.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "2c222c84706f",
-   "t": "Christmas in Gaza: Wishes of peace and justice for all",
-   "ko": "가자지구의 크리스마스: 모두를 위한 평화와 정의를 기원합니다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-   "at": "2026-12-25T12:00:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "9ae83cda3a53",
-   "t": "Santa visits war-torn Goma, DRC",
-   "ko": "산타가 전쟁으로 피폐해진 DRC 고마를 방문합니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
-   "at": "2026-12-25T11:37:59.000Z",
-   "ev": [
-    "drc"
-   ],
-   "cc": [
-    "Democratic Republic of the Congo"
-   ]
-  },
-  {
-   "id": "e787e54dd13d",
-   "t": "Kyiv, Moscow trade blame over ceasefire violations",
-   "ko": "키예프-모스크바 무역, 휴전 위반 비난",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-   "at": "2026-12-25T11:33:43.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": []
-  },
-  {
-   "id": "b911b1bf1509",
-   "t": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "ko": "'우리는 전쟁을 멈추기를 기도합니다': 가자지구 기독교인들은 불확실성 속에서 크리스마스를 기념합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-   "at": "2026-12-25T11:32:57.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "93ceaf3c49be",
-   "t": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-   "ko": "방글라데시 원전에서 러시아 노동자들이 사망한 이유는 무엇인가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-   "at": "2026-12-25T11:17:31.000Z",
-   "ev": [],
-   "cc": [
-    "Russia",
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "bdb40e09f7bb",
-   "t": "Georgia's surrogacy industry is booming, but at what cost?",
-   "ko": "조지아의 대리모 산업은 호황을 누리고 있지만 그 대가는 얼마나 됩니까?",
-   "src": "DW",
-   "u": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-25T10:51:00.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Georgia",
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "c2e61fca4cda",
-   "t": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "ko": "수단, 군대가 에티오피아에서 국경을 넘어온 RSF 전사들과 충돌했다고 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "at": "2026-12-25T10:04:12.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "7e3c3af9b212",
-   "t": "Israel finds its military most likely killed captive soldier in Gaza",
-   "ko": "이스라엘, 가자지구서 자국군 사망 가능성 높은 포로 군인 발견",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "at": "2026-12-25T09:54:06.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "1eb43dc94db5",
-   "t": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
-   "ko": "하시나 전 총리가 사형 선고를 무시하고 방글라데시로 돌아갈 계획을 세웠기 때문에 알아야 할 사항",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-   "at": "2026-12-25T09:42:12.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "c0dfa00ba909",
-   "t": "Trump refuses to rule out military action against Cuba",
-   "ko": "트럼프, 쿠바에 대한 군사행동 가능성 배제 거부",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
-   "at": "2026-12-25T09:37:54.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
    ]
   }
  ]
