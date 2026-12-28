@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:01:20.767Z",
+ "updated": "2026-12-28T01:21:56.409Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 15
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -19,18 +19,126 @@
   },
   "France 24": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "UN News": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 4
   }
  },
  "items": [
+  {
+   "id": "adc3795ba039",
+   "t": "Serbia’s Saicic set to win presidential vote",
+   "ko": "세르비아 사이치치, 대선 승리 확정",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+   "at": "2026-12-28T00:37:14.000Z",
+   "ev": [],
+   "cc": [
+    "Serbia"
+   ]
+  },
+  {
+   "id": "eb70ace2aa40",
+   "t": "US lawmakers warn against military action in Cuba as fears of attack grow",
+   "ko": "미국 의원들은 공격에 대한 두려움이 커지면서 쿠바에서의 군사 행동에 대해 경고했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+   "at": "2026-12-28T00:31:23.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "803ad72eb8de",
+   "t": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+   "ko": "이란 전쟁 라이브 : 테헤란은 국방비를 늘리고 미국 드론을 격추 주장",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "at": "2026-12-28T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "3fd00e9524cf",
+   "t": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+   "ko": "축출된 방글라데시 총리 셰이크 하시나, 사형 선고에도 불구하고 망명 생활에서 복귀 계획",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+   "at": "2026-12-27T23:43:00.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "00895a20f03f",
+   "t": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "ko": "셰이크 하시나의 복귀를 앞두고 방글라데시를 뒤흔든 치명적인 폭동",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+   "at": "2026-12-27T23:30:10.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "77a411f00231",
+   "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "ko": "티아콜라 콘서트 전 카메룬 경기장서 충돌사고로 20명 이상 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T21:55:31.000Z",
+   "ev": [
+    "cameroon"
+   ],
+   "cc": [
+    "Cameroon"
+   ]
+  },
+  {
+   "id": "f3660c7f3d11",
+   "t": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "ko": "국회의원들은 미국이 힘을 쏟는 동안 트럼프에게 쿠바를 공격하지 말라고 경고했습니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "at": "2026-12-27T21:12:10.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "7f392bd15a61",
+   "t": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "ko": "러시아, 우크라이나 공습으로 최소 12명 사망, 주변국 영공 침입 보고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "at": "2026-12-27T21:11:34.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "Moldova"
+   ]
+  },
   {
    "id": "6c783cdc5816",
    "t": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
@@ -212,20 +320,6 @@
     "Bangladesh",
     "India",
     "France"
-   ]
-  },
-  {
-   "id": "77a411f00231",
-   "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "ko": "티아콜라 콘서트 전 카메룬 경기장서 충돌사고로 20명 이상 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T15:37:15.000Z",
-   "ev": [
-    "cameroon"
-   ],
-   "cc": [
-    "Cameroon"
    ]
   },
   {
@@ -432,6 +526,18 @@
    ]
   },
   {
+   "id": "cfbd8db5233e",
+   "t": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+   "ko": "에콰도르: 엘니뇨로 인한 폭우로 100명 이상 사망, 기름 유출 유발",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+   "at": "2026-12-27T12:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "Ecuador"
+   ]
+  },
+  {
    "id": "17b670dd278c",
    "t": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
    "ko": "이스라엘, 헤즈볼라 최고 사령관 살해 후 레바논 베카 공격",
@@ -498,6 +604,21 @@
    ],
    "cc": [
     "Iran"
+   ]
+  },
+  {
+   "id": "53257a8c9e16",
+   "t": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
+   "ko": "헤즈볼라 \"이스라엘 사령관 살해, 지역에 '위험한 결과' 가져올 것\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
+   "at": "2026-12-27T10:57:39.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
    ]
   },
   {
@@ -1737,72 +1858,6 @@
    ],
    "cc": [
     "Russia"
-   ]
-  },
-  {
-   "id": "15bab6bfe8ee",
-   "t": "Israeli military officer tells class to shoot four-year-old children",
-   "ko": "이스라엘 군 장교, 학급에 4세 어린이에게 총을 쏘라고 지시",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-   "at": "2026-12-26T01:08:32.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "80912da7a0c9",
-   "t": "Iranians mark Christmas amid war and economic hardship",
-   "ko": "이란, 전쟁과 경제적 어려움 속에 크리스마스 기념",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-   "at": "2026-12-26T01:01:03.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": []
-  },
-  {
-   "id": "b5c8d942cae8",
-   "t": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-   "ko": "이란 전쟁 생중계 : 테헤란은 휴전 회담에 대한 미국의 심각한 움직임을 보지 못했습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "at": "2026-12-26T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "1796e4ad86c8",
-   "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "ko": "이란은 전쟁이 재개되면 미국의 AI 인프라를 위협한다. 무엇이 위험에 처해 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "at": "2026-12-25T22:13:39.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "494b80f45ea0",
-   "t": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-   "ko": "알자지라, 작전 금지 이후 파키스탄의 언론자유 침해 '심각한 확대' 비난",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-   "at": "2026-12-25T22:07:57.000Z",
-   "ev": [],
-   "cc": [
-    "Pakistan"
    ]
   }
  ]
