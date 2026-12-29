@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:53:54.273Z",
+ "updated": "2026-12-29T02:56:29.296Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 19
+   "n": 20
   },
   "The Guardian": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "DW": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "France 24": {
    "ok": true,
@@ -23,14 +23,377 @@
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 6
   },
   "NPR": {
    "ok": true,
-   "n": 7
+   "n": 8
   }
  },
  "items": [
+  {
+   "id": "c48555d9e95a",
+   "t": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+   "at": "2026-12-29T02:48:54.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba",
+    "Russia"
+   ]
+  },
+  {
+   "id": "404e1b89dd09",
+   "t": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+   "at": "2026-12-29T02:25:03.000Z",
+   "ev": [
+    "mexico"
+   ],
+   "cc": [
+    "Brazil",
+    "Canada",
+    "Mexico"
+   ]
+  },
+  {
+   "id": "e59c5846d146",
+   "t": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+   "at": "2026-12-29T02:11:39.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "39018ef03c41",
+   "t": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+   "at": "2026-12-29T01:57:06.000Z",
+   "ev": [],
+   "cc": [
+    "Libya"
+   ]
+  },
+  {
+   "id": "cdb3c2f54b8b",
+   "t": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+   "at": "2026-12-29T00:47:40.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "ee6e8e564679",
+   "t": "Sudan clashes with Ethiopia over RSF cross border attacks",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+   "at": "2026-12-29T00:38:49.000Z",
+   "ev": [
+    "sudan",
+    "drc",
+    "ethiopia",
+    "nigeria"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia",
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "2ca7c1d84ad3",
+   "t": "Trump blames Cuba for funding Black Lives Matter protests",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+   "at": "2026-12-29T00:18:06.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "d0bb4917e4c2",
+   "t": "Morocco’s Israel ties face public opposition over Gaza war",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+   "at": "2026-12-29T00:11:14.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Morocco",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "f2806cd97769",
+   "t": "Why did the US attack Cuba?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+   "at": "2026-12-29T00:09:28.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "ec304b4d68d8",
+   "t": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+   "at": "2026-12-29T00:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "41703000ef04",
+   "t": "British couple imprisoned in Iran plead for international help",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+   "at": "2026-12-28T23:34:13.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "d0cc51a5ca65",
+   "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "at": "2026-12-28T23:12:47.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "4dfa1fc05b6c",
+   "t": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+   "at": "2026-12-28T23:01:08.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "4eb7c70d9487",
+   "t": "Why did Trump strike Cuba now?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+   "at": "2026-12-28T22:34:25.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "f88710353954",
+   "t": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+   "at": "2026-12-28T21:59:32.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "420a330e6713",
+   "t": "Cuba vows defiance after U.S. military strikes",
+   "ko": null,
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+   "at": "2026-12-28T21:59:07.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "aafe55b71910",
+   "t": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+   "at": "2026-12-28T21:57:04.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "a53a8f53d8f2",
+   "t": "World reacts to US strikes on Cuba",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+   "at": "2026-12-28T21:54:37.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "982784e1c7c4",
+   "t": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+   "at": "2026-12-28T20:29:21.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "4a29f4e016f5",
+   "t": "Why has the US struck Cuba and what do we know so far?",
+   "ko": "미국이 쿠바를 공격한 이유는 무엇이며 우리는 지금까지 무엇을 알고 있습니까?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-28T20:28:25.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "0918727ddd19",
+   "t": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+   "at": "2026-12-28T20:28:14.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "0c4f98ab9601",
+   "t": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+   "at": "2026-12-28T20:28:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "France"
+   ]
+  },
+  {
+   "id": "76127b905d50",
+   "t": "Yemeni army commander leading troops against Houthis killed in Taiz",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+   "at": "2026-12-28T20:23:58.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "1ac47531d6bd",
+   "t": "Experts say US strike on Cuba violates domestic and international law",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+   "at": "2026-12-28T20:02:11.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "317fe3b1a013",
+   "t": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+   "ko": null,
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+   "at": "2026-12-28T19:57:42.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "70bc10a39155",
+   "t": "Thousands rally in Europe against US strikes on Cuba",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+   "at": "2026-12-28T19:19:40.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
   {
    "id": "ceadba1977c9",
    "t": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
@@ -229,19 +592,6 @@
    "cc": [
     "Cuba",
     "United States"
-   ]
-  },
-  {
-   "id": "4a29f4e016f5",
-   "t": "Why has the US struck Cuba and what do we know so far?",
-   "ko": "미국이 쿠바를 공격한 이유는 무엇이며 우리는 지금까지 무엇을 알고 있습니까?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-28T16:36:02.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
    ]
   },
   {
@@ -459,6 +809,18 @@
    ]
   },
   {
+   "id": "71a5337f8b6f",
+   "t": "🔴 Follow live: Trump holds press conference after US military strikes on Havana",
+   "ko": null,
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+   "at": "2026-12-28T14:49:57.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
    "id": "99a5ef835d02",
    "t": "Cuban drone pictures shared by US 'underwhelming' - analyst",
    "ko": "미국이 공유한 쿠바 드론 사진은 '압도적이지 않다' - 분석가",
@@ -662,6 +1024,31 @@
    "cc": []
   },
   {
+   "id": "7beeceff1813",
+   "t": "Afghanistan faces deepening humanitarian crisis in 2027",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+   "at": "2026-12-28T12:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "3d29cae538df",
+   "t": "US military attack on Cuba violates international law says UN chief",
+   "ko": null,
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+   "at": "2026-12-28T12:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
    "id": "3c442ee91374",
    "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
    "ko": "축출된 셰이크 하시나 총리, 방글라데시 복귀 시도 실패 후 다시 시도하겠다고 다짐",
@@ -671,19 +1058,6 @@
    "ev": [],
    "cc": [
     "Bangladesh"
-   ]
-  },
-  {
-   "id": "71a5337f8b6f",
-   "t": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
-   "ko": "🔴 라이브: 쿠바는 미국에 '위협이 없다'고 섬 외무부가 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-   "at": "2026-12-28T10:35:17.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
    ]
   },
   {
@@ -755,8 +1129,8 @@
   },
   {
    "id": "61a4b96793c8",
-   "t": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
-   "ko": "美, 쿠바에 '정밀타격'…\"추가 조치 가능\"",
+   "t": "Trump says 'we're not finished' after U.S. strikes Cuba",
+   "ko": null,
    "src": "NPR",
    "u": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
    "at": "2026-12-28T08:20:42.000Z",
@@ -789,6 +1163,18 @@
    "cc": [
     "United States",
     "Cuba"
+   ]
+  },
+  {
+   "id": "9383efc3b846",
+   "t": "Japan executes man who stabbed 19 people to death in a care home",
+   "ko": null,
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-28T07:15:27.000Z",
+   "ev": [],
+   "cc": [
+    "Japan"
    ]
   },
   {
@@ -1799,265 +2185,6 @@
    "ev": [],
    "cc": [
     "Egypt"
-   ]
-  },
-  {
-   "id": "16b75969aaa9",
-   "t": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
-   "ko": "축출된 하시나 총리, 방글라데시 검찰 \"귀국하면 체포될 것\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
-   "at": "2026-12-27T06:49:40.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India"
-   ]
-  },
-  {
-   "id": "9e9ed10ada8a",
-   "t": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
-   "ko": "라이브: 헤즈볼라는 이스라엘이 사령관을 살해하면 '위험한 결과'를 초래할 것이라고 말했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-   "at": "2026-12-27T06:03:18.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "9dbf3fa7f698",
-   "t": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "ko": "아이젠코트가 선동에 대해 경고하자 새 정부에 반대하는 이스라엘 시위가 폭력적으로 변했습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-   "at": "2026-12-27T04:25:20.000Z",
-   "ev": [],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "49709757522b",
-   "t": "Israel releases footage of deadly airstrike in southern Syria",
-   "ko": "이스라엘, 시리아 남부 공습 영상 공개",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-   "at": "2026-12-27T04:11:01.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "719fcdb6e15e",
-   "t": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-   "ko": "시위대, 샤룩 칸의 최신 영화 포스터 철거",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-   "at": "2026-12-27T03:44:05.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "2e3de16adc44",
-   "t": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-   "ko": "헤즈볼라 사령관을 겨냥한 이스라엘의 공격은 \"깨지기 쉬운\" 휴전을 위협합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-   "at": "2026-12-27T03:21:40.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "d02be9b98875",
-   "t": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-   "ko": "이스라엘의 표적 공격으로 베이루트 인근 헤즈볼라 참모총장 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-   "at": "2026-12-27T03:11:59.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "a2200b6d0119",
-   "t": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-   "ko": "수단의 동부 전선이 에티오피아를 더 큰 분쟁으로 끌어들일 수 있을까요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-   "at": "2026-12-27T02:30:37.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "7ee653da6f2d",
-   "t": "Clashes erupt at anti-government protests in Israel",
-   "ko": "이스라엘 반정부 시위에 충돌 발생",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-   "at": "2026-12-27T01:37:04.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "03b63284f25b",
-   "t": "Arab bus driver attacked by group of yeshiva Jews",
-   "ko": "예시바 유대인 집단이 아랍 버스 운전사를 공격했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-   "at": "2026-12-27T00:12:17.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "1dcdd691929a",
-   "t": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-   "ko": "이란 전쟁 라이브: 유조선이 사우디아라비아를 공격했습니다. 호르무즈에서 불타오르는 배들",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "at": "2026-12-27T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "2f579a110dd5",
-   "t": "Hezbollah blocks roads to Beirut airport, flights canceled",
-   "ko": "헤즈볼라, 베이루트 공항으로 가는 도로 차단, 항공편 취소",
-   "src": "DW",
-   "u": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-26T23:28:00.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "9aa8572da230",
-   "t": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-   "ko": "네타냐후, 텔아비브에서 이스라엘 새 정부에 반대하는 수천명 집회",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-   "at": "2026-12-26T23:26:07.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "16a0a5b45f5a",
-   "t": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-   "ko": "파업 우려 커져 쿠바 인근에 미군 항공기 배치",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-   "at": "2026-12-26T22:57:41.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "27d5609df9a7",
-   "t": "Halal butchery in France faces online Islamophobic attacks",
-   "ko": "프랑스 할랄 정육점, 온라인 이슬람혐오 공격에 직면",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "at": "2026-12-26T21:44:53.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "b87fb1f27573",
-   "t": "Poland and Finland report new Russian military airspace violations",
-   "ko": "폴란드와 핀란드, 새로운 러시아 군사 영공 침해 보고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-   "at": "2026-12-26T21:25:48.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Poland",
-    "Finland",
-    "Russia"
-   ]
-  },
-  {
-   "id": "19d379c799ad",
-   "t": "Thousands rally against Israel's new government, sparking clashes with police",
-   "ko": "이스라엘 새 정부 반대 집회, 경찰과 충돌 촉발",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-   "at": "2026-12-26T21:11:41.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "d4f0c66d80d1",
-   "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-   "ko": "러시아, 크리스마스 휴전 종료 후 키예프 공습으로 1명 사망, 13명 부상",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-   "at": "2026-12-26T21:11:33.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "cc276c3a5525",
-   "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "ko": "나이지리아에서 음식과 크리스마스 선물을 기다리던 군중이 군중을 압도해 21명이 사망했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T20:45:16.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
    ]
   }
  ]
