@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:37:00.007Z",
+ "updated": "2026-12-29T18:17:44.376Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 14
+   "n": 16
   },
   "The Guardian": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "DW": {
    "ok": true,
-   "n": 3
+   "n": 4
   },
   "France 24": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "UN News": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "NPR": {
    "ok": true,
@@ -31,6 +31,662 @@
   }
  },
  "items": [
+  {
+   "id": "69edb6f15863",
+   "t": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+   "ko": "브라질·캐나다·멕시코, 미국의 쿠바 공격을 공동 규탄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+   "at": "2026-12-29T18:01:22.000Z",
+   "ev": [
+    "mexico"
+   ],
+   "cc": [
+    "Brazil",
+    "Canada",
+    "Mexico"
+   ]
+  },
+  {
+   "id": "214abd6c19e6",
+   "t": "In pictures: How France's youth movement sparked protests across Europe",
+   "ko": "사진: 프랑스의 청년 운동이 유럽 전역에서 시위를 촉발한 방법",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
+   "at": "2026-12-29T18:00:02.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "cfcee263b24c",
+   "t": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
+   "ko": "직접적인 위협인가 구실인가: 쿠바 드론 무기고에 대한 미국의 주장이 타당할까?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+   "at": "2026-12-29T17:56:02.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "f87369e0c66b",
+   "t": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+   "ko": "영국 총리는 '지원할 수 없다'면서도 미국의 쿠바 공격 비난은 피했다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+   "at": "2026-12-29T17:43:02.000Z",
+   "ev": [],
+   "cc": [
+    "United Kingdom",
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "a92928864c00",
+   "t": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+   "ko": "이라크의 카타이브 헤즈볼라 탄압이 레바논에 도움이 될 수 있을까?",
+   "src": "DW",
+   "u": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-29T17:33:00.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Iraq",
+    "Lebanon",
+    "Iran"
+   ]
+  },
+  {
+   "id": "d3415a33fce0",
+   "t": "US strikes on Havana: What prompted the attack and why now?",
+   "ko": "미국의 하바나 공습: 공격을 촉발한 요인은 무엇이며 왜 지금인가?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
+   "at": "2026-12-29T17:10:12.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "83bfadf83e73",
+   "t": "Gaza: Holding on to joy in an act of defiance",
+   "ko": "가자지구: 반항적인 행동 속에서도 기쁨을 잃지 마세요",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+   "at": "2026-12-29T17:04:58.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "0302ef229ce2",
+   "t": "Why has Trump accused Cuba of funding Black Lives Matter?",
+   "ko": "트럼프가 쿠바가 Black Lives Matter에 자금을 지원했다고 비난한 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+   "at": "2026-12-29T17:04:51.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba"
+   ]
+  },
+  {
+   "id": "2146d6f720e4",
+   "t": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+   "ko": "미국의 쿠바 공습: '현시대'에 '전례 없는' 확대",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
+   "at": "2026-12-29T17:04:09.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "5e1c0e5d45b6",
+   "t": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
+   "ko": "REPLAY: 유엔 사무총장, 미국의 공습 이후 쿠바에서의 군사 행동 중단 촉구",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
+   "at": "2026-12-29T16:48:03.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "1c55725bc71b",
+   "t": "Why is Trump doubling down on the Monroe Doctrine now?",
+   "ko": "트럼프가 지금 먼로 독트린을 두 배로 늘리는 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+   "at": "2026-12-29T16:47:17.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "77f57615d107",
+   "t": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
+   "ko": "쿠바의 디아스-카넬: 유명 인사의 지도자에서 미국 위기의 중심으로",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
+   "at": "2026-12-29T16:46:29.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "a66a5a6d0310",
+   "t": "Russian attack on Ukraine kills three people",
+   "ko": "러시아, 우크라이나 공격으로 3명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+   "at": "2026-12-29T16:44:59.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "2a081269bacb",
+   "t": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "ko": "핀란드 대통령, BBC에 푸틴 대통령이 러시아 미사일 격추에 대해 어떻게 사과했는지 말했다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T16:44:33.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Finland",
+    "Russia"
+   ]
+  },
+  {
+   "id": "7200abb83dc8",
+   "t": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+   "ko": "가자 지구에서 이스라엘 총격으로 10세 팔레스타인 소녀 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+   "at": "2026-12-29T16:39:01.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "59ea486732fd",
+   "t": "US-Cuba: UN chief warns against further escalation",
+   "ko": "미국-쿠바: 유엔 사무총장, 추가 확대 경고",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-cuba-un-chief-warns-against-further-escalation",
+   "at": "2026-12-29T16:34:54.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "63375f5bca07",
+   "t": "Rival leaders manoeuvre for power as Libya unity talks falter",
+   "ko": "리비아 통합 협상이 흔들리자 라이벌 지도자들은 권력을 위한 책략을 펼칩니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+   "at": "2026-12-29T16:15:34.000Z",
+   "ev": [],
+   "cc": [
+    "Libya"
+   ]
+  },
+  {
+   "id": "f886dfd5671c",
+   "t": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+   "ko": "폴란드의 투스크는 러시아가 나토를 영공 침해로 분할하려는 시도를 경고했다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+   "at": "2026-12-29T15:54:55.000Z",
+   "ev": [],
+   "cc": [
+    "Poland",
+    "Russia",
+    "Finland"
+   ]
+  },
+  {
+   "id": "9cc1a6013c4f",
+   "t": "Finland boosts air defences after shooting down Russian missile",
+   "ko": "핀란드, 러시아 미사일 격추 후 방공 강화",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+   "at": "2026-12-29T15:53:32.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Finland",
+    "Russia"
+   ]
+  },
+  {
+   "id": "371187d19252",
+   "t": "Cuba : Protests against US strikes held around the world",
+   "ko": "쿠바: 미국의 공습에 반대하는 전 세계 시위",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+   "at": "2026-12-29T15:45:19.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "3ce54f376712",
+   "t": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+   "ko": "이란 \"민병대 통제에 바그다드와 '오해' 있다\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+   "at": "2026-12-29T15:32:13.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Iran",
+    "Iraq"
+   ]
+  },
+  {
+   "id": "3311ca189548",
+   "t": "Protests erupt across US against attack on Cuba",
+   "ko": "쿠바 공격에 반대하는 미국 전역의 시위",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+   "at": "2026-12-29T15:07:20.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "fbc6b139c510",
+   "t": "How the rivalry between the US and Cuba began",
+   "ko": "미국과 쿠바의 경쟁은 어떻게 시작됐나",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T15:02:48.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "5986b8085600",
+   "t": "Russian strikes kill three in battered southern Ukrainian city",
+   "ko": "러시아, 우크라이나 남부 도시에서 공습으로 3명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+   "at": "2026-12-29T14:47:37.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "a8455b2c78f5",
+   "t": "Crans-Montana fire: One year on, survivors struggle to rebuild",
+   "ko": "크랑-몬타나 화재: 1년이 지난 지금, 생존자들은 재건을 위해 고군분투하고 있습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
+   "at": "2026-12-29T14:46:42.000Z",
+   "ev": [],
+   "cc": [
+    "Switzerland",
+    "France"
+   ]
+  },
+  {
+   "id": "994c8ac9c11e",
+   "t": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+   "ko": "러시아, 두 번째 연휴 휴전 앞두고 우크라이나 자포리지아 공습으로 최소 3명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+   "at": "2026-12-29T14:43:12.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9e969a13ed99",
+   "t": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+   "ko": "미국의 쿠바 공격 배후에 있는 마르코 루비오의 원동력은 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+   "at": "2026-12-29T14:41:51.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "c72e6f27d754",
+   "t": "One dead and five injured after California Sikh temple shooting",
+   "ko": "캘리포니아 시크교 사원 총격 사건으로 1명이 숨지고 5명이 부상당했다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T14:27:41.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "5d5ca44ce157",
+   "t": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+   "ko": "수단군, 에티오피아와의 대결보다 대화 선택해야",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+   "at": "2026-12-29T14:24:30.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "756cde0521af",
+   "t": "US strike on Havana in maps and images",
+   "ko": "지도와 이미지에 나타난 미국의 하바나 공습",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T13:34:52.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "1e0611ec0ac5",
+   "t": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+   "ko": "포로 교환 전 우크라이나 자포리지아에서 러시아 공격으로 3명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+   "at": "2026-12-29T13:11:16.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "61fe757c0bd3",
+   "t": "What ties does Cuba have to Russia and China, and could they act?",
+   "ko": "쿠바는 러시아, 중국과 어떤 관계를 맺고 있으며, 그들이 행동할 수 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+   "at": "2026-12-29T12:46:45.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "Russia",
+    "China"
+   ]
+  },
+  {
+   "id": "a9480e537cb4",
+   "t": "A decade at the helm of the UN: Assessing Guterres's legacy",
+   "ko": "UN의 10년 집권: 구테헤스의 유산 평가",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
+   "at": "2026-12-29T12:43:53.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "c0192e2f04c9",
+   "t": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+   "ko": "미국의 쿠바 공습은 해외로 파문을 일으킨다. 그리고 범죄를 억제하는 과학",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+   "at": "2026-12-29T12:28:58.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "167dd53413c9",
+   "t": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
+   "ko": "'별로 놀라운 일이 아니다': 미국의 공습이 쿠바를 강타했을 때 하바나 주민이 본 것",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
+   "at": "2026-12-29T12:28:51.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "9e5d006acca9",
+   "t": "US strikes Cuba: The most significant military escalation since the 1960s?",
+   "ko": "미국, 쿠바 공습: 1960년대 이후 가장 심각한 군사적 확대?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+   "at": "2026-12-29T12:18:02.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "f8fcc9b5c0fe",
+   "t": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+   "ko": "'정의를 찾는 전쟁': 트럼프, 쿠바 공격에 대해 변화하는 설명 제시",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+   "at": "2026-12-29T12:08:45.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States",
+    "Canada"
+   ]
+  },
+  {
+   "id": "d8dd890f2af1",
+   "t": "Sudan: WFP reaches fewer people as funding falls short",
+   "ko": "수단: 자금 부족으로 WFP가 더 적은 수의 사람들에게 도달",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+   "at": "2026-12-29T12:00:00.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "2af467eb67dd",
+   "t": "Security Council LIVE: US attack on Cuba",
+   "ko": "안보리 라이브: 미국의 쿠바 공격",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+   "at": "2026-12-29T12:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "e643e4668019",
+   "t": "Haitians want ‘future with hope’: UN deputy chief",
+   "ko": "아이티인들은 '희망이 있는 미래'를 원한다: 유엔 부사령관",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+   "at": "2026-12-29T12:00:00.000Z",
+   "ev": [
+    "haiti"
+   ],
+   "cc": [
+    "Haiti"
+   ]
+  },
+  {
+   "id": "5baa042eb042",
+   "t": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+   "ko": "수단 군대가 에티오피아가 반군 RSF를 지원한다고 비난한 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+   "at": "2026-12-29T11:55:12.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "9fcac5566acb",
+   "t": "Fact check: Old videos falsely linked to US attack on Cuba",
+   "ko": "사실 확인: 쿠바에 대한 미국의 공격과 잘못 연결된 오래된 비디오",
+   "src": "DW",
+   "u": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+   "at": "2026-12-29T11:51:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "594453fe7162",
+   "t": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+   "ko": "쿠바 공격의 합법성: 법률 ​​전문가들은 미국의 공격이 위헌일 수 있다고 말합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+   "at": "2026-12-29T11:39:02.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "28fdc76ce116",
+   "t": "Is the US attack on Cuba legal? Trump faces mounting questions",
+   "ko": "미국의 쿠바 공격은 합법적인가? 트럼프는 점점 더 많은 질문에 직면",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+   "at": "2026-12-29T11:37:49.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "ae415d246608",
+   "t": "Cuban diaspora in Miami celebrates US strikes on Havana",
+   "ko": "마이애미의 쿠바 디아스포라, 하바나에 대한 미국의 공격을 축하",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+   "at": "2026-12-29T11:37:02.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "e6f4fb8312e0",
+   "t": "In Miami, US strikes on Cuba draw mixed emotions",
+   "ko": "마이애미에서 미국의 쿠바 공격은 엇갈린 감정을 불러일으킨다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+   "at": "2026-12-29T11:36:38.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "2ed07183df61",
+   "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "ko": "유엔, 국경 간 갈등에 대한 우려가 커지면서 수단의 '놀라운' 보고에 대해 경고",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T11:22:35.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "604172a0e09d",
+   "t": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+   "ko": "유엔 안전보장이사회, 트럼프 쿠바 공격 긴급회의 개최",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "at": "2026-12-29T11:20:54.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
   {
    "id": "8b58fcf2e374",
    "t": "'Nobody here surrenders': Cuban president reacts to US strikes",
@@ -67,6 +723,19 @@
    "cc": [
     "United States",
     "Cuba"
+   ]
+  },
+  {
+   "id": "6c465c57b2a5",
+   "t": "Morning news brief",
+   "ko": "아침뉴스 브리핑",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+   "at": "2026-12-29T09:44:54.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
    ]
   },
   {
@@ -257,22 +926,6 @@
    "cc": [
     "United States",
     "Cuba"
-   ]
-  },
-  {
-   "id": "2ed07183df61",
-   "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "ko": "유엔, 국경 간 갈등에 대한 우려가 커지면서 수단의 '놀라운' 보고에 대해 경고",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-29T05:11:42.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
    ]
   },
   {
@@ -703,6 +1356,19 @@
    "cc": [
     "Sudan",
     "Ethiopia"
+   ]
+  },
+  {
+   "id": "84a65a7c2057",
+   "t": "How we got here: 7 moments that explain US-Cuba relations",
+   "ko": "우리가 여기까지 온 과정: 미국-쿠바 관계를 설명하는 7가지 순간",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-28T19:52:02.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
    ]
   },
   {
@@ -1512,683 +2178,6 @@
    "ev": [],
    "cc": [
     "Japan"
-   ]
-  },
-  {
-   "id": "c668deaba0e0",
-   "t": "Trump says US launched strike against Cuba",
-   "ko": "트럼프 \"미국, 쿠바에 공습 개시\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-   "at": "2026-12-28T07:14:26.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "a4a3d392a409",
-   "t": "Israeli air strike interrupts live report in eastern Lebanon",
-   "ko": "이스라엘 공습으로 레바논 동부 생방송 중단",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-   "at": "2026-12-28T07:12:14.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "740ddc616f2e",
-   "t": "Glimmer of hope for Manchester United amid fan protests",
-   "ko": "팬들의 항의 속에 맨체스터 유나이티드에 희망의 빛",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
-   "at": "2026-12-28T07:10:07.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "469cdf00105f",
-   "t": "2026 was the year of protest; 2027 can be the year of solutions",
-   "ko": "2026년은 항의의 해였습니다. 2027년은 솔루션의 해가 될 수 있다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
-   "at": "2026-12-28T06:52:20.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "3062f967e9e5",
-   "t": "Ousted PM Hasina says she was denied entry into Bangladesh",
-   "ko": "축출된 하시나 총리는 방글라데시 입국이 거부됐다고 말했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
-   "at": "2026-12-28T06:10:21.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India"
-   ]
-  },
-  {
-   "id": "17afab96b08f",
-   "t": "Red rebellion: Fans protest as United climb off bottom of table",
-   "ko": "붉은 반란: 맨유가 순위표 아래로 떨어지자 팬들이 항의",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-   "at": "2026-12-28T05:19:36.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "ba2a2124df20",
-   "t": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-   "ko": "트럼프 \"미 연방준비제도, 중국이나 러시아보다 더 위험한 적\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-   "at": "2026-12-28T03:55:21.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States",
-    "China",
-    "Russia"
-   ]
-  },
-  {
-   "id": "52797a36dbe1",
-   "t": "Japan executes two death-row inmates",
-   "ko": "일본, 사형수 2명 처형",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-   "at": "2026-12-28T03:41:31.000Z",
-   "ev": [],
-   "cc": [
-    "Japan"
-   ]
-  },
-  {
-   "id": "7023789f0c7d",
-   "t": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-   "ko": "베이루트 남부에서 공장 화학반응으로 인한 폭발이 발생했다고 헤즈볼라가 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
-   "at": "2026-12-28T03:33:01.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "c86ede704bdf",
-   "t": "LIVE: Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
-   "ko": "라이브: 셰이크 하시나(Sheikh Hasina)가 방글라데시에 입국하는 것은 '허용되지 않는다'고 말했습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-   "at": "2026-12-28T02:00:39.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "62a2a8640f1d",
-   "t": "Three blasts rock Lebanon’s Beirut suburbs",
-   "ko": "레바논 베이루트 교외 지역에서 세 번의 폭발이 발생했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-   "at": "2026-12-28T01:52:16.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "94daf26f6769",
-   "t": "Third Christmas stampede in Nigeria kills 12",
-   "ko": "나이지리아 세 번째 크리스마스 압사 사고로 12명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-   "at": "2026-12-28T01:29:16.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "0acab085b340",
-   "t": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "ko": "카메룬 티아콜라 콘서트에서 21명 사망 후 주최측 구금",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-28T01:13:42.000Z",
-   "ev": [
-    "cameroon"
-   ],
-   "cc": [
-    "Cameroon"
-   ]
-  },
-  {
-   "id": "adc3795ba039",
-   "t": "Serbia’s Saicic set to win presidential vote",
-   "ko": "세르비아 사이치치, 대선 승리 확정",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-   "at": "2026-12-28T00:37:14.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia"
-   ]
-  },
-  {
-   "id": "eb70ace2aa40",
-   "t": "US lawmakers warn against military action in Cuba as fears of attack grow",
-   "ko": "미국 의원들은 공격에 대한 두려움이 커지면서 쿠바에서의 군사 행동에 대해 경고했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-   "at": "2026-12-28T00:31:23.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "803ad72eb8de",
-   "t": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-   "ko": "이란 전쟁 라이브 : 테헤란은 국방비를 늘리고 미국 드론을 격추 주장",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-   "at": "2026-12-28T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "3fd00e9524cf",
-   "t": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-   "ko": "축출된 방글라데시 총리 셰이크 하시나, 사형 선고에도 불구하고 망명 생활에서 복귀 계획",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-   "at": "2026-12-27T23:43:00.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India"
-   ]
-  },
-  {
-   "id": "00895a20f03f",
-   "t": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "ko": "셰이크 하시나의 복귀를 앞두고 방글라데시를 뒤흔든 치명적인 폭동",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "at": "2026-12-27T23:30:10.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "id": "4228a7be445e",
-   "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "ko": "젤렌스키, 우크라이나 탄도미사일과 순항미사일만 사용해 러시아 공격 환영",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T23:05:52.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "77a411f00231",
-   "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "ko": "티아콜라 콘서트 전 카메룬 경기장서 충돌사고로 20명 이상 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T21:55:31.000Z",
-   "ev": [
-    "cameroon"
-   ],
-   "cc": [
-    "Cameroon"
-   ]
-  },
-  {
-   "id": "f3660c7f3d11",
-   "t": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-   "ko": "국회의원들은 미국이 힘을 쏟는 동안 트럼프에게 쿠바를 공격하지 말라고 경고했습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-   "at": "2026-12-27T21:12:10.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "7f392bd15a61",
-   "t": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-   "ko": "러시아, 우크라이나 공습으로 최소 12명 사망, 주변국 영공 침입 보고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-   "at": "2026-12-27T21:11:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "Moldova"
-   ]
-  },
-  {
-   "id": "6c783cdc5816",
-   "t": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-   "ko": "후티군, 예멘 타이즈 향해 탄도미사일 14기, 드론 발사",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-   "at": "2026-12-27T20:37:26.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "43e8a47252d6",
-   "t": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-   "ko": "수단, 에티오피아를 공격 혐의로 침략 국가로 선언",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-   "at": "2026-12-27T19:27:35.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "811616964591",
-   "t": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-   "ko": "CARICOM은 긴장이 고조되는 가운데 쿠바와 미국 간의 중재를 제안합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-   "at": "2026-12-27T19:20:39.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "6931c4df3f2a",
-   "t": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-   "ko": "하시나의 귀환 계획을 놓고 방글라데시에서 라이벌 시위가 벌어졌습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-   "at": "2026-12-27T18:46:51.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India"
-   ]
-  },
-  {
-   "id": "33c7c6815726",
-   "t": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-   "ko": "에티오피아, \"RSF는 에티오피아 영토에서 공격하지 않았다\" 주장",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-   "at": "2026-12-27T18:04:36.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "93c4d5ec1fb5",
-   "t": "Helicopter crash in Nepal kills all four on board",
-   "ko": "네팔에서 헬리콥터 추락으로 탑승자 4명 전원 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-   "at": "2026-12-27T17:59:10.000Z",
-   "ev": [],
-   "cc": [
-    "Nepal"
-   ]
-  },
-  {
-   "id": "9f92ca6717ab",
-   "t": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "ko": "이스라엘 공습으로 사망한 헤즈볼라 사령관 장례식 거행",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T17:51:10.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "9027f02aff57",
-   "t": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-   "ko": "'이것은 저항의 표시': 헤즈볼라 사령관의 장례 행렬을 위해 군중이 모였습니다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T16:40:24.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "49eca4351e37",
-   "t": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-   "ko": "하르키우 야외 아이스링크에 설치된 드론 방지 그물",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-   "at": "2026-12-27T16:36:01.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "135d9442008d",
-   "t": "Gaza’s displaced children share their wishes for 2027",
-   "ko": "가자지구 난민 어린이들이 2027년에 대한 소망을 공유합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-   "at": "2026-12-27T16:31:03.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "72e809ec7e99",
-   "t": "Russian attacks kill at least 13 across Ukraine",
-   "ko": "러시아 공격으로 우크라이나 전역 최소 13명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-   "at": "2026-12-27T16:30:35.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "3c48e3649227",
-   "t": "Hezbollah holds funeral for commander killed in Israeli strike",
-   "ko": "헤즈볼라, 이스라엘 공습으로 사망한 사령관 장례식 거행",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-   "at": "2026-12-27T16:17:30.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "c52a69ea0537",
-   "t": "Hasina faces arrest threat from Bangladeshi government",
-   "ko": "하시나, 방글라데시 정부로부터 체포 위협 직면",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-   "at": "2026-12-27T15:59:07.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India",
-    "France"
-   ]
-  },
-  {
-   "id": "6f8d53d1327c",
-   "t": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
-   "ko": "🔴 카메룬: 프랑스 래퍼 콘서트 전 경기장 충돌로 최소 21명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-   "at": "2026-12-27T15:41:04.000Z",
-   "ev": [
-    "cameroon"
-   ],
-   "cc": [
-    "Cameroon",
-    "France"
-   ]
-  },
-  {
-   "id": "63b46aa47831",
-   "t": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-   "ko": "래퍼 티아콜라(Tiakola) 카메룬 콘서트 앞두고 군중 압살로 최소 21명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-   "at": "2026-12-27T15:21:37.000Z",
-   "ev": [
-    "cameroon"
-   ],
-   "cc": [
-    "Cameroon",
-    "Ivory Coast"
-   ]
-  },
-  {
-   "id": "89d465f94817",
-   "t": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-   "ko": "이란 전쟁이 호르무즈를 휩쓸면서 선원 사망과 기름 유출 증가",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-   "at": "2026-12-27T15:06:02.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "01c933298203",
-   "t": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-   "ko": "예루살렘 데일리: 이스라엘이 텔아비브에서 시위를 벌이던 중 헤즈볼라 지도자를 살해했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-   "at": "2026-12-27T15:00:43.000Z",
-   "ev": [
-    "gaza",
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "8e38cba3fd59",
-   "t": "Israel kills Hezbollah military chief in major attack in Lebanon",
-   "ko": "이스라엘, 레바논 대규모 공격으로 헤즈볼라 군수장 사살",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-   "at": "2026-12-27T14:56:47.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "98c27c9a2328",
-   "t": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-   "ko": "'첫번째 소원은 안전함': 가자지구 젊은이들이 2027년 희망을 쓴다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-   "at": "2026-12-27T14:54:31.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "19d46ec234a7",
-   "t": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-   "ko": "Stampede는 프랑스 래퍼 Tiakola의 카메룬 쇼에서 콘서트 관객을 죽였습니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-   "at": "2026-12-27T14:50:32.000Z",
-   "ev": [
-    "cameroon"
-   ],
-   "cc": [
-    "Cameroon"
-   ]
-  },
-  {
-   "id": "7a259e8067f8",
-   "t": "Hezbollah commander killed near Beirut",
-   "ko": "헤즈볼라 사령관 베이루트 근처에서 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-   "at": "2026-12-27T13:36:18.000Z",
-   "ev": [
-    "iran",
-    "lebanon"
-   ],
-   "cc": [
-    "Israel",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "ed42235109f6",
-   "t": "Ex PM Hasina to return to Bangladesh",
-   "ko": "하시나 전 총리, 방글라데시로 복귀",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-   "at": "2026-12-27T13:17:31.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India"
-   ]
-  },
-  {
-   "id": "e13b7a28d472",
-   "t": "Voting underway in Serbia",
-   "ko": "세르비아에서 투표가 진행 중입니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/voting-underway-in-serbia",
-   "at": "2026-12-27T13:16:36.000Z",
-   "ev": [],
-   "cc": [
-    "Serbia",
-    "France"
-   ]
-  },
-  {
-   "id": "9d5ab581d837",
-   "t": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-   "ko": "쿠바에서 미국 군함 발견, 쿠바 대통령 \"항복하지 않겠다\" 약속",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-   "at": "2026-12-27T13:15:52.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "30e08324d10d",
-   "t": "Israeli forces bombard several areas of southern Syria",
-   "ko": "이스라엘군, 시리아 남부 여러 지역에 포격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-   "at": "2026-12-27T13:09:16.000Z",
-   "ev": [
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria"
-   ]
-  },
-  {
-   "id": "e6e93b252931",
-   "t": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-   "ko": "헤즈볼라 사령관의 살해로 레바논은 새로운 불확실성에 빠졌습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-   "at": "2026-12-27T13:03:18.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": [
-    "Lebanon",
-    "Israel"
-   ]
-  },
-  {
-   "id": "109ee98725bf",
-   "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "ko": "리야드에서 후티 반군 미사일 잔해에 의해 여성 2명이 사망했다고 관리들이 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T12:01:12.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia"
    ]
   }
  ]
