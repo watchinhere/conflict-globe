@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T23:47:31.658Z",
+ "updated": "2026-12-30T05:36:12.725Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 20
+   "n": 13
   },
   "The Guardian": {
    "ok": false,
@@ -32,6 +32,156 @@
  },
  "items": [
   {
+   "id": "aadc004d6063",
+   "t": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders",
+   "ko": "미국, 쿠바 생중계 공격 : 트럼프는 쿠바 지도자들과 회담에서 루비오를 말한다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+   "at": "2026-12-30T05:30:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "7928b3009395",
+   "t": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "ko": "트럼프, 미국이 유엔에서 비난을 받은 후 이란이 쿠바에 무기를 공급했을 수도 있다고 시사",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T05:08:30.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "f9dcf8783817",
+   "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "ko": "북한은 2026년에 암호화폐 70억 달러를 훔쳤다고 서울 국정원이 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+   "at": "2026-12-30T04:59:25.000Z",
+   "ev": [],
+   "cc": [
+    "North Korea",
+    "South Korea"
+   ]
+  },
+  {
+   "id": "9f37b4239ef5",
+   "t": "At least 41 killed in truck crash in central Nigeria",
+   "ko": "나이지리아 중부에서 트럭 충돌로 최소 41명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+   "at": "2026-12-30T04:05:12.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "7b91e58084be",
+   "t": "Google says cutting-edge AI code stolen in Christmas hack",
+   "ko": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난 당했다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T03:43:45.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "4e5d66c85795",
+   "t": "Trump says Rubio holding daily talks with Cuba after US strikes",
+   "ko": "트럼프 \"미국 공습 후 루비오, 쿠바와 매일 회담\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+   "at": "2026-12-30T02:59:33.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "478d159f6d7d",
+   "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "ko": "예멘 후티 반군, 사우디 에너지 시설에 대한 공격 주장, 홍해 항구에 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "at": "2026-12-30T02:30:36.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "de10be4dfc8a",
+   "t": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+   "ko": "러시아, 새해 휴전 몇 시간 전 키예프 미사일 공격",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+   "at": "2026-12-30T00:59:52.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9fc92b02ffbd",
+   "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+   "ko": "'희망을 살려라': 미국 외교 정책에 대한 책임을 묻는 한 해",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+   "at": "2026-12-30T00:45:12.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "0bc867c4b2f8",
+   "t": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+   "ko": "이란 전쟁 생중계: 테헤란은 유조선 2척에 불이 붙었다고 말하고 한국의 호르무즈 임무를 비난했다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "at": "2026-12-30T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "South Korea",
+    "United States"
+   ]
+  },
+  {
+   "id": "b0b69dd3e89a",
+   "t": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "ko": "마르코 루비오(Marco Rubio)와 피트 헤그세스(Pete Hegseth)는 미국의 쿠바 공격에서 어떤 역할을 했습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+   "at": "2026-12-29T23:44:52.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
    "id": "bf9daa73e89e",
    "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
    "ko": "Zelenskyy는 러시아가 새해 전야에 대규모 미사일 공격을 계획하고 있다고 경고했습니다.",
@@ -44,6 +194,19 @@
    "cc": [
     "Russia",
     "Ukraine"
+   ]
+  },
+  {
+   "id": "0641fb793c3e",
+   "t": "UN Condemns U.S. Strikes while Miami cheers",
+   "ko": "유엔은 마이애미가 환호하는 동안 미국의 파업을 비난",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "at": "2026-12-29T22:11:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
    ]
   },
   {
@@ -134,20 +297,6 @@
    "cc": [
     "Cuba",
     "United States"
-   ]
-  },
-  {
-   "id": "7928b3009395",
-   "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "ko": "미국, 긴급 유엔 회의에서 중국과 러시아의 거센 비난에 쿠바 공격 방어",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-29T20:40:58.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba",
-    "China"
    ]
   },
   {
@@ -2050,150 +2199,6 @@
     "United States",
     "Cuba",
     "France"
-   ]
-  },
-  {
-   "id": "f6b7c0d36089",
-   "t": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-   "ko": "예루살렘 데일리(Jerusalem Daily): 이스라엘 교실에 정치적 분열이 팽배하다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-   "at": "2026-12-28T14:55:28.000Z",
-   "ev": [],
-   "cc": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "99a5ef835d02",
-   "t": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-   "ko": "미국이 공유한 쿠바 드론 사진은 '압도적이지 않다' - 분석가",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-28T14:47:15.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "702c96f4ef7a",
-   "t": "Cubans in Miami celebrate US strikes on Cuba",
-   "ko": "마이애미의 쿠바인들은 미국의 쿠바 공격을 축하하고 있다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-   "at": "2026-12-28T14:45:39.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "ad5902f54b16",
-   "t": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
-   "ko": "예멘 정부군, 라히즈 타이즈 진격: 최근 소식은?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
-   "at": "2026-12-28T14:40:10.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "af3b670293cb",
-   "t": "Can Sudan’s war finally end in 2027?",
-   "ko": "수단의 전쟁은 2027년에 마침내 끝날 수 있을까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-   "at": "2026-12-28T14:37:38.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "8c0f35078a67",
-   "t": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-   "ko": "쿠바에 대한 미국의 공격에 앞서 수개월에 걸친 석유 봉쇄와 수사법",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "at": "2026-12-28T14:33:25.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "b2b3a215aea3",
-   "t": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-   "ko": "'기쁨은 없다': 러시아, 우크라이나 경제에 대한 공격 강화",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-   "at": "2026-12-28T14:25:55.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "52f20613ff27",
-   "t": "Sikh temple shooting in California leaves multiple injured",
-   "ko": "캘리포니아 시크교 사원 총격 사건, 다수 부상자 발생",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-   "at": "2026-12-28T14:19:38.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "87fe20564699",
-   "t": "Why has the US launched an attack on Cuba?",
-   "ko": "미국이 쿠바에 공격을 가한 이유는 무엇일까?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-28T14:19:07.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "c1a08373ea13",
-   "t": "Here's what to know about the US military strikes on Cuba",
-   "ko": "쿠바에 대한 미국의 군사 공격에 대해 알아야 할 사항은 다음과 같습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
-   "at": "2026-12-28T13:51:24.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "e7e29d2e98d6",
-   "t": "Seen and heard in Havana after US strikes on Cuba",
-   "ko": "미국이 쿠바를 공격한 후 하바나에서 보고 들음",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
-   "at": "2026-12-28T13:47:40.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
    ]
   }
  ]
