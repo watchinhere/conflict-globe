@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "news": {
   "ukraine": [
+   {
+    "date": "2026-12-29",
+    "text": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+    "ko": "Zelenskyy는 러시아가 새해 전야에 대규모 미사일 공격을 계획하고 있다고 경고했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Russian attack on Ukraine kills three people",
+    "ko": "러시아, 우크라이나 공격으로 3명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "ko": "핀란드 대통령, BBC에 푸틴 대통령이 러시아 미사일 격추에 대해 어떻게 사과했는지 말했다",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Finland boosts air defences after shooting down Russian missile",
+    "ko": "핀란드, 러시아 미사일 격추 후 방공 강화",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Russian strikes kill three in battered southern Ukrainian city",
+    "ko": "러시아, 우크라이나 남부 도시에서 공습으로 3명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+    "ko": "두 번째 연휴 휴전 앞두고 러시아, 우크라이나 자포리지아 공습으로 여러 명 사망",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+    "ko": "포로 교환 전 우크라이나 자포리지아에서 러시아 공격으로 3명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+    "ko": "푸틴, 러시아 미사일이 '의도하지 않은' 사건으로 핀란드를 침범했다고 인정",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
+    "ko": "러시아와 우크라이나가 포로 수백명을 더 교환할 예정이라고 모스크바 의원이 밝혔습니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "text": "Putin admits Russian cruise missile entered Finnish airspace",
+    "ko": "푸틴, 러시아 순항미사일 핀란드 영공 진입 인정",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Eight people are killed in Russian drone strikes in Kyiv and Barvinkove, Kharkiv Oblast, Ukraine. DTEK reports that the attacks caused power outages across Kyiv Oblast.",
@@ -27,119 +137,75 @@
      }
     ],
     "ko": "우크라이나 수미주 쇼스트카의 폭탄 보호소에 러시아 드론이 공습해 3명이 사망했다."
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-    "ko": "푸틴 대통령의 미사일 핀란드 진입 확인에 러시아 공습으로 우크라이나 8명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-    "ko": "러시아, 우크라이나 공습으로 최소 4명 사망, 휴일 휴전 앞두고 키예프 전력 차단",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-    "ko": "푸틴, 러시아 미사일 핀란드 침공 '오작동' 책임 인정",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-28",
-    "text": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "ko": "'기쁨은 없다': 러시아, 우크라이나 경제에 대한 공격 강화",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-    "ko": "트럼프 \"미 연방준비제도, 중국이나 러시아보다 더 위험한 적\"",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    "ko": "젤렌스키, 우크라이나 탄도미사일과 순항미사일만 사용해 러시아 공격 환영",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-    "ko": "러시아, 우크라이나 공습으로 최소 12명 사망, 주변국 영공 침입 보고",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-    "ko": "하르키우 야외 아이스링크에 설치된 드론 방지 그물",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Russian attacks kill at least 13 across Ukraine",
-    "ko": "러시아 공격으로 우크라이나 전역 최소 13명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv, Sloviansk, and Zaporizhzhia, following the expiration of a United States-mediated Christmas ceasefire.",
-    "sources": [
-     {
-      "t": "ABC News",
-      "u": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-     }
-    ],
-    "ko": "미국이 중재한 크리스마스 휴전이 만료된 후 우크라이나의 키예프, 슬로비안스크, 자포리자 지역에 대한 러시아의 공격이 다시 발생해 5명이 사망하고 20명 이상이 부상을 입었습니다."
    }
   ],
   "sudan": [
+   {
+    "date": "2026-12-29",
+    "text": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+    "ko": "수단 RSF가 운영하는 교도소에서 일주일 만에 최소 69명이 사망했다고 의사단체가 밝혔습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+    "ko": "수단군, 에티오피아와의 대결보다 대화 선택해야",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Sudan: WFP reaches fewer people as funding falls short",
+    "ko": "수단: 자금 부족으로 WFP가 더 적은 수의 사람들에게 도달",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+    "ko": "수단 군대가 에티오피아가 반군 RSF를 지원한다고 비난한 이유는 무엇입니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "ko": "유엔, 국경 간 갈등에 대한 우려가 커지면서 수단의 '놀라운' 보고에 대해 경고",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "ko": "수단, RSF 국경 간 공격으로 에티오피아 공격",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
@@ -205,83 +271,53 @@
       "u": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
-    "ko": "수단, 에티오피아의 내전 개입으로 지역 안정 위협 비난",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
-    "sources": [
-     {
-      "t": "AFP via Euronews",
-      "u": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
-     },
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
-     },
-     {
-      "t": "NYT",
-      "u": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
-     }
-    ],
-    "ko": "수단은 에티오피아를 침략 국가로 선언하고 신속 지원군 부대가 에티오피아 영토의 갈라바트-메템마 국경에서 공격을 수행했다고 밝혔습니다."
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-    "ko": "수단, 에티오피아를 공격 혐의로 침략 국가로 선언",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-    "ko": "에티오피아, \"RSF는 에티오피아 영토에서 공격하지 않았다\" 주장",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-    "ko": "수천 명이 수단 갈라바트에서 군대를 이끌고 탈출, 에티오피아 국경 근처에서 RSF 전투",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-    "ko": "수단의 동부 전선이 에티오피아를 더 큰 분쟁으로 끌어들일 수 있을까요?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
-     }
-    ]
    }
   ],
   "iran": [
+   {
+    "date": "2026-12-29",
+    "text": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+    "ko": "이라크의 카타이브 헤즈볼라 탄압이 레바논에 도움이 될 수 있을까?",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+    "ko": "이란 \"민병대 통제에 바그다드와 '오해' 있다\"",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+    "ko": "이란 관리들은 미국의 쿠바 공격을 비난하고 평화에 대한 '긴급한 위협'을 경고했습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+    "ko": "이란 전쟁 라이브: Araghchi는 미국이 세계 평화에 대한 위협이라고 부릅니다. 호르무즈 선박 피격",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "British couple imprisoned in Iran plead for international help",
@@ -369,53 +405,53 @@
       "u": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike"
      }
     ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-    "ko": "이란 전쟁 라이브: 유조선이 사우디아라비아를 공격했습니다. 호르무즈에서 불타오르는 배들",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-    "ko": "헤즈볼라 지지자들, 새로운 시위로 베이루트 공항 도로 봉쇄 계속",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "War and inflation define uncertain future prospects for Iranians",
-    "ko": "전쟁과 인플레이션은 이란인들의 미래 전망을 불확실하게 만듭니다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Iranians mark Christmas amid war and economic hardship",
-    "ko": "이란, 전쟁과 경제적 어려움 속에 크리스마스 기념",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-29",
+    "text": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
+    "sources": [
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+     }
+    ],
+    "ko": null
+   },
+   {
+    "date": "2026-12-29",
+    "text": "US envoy likens Cuba to Houthis at emergency UN meeting",
+    "ko": "미 특사, 유엔 긴급회의에서 쿠바를 후티 반군에 비유",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Children in Yemen’s Sanaa live in fear of going to school",
+    "ko": "예멘 사나의 아이들은 학교 가기를 두려워하며 살아갑니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "text": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
+    "sources": [
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+     }
+    ],
+    "ko": null
+   },
    {
     "date": "2026-12-28",
     "text": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
@@ -507,53 +543,42 @@
      }
     ],
     "ko": "예멘군 장군이 포위 공격을 무너뜨리기 위해 군대를 지휘하던 중 전투에서 사망했습니다."
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-    "ko": "후티군, 예멘 타이즈 향해 탄도미사일 14기, 드론 발사",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "ko": "리야드에서 후티 반군 미사일 잔해에 의해 여성 2명이 사망했다고 관리들이 밝혔습니다.",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-    "ko": "예멘 정부군, 여러 지역 후티 반군 목표물에 공습 개시",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
-    "sources": [
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
-     }
-    ],
-    "ko": "사우디아라비아 리야드에서 요격된 후티 미사일의 파편으로 인해 이집트인과 시리아인 여성 2명이 사망하고 24명이 부상을 입었습니다."
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-29",
+    "text": "Gaza: Holding on to joy in an act of defiance",
+    "ko": "가자지구: 반항적인 행동 속에서도 기쁨을 잃지 마세요",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+    "ko": "가자 지구에서 이스라엘 총격으로 10세 팔레스타인 소녀 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+    "ko": "이스라엘-하마스 전쟁으로 인한 팔레스타인 사망자 수는 75,000명에 이르렀습니다.",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Death toll in Gaza Strip reaches 75,000, health ministry says",
@@ -652,39 +677,6 @@
      }
     ],
     "ko": "서안 지구 점령지에서 하마스 지도부 위원으로 일했던 하마스 고위 간부 샤키브 바헤르 알 아웨이위가 가자 시티에서 이스라엘의 공습으로 암살되었습니다."
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Israeli strikes on Gaza kill at least 11, including child",
-    "ko": "이스라엘, 가자지구 공습으로 어린이 포함 최소 11명 사망",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-    "ko": "이스라엘 화재, 가자지구 최소 4명 사망 등 중동 뉴스",
-    "sources": [
-     {
-      "t": "NPR",
-      "u": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-    "ko": "이스라엘 가자지구 공격, 어린이 포함 팔레스타인 최소 11명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
-     }
-    ]
    }
   ],
   "delhi": [
@@ -992,6 +984,17 @@
   ],
   "darfur": [
    {
+    "date": "2026-12-29",
+    "text": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+    "ko": "수단 RSF가 운영하는 교도소에서 일주일 만에 최소 69명이 사망했다고 의사단체가 밝혔습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-28",
     "text": "Displaced Darfur mothers sell children’s food paste to cover family needs",
     "ko": "다르푸르 난민 어머니들, 가족의 필요를 충족시키기 위해 어린이용 식품 페이스트 판매",
@@ -1081,6 +1084,17 @@
    }
   ],
   "myanmar": [
+   {
+    "date": "2026-12-29",
+    "text": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+    "ko": "K팝스타 비, 새해 전야 미얀마 공연으로 반발",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show"
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "Myanmar: Tense Christmas in Karen region",
@@ -1201,20 +1215,35 @@
       "u": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-04",
-    "text": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-    "ko": "리비아 인권 옹호자 외 4명의 '특별한 개인'이 난센 난민상을 수상했습니다.",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168931"
-     }
-    ]
    }
   ],
   "haiti": [
+   {
+    "date": "2026-12-29",
+    "text": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+    "sources": [
+     {
+      "t": "AP",
+      "u": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6"
+     },
+     {
+      "t": "UPI",
+      "u": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+     }
+    ],
+    "ko": null
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Haitians want ‘future with hope’: UN deputy chief",
+    "ko": "아이티인들은 '희망이 있는 미래'를 원한다: 유엔 부사령관",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169084"
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
@@ -1324,31 +1353,31 @@
       "u": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes"
      }
     ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
-    "ko": "세계 뉴스 요약: 아이티에서 폭력이 증가하고 X, 전 세계 의료비 지출 불평등 세 자릿수, UN 인권 전문가가 공격을 받고 있음",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168993"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Battle against armed gangs leaves Haitian neighbourhood under siege",
-    "ko": "무장 갱단과의 전투로 아이티 지역이 포위당했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss"
-     }
-    ]
    }
   ],
   "nigeria": [
+   {
+    "date": "2026-12-29",
+    "text": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad.",
+    "sources": [
+     {
+      "t": "AP",
+      "u": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+     }
+    ],
+    "ko": null
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "ko": "수단, RSF 국경 간 공격으로 에티오피아 공격",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Sudan clashes with Ethiopia over RSF cross border attacks",
@@ -1458,31 +1487,53 @@
       "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Boko Haram attack kills more than 50 Chadian soldiers",
-    "ko": "보코하람 공격으로 차드 군인 50명 이상 사망",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-25",
-    "text": "Stampede at Nigeria Christmas charity event kills 19",
-    "ko": "나이지리아 크리스마스 자선 행사에서 스탬피드 사건으로 19명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
-     }
-    ]
    }
   ],
   "ethiopia": [
+   {
+    "date": "2026-12-29",
+    "text": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+    "ko": "수단군, 에티오피아와의 대결보다 대화 선택해야",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+    "ko": "수단 군대가 에티오피아가 반군 RSF를 지원한다고 비난한 이유는 무엇입니까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "ko": "유엔, 국경 간 갈등에 대한 우려가 커지면서 수단의 '놀라운' 보고에 대해 경고",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "ko": "수단, RSF 국경 간 공격으로 에티오피아 공격",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
@@ -1568,50 +1619,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-    "ko": "수단: 에티오피아 국경 근처에서 라이벌 군대가 충돌, 둘 다 승리 주장",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "What’s happening along the Sudan-Ethiopia border?",
-    "ko": "수단-에티오피아 국경에서는 무슨 일이 일어나고 있나요?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-    "ko": "수단, RSF를 통한 에티오피아의 '침략'은 '전쟁 선포'",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-25",
-    "text": "Sudan accuses RSF of launching attacks from Ethiopia",
-    "ko": "수단, RSF가 에티오피아에서 공격 시작했다고 비난",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
      }
     ]
    }
@@ -1707,6 +1714,39 @@
    }
   ],
   "lebanon": [
+   {
+    "date": "2026-12-29",
+    "text": "Hezbollah supporters block Beirut roads over push to disarm group",
+    "ko": "헤즈볼라 지지자들, 그룹 무장해제 압력으로 베이루트 도로 봉쇄",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+    "ko": "이라크의 카타이브 헤즈볼라 탄압이 레바논에 도움이 될 수 있을까?",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+    "ko": "이란 \"민병대 통제에 바그다드와 '오해' 있다\"",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
@@ -1805,42 +1845,20 @@
       "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-    "ko": "'이것은 저항의 표시': 헤즈볼라 사령관의 장례 행렬을 위해 군중이 모였습니다",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Hezbollah holds funeral for commander killed in Israeli strike",
-    "ko": "헤즈볼라, 이스라엘 공습으로 사망한 사령관 장례식 거행",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-    "ko": "예루살렘 데일리: 이스라엘이 텔아비브에서 시위를 벌이던 중 헤즈볼라 지도자를 살해했습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
-     }
-    ]
    }
   ],
   "rohingya": [
+   {
+    "date": "2026-12-29",
+    "text": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+    "ko": "K팝스타 비, 새해 전야 미얀마 공연으로 반발",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show"
+     }
+    ]
+   },
    {
     "date": "2026-12-11",
     "text": "Myanmar genocide ruling exposes limits of international law",
@@ -1965,20 +1983,20 @@
      }
     ],
     "ko": "영국 외무장관 에드 밀리반드(Ed Miliband)는 미얀마의 군사 지도자 5명에 대한 제재를 발표하는 동시에 로힝야족 학살을 인정했습니다."
-   },
-   {
-    "date": "2026-11-23",
-    "text": "14 countries acknowledge ICJ ruling of genocide against Rohingya",
-    "ko": "14개국, 로힝야족 학살에 대한 ICJ 판결 인정",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/asia-pacific/20261123-14-countries-acknowledge-icj-ruling-of-genocide-against-rohingya"
-     }
-    ]
    }
   ],
   "somalia": [
+   {
+    "date": "2026-12-29",
+    "text": "Trump plans to ban money transfers from the US to Somalia",
+    "ko": "트럼프, 미국에서 소말리아로 송금 금지할 계획",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "‘Somali refugees can seek other relief options against deportation,’ says U",
@@ -2097,17 +2115,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-    "ko": "소말리아: 인도주의 자금이 급감해 어린이들의 생명이 위태로워지고 있다고 유엔이 경고했습니다.",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1168963"
      }
     ]
    }
@@ -2472,6 +2479,17 @@
   ],
   "southsudan": [
    {
+    "date": "2026-12-29",
+    "text": "MSF suspends South Sudan clinics after staff attacks",
+    "ko": "국경없는의사회, 직원 공격 이후 남수단 진료소 운영 중단",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-27",
     "text": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
     "ko": "'내 아기는 밤낮으로 울다': 남수단의 기근으로 인해 엄마들은 배고프다",
@@ -2585,6 +2603,28 @@
   "drc": [
    {
     "date": "2026-12-29",
+    "text": "Trump plans to ban money transfers from the US to Somalia",
+    "ko": "트럼프, 미국에서 소말리아로 송금 금지할 계획",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "ko": "수단, RSF 국경 간 공격으로 에티오피아 공격",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
     "text": "Sudan clashes with Ethiopia over RSF cross border attacks",
     "ko": "수단, RSF 국경 간 공격으로 에티오피아와 충돌",
     "sources": [
@@ -2692,31 +2732,20 @@
       "u": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking"
      }
     ]
-   },
-   {
-    "date": "2026-12-14",
-    "text": "Several killed as five-storey building collapses in DR Congo",
-    "ko": "콩고민주공화국 5층 건물 붕괴로 다수 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-14",
-    "text": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-    "ko": "세계 뉴스 요약: '민간인을 대상으로 한 우크라이나 전쟁', 콩고민주공화국의 전투로 의료 서비스 중단, 아프가니스탄의 겨울 고난",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1169001"
-     }
-    ]
    }
   ],
   "mexico": [
+   {
+    "date": "2026-12-29",
+    "text": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+    "ko": "브라질·캐나다·멕시코, 미국의 쿠바 공격을 공동 규탄",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
@@ -2837,17 +2866,6 @@
      }
     ],
     "ko": "사카테카스 빌라누에바의 경찰 검문소 근처에서 차량 폭탄이 터져 두 명이 부상을 입고 중요한 물질적 피해를 입었습니다. 세 수준의 정부 당국은 일련의 작전을 수행하여 용의자를 체포했습니다."
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Authorities find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in Los Reyes, Michoacán, Mexico, that killed seven cartel members and had ten others detained.",
-    "sources": [
-     {
-      "t": "TV Azteca in Spanish",
-      "u": "https://www.tvazteca.com/aztecanoticias/podria-ser-el-maniaco-william-fernando-alvarez-del-cartel-de-los-reyes-investigan-identidad-de-hombre-ejecutado-en-los-reyes-michoacan/"
-     }
-    ],
-    "ko": "당국은 로스 레예스 카르텔(Los Reyes Cártel)의 지도자인 윌리엄 페르난도 알바레즈(William Fernando Álvarez)의 시신을 발견하고 그의 죽음이 이번 주 초 멕시코 미초아칸주 로스 레예스에서 벌어진 작전의 결과임을 확인했습니다. 이 작전으로 카르텔 구성원 7명이 사망하고 10명이 구금되었습니다."
    }
   ],
   "afpak": [
