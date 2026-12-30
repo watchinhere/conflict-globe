@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:36:12.725Z",
+ "updated": "2026-12-30T13:10:29.763Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 13
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -19,18 +19,486 @@
   },
   "France 24": {
    "ok": true,
-   "n": 20
+   "n": 17
   },
   "UN News": {
    "ok": true,
-   "n": 7
+   "n": 4
   },
   "NPR": {
    "ok": true,
-   "n": 6
+   "n": 5
   }
  },
  "items": [
+  {
+   "id": "ce9200d939d6",
+   "t": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "ko": "독일 경찰은 레버쿠젠 폭발로 8명이 사망했다고 의심하고 있다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+   "at": "2026-12-30T12:49:36.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "d85ea1cce0c1",
+   "t": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+   "ko": "국회의원들은 쿠바의 드론 위협에 의문을 제기합니다. 그리고 트럼프의 D.C. 프로젝트",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+   "at": "2026-12-30T12:46:19.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "6221eface517",
+   "t": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
+   "ko": "브라질 쾌속정 사고로 산토스 골키퍼 디오게네스 실종",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+   "at": "2026-12-30T12:42:22.000Z",
+   "ev": [],
+   "cc": [
+    "Brazil"
+   ]
+  },
+  {
+   "id": "441433473416",
+   "t": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+   "ko": "이스라엘이 21,000명의 어린이를 죽였음에도 불구하고 유니세프 이사회에 합류하는 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+   "at": "2026-12-30T12:23:20.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "95d2b9882cdd",
+   "t": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+   "ko": "헤즈볼라 지지자들이 주요 도로를 봉쇄하면서 베이루트에서 긴장이 고조되고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+   "at": "2026-12-30T12:18:53.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "213e1039e294",
+   "t": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
+   "ko": "미국 공격에 대한 두려움으로 쿠바인들은 새해 전야 준비를 방해하고 있다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+   "at": "2026-12-30T12:08:41.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "29ab55ff0eec",
+   "t": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+   "ko": "전문가들은 미국의 공격 이후 쿠바의 무인 항공기 프로그램에 대한 트럼프의 주장에 이의를 제기합니다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+   "at": "2026-12-30T12:02:58.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "4ac5005172dc",
+   "t": "Corsican crime figure shot dead in French Riviera",
+   "ko": "코르시카 범죄인, 프랑스 리비에라에서 총에 맞아 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T11:50:23.000Z",
+   "ev": [],
+   "cc": [
+    "France"
+   ]
+  },
+  {
+   "id": "731b5246cd6a",
+   "t": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+   "ko": "트럼프, 마라라고 만찬에서 쿠바와 '아주 좋은 대화' 환영",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+   "at": "2026-12-30T11:46:40.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "4a29f4e016f5",
+   "t": "What reasons are US leaders giving for Cuba strikes?",
+   "ko": "미국 지도자들은 쿠바 공격에 대해 어떤 이유를 제시하고 있습니까?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T11:43:44.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "9843867b10a1",
+   "t": "El Nino batters Latin America",
+   "ko": "엘니뇨가 라틴아메리카를 강타하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/el-nino-batters-latin-america",
+   "at": "2026-12-30T11:39:13.000Z",
+   "ev": [],
+   "cc": [
+    "Paraguay",
+    "Peru",
+    "France"
+   ]
+  },
+  {
+   "id": "cf8586da1281",
+   "t": "Trump’s Cuba strike: Growing doubts over weapons claims",
+   "ko": "트럼프의 쿠바 공격: 무기 주장에 대한 의구심 커져",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+   "at": "2026-12-30T11:38:11.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Cuba",
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "ec9b5c1b48fe",
+   "t": "Russian barrage hits Ukraine hours before New Year truce",
+   "ko": "러시아, 새해 휴전 몇 시간 앞두고 우크라이나 공습",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+   "at": "2026-12-30T11:37:23.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "f48850d9e0af",
+   "t": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+   "ko": "쿠바: 트럼프는 파업을 옹호하고 \"매우 좋은\" 회담을 환영합니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+   "at": "2026-12-30T11:35:36.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Cuba",
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "ec9b88a33e96",
+   "t": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
+   "ko": "美대통령 \"매우 좋은\" 회담 환영, \"자유 쿠바\" 다짐",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
+   "at": "2026-12-30T11:34:03.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Cuba",
+    "Iran"
+   ]
+  },
+  {
+   "id": "d269b609a337",
+   "t": "Resident investigated after eight killed in German building collapse",
+   "ko": "독일 건물 붕괴로 8명 사망한 주민 조사",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T11:30:30.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "afc08a7ef38f",
+   "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "ko": "러시아와 우크라이나, 새해 휴전 앞두고 치명적인 공습 실시",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T11:29:11.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "278f90c7bcc6",
+   "t": "Turkey removes Russian S-400s in major step towards ending US dispute",
+   "ko": "터키, 미국 분쟁 종식을 위한 중요한 조치로 러시아 S-400 제거",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
+   "at": "2026-12-30T10:57:47.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Turkey",
+    "Russia",
+    "United States"
+   ]
+  },
+  {
+   "id": "3acdb7c42d72",
+   "t": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+   "ko": "방글라데시, 셰이크 하시나의 귀환 실패 후 보안 단속 개시",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+   "at": "2026-12-30T10:53:25.000Z",
+   "ev": [],
+   "cc": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "id": "7b91e58084be",
+   "t": "Google says cutting-edge AI code stolen in Christmas hack",
+   "ko": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난 당했다",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T10:47:35.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "b5b52b40622d",
+   "t": "Five moments that defined the U.S.-Cuba relationship",
+   "ko": "미국-쿠바 관계를 정의한 다섯 가지 순간",
+   "src": "NPR",
+   "u": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+   "at": "2026-12-30T10:45:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "2337026d2805",
+   "t": "Amsterdam protesters condemn US military strikes on Cuba",
+   "ko": "암스테르담 시위대, 미국의 쿠바 공격 규탄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+   "at": "2026-12-30T10:15:46.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "027ed96aa7b3",
+   "t": "Tanker hit at Saudi Arabian port",
+   "ko": "사우디아라비아 항구에 유조선 피격",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+   "at": "2026-12-30T09:34:05.000Z",
+   "ev": [
+    "iran",
+    "yemen"
+   ],
+   "cc": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "7d72c6d98710",
+   "t": "Widespread power cuts as Russia strikes ahead of truce",
+   "ko": "러시아가 휴전을 앞두고 파업을 벌이면서 광범위한 전력 공급 중단",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+   "at": "2026-12-30T09:31:58.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "France"
+   ]
+  },
+  {
+   "id": "820354883de7",
+   "t": "Ukraine: Blasts ring out across Kyiv",
+   "ko": "우크라이나: 키예프 전역에서 폭발음이 울려 퍼졌습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
+   "at": "2026-12-30T09:30:39.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia",
+    "France"
+   ]
+  },
+  {
+   "id": "08e96dee45ec",
+   "t": "Donald Trump defends Cuba strikes at Summit",
+   "ko": "도널드 트럼프, 정상회담에서 쿠바 공격 옹호",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+   "at": "2026-12-30T09:29:33.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Cuba",
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "0e47efedd0d1",
+   "t": "Cuban diaspora reacts to strikes",
+   "ko": "쿠바 디아스포라, 파업에 반응하다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
+   "at": "2026-12-30T09:28:34.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "f223ace9aaaa",
+   "t": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+   "ko": "러시아, 우크라이나 공격으로 최소 1명 사망, 지하에 광부 가둬",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "at": "2026-12-30T09:10:03.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "3a42250761b9",
+   "t": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+   "ko": "사진: 얼어붙는 비와 하수로 인해 가자 난민 캠프 위기가 더욱 악화됨",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+   "at": "2026-12-30T08:56:02.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "f14c4856a6b1",
+   "t": "In 2026, everyone could block and no one could build",
+   "ko": "2026년에는 누구나 막을 수 있고, 누구도 지을 수 없다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+   "at": "2026-12-30T08:09:45.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "be3edb511dbb",
+   "t": "Turkiye says Russian-made S-400 missile systems have left the country",
+   "ko": "Turkiye는 러시아제 S-400 미사일 시스템이 국가를 떠났다고 말했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+   "at": "2026-12-30T08:06:36.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Turkey",
+    "Russia",
+    "United States"
+   ]
+  },
+  {
+   "id": "291c3c067172",
+   "t": "Israel considers 427 new settlement homes in occupied West Bank",
+   "ko": "이스라엘, 점령된 서안 지구에 427채의 새 정착촌 고려",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+   "at": "2026-12-30T07:59:31.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "7928b3009395",
+   "t": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "ko": "트럼프 \"미국, 파업 이후 쿠바와 매일 대화\"",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T07:34:28.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "c833ce027e43",
+   "t": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "ko": "쿠바는 어떤 희생을 치르더라도 민주주의를 가져야 한다고 BBC에 피델 카스트로의 망명 딸이 말했다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T06:10:02.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
   {
    "id": "aadc004d6063",
    "t": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders",
@@ -42,22 +510,6 @@
    "cc": [
     "United States",
     "Cuba"
-   ]
-  },
-  {
-   "id": "7928b3009395",
-   "t": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-   "ko": "트럼프, 미국이 유엔에서 비난을 받은 후 이란이 쿠바에 무기를 공급했을 수도 있다고 시사",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T05:08:30.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Cuba",
-    "United States"
    ]
   },
   {
@@ -88,14 +540,17 @@
    ]
   },
   {
-   "id": "7b91e58084be",
-   "t": "Google says cutting-edge AI code stolen in Christmas hack",
-   "ko": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난 당했다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T03:43:45.000Z",
+   "id": "3f51d565a08d",
+   "t": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+   "ko": "생방송: 트럼프는 미국이 쿠바와 '매우 좋은 대화'를 하고 있다고 말했습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+   "at": "2026-12-30T03:20:20.000Z",
    "ev": [],
-   "cc": []
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
   },
   {
    "id": "4e5d66c85795",
@@ -127,8 +582,8 @@
   },
   {
    "id": "de10be4dfc8a",
-   "t": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-   "ko": "러시아, 새해 휴전 몇 시간 전 키예프 미사일 공격",
+   "t": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
+   "ko": "러시아, 새해 휴전 몇 시간 앞두고 우크라이나 미사일 공격",
    "src": "France 24",
    "u": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
    "at": "2026-12-30T00:59:52.000Z",
@@ -224,8 +679,8 @@
   },
   {
    "id": "8f89b408ea41",
-   "t": "Trump plans to ban money transfers from the US to Somalia",
-   "ko": "트럼프, 미국에서 소말리아로 송금 금지할 계획",
+   "t": "Trump administration plans to ban money transfers from US to Somalia",
+   "ko": "트럼프 행정부는 미국에서 소말리아로의 자금 송금을 금지할 계획이다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
    "at": "2026-12-29T21:44:47.000Z",
@@ -337,19 +792,6 @@
    ],
    "cc": [
     "South Sudan"
-   ]
-  },
-  {
-   "id": "4a29f4e016f5",
-   "t": "Why has the US struck Cuba and what do we know so far?",
-   "ko": "미국이 쿠바를 공격한 이유는 무엇이며 우리는 지금까지 무엇을 알고 있습니까?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-29T19:26:38.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
    ]
   },
   {
@@ -978,6 +1420,22 @@
    ],
    "cc": [
     "Haiti"
+   ]
+  },
+  {
+   "id": "5dfe900b76ad",
+   "t": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "ko": "세계 뉴스 요약: 예멘에서 더 많은 난민이 발생하고 비가 내리는 가자지구의 '비참한' 상황, WHO, 자금 위기 보고",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+   "at": "2026-12-29T12:00:00.000Z",
+   "ev": [
+    "yemen",
+    "gaza"
+   ],
+   "cc": [
+    "Yemen",
+    "Palestine"
    ]
   },
   {
@@ -1759,446 +2217,6 @@
    "cc": [
     "United States",
     "Cuba"
-   ]
-  },
-  {
-   "id": "70bc10a39155",
-   "t": "Thousands rally in Europe against US strikes on Cuba",
-   "ko": "미국의 쿠바 공격에 반대하는 유럽 수천명의 집회",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
-   "at": "2026-12-28T19:19:40.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "7322b2ed1ed2",
-   "t": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-   "ko": "아웃백 경찰과 이탈리아 개 그린치 맥플라이(Grinch McFly)가 비극적인 사고로 결속된 과정",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-28T19:00:14.000Z",
-   "ev": [],
-   "cc": [
-    "Italy"
-   ]
-  },
-  {
-   "id": "ceadba1977c9",
-   "t": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-   "ko": "'위험한 공격': 쿠바, 미국과 단교",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-   "at": "2026-12-28T18:40:56.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "2a67843aea7e",
-   "t": "Damage and destruction at Cuban site after US strikes",
-   "ko": "미국의 공격 이후 쿠바 현장의 피해와 파괴",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-   "at": "2026-12-28T18:20:01.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "9fa89a5e5e0f",
-   "t": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-   "ko": "푸틴 대통령의 미사일 핀란드 진입 확인에 러시아 공습으로 우크라이나 8명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-   "at": "2026-12-28T18:15:48.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "Finland"
-   ]
-  },
-  {
-   "id": "116e66c6ca15",
-   "t": "Why South Korea's students have lost faith in another leader",
-   "ko": "한국 학생들이 다른 지도자에 대한 신뢰를 잃은 이유",
-   "src": "DW",
-   "u": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-28T17:38:00.000Z",
-   "ev": [],
-   "cc": [
-    "South Korea"
-   ]
-  },
-  {
-   "id": "66ce20963a21",
-   "t": "Trump gives shifting justifications for Cuba strikes",
-   "ko": "트럼프, 쿠바 공격에 대해 변화하는 정당화 제시",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
-   "at": "2026-12-28T17:15:40.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "c6a0162ff3b8",
-   "t": "Major airlines halt flights to Cuba after US air strikes",
-   "ko": "미국의 공습으로 주요 항공사들이 쿠바행 항공편을 중단했다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-   "at": "2026-12-28T17:12:17.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "6d85b2ec8720",
-   "t": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-   "ko": "러시아, 우크라이나 공습으로 최소 4명 사망, 휴일 휴전 앞두고 키예프 전력 차단",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-   "at": "2026-12-28T17:07:01.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "198bbf582cf9",
-   "t": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
-   "ko": "그리스 이민부 장관, '국경 보호'에 대해 사과하지 않음",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
-   "at": "2026-12-28T17:00:00.000Z",
-   "ev": [],
-   "cc": [
-    "Greece"
-   ]
-  },
-  {
-   "id": "334723abe022",
-   "t": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-   "ko": "다르푸르 난민 어머니들, 가족의 필요를 충족시키기 위해 어린이용 식품 페이스트 판매",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-   "at": "2026-12-28T16:58:49.000Z",
-   "ev": [
-    "sudan",
-    "darfur"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "89af6fba6fc3",
-   "t": "A happy memory turned into an obituary: The wedding photos of Gaza",
-   "ko": "부고로 변한 행복한 추억: 가자지구의 결혼식 사진",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-   "at": "2026-12-28T16:53:12.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "5754767614d3",
-   "t": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-   "ko": "미국, 쿠바 공습으로 외교 결렬로 이어져",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
-   "at": "2026-12-28T16:45:10.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "6124e22bbddd",
-   "t": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-   "ko": "사진: 미국의 쿠바 공습에 대한 여파와 반응 보기",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-   "at": "2026-12-28T16:42:44.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "303d38edd142",
-   "t": "Trump says Cuba had 'unbelievably sophisticated' weapons",
-   "ko": "트럼프 “쿠바는 믿을 수 없을 정도로 정교한 무기 보유”",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
-   "at": "2026-12-28T16:41:25.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "d9c71dd3d392",
-   "t": "US Congress reacts to Trump’s military attack on Cuba",
-   "ko": "미 의회, 트럼프의 쿠바 군사공격에 대응",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
-   "at": "2026-12-28T16:39:37.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "cdfc7d47d198",
-   "t": "Cuba: Trump issues stark warning after US airstrikes",
-   "ko": "쿠바: 트럼프, 미국 공습 이후 엄중 경고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
-   "at": "2026-12-28T16:38:37.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "a4784f784c14",
-   "t": "US markets dip amid geopolitical tensions and Cuba military strike",
-   "ko": "지정학적 긴장과 쿠바 군사 공격으로 미국 시장 하락",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-   "at": "2026-12-28T16:35:06.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "e26d77880cb1",
-   "t": "Why Cuba's economy is collapsing",
-   "ko": "쿠바 경제가 붕괴되는 이유",
-   "src": "DW",
-   "u": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-28T16:33:00.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "f904146e8916",
-   "t": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-   "ko": "푸틴, 러시아 미사일 핀란드 침공 '오작동' 책임 인정",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-   "at": "2026-12-28T16:27:24.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Finland"
-   ]
-  },
-  {
-   "id": "77b3c7a3b620",
-   "t": "Did Cuba’s missiles, drones really pose a threat to the US?",
-   "ko": "쿠바의 미사일, 드론이 정말 미국에 위협이 되었는가?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-   "at": "2026-12-28T16:06:56.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "1a1a6a7c02b9",
-   "t": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
-   "ko": "재생 - 트럼프는 미국의 쿠바 공격 이후 \"완벽한 성과\"를 환영합니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
-   "at": "2026-12-28T15:57:54.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Cuba",
-    "Venezuela"
-   ]
-  },
-  {
-   "id": "71a5337f8b6f",
-   "t": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
-   "ko": "🔴 라이브: 트럼프는 미군의 군사적 목표가 '달성됐다'고 말하고 쿠바에 보복하지 말라고 경고",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-   "at": "2026-12-28T15:29:07.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "c121d5d30b32",
-   "t": "US-Cuba: A history of tensions between two neighbours",
-   "ko": "미국-쿠바: 두 이웃 국가 간의 긴장의 역사",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
-   "at": "2026-12-28T15:24:19.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "26256b0084f2",
-   "t": "US launches strike on Cuba: What we know",
-   "ko": "미국, 쿠바 공습 개시: 우리가 알고 있는 것",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-   "at": "2026-12-28T15:22:57.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "ede7930cee6b",
-   "t": "US strikes Cuba: Military response would be 'suicide' for regime",
-   "ko": "미국, 쿠바 공습: 군사적 대응은 정권에 대한 '자살'이 될 것",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
-   "at": "2026-12-28T15:22:10.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "6e4f8d272eb1",
-   "t": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\"",
-   "ko": "美, 쿠바 공습…\"워싱턴, 협상 상대 찾으려 노력 중\"",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with",
-   "at": "2026-12-28T15:20:07.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "07e5a02ea81c",
-   "t": "US strikes on Cuba: Destroying drone programme is \"a pretext\"",
-   "ko": "미국, 쿠바 공습: 드론 프로그램 파괴는 '구실'",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext",
-   "at": "2026-12-28T15:16:32.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "46544f556bca",
-   "t": "US-Cuba: Marco Rubio's relationship with the island",
-   "ko": "미국-쿠바: 마르코 루비오(Marco Rubio)와 쿠바의 관계",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island",
-   "at": "2026-12-28T15:10:27.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "6b97067e4f84",
-   "t": "Indian students detained during protest against US strike on Cuba",
-   "ko": "미국의 쿠바 공습 반대 시위 도중 인도 학생들 구금",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-   "at": "2026-12-28T15:04:43.000Z",
-   "ev": [
-    "delhi"
-   ],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "cf232f62badf",
-   "t": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
-   "ko": "마이애미 쿠바 디아스포라, 미국의 쿠바 공습 이후 트럼프 지지 집회",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba",
-   "at": "2026-12-28T15:04:27.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "cf4cb8ac7658",
-   "t": "US launches long-threatened attack on Cuban military targets",
-   "ko": "미국, 쿠바 군사 목표물에 오랫동안 위협적인 공격 개시",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-   "at": "2026-12-28T15:02:35.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba",
-    "France"
-   ]
-  },
-  {
-   "id": "14f474f5c3e8",
-   "t": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-   "ko": "세계 지도자들은 미국의 쿠바 공격에 주로 비난으로 반응합니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-   "at": "2026-12-28T15:00:24.000Z",
-   "ev": [
-    "mexico"
-   ],
-   "cc": [
-    "United States",
-    "Cuba",
-    "France"
    ]
   }
  ]
