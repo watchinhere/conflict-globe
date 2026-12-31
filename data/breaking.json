@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T01:09:56.455Z",
+ "updated": "2026-12-31T08:01:38.239Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 12
+   "n": 14
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "France 24": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,228 @@
   }
  },
  "items": [
+  {
+   "id": "705ee249d879",
+   "t": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
+   "ko": "크란스 몬타나 생존자와 사랑하는 사람들이 화재 참사 1주년을 맞이합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
+   "at": "2026-12-31T07:26:37.000Z",
+   "ev": [],
+   "cc": [
+    "Switzerland"
+   ]
+  },
+  {
+   "id": "d2276d4b9455",
+   "t": "Who can hold the US accountable for the Havana strike?",
+   "ko": "하바나 파업에 대해 누가 미국에 책임을 물을 수 있습니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+   "at": "2026-12-31T07:24:23.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "82a69608fc22",
+   "t": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+   "ko": "투르키예 동부에서 버스 충돌로 최소 23명이 사망하고 25명이 부상당했다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+   "at": "2026-12-31T07:17:31.000Z",
+   "ev": [],
+   "cc": [
+    "Turkey"
+   ]
+  },
+  {
+   "id": "9a70c5bfbe67",
+   "t": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "ko": "2027년 전쟁이 시작되면서 수단 거리에서는 단결의 희망이 희미해졌습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "at": "2026-12-31T07:14:10.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "201de138a446",
+   "t": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "ko": "러시아와 우크라이나의 새해 휴전이 유지되는 것으로 보입니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-31T06:49:42.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9e7193202d97",
+   "t": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+   "ko": "이스라엘은 2026년에 6시간마다 한 명의 팔레스타인인을 죽였다고 B'Tselem은 말합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+   "at": "2026-12-31T06:48:30.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "01c23240da13",
+   "t": "I study war for a living. Here’s why I’m hopeful about 2027",
+   "ko": "나는 생계를 위해 전쟁을 공부합니다. 2027년이 기대되는 이유",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+   "at": "2026-12-31T06:35:08.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "1e6b3f29fffb",
+   "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "ko": "알자지라 카메라맨, 수단 호텔 드론 공격으로 사망",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-31T06:32:41.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "2af29ef7fb5c",
+   "t": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
+   "ko": "라이브: 미국이 감시하는 우크라이나와 러시아 간의 휴전 발효",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+   "at": "2026-12-31T06:31:38.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ]
+  },
+  {
+   "id": "c74071aca5d6",
+   "t": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "ko": "브라질 대통령, 쿠바 드론 프로그램에 대한 미국 주장 일축",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+   "at": "2026-12-31T06:24:18.000Z",
+   "ev": [],
+   "cc": [
+    "Brazil",
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "d6e45ab42898",
+   "t": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+   "ko": "무에서 시작하기: 예멘 난민들이 삶을 재건하는 방법",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+   "at": "2026-12-31T04:28:35.000Z",
+   "ev": [
+    "yemen"
+   ],
+   "cc": [
+    "Yemen"
+   ]
+  },
+  {
+   "id": "f67b1456b783",
+   "t": "Israeli president condemns racist attacks against Arab minority",
+   "ko": "이스라엘 대통령, 아랍 소수민족에 대한 인종차별 공격 규탄",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+   "at": "2026-12-31T03:05:58.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "686b23e7f8dc",
+   "t": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+   "ko": "네덜란드 통치 수십년 후 인도네시아 파푸아, '폭력의 소용돌이에 갇혔다'",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+   "at": "2026-12-31T02:33:12.000Z",
+   "ev": [],
+   "cc": [
+    "Indonesia"
+   ]
+  },
+  {
+   "id": "84dd989fa8a5",
+   "t": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "ko": "러시아-우크라이나, 포로 교환 후 잠시 휴전 발효",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "at": "2026-12-31T02:25:41.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": []
+  },
+  {
+   "id": "b8248b618db0",
+   "t": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "ko": "Woolworths는 사이버 공격으로 인해 호주 슈퍼마켓 거대 기업이 6억 4700만 달러의 손실을 입었다고 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-31T01:52:39.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "b8fff77c40aa",
+   "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+   "ko": "유엔, 쿠바 야당 지도자 구금에 '긴급 조치' 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+   "at": "2026-12-31T01:25:51.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "18877b4eeb80",
+   "t": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "ko": "비숍은 모잠비크에서 30명 이상의 기독교인이 참수됐다고 말했습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-31T01:16:09.000Z",
+   "ev": [
+    "mozambique"
+   ],
+   "cc": [
+    "Mozambique"
+   ]
+  },
   {
    "id": "dffe61157d4a",
    "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
@@ -46,20 +268,6 @@
     "Israel",
     "Syria",
     "Lebanon"
-   ]
-  },
-  {
-   "id": "d82ed0133523",
-   "t": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-   "ko": "알자지라 카메라맨, 수단 동부 호텔 드론 공격으로 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-   "at": "2026-12-31T00:40:46.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
    ]
   },
   {
@@ -158,21 +366,6 @@
    "cc": [
     "Sudan",
     "Ethiopia"
-   ]
-  },
-  {
-   "id": "201de138a446",
-   "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "ko": "우크라이나와 러시아의 두 번째 48시간 휴전이 발효되었습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T21:03:27.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
    ]
   },
   {
@@ -442,20 +635,6 @@
    ],
    "cc": [
     "Iran"
-   ]
-  },
-  {
-   "id": "18877b4eeb80",
-   "t": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "ko": "비숍은 모잠비크에서 30명 이상의 기독교인이 참수됐다고 말했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T15:35:16.000Z",
-   "ev": [
-    "mozambique"
-   ],
-   "cc": [
-    "Mozambique"
    ]
   },
   {
@@ -2026,192 +2205,6 @@
    "cc": [
     "Sudan",
     "Ethiopia"
-   ]
-  },
-  {
-   "id": "9fcac5566acb",
-   "t": "Fact check: Old videos falsely linked to US attack on Cuba",
-   "ko": "사실 확인: 쿠바에 대한 미국의 공격과 잘못 연결된 오래된 비디오",
-   "src": "DW",
-   "u": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-29T11:51:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "594453fe7162",
-   "t": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-   "ko": "쿠바 공격의 합법성: 법률 ​​전문가들은 미국의 공격이 위헌일 수 있다고 말합니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-   "at": "2026-12-29T11:39:02.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "28fdc76ce116",
-   "t": "Is the US attack on Cuba legal? Trump faces mounting questions",
-   "ko": "미국의 쿠바 공격은 합법적인가? 트럼프는 점점 더 많은 질문에 직면",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
-   "at": "2026-12-29T11:37:49.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "ae415d246608",
-   "t": "Cuban diaspora in Miami celebrates US strikes on Havana",
-   "ko": "마이애미의 쿠바 디아스포라, 하바나에 대한 미국의 공격을 축하",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
-   "at": "2026-12-29T11:37:02.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "e6f4fb8312e0",
-   "t": "In Miami, US strikes on Cuba draw mixed emotions",
-   "ko": "마이애미에서 미국의 쿠바 공격은 엇갈린 감정을 불러일으킨다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-   "at": "2026-12-29T11:36:38.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "2ed07183df61",
-   "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "ko": "유엔, 국경 간 갈등에 대한 우려가 커지면서 수단의 '놀라운' 보고에 대해 경고",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-29T11:22:35.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "604172a0e09d",
-   "t": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-   "ko": "미국, 유엔 안전보장이사회 긴급회의에서 쿠바 공습 옹호",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-   "at": "2026-12-29T11:20:54.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "8b58fcf2e374",
-   "t": "'Nobody here surrenders': Cuban president reacts to US strikes",
-   "ko": "'여기에는 누구도 항복하지 않습니다': 쿠바 대통령, 미국 공격에 반응",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes",
-   "at": "2026-12-29T10:31:46.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "9cfe0189adc0",
-   "t": "Cubans describe shrapnel falling on homes during US attack",
-   "ko": "쿠바인들은 미국의 공격 중 집에 파편이 떨어졌다고 설명합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
-   "at": "2026-12-29T10:18:34.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "cee4b7b1aebe",
-   "t": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-   "ko": "쿠바 파업에 대한 폴리마켓의 적절한 시기에 거래가 내부자 거래 의혹을 불러일으키는 이유",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-   "at": "2026-12-29T10:00:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "6c465c57b2a5",
-   "t": "Morning news brief",
-   "ko": "아침뉴스 브리핑",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-   "at": "2026-12-29T09:44:54.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "477cfe4e2d49",
-   "t": "U.S. strike on Cuba draws global criticism",
-   "ko": "미국의 쿠바 공습, 전 세계 비난",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-   "at": "2026-12-29T09:44:45.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "1bf8de2a69a5",
-   "t": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-   "ko": "이란 관리들은 미국의 쿠바 공격을 비난하고 평화에 대한 '긴급한 위협'을 경고했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-   "at": "2026-12-29T09:43:25.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "5747bf14baa2",
-   "t": "Seven killed as ethnic violence flares in India’s Manipur",
-   "ko": "인도 마니푸르에서 인종간 폭력 사태로 7명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-   "at": "2026-12-29T09:17:09.000Z",
-   "ev": [],
-   "cc": [
-    "India"
    ]
   }
  ]
