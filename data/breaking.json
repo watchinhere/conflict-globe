@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T20:19:10.959Z",
+ "updated": "2026-12-31T01:09:56.455Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 14
+   "n": 12
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 10
+   "n": 12
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "UN News": {
    "ok": true,
@@ -31,6 +31,207 @@
   }
  },
  "items": [
+  {
+   "id": "dffe61157d4a",
+   "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+   "ko": "이스라엘 드론, 레바논 북부 시리아 여객버스 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+   "at": "2026-12-31T00:45:45.000Z",
+   "ev": [
+    "lebanon",
+    "syria"
+   ],
+   "cc": [
+    "Israel",
+    "Syria",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "d82ed0133523",
+   "t": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+   "ko": "알자지라 카메라맨, 수단 동부 호텔 드론 공격으로 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+   "at": "2026-12-31T00:40:46.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "9ee2fe3d001c",
+   "t": "Why does Gadarif matter in Sudan’s war?",
+   "ko": "수단 전쟁에서 가다리프가 중요한 이유는 무엇입니까?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+   "at": "2026-12-31T00:06:23.000Z",
+   "ev": [
+    "sudan"
+   ],
+   "cc": [
+    "Sudan"
+   ]
+  },
+  {
+   "id": "b4e14c2210ea",
+   "t": "Hong Kong lights up skies with its largest-ever drone show",
+   "ko": "홍콩, 사상 최대 규모의 드론 쇼로 하늘을 밝히다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+   "at": "2026-12-31T00:00:45.000Z",
+   "ev": [],
+   "cc": [
+    "Hong Kong"
+   ]
+  },
+  {
+   "id": "bdfc6f5e807e",
+   "t": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+   "ko": "이란 전쟁 생중계: 호르무즈 해협 광산 공격 후 더 많은 유조선에 화재 발생",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+   "at": "2026-12-31T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "0848bfa2700e",
+   "t": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "ko": "이스라엘 대통령, 팔레스타인 공격에 인종차별 비난",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+   "at": "2026-12-30T23:29:19.000Z",
+   "ev": [],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "3d4b95c87bd9",
+   "t": "How are Cubans reacting to the US attack on Havana?",
+   "ko": "쿠바인들은 미국의 하바나 공격에 어떻게 반응하고 있나요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+   "at": "2026-12-30T22:42:02.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "f362d56a8bef",
+   "t": "South Africans voice solidarity after US strikes on Cuba",
+   "ko": "미국의 쿠바 공격 이후 남아공 국민들, 연대의 목소리",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+   "at": "2026-12-30T21:57:56.000Z",
+   "ev": [
+    "niger",
+    "nigeria"
+   ],
+   "cc": [
+    "United States",
+    "Cuba",
+    "Niger"
+   ]
+  },
+  {
+   "id": "1a45aaad8810",
+   "t": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+   "ko": "수단, 에티오피아의 드론 공격 증거를 유엔에 제출",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+   "at": "2026-12-30T21:48:32.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "201de138a446",
+   "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "ko": "우크라이나와 러시아의 두 번째 48시간 휴전이 발효되었습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T21:03:27.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "2375b4607ffb",
+   "t": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+   "ko": "미국이 쿠바를 공격하면 대만에 대한 중국의 주장이 강화될 것인가?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+   "at": "2026-12-30T21:00:10.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Cuba",
+    "China"
+   ]
+  },
+  {
+   "id": "0a6749b8cfa5",
+   "t": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "ko": "드론 공격으로 콜롬비아 군인 3명 사망, 반군 소행으로 지목",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+   "at": "2026-12-30T20:41:40.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "482d4e76cea9",
+   "t": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+   "ko": "이스라엘, 트리폴리 공습, 6월 이후 레바논 북부 지역 첫 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+   "at": "2026-12-30T20:40:36.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Israel",
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "1c25f683d72c",
+   "t": "Watch: On the ground in Cuba after US strikes",
+   "ko": "시청: 미국의 공격 이후 쿠바 현장",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T19:59:03.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
   {
    "id": "d75f8752e0d9",
    "t": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
@@ -2011,196 +2212,6 @@
    "ev": [],
    "cc": [
     "India"
-   ]
-  },
-  {
-   "id": "cc90059e6706",
-   "t": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-   "ko": "크리스티아누 호날두, 세계평화 호소…'전쟁을 멈춰라'",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
-   "at": "2026-12-29T09:08:44.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "8c8b3465846f",
-   "t": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
-   "ko": "K팝스타 비, 새해 전야 미얀마 공연으로 반발",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
-   "at": "2026-12-29T08:16:04.000Z",
-   "ev": [
-    "myanmar",
-    "rohingya"
-   ],
-   "cc": [
-    "Myanmar"
-   ]
-  },
-  {
-   "id": "82237cc9e08b",
-   "t": "Children in Yemen’s Sanaa live in fear of going to school",
-   "ko": "예멘 사나의 아이들은 학교 가기를 두려워하며 살아갑니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-   "at": "2026-12-29T07:42:50.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "7beb67562313",
-   "t": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-   "ko": "사진: 미국의 공습에 반대하는 쿠바와 연대하는 시위가 전 세계적으로 번지고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-   "at": "2026-12-29T07:05:12.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "fc9b4eda4bf8",
-   "t": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-   "ko": "이스라엘-하마스 전쟁으로 인한 팔레스타인 사망자 수는 75,000명에 이르렀습니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-   "at": "2026-12-29T06:57:28.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine",
-    "Israel"
-   ]
-  },
-  {
-   "id": "b5d7bd5da952",
-   "t": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-   "ko": "중국의 왕 총리는 미국의 쿠바 공격을 비난하면서도 미국 관계의 '역사적인' 해를 환영합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-   "at": "2026-12-29T06:31:25.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "5fdac20e6ec1",
-   "t": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-   "ko": "푸틴, 러시아 미사일이 '의도하지 않은' 사건으로 핀란드를 침범했다고 인정",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-   "at": "2026-12-29T06:29:50.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Finland"
-   ]
-  },
-  {
-   "id": "2129998bed51",
-   "t": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-   "ko": "방글라데시, 축출된 지도자 하시나의 복귀 입찰에 인도 당국이 관여했다고 비난",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
-   "at": "2026-12-29T06:00:03.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh",
-    "India"
-   ]
-  },
-  {
-   "id": "d06b94d951a7",
-   "t": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-   "ko": "이란 전쟁 라이브: Araghchi는 미국이 세계 평화에 대한 위협이라고 부릅니다. 호르무즈 선박 피격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-   "at": "2026-12-29T05:45:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "a421c5e84861",
-   "t": "Thousands march in Havana to condemn US military strikes",
-   "ko": "하바나에서 수천 명이 미국의 군사 공격을 규탄하는 행진을 벌였습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-   "at": "2026-12-29T05:22:18.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "6572ab58aa49",
-   "t": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-   "ko": "러시아와 우크라이나가 포로 수백명을 더 교환할 예정이라고 모스크바 의원이 밝혔습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
-   "at": "2026-12-29T04:30:06.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "249392dfe4d1",
-   "t": "At least two dead, several missing in western Germany building collapse",
-   "ko": "독일 서부 건물 붕괴로 최소 2명 숨지고 여러 명 실종",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-   "at": "2026-12-29T03:20:50.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "7817a304305e",
-   "t": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "ko": "트럼프는 쿠바의 드론과 무기가 위협이라고 말했다. 분석가들은 어떻게 생각하는가?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-29T02:49:28.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "c48555d9e95a",
-   "t": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
-   "ko": "라이브: 중국은 미국의 쿠바 공격이 라틴 아메리카의 평화를 '훼손'할 수 있다고 경고했습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-   "at": "2026-12-29T02:48:54.000Z",
-   "ev": [],
-   "cc": [
-    "China",
-    "United States",
-    "Cuba"
    ]
   }
  ]
