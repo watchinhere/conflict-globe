@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T02:52:57.989Z",
+ "updated": "2027-01-01T10:49:12.066Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 19
+   "n": 18
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 12
+   "n": 14
   },
   "The Guardian": {
    "ok": false,
@@ -31,6 +31,297 @@
   }
  },
  "items": [
+  {
+   "id": "1fd0178ce697",
+   "t": "New Year protests erupt in Berlin over house evictions",
+   "ko": "베를린에서 집 퇴거를 반대하는 새해 시위가 벌어졌습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+   "at": "2027-01-01T09:57:56.000Z",
+   "ev": [],
+   "cc": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "feb06bde8e38",
+   "t": "Crans Montana: Swiss bar fire remembered one year on",
+   "ko": "크랑 몬타나(Crans Montana): 스위스 바 화재가 1년 만에 기억난다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+   "at": "2027-01-01T09:30:32.000Z",
+   "ev": [],
+   "cc": [
+    "Switzerland"
+   ]
+  },
+  {
+   "id": "f4ab67fa8153",
+   "t": "A geopolitical outlook for 2027",
+   "ko": "2027년 지정학적 전망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
+   "at": "2027-01-01T09:29:27.000Z",
+   "ev": [
+    "ukraine",
+    "iran"
+   ],
+   "cc": [
+    "Cuba",
+    "Iran",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "d83e03ebaec8",
+   "t": "Unifil begins final year in Lebanon",
+   "ko": "Unifil은 레바논에서 마지막 해를 시작합니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+   "at": "2027-01-01T09:28:48.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "Israel"
+   ]
+  },
+  {
+   "id": "4391957a5e98",
+   "t": "15 injured since ceasefire began on December 30, Kyiv says",
+   "ko": "키예프는 12월 30일 휴전 이후 15명이 부상했다고 밝혔습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
+   "at": "2027-01-01T09:26:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": []
+  },
+  {
+   "id": "c0d55c4f25e9",
+   "t": "Israeli attacks in Gaza kill 14, including two children",
+   "ko": "이스라엘, 가자지구 공격으로 어린이 2명 포함 14명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+   "at": "2027-01-01T08:36:29.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "c70c9daf18e9",
+   "t": "From Havana: Cuba on edge amid fears of another US attack",
+   "ko": "하바나에서: 또 다른 미국의 공격에 대한 두려움 속에 쿠바는 위기에 처해 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+   "at": "2027-01-01T08:12:45.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "6ecaa420b2d3",
+   "t": "Iran to host foreign ministers of five nations for regional security talks",
+   "ko": "이란, 지역안보회담 위해 5개국 외무장관 초청",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+   "at": "2027-01-01T08:07:19.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "dd97d186e8c7",
+   "t": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "ko": "수단 전쟁이 에티오피아 국경으로 옮겨가면서 분쟁이 더욱 확대될 것이라는 우려가 커지고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "at": "2027-01-01T07:10:27.000Z",
+   "ev": [
+    "sudan",
+    "ethiopia"
+   ],
+   "cc": [
+    "Sudan",
+    "Ethiopia"
+   ]
+  },
+  {
+   "id": "ef4444869779",
+   "t": "Latin America’s failure to stand together on Cuba emboldens Trump",
+   "ko": "쿠바에 대한 라틴 아메리카의 단결 실패는 트럼프를 대담하게 만든다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+   "at": "2027-01-01T07:06:38.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "338e10a98f21",
+   "t": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+   "ko": "헤즈볼라 지지자들, 베이루트에서 새해 전야에 군축 시위",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+   "at": "2027-01-01T06:48:22.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": []
+  },
+  {
+   "id": "0f7c6d1f6b9f",
+   "t": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "ko": "트럼프 \"이란에 대해 임박한 계획은 없다\"",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T06:13:43.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "34336453e445",
+   "t": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+   "ko": "라이브: 러시아와 우크라이나, 새해를 휴전으로 기념",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+   "at": "2027-01-01T06:10:28.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "250edab489e4",
+   "t": "Putin hails war effort as Russians wish for peace",
+   "ko": "푸틴 대통령, 러시아인들이 평화를 염원하는 가운데 전쟁 노력 환영",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "at": "2027-01-01T06:01:15.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "d3747858a928",
+   "t": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "ko": "우크라이나 젤렌스키 총리, 러시아에 맞서 굳건히 맞서야 한다고 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "at": "2027-01-01T05:54:42.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Russia"
+   ]
+  },
+  {
+   "id": "474e49f92a18",
+   "t": "The year ahead: What the world can expect in 2027",
+   "ko": "다가오는 해: 2027년에 세계가 기대할 수 있는 것",
+   "src": "NPR",
+   "u": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+   "at": "2027-01-01T05:00:00.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Venezuela",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "5c06a71ac53e",
+   "t": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+   "ko": "캘리포니아 대법원은 모든 사형 선고를 감형하려는 뉴섬의 제안을 저지했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+   "at": "2027-01-01T04:47:57.000Z",
+   "ev": [],
+   "cc": [
+    "United States"
+   ]
+  },
+  {
+   "id": "f98e7f950aef",
+   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "ko": "트럼프, 무역전쟁 격화로 캐나다에 대한 미국 자동차 관세 인상",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T04:10:27.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Canada",
+    "China"
+   ]
+  },
+  {
+   "id": "7d008125408d",
+   "t": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "ko": "치명적인 크란-몬타나 술집 화재의 생존자와 유족 기념일",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "at": "2027-01-01T03:16:07.000Z",
+   "ev": [],
+   "cc": [
+    "Switzerland"
+   ]
+  },
+  {
+   "id": "8dfcec0aec29",
+   "t": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "ko": "김정은, 미국 공습에 쿠바에 '주권 수호' 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+   "at": "2027-01-01T02:47:11.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "d5653ea49569",
+   "t": "Gaza families live in dire conditions as world ushers in New Year",
+   "ko": "가자지구 가족들은 세계가 새해를 맞아 열악한 상황에 살고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+   "at": "2027-01-01T02:45:44.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine"
+   ]
+  },
   {
    "id": "7719453b97bd",
    "t": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
@@ -128,20 +419,6 @@
    "cc": [
     "Iran",
     "United States"
-   ]
-  },
-  {
-   "id": "f98e7f950aef",
-   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "ko": "트럼프, 무역전쟁 격화로 캐나다에 대한 미국 자동차 관세 인상",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T23:49:15.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Canada",
-    "China"
    ]
   },
   {
@@ -1853,281 +2130,6 @@
    "ev": [],
    "cc": [
     "Bangladesh"
-   ]
-  },
-  {
-   "id": "7b91e58084be",
-   "t": "Google says cutting-edge AI code stolen in Christmas hack",
-   "ko": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난 당했다",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T10:47:35.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "b5b52b40622d",
-   "t": "Five moments that defined the U.S.-Cuba relationship",
-   "ko": "미국-쿠바 관계를 정의한 다섯 가지 순간",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "at": "2026-12-30T10:45:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "2337026d2805",
-   "t": "Amsterdam protesters condemn US military strikes on Cuba",
-   "ko": "암스테르담 시위대, 미국의 쿠바 공격 규탄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-   "at": "2026-12-30T10:15:46.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "027ed96aa7b3",
-   "t": "Tanker hit at Saudi Arabian port",
-   "ko": "사우디아라비아 항구에 유조선 피격",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
-   "at": "2026-12-30T09:34:05.000Z",
-   "ev": [
-    "iran",
-    "yemen"
-   ],
-   "cc": [
-    "Saudi Arabia",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "7d72c6d98710",
-   "t": "Widespread power cuts as Russia strikes ahead of truce",
-   "ko": "러시아가 휴전을 앞두고 파업을 벌이면서 광범위한 전력 공급 중단",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-   "at": "2026-12-30T09:31:58.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "France"
-   ]
-  },
-  {
-   "id": "820354883de7",
-   "t": "Ukraine: Blasts ring out across Kyiv",
-   "ko": "우크라이나: 키예프 전역에서 폭발음이 울려 퍼졌습니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
-   "at": "2026-12-30T09:30:39.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia",
-    "France"
-   ]
-  },
-  {
-   "id": "08e96dee45ec",
-   "t": "Donald Trump defends Cuba strikes at Summit",
-   "ko": "도널드 트럼프, 정상회담에서 쿠바 공격 옹호",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
-   "at": "2026-12-30T09:29:33.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Cuba",
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "0e47efedd0d1",
-   "t": "Cuban diaspora reacts to strikes",
-   "ko": "쿠바 디아스포라, 파업에 반응하다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
-   "at": "2026-12-30T09:28:34.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "f223ace9aaaa",
-   "t": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-   "ko": "러시아, 우크라이나 공격으로 최소 1명 사망, 지하에 광부 가둬",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "at": "2026-12-30T09:10:03.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "3a42250761b9",
-   "t": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-   "ko": "사진: 얼어붙는 비와 하수로 인해 가자 난민 캠프 위기가 더욱 악화됨",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-   "at": "2026-12-30T08:56:02.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "f14c4856a6b1",
-   "t": "In 2026, everyone could block and no one could build",
-   "ko": "2026년에는 누구나 막을 수 있고, 누구도 지을 수 없다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
-   "at": "2026-12-30T08:09:45.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "be3edb511dbb",
-   "t": "Turkiye says Russian-made S-400 missile systems have left the country",
-   "ko": "Turkiye는 러시아제 S-400 미사일 시스템이 국가를 떠났다고 말했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-   "at": "2026-12-30T08:06:36.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Turkey",
-    "Russia",
-    "United States"
-   ]
-  },
-  {
-   "id": "291c3c067172",
-   "t": "Israel considers 427 new settlement homes in occupied West Bank",
-   "ko": "이스라엘, 점령된 서안 지구에 427채의 새 정착촌 고려",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-   "at": "2026-12-30T07:59:31.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "7928b3009395",
-   "t": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "ko": "트럼프 \"미국, 파업 이후 쿠바와 매일 대화\"",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T07:34:28.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "c833ce027e43",
-   "t": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "ko": "쿠바는 어떤 희생을 치르더라도 민주주의를 가져야 한다고 BBC에 피델 카스트로의 망명 딸이 말했다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T06:10:02.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "aadc004d6063",
-   "t": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders",
-   "ko": "미국, 쿠바 생중계 공격 : 트럼프는 쿠바 지도자들과 회담에서 루비오를 말한다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-   "at": "2026-12-30T05:30:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "f9dcf8783817",
-   "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-   "ko": "북한은 2026년에 암호화폐 70억 달러를 훔쳤다고 서울 국정원이 밝혔습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-   "at": "2026-12-30T04:59:25.000Z",
-   "ev": [],
-   "cc": [
-    "North Korea",
-    "South Korea"
-   ]
-  },
-  {
-   "id": "9f37b4239ef5",
-   "t": "At least 41 killed in truck crash in central Nigeria",
-   "ko": "나이지리아 중부에서 트럭 충돌로 최소 41명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-   "at": "2026-12-30T04:05:12.000Z",
-   "ev": [
-    "nigeria"
-   ],
-   "cc": [
-    "Nigeria"
-   ]
-  },
-  {
-   "id": "3f51d565a08d",
-   "t": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-   "ko": "생방송: 트럼프는 미국이 쿠바와 '매우 좋은 대화'를 하고 있다고 말했습니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-   "at": "2026-12-30T03:20:20.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "4e5d66c85795",
-   "t": "Trump says Rubio holding daily talks with Cuba after US strikes",
-   "ko": "트럼프 \"미국 공습 후 루비오, 쿠바와 매일 회담\"",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-   "at": "2026-12-30T02:59:33.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
    ]
   }
  ]
