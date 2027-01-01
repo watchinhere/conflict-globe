@@ -1,44 +1,22 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "news": {
   "ukraine": [
    {
-    "date": "2026-12-30",
-    "text": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+    "date": "2026-12-31",
+    "text": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+    "ko": "러시아와 우크라이나는 새해 휴전 첫날 수백명의 포로를 교환했다.",
     "sources": [
      {
-      "t": "CNN",
-      "u": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
      }
-    ],
-    "ko": "쿠르스크주 알렉산더 킨슈타인 주지사는 러시아 르고프에서 발생한 우크라이나 공습으로 최소 10명이 사망하고 25명 이상이 부상했다고 보고했습니다."
+    ]
    },
    {
-    "date": "2026-12-30",
-    "text": "Ukrainian regional authorities report that Russian attacks have killed at least eight civilians, injured dozens more, and disrupted utilities in Kharkiv, Kryvyi Rih, Kyiv, and Odesa.",
-    "sources": [
-     {
-      "t": "CNN",
-      "u": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
-     }
-    ],
-    "ko": "우크라이나 지역 당국은 러시아의 공격으로 최소 8명의 민간인이 사망하고 수십 명이 부상당했으며 하르키프, 크리비리, 키예프, 오데사에서 공공 시설이 중단됐다고 보고했습니다."
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners.",
-    "sources": [
-     {
-      "t": "Xinhua",
-      "u": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
-     }
-    ],
-    "ko": "러시아와 우크라이나는 벨로루시-우크라이나 국경을 따라 각각 350명의 전쟁 포로를 교환하여 총 1,400명의 포로가 참여한 이틀 간의 교환 중 첫 번째 단계를 완료했습니다."
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "ko": "우크라이나와 러시아의 두 번째 48시간 휴전이 발효되었습니다.",
+    "date": "2026-12-31",
+    "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "ko": "러시아와 우크라이나, 위반 주장에도 불구하고 새해 휴전 유지로 더 많은 포로 교환",
     "sources": [
      {
       "t": "BBC",
@@ -47,95 +25,216 @@
     ]
    },
    {
-    "date": "2026-12-30",
-    "text": "Ukrainians hope for respite ahead of new year ceasefire",
-    "ko": "우크라이나, 새해 휴전 앞두고 휴식 희망",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-    "ko": "러시아와 우크라이나, 새해 휴전 앞두고 치명적인 공습 실시",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Ukraine war: The battle goes underground",
-    "ko": "우크라이나 전쟁: 전투는 지하로 진행됩니다",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Largest Russia-Ukraine POW swap since start of war enters final stage",
-    "ko": "개전 이후 최대 규모의 러시아-우크라이나 포로 교환이 최종 단계에 진입",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-    "ko": "러시아, 새해 휴전 앞두고 키예프 공습… 유치원 피해",
+    "date": "2026-12-31",
+    "text": "2026 in review: Wars, elections and the year’s biggest stories",
+    "ko": "2026년 리뷰: 전쟁, 선거, 올해의 가장 큰 뉴스",
     "sources": [
      {
       "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-12-30",
-    "text": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-    "ko": "러시아와 우크라이나는 짧은 새해 휴전을 앞두고 각각 350명의 포로를 교환한다",
+    "date": "2026-12-31",
+    "text": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+    "ko": "푸틴이 마침내 러시아 순항미사일이 나토 영토에 진입했다는 사실을 인정한 이유",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
+      "u": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
      }
     ]
    },
    {
-    "date": "2026-12-30",
-    "text": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-    "ko": "보기: 키예프 최전선의 삶과 발레 무대 뒤의 삶의 결합",
+    "date": "2026-12-31",
+    "text": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+    "ko": "러시아-우크라이나, 휴전 위반 혐의로 서로 비난, 포로 700명 교환",
     "sources": [
      {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
      }
     ]
    },
    {
-    "date": "2026-12-30",
-    "text": "Russian barrage hits Ukraine hours before New Year truce",
-    "ko": "러시아, 새해 휴전 몇 시간 앞두고 우크라이나 공습",
+    "date": "2026-12-31",
+    "text": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+    "ko": "2026년 러시아-우크라이나 최종 교류로 수감자 700명 석방",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+    "ko": "우크라이나인들은 48시간의 새해 휴전을 환영하지만 다음에 무엇이 올지 두려워한다",
     "sources": [
      {
       "t": "France 24",
-      "u": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce"
+      "u": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Russia-Ukraine New Year's truce appears to hold",
+    "ko": "러시아-우크라이나 새해 휴전이 유지될 것으로 보인다",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+    "ko": "러시아, 우크라이나는 미국 중개 교환에서 각각 350명의 포로를 교환합니다.",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "ko": "러시아와 우크라이나, 이틀 간의 새해 휴전을 시작하고 더 많은 포로를 교환할 예정",
+    "sources": [
+     {
+      "t": "NPR",
+      "u": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
+    "ko": "라이브: 미국이 감시하는 우크라이나와 러시아 간의 휴전 발효",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+    "ko": "러시아-우크라이나, 포로 교환 후 잠시 휴전 발효",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
      }
     ]
    }
   ],
   "sudan": [
+   {
+    "date": "2026-12-31",
+    "text": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
+    "sources": [
+     {
+      "t": "Sudan Tribune",
+      "u": "https://sudantribune.com/article/322974"
+     }
+    ],
+    "ko": "수단 게다레프의 한 호텔에 대한 공습으로 알자지라 카메라맨을 포함해 민간인 3명이 사망했다."
+   },
+   {
+    "date": "2026-12-31",
+    "text": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "ko": "유엔, 수단 알자지라 카메라맨 살해 드론 공격 규탄",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Could the war in Sudan spread beyond its borders?",
+    "ko": "수단 내 전쟁이 국경 너머로 퍼질 수 있을까?",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+    "ko": "알자지라 직원 명예 동료, 수단 드론 공격으로 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+    "ko": "이라크-수단: 1996년 이후 알자지라 기자 27명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+    "ko": "세계 뉴스 요약: 수단 게다레프 주에서 폭력 사태가 확대되고, 모잠비크에서 '끔찍한 살인'이 일어나 레바논의 유엔 평화유지군이 철수를 시작했습니다.",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169098"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "ko": "알자지라 카메라맨, 수단 호텔 드론 공격으로 사망",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+    "ko": "수단에서 살해된 알자지라 기자: 전사한 동료 25명을 추모합니다",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+    "ko": "2027년 전쟁이 시작되면서 수단 거리에서는 단결의 희망이 희미해졌습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
@@ -160,116 +259,54 @@
    },
    {
     "date": "2026-12-30",
-    "text": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-    "ko": "수단, 에티오피아의 드론 공격 증거를 유엔에 제출",
+    "text": "A Wall Street Journal report claims that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
     "sources": [
      {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-    "ko": "수단 FM: 에티오피아는 반군이 자국 영토를 사용할 수 있도록 허용했습니다.",
-    "sources": [
+      "t": "Wall Street Journal",
+      "u": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+     },
      {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss"
+      "t": "Middle East Eye",
+      "u": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
      }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-    "ko": "수단 RSF가 운영하는 교도소에서 일주일 만에 최소 69명이 사망했다고 의사단체가 밝혔습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-    "ko": "수단군, 에티오피아와의 대결보다 대화 선택해야",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Sudan: WFP reaches fewer people as funding falls short",
-    "ko": "수단: 자금 부족으로 WFP가 더 적은 수의 사람들에게 도달",
-    "sources": [
-     {
-      "t": "UN News",
-      "u": "https://news.un.org/feed/view/en/story/2026/12/1169086"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-    "ko": "수단 군대가 에티오피아가 반군 RSF를 지원한다고 비난한 이유는 무엇입니까?",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "ko": "유엔, 국경 간 갈등에 대한 우려가 커지면서 수단의 '놀라운' 보고에 대해 경고",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-    "ko": "수단, RSF 국경 간 공격으로 에티오피아 공격",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-    "ko": "에티오피아 긴장 고조로 수천명 수단 국경에서 탈출",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Sudan clashes with Ethiopia over RSF cross border attacks",
-    "ko": "수단, RSF 국경 간 공격으로 에티오피아와 충돌",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
-     }
-    ]
+    ],
+    "ko": "월스트리트 저널(Wall Street Journal) 보고서에 따르면 우크라이나는 엘 파셰르(El Fasher) 포위 공격 중 신속 지원군을 지원하기 위해 300명의 군인을 수단에 파견했다고 합니다."
    }
   ],
   "iran": [
+   {
+    "date": "2026-12-31",
+    "text": "2026 in review: Wars, elections and the year’s biggest stories",
+    "ko": "2026년 리뷰: 전쟁, 선거, 올해의 가장 큰 뉴스",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+    "ko": "트럼프가 새로운 공격을 고려한 것으로 알려지면서 이란은 '장전되고 잠겨 있다'",
+    "sources": [
+     {
+      "t": "France 24",
+      "u": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "ko": "이란은 트럼프가 미국의 대규모 공격에 무게를 두는 것으로 알려지면서 '잠겨 있고 장전됐다'고 경고했다.",
+    "sources": [
+     {
+      "t": "BBC",
+      "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
@@ -368,42 +405,42 @@
       "u": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit"
      }
     ]
-   },
-   {
-    "date": "2026-12-30",
-    "text": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-    "ko": "이란 전쟁 생중계: 테헤란은 유조선 2척에 불이 붙었다고 말하고 한국의 호르무즈 임무를 비난했다",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
-    "sources": [
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
-     }
-    ],
-    "ko": "이란은 미국의 수개월간 압박 끝에 한국 의회가 이를 승인한 후 호르무즈 해협 인근에서 해군 작전을 확대하는 결과에 대해 한국 해군이 책임을 질 것이라고 경고했다."
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-    "ko": "이라크의 카타이브 헤즈볼라 탄압이 레바논에 도움이 될 수 있을까?",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf"
-     }
-    ]
    }
   ],
   "yemen": [
+   {
+    "date": "2026-12-31",
+    "text": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
+    "sources": [
+     {
+      "t": "Reuters",
+      "u": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+     }
+    ],
+    "ko": "사우디가 주도하는 연합군과 국제적으로 인정받는 예멘 정부는 후티 반군이 홍해 남부에 해군 지뢰를 매설하기 시작했으며 연합군 해군이 국제 해운 경로를 따라 26개의 지뢰를 해제했으며 예멘 해군은 미디 지역 해안에서 4개의 지뢰를 발견했다고 발표했습니다."
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+    "ko": "예멘 정당, 타이즈에서 후티 반군 공격으로 2명 사망 후 유엔 조치 요구",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+    "ko": "무에서 시작하기: 예멘 난민들이 삶을 재건하는 방법",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
@@ -502,42 +539,53 @@
      }
     ],
     "ko": "후티 반군이 운영하는 사바통신은 예멘 모카에서 사우디아라비아의 공습으로 28명이 사망하고 12명이 부상했으며 여러 명이 실종됐다고 보도했다."
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
-     }
-    ],
-    "ko": "사우디아라비아가 후티 반군이 예멘 영토에서 발사한 드론 3대를 자국 영공 상공에서 요격했다."
-   },
-   {
-    "date": "2026-12-28",
-    "text": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
-    "sources": [
-     {
-      "t": "Reuters",
-      "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
-     }
-    ],
-    "ko": "후티 반군이 운영하는 사바 통신사는 예멘 모카에서 사우디아라비아의 공격으로 10명 이상이 사망하고 여러 명이 부상했다고 보도했습니다."
-   },
-   {
-    "date": "2026-12-28",
-    "text": "At least three civilians are killed during fighting in Taiz, Yemen, between the Houthis and Yemen's internationally-recognized government backed by the Saudi-led coalition.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
-     }
-    ],
-    "ko": "예멘 타이즈에서 사우디 주도 연합군이 지원하는 후티 반군과 국제적으로 인정받는 예멘 정부 사이의 전투에서 최소 3명의 민간인이 사망했습니다."
    }
   ],
   "gaza": [
+   {
+    "date": "2026-12-31",
+    "text": "2026 in review: Wars, elections and the year’s biggest stories",
+    "ko": "2026년 리뷰: 전쟁, 선거, 올해의 가장 큰 뉴스",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Gaza farmers slowly return to damaged fields",
+    "ko": "가자 농부들은 천천히 피해를 입은 들판으로 돌아갑니다",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169094"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Gaza and West Bank: Palestinians still facing death and violence",
+    "ko": "가자지구와 서안지구: 팔레스타인인들은 여전히 ​​죽음과 폭력에 직면해 있습니다",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169096"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+    "ko": "팔레스타인인들은 수년간의 이스라엘 전쟁 끝에 2027년이 마침내 평화를 가져오길 바라고 있습니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss"
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
@@ -623,50 +671,6 @@
      {
       "t": "France 24",
       "u": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Morocco’s Israel ties face public opposition over Gaza war",
-    "ko": "모로코와 이스라엘 관계는 가자 전쟁에 대한 대중의 반대에 직면",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-28",
-    "text": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
-    "sources": [
-     {
-      "t": "AFP via Gulf Times",
-      "u": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
-     }
-    ],
-    "ko": "가자 보건부는 2023년 전쟁이 시작된 이후 가자지구에서 이스라엘의 군사 작전으로 사망한 총 사망자 수가 75,000명을 넘어섰다고 보고했습니다. 이 숫자에는 추위, 영양실조, 질병, 악천후 또는 건물 붕괴로 인한 사망자는 포함되지 않습니다."
-   },
-   {
-    "date": "2026-12-28",
-    "text": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
-    "sources": [
-     {
-      "t": "AFP via Gulf Times",
-      "u": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
-     }
-    ],
-    "ko": "가자지구 보건부는 2023년 전쟁이 시작된 이후 가자지구에서 이스라엘의 군사작전으로 사망한 총 사망자 수가 7만5000명을 넘어섰다고 보고했다. 이 숫자에는 추위, 영양실조, 질병, 악천후 또는 건물 붕괴로 인한 사망자는 포함되지 않습니다."
-   },
-   {
-    "date": "2026-12-28",
-    "text": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-    "ko": "이스라엘 가자지구 학살 전쟁으로 팔레스타인인 7만5000명 사망",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
      }
     ]
    }
@@ -774,6 +778,28 @@
   ],
   "westbank": [
    {
+    "date": "2026-12-31",
+    "text": "Gaza and West Bank: Palestinians still facing death and violence",
+    "ko": "가자지구와 서안지구: 팔레스타인인들은 여전히 ​​죽음과 폭력에 직면해 있습니다",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169096"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+    "ko": "이스라엘은 2026년에 6시간마다 한 명의 팔레스타인인을 죽였다고 B'Tselem은 말합니다.",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-30",
     "text": "Israel considers 427 new settlement homes in occupied West Bank",
     "ko": "이스라엘, 점령된 서안 지구에 427채의 새 정착촌 고려",
@@ -880,28 +906,6 @@
      {
       "t": "UN News",
       "u": "https://news.un.org/feed/view/en/story/2026/12/1169046"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Gadi Eisenkot to meet with Trump in Florida",
-    "ko": "가디 아이젠코트, 플로리다에서 트럼프와 만날 예정",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Palestinian man saves puppy after Israeli demolition",
-    "ko": "팔레스타인 남자, 이스라엘 철거 후 강아지 구해",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss"
      }
     ]
    }
@@ -1708,6 +1712,28 @@
   "lebanon": [
    {
     "date": "2026-12-31",
+    "text": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+    "ko": "레바논 군대에 헤즈볼라와 맞서고 시민 평화를 유지하라는 압력이 가중됨",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+    "ko": "세계 뉴스 요약: 수단 게다레프 주에서 폭력 사태가 확대되고, 모잠비크에서 '끔찍한 살인'이 일어나 레바논의 유엔 평화유지군이 철수를 시작했습니다.",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169098"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
     "text": "Israeli drone strikes Syrian passenger bus in north Lebanon",
     "ko": "이스라엘 드론, 레바논 북부 시리아 여객버스 공격",
     "sources": [
@@ -1813,28 +1839,6 @@
      {
       "t": "Al Jazeera",
       "u": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Al-Nabi Shayth.",
-    "sources": [
-     {
-      "t": "The Guardian",
-      "u": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-     }
-    ],
-    "ko": "이스라엘은 알나비 셰이스(Al-Nabi Shayth)의 건물을 포함해 레바논 베카 밸리(Beqaa Valley)의 헤즈볼라 인프라에 공습을 시작했습니다."
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
-    "ko": "헤즈볼라 \"이스라엘 사령관 살해, 지역에 '위험한 결과' 가져올 것\"",
-    "sources": [
-     {
-      "t": "France 24",
-      "u": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
      }
     ]
    }
@@ -2247,6 +2251,17 @@
   ],
   "colombia": [
    {
+    "date": "2026-12-31",
+    "text": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+    "ko": "콜롬비아 대통령, 드론 공격에 '공세 강화' 경고",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-30",
     "text": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
     "ko": "드론 공격으로 콜롬비아 군인 3명 사망, 반군 소행으로 지목",
@@ -2366,17 +2381,6 @@
      }
     ],
     "ko": "나리뇨 주 파스토에서 콜롬비아 대통령 아벨라르도 데 라 에스프리엘라의 헬리콥터에 드론 공격을 시도하여 한 명이 사망하고 다른 한 명이 부상을 입었습니다. 대통령은 무사합니다."
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Colombia’s president says drone attack targeting his helicopter killed one",
-    "ko": "콜롬비아 대통령은 자신의 헬리콥터를 겨냥한 드론 공격으로 한 명이 사망했다고 밝혔습니다.",
-    "sources": [
-     {
-      "t": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
-     }
-    ]
    }
   ],
   "niger": [
@@ -3007,6 +3011,17 @@
   ],
   "mozambique": [
    {
+    "date": "2026-12-31",
+    "text": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+    "ko": "세계 뉴스 요약: 수단 게다레프 주에서 폭력 사태가 확대되고, 모잠비크에서 '끔찍한 살인'이 일어나 레바논의 유엔 평화유지군이 철수를 시작했습니다.",
+    "sources": [
+     {
+      "t": "UN News",
+      "u": "https://news.un.org/feed/view/en/story/2026/12/1169098"
+     }
+    ]
+   },
+   {
     "date": "2026-12-30",
     "text": "Bishop says more than 30 Christians beheaded in Mozambique",
     "ko": "비숍은 모잠비크에서 30명 이상의 기독교인이 참수됐다고 말했습니다.",
@@ -3191,6 +3206,28 @@
   ],
   "balochistan": [
    {
+    "date": "2026-12-31",
+    "text": "Pakistan: Dozens killed as Baloch rebels target army post",
+    "ko": "파키스탄: 발루치 반군이 군 기지를 공격해 수십 명이 사망",
+    "sources": [
+     {
+      "t": "DW",
+      "u": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+    "ko": "파키스탄, 두 지역에서 군인 23명, 전사 45명 사망",
+    "sources": [
+     {
+      "t": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+     }
+    ]
+   },
+   {
     "date": "2026-12-23",
     "text": "Violent unrest hampers Pakistan's mineral ambitions",
     "ko": "폭력적인 소요로 인해 파키스탄의 광물 야망이 방해를 받음",
@@ -3297,28 +3334,6 @@
      {
       "t": "BBC",
       "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-05",
-    "text": "Watch: What we know about attack on Pakistan mine",
-    "ko": "보기: 파키스탄 광산 공격에 대해 우리가 알고 있는 것",
-    "sources": [
-     {
-      "t": "BBC",
-      "u": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "date": "2026-12-05",
-    "text": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-    "ko": "파키스탄: 지뢰 공격으로 사망 8명 중 외국인 3명",
-    "sources": [
-     {
-      "t": "DW",
-      "u": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
      }
     ]
    }
