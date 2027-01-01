@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T10:49:12.066Z",
+ "updated": "2027-01-01T18:46:05.372Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 18
+   "n": 19
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 14
+   "n": 11
   },
   "The Guardian": {
    "ok": false,
@@ -15,11 +15,11 @@
   },
   "DW": {
    "ok": true,
-   "n": 5
+   "n": 3
   },
   "France 24": {
    "ok": true,
-   "n": 11
+   "n": 13
   },
   "UN News": {
    "ok": true,
@@ -27,10 +27,325 @@
   },
   "NPR": {
    "ok": true,
-   "n": 5
+   "n": 3
   }
  },
  "items": [
+  {
+   "id": "a97fed93f817",
+   "t": "Cuba relying on China to develop drones, US intel assessment claims",
+   "ko": "쿠바, 드론 개발 위해 중국에 의존, 미국 정보 평가 주장",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+   "at": "2027-01-01T17:42:13.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "c72b7d12c142",
+   "t": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "ko": "서안지구에서 이스라엘 정착민 공격으로 팔레스타인 어린이 2명 부상",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "at": "2027-01-01T17:06:40.000Z",
+   "ev": [
+    "westbank"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "de438d86c1f1",
+   "t": "Russia, Ukraine accuse each other of ceasefire violations",
+   "ko": "러시아, 우크라이나가 서로 휴전 위반 혐의로 비난",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+   "at": "2027-01-01T16:50:24.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine",
+    "France"
+   ]
+  },
+  {
+   "id": "b03f61a69359",
+   "t": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "ko": "이스라엘군의 공격으로 가자지구에서 팔레스타인인 18명이 사망했다고 의료진과 목격자들이 밝혔습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T16:22:45.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "297b78062d69",
+   "t": "Cuba’s Castro makes first address since US attack",
+   "ko": "쿠바 카스트로, 미국 공격 이후 첫 연설",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+   "at": "2027-01-01T15:30:23.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "45cfb516f509",
+   "t": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "ko": "'우리가 내딛는 모든 발걸음은 승리입니다': 치명적인 스위스 스키장 화재 1년",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T15:21:46.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "397bc49ce899",
+   "t": "Tens of thousands rally in Istanbul in support of Palestine",
+   "ko": "팔레스타인 지지를 위해 이스탄불에서 수만 명 집회",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+   "at": "2027-01-01T15:14:24.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Turkey",
+    "Israel"
+   ]
+  },
+  {
+   "id": "415ee4c1e7f0",
+   "t": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "ko": "치명적인 크란-몬타나 술집 화재의 생존자와 유족 기념일",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "at": "2027-01-01T15:08:50.000Z",
+   "ev": [],
+   "cc": [
+    "Switzerland"
+   ]
+  },
+  {
+   "id": "9244f34d02f9",
+   "t": "Trump escalates trade war with Canada over vehicle tariffs",
+   "ko": "트럼프, 차량 관세 문제로 캐나다와 무역전쟁 격화",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+   "at": "2027-01-01T15:07:29.000Z",
+   "ev": [],
+   "cc": [
+    "Canada",
+    "United States"
+   ]
+  },
+  {
+   "id": "a0071b49a6ec",
+   "t": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+   "ko": "폭죽 금지 조치로 인해 네덜란드의 첫 번째 새해, 혼돈이 터졌습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+   "at": "2027-01-01T14:57:25.000Z",
+   "ev": [],
+   "cc": [
+    "Netherlands"
+   ]
+  },
+  {
+   "id": "97ea3580afa7",
+   "t": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+   "ko": "레바논 \"시위대에 군인·보안요원 24명 부상\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+   "at": "2027-01-01T14:47:35.000Z",
+   "ev": [
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "02bb7b1c3f73",
+   "t": "As war drags on, what are Russians' hopes and fears for 2027?",
+   "ko": "전쟁이 질주하는 가운데, 2027년 러시아인의 희망과 두려움은 무엇입니까?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T14:39:55.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "f9a914f6df5b",
+   "t": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+   "ko": "트럼프, 캐나다 자동차 관세 인상 : 무역 전쟁이 크게 확대되는 이유",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+   "at": "2027-01-01T14:16:47.000Z",
+   "ev": [],
+   "cc": [
+    "Canada"
+   ]
+  },
+  {
+   "id": "5cc433e592a9",
+   "t": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+   "ko": "수십만 명이 가자지구와 연대하여 이스탄불에서 행진",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+   "at": "2027-01-01T13:54:17.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "81504489fa2b",
+   "t": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+   "ko": "2027년부터 이스라엘, 가자지구 공습으로 어린이 2명 포함 15명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+   "at": "2027-01-01T13:34:34.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "f97526023dfe",
+   "t": "Iran to host meeting with five regional countries: Why it matters",
+   "ko": "이란, 5개 지역 국가와 회의 개최: 그것이 중요한 이유",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "at": "2027-01-01T13:20:02.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Qatar"
+   ]
+  },
+  {
+   "id": "36c44b40d1e9",
+   "t": "Trump raises Castro family on Cuba",
+   "ko": "트럼프, 쿠바에서 카스트로 가족 키워",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+   "at": "2027-01-01T13:03:19.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "74905583c3cd",
+   "t": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+   "ko": "새해맞이 테러로 가자지구 알자지라 기자 친척 7명 사망",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+   "at": "2027-01-01T12:54:02.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Palestine",
+    "Israel"
+   ]
+  },
+  {
+   "id": "6b22f654c56b",
+   "t": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "ko": "러시아는 공격으로 휴전을 예약하여 우크라이나는 휴식을 취할 수 없습니다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "at": "2027-01-01T12:52:59.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "4ad020d510fc",
+   "t": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "ko": "트럼프는 이란에 대한 새로운 공격에 무게를 두고 있다. 그리고 세계가 앞으로 1년 동안 무엇을 기대할 수 있는지",
+   "src": "NPR",
+   "u": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "at": "2027-01-01T12:23:19.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "d76612bd304d",
+   "t": "In pictures: World rings in new year with spectacular celebrations",
+   "ko": "사진 속: 화려한 축하 행사로 새해를 맞이하여 세계가 환호합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T11:47:07.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
+   "id": "52142699dfb1",
+   "t": "Six civilians killed in Ukraine truce",
+   "ko": "우크라이나 휴전으로 민간인 6명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+   "at": "2027-01-01T11:44:04.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "097da07faddc",
+   "t": "14 killed in Israeli strikes on Gaza",
+   "ko": "이스라엘 가자지구 공습으로 14명 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+   "at": "2027-01-01T11:43:12.000Z",
+   "ev": [
+    "gaza"
+   ],
+   "cc": [
+    "Israel",
+    "Palestine",
+    "France"
+   ]
+  },
   {
    "id": "1fd0178ce697",
    "t": "New Year protests erupt in Berlin over house evictions",
@@ -99,6 +414,22 @@
     "ukraine"
    ],
    "cc": []
+  },
+  {
+   "id": "4baa027e3d13",
+   "t": "Raul Castro says Cuba will 'overcome obstacles' as Trump warns Castros will leave",
+   "ko": "라울 카스트로는 트럼프가 카스트로가 떠날 것이라고 경고함에 따라 쿠바는 '장애물을 극복할 것'이라고 말했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+   "at": "2027-01-01T08:45:27.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Cuba",
+    "United States",
+    "Iran"
+   ]
   },
   {
    "id": "c0d55c4f25e9",
@@ -281,18 +612,6 @@
     "United States",
     "Canada",
     "China"
-   ]
-  },
-  {
-   "id": "7d008125408d",
-   "t": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-   "ko": "치명적인 크란-몬타나 술집 화재의 생존자와 유족 기념일",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-   "at": "2027-01-01T03:16:07.000Z",
-   "ev": [],
-   "cc": [
-    "Switzerland"
    ]
   },
   {
@@ -1549,587 +1868,6 @@
    "ev": [],
    "cc": [
     "Cuba"
-   ]
-  },
-  {
-   "id": "3347062398b1",
-   "t": "Ukrainians hope for respite ahead of new year ceasefire",
-   "ko": "우크라이나, 새해 휴전 앞두고 휴식 희망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T18:33:47.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "bb1a79fa38e4",
-   "t": "German police charge man with murder after fire triggers apartment collapse",
-   "ko": "독일 경찰, 아파트 붕괴 화재로 남성 살인 혐의로 기소",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
-   "at": "2026-12-30T17:56:06.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "afc08a7ef38f",
-   "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "ko": "러시아와 우크라이나, 새해 휴전 앞두고 치명적인 공습 실시",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T17:46:28.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "2277425bcfcc",
-   "t": "Ukraine war: The battle goes underground",
-   "ko": "우크라이나 전쟁: 전투는 지하로 진행됩니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
-   "at": "2026-12-30T17:27:23.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia"
-   ]
-  },
-  {
-   "id": "06e54f92b500",
-   "t": "Malagasy police combat seasonal crime wave",
-   "ko": "마다가스카르 경찰, 계절성 범죄에 맞서 싸우다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/malagasy-police-combat-seasonal-crime-wave",
-   "at": "2026-12-30T17:20:15.000Z",
-   "ev": [],
-   "cc": [
-    "Madagascar"
-   ]
-  },
-  {
-   "id": "5170d6606da2",
-   "t": "Aston Villa vs Liverpool LIVE: Premier League",
-   "ko": "애스턴 빌라 vs 리버풀 LIVE: 프리미어 리그",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-   "at": "2026-12-30T17:15:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "663ca9166cfb",
-   "t": "Record crises, eroding rules: Is the world becoming more unstable?",
-   "ko": "기록적인 위기, 무너지는 규칙: 세상이 점점 더 불안정해지고 있나요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-   "at": "2026-12-30T17:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "beb192c27760",
-   "t": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-   "ko": "쿠바 대통령, 미국의 드론 위협 주장은 '완전히 터무니없다'",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-   "at": "2026-12-30T16:57:55.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "914d7e4e3ce6",
-   "t": "Trump overturns Obama's openings to Iran and Cuba",
-   "ko": "트럼프, 오바마의 이란·쿠바 개방 철회",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
-   "at": "2026-12-30T16:35:02.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "198499dd9507",
-   "t": "Largest Russia-Ukraine POW swap since start of war enters final stage",
-   "ko": "개전 이후 최대 규모의 러시아-우크라이나 포로 교환이 최종 단계에 진입",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
-   "at": "2026-12-30T16:20:24.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "937c84083a13",
-   "t": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-   "ko": "이스라엘 정보국, 쿠바 드론이 미국에 위협을 가한 혐의로 이란을 지목",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-   "at": "2026-12-30T16:15:27.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Israel",
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "29f7d0f631e7",
-   "t": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "ko": "쿠바는 '제국 앞에 무릎을 꿇지 않을 것'이라고 디아스 카넬 대통령이 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T16:12:12.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "b21982bda5e6",
-   "t": "Emirati business women hit new record in 2026 ― despite gender bias",
-   "ko": "에미리트 여성 사업가, 성별 편견에도 불구하고 2026년 신기록 달성",
-   "src": "DW",
-   "u": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-30T16:04:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran"
-   ]
-  },
-  {
-   "id": "4bf6fb45a1cc",
-   "t": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-   "ko": "러시아, 새해 휴전 앞두고 키예프 공습… 유치원 피해",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-   "at": "2026-12-30T15:31:35.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "9f3e87d9ab2c",
-   "t": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-   "ko": "수단 FM: 에티오피아는 반군이 자국 영토를 사용할 수 있도록 허용했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-   "at": "2026-12-30T15:25:56.000Z",
-   "ev": [
-    "sudan",
-    "ethiopia"
-   ],
-   "cc": [
-    "Sudan",
-    "Ethiopia"
-   ]
-  },
-  {
-   "id": "6398e1d109b4",
-   "t": "Germany questions legality of US strikes on Cuba",
-   "ko": "독일, 미국의 쿠바 공격 적법성에 의문 제기",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-   "at": "2026-12-30T15:02:12.000Z",
-   "ev": [],
-   "cc": [
-    "Germany",
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "220a06dd1902",
-   "t": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-   "ko": "체르노빌 탐험: 출입 금지 구역으로의 문화 여행",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-   "at": "2026-12-30T15:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "f7e227084593",
-   "t": "Legal experts say US strikes on Cuba may be unconstitutional",
-   "ko": "법률 전문가들은 미국의 쿠바 공격이 위헌일 수 있다고 말한다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional",
-   "at": "2026-12-30T14:14:30.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "66a425ba76fb",
-   "t": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-   "ko": "러시아와 우크라이나는 짧은 새해 휴전을 앞두고 각각 350명의 포로를 교환한다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-   "at": "2026-12-30T14:12:25.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "Belarus"
-   ]
-  },
-  {
-   "id": "55698d87fd2a",
-   "t": "Which countries support US aggression towards Cuba, and why?",
-   "ko": "쿠바에 대한 미국의 공격을 지지하는 국가는 어디이며, 그 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-   "at": "2026-12-30T14:02:56.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "491d8a8231f0",
-   "t": "Israel joining UNICEF board despite killing more than 20,000 children",
-   "ko": "이스라엘은 2만 명 이상의 어린이를 죽였음에도 불구하고 유니세프 이사회에 합류했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-   "at": "2026-12-30T13:56:46.000Z",
-   "ev": [],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "14ce1c4e47a5",
-   "t": "Real threat or bluff? What images of alleged Cuban drones shared by Trump reveal",
-   "ko": "진짜 위협인가 허세인가? 트럼프가 공유한 쿠바 무인 항공기 이미지는 무엇입니까?",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
-   "at": "2026-12-30T13:43:06.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "1ac9d1eef79a",
-   "t": "African states condemn US strikes on Cuba",
-   "ko": "아프리카 국가들, 미국의 쿠바 공격 비난",
-   "src": "DW",
-   "u": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-30T13:29:00.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "c1b82246105d",
-   "t": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-   "ko": "보기: 키예프 최전선의 삶과 발레 무대 뒤의 삶의 결합",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T13:02:34.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "ce9200d939d6",
-   "t": "German police suspect Leverkusen explosion that killed eight was deliberate",
-   "ko": "독일 경찰은 레버쿠젠 폭발로 8명이 사망했다고 의심하고 있다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-   "at": "2026-12-30T12:49:36.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "d85ea1cce0c1",
-   "t": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-   "ko": "국회의원들은 쿠바의 드론 위협에 의문을 제기합니다. 그리고 트럼프의 D.C. 프로젝트",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "at": "2026-12-30T12:46:19.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "6221eface517",
-   "t": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
-   "ko": "브라질 쾌속정 사고로 산토스 골키퍼 디오게네스 실종",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-   "at": "2026-12-30T12:42:22.000Z",
-   "ev": [],
-   "cc": [
-    "Brazil"
-   ]
-  },
-  {
-   "id": "441433473416",
-   "t": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-   "ko": "이스라엘이 21,000명의 어린이를 죽였음에도 불구하고 유니세프 이사회에 합류하는 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-   "at": "2026-12-30T12:23:20.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "f66126236124",
-   "t": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-   "ko": "트럼프, 라틴아메리카 동맹국 회담서 '자유 쿠바' 약속",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-   "at": "2026-12-30T12:19:32.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "95d2b9882cdd",
-   "t": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-   "ko": "헤즈볼라 지지자들이 주요 도로를 봉쇄하면서 베이루트에서 긴장이 고조되고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-   "at": "2026-12-30T12:18:53.000Z",
-   "ev": [
-    "lebanon"
-   ],
-   "cc": []
-  },
-  {
-   "id": "213e1039e294",
-   "t": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
-   "ko": "미국 공격에 대한 두려움으로 쿠바인들은 새해 전야 준비를 방해하고 있다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
-   "at": "2026-12-30T12:08:41.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "29ab55ff0eec",
-   "t": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-   "ko": "전문가들은 미국의 공격 이후 쿠바의 무인 항공기 프로그램에 대한 트럼프의 주장에 이의를 제기합니다.",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-   "at": "2026-12-30T12:02:58.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "4ac5005172dc",
-   "t": "Corsican crime figure shot dead in French Riviera",
-   "ko": "코르시카 범죄인, 프랑스 리비에라에서 총에 맞아 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T11:50:23.000Z",
-   "ev": [],
-   "cc": [
-    "France"
-   ]
-  },
-  {
-   "id": "731b5246cd6a",
-   "t": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
-   "ko": "트럼프, 마라라고 만찬에서 쿠바와 '아주 좋은 대화' 환영",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
-   "at": "2026-12-30T11:46:40.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "4a29f4e016f5",
-   "t": "What reasons are US leaders giving for Cuba strikes?",
-   "ko": "미국 지도자들은 쿠바 공격에 대해 어떤 이유를 제시하고 있습니까?",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T11:43:44.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "9843867b10a1",
-   "t": "El Nino batters Latin America",
-   "ko": "엘니뇨가 라틴아메리카를 강타하다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/el-nino-batters-latin-america",
-   "at": "2026-12-30T11:39:13.000Z",
-   "ev": [],
-   "cc": [
-    "Paraguay",
-    "Peru",
-    "France"
-   ]
-  },
-  {
-   "id": "cf8586da1281",
-   "t": "Trump’s Cuba strike: Growing doubts over weapons claims",
-   "ko": "트럼프의 쿠바 공격: 무기 주장에 대한 의구심 커져",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-   "at": "2026-12-30T11:38:11.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Cuba",
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "ec9b5c1b48fe",
-   "t": "Russian barrage hits Ukraine hours before New Year truce",
-   "ko": "러시아, 새해 휴전 몇 시간 앞두고 우크라이나 공습",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
-   "at": "2026-12-30T11:37:23.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "f48850d9e0af",
-   "t": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-   "ko": "쿠바: 트럼프는 파업을 옹호하고 \"매우 좋은\" 회담을 환영합니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-   "at": "2026-12-30T11:35:36.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Cuba",
-    "United States",
-    "Iran"
-   ]
-  },
-  {
-   "id": "ec9b88a33e96",
-   "t": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-   "ko": "美대통령 \"매우 좋은\" 회담 환영, \"자유 쿠바\" 다짐",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
-   "at": "2026-12-30T11:34:03.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Cuba",
-    "Iran"
-   ]
-  },
-  {
-   "id": "d269b609a337",
-   "t": "Resident investigated after eight killed in German building collapse",
-   "ko": "독일 건물 붕괴로 8명 사망한 주민 조사",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-30T11:30:30.000Z",
-   "ev": [],
-   "cc": [
-    "Germany"
-   ]
-  },
-  {
-   "id": "278f90c7bcc6",
-   "t": "Turkey removes Russian S-400s in major step towards ending US dispute",
-   "ko": "터키, 미국 분쟁 종식을 위한 중요한 조치로 러시아 S-400 제거",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
-   "at": "2026-12-30T10:57:47.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Turkey",
-    "Russia",
-    "United States"
-   ]
-  },
-  {
-   "id": "3acdb7c42d72",
-   "t": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-   "ko": "방글라데시, 셰이크 하시나의 귀환 실패 후 보안 단속 개시",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-   "at": "2026-12-30T10:53:25.000Z",
-   "ev": [],
-   "cc": [
-    "Bangladesh"
    ]
   }
  ]
