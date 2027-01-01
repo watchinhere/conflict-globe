@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T22:12:26.842Z",
+ "updated": "2027-01-01T02:52:57.989Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 20
+   "n": 19
   },
   "Al Jazeera": {
    "ok": true,
@@ -32,6 +32,133 @@
  },
  "items": [
   {
+   "id": "7719453b97bd",
+   "t": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "ko": "트럼프, 쿠바와의 관계를 목표로 냉전시대 반공법 발동",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "at": "2027-01-01T02:18:25.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "f3b31d0d0f1d",
+   "t": "Nigeria recalls UN ambassador over Cuba remarks",
+   "ko": "나이지리아, 쿠바 발언 관련 유엔대사 소환",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "at": "2027-01-01T01:34:18.000Z",
+   "ev": [
+    "nigeria"
+   ],
+   "cc": [
+    "Nigeria",
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "63975b2fbf23",
+   "t": "European leaders address war, economic challenges in New Year messages",
+   "ko": "유럽 ​​지도자들, 신년 메시지에서 전쟁과 경제 문제 언급",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "at": "2027-01-01T01:05:39.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "Ukraine",
+    "Italy"
+   ]
+  },
+  {
+   "id": "32b2aa975a82",
+   "t": "Betting on the Cuba strike: What we know",
+   "ko": "쿠바 파업에 대한 베팅: 우리가 알고 있는 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+   "at": "2027-01-01T00:58:06.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "4670c852774a",
+   "t": "Kenya aid cuts deepen refugee hunger",
+   "ko": "케냐 원조 삭감으로 난민 기아 심화",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+   "at": "2027-01-01T00:32:37.000Z",
+   "ev": [],
+   "cc": [
+    "Kenya"
+   ]
+  },
+  {
+   "id": "3ba7fa6b4cae",
+   "t": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+   "ko": "이란 외무장관, 미국이 다음 단계를 고민하면서 테헤란은 '전쟁 준비' 됐다고 밝혔습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "at": "2027-01-01T00:16:17.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "cc9654d36856",
+   "t": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+   "ko": "이란 전쟁 생방송: 트럼프는 미국이 옵션을 고려하면서 이란에 '임박한 것은 없다'고 말했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+   "at": "2027-01-01T00:00:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "f98e7f950aef",
+   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "ko": "트럼프, 무역전쟁 격화로 캐나다에 대한 미국 자동차 관세 인상",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-31T23:49:15.000Z",
+   "ev": [],
+   "cc": [
+    "United States",
+    "Canada",
+    "China"
+   ]
+  },
+  {
+   "id": "986330f993f6",
+   "t": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "ko": "콩고민주공화국, 반군동맹 '인도주의적 전투 중단' 발표",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+   "at": "2026-12-31T23:45:46.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
+   ]
+  },
+  {
    "id": "3b4e45555fa3",
    "t": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
    "ko": "러시아와 우크라이나는 새해 휴전 첫날 수백명의 포로를 교환했다.",
@@ -48,7 +175,7 @@
   },
   {
    "id": "09a05b91faa1",
-   "t": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "t": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
    "ko": "유엔, 수단 알자지라 카메라맨 살해 드론 공격 규탄",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
@@ -2001,92 +2128,6 @@
    "cc": [
     "Cuba",
     "United States"
-   ]
-  },
-  {
-   "id": "478d159f6d7d",
-   "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-   "ko": "예멘 후티 반군, 사우디 에너지 시설에 대한 공격 주장, 홍해 항구에 경고",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-   "at": "2026-12-30T02:30:36.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen",
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "id": "de10be4dfc8a",
-   "t": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
-   "ko": "러시아, 새해 휴전 몇 시간 앞두고 우크라이나 미사일 공격",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-   "at": "2026-12-30T00:59:52.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "9fc92b02ffbd",
-   "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-   "ko": "'희망을 살려라': 미국 외교 정책에 대한 책임을 묻는 한 해",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-   "at": "2026-12-30T00:45:12.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "0bc867c4b2f8",
-   "t": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-   "ko": "이란 전쟁 생중계: 테헤란은 유조선 2척에 불이 붙었다고 말하고 한국의 호르무즈 임무를 비난했다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-   "at": "2026-12-30T00:00:00.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "South Korea",
-    "United States"
-   ]
-  },
-  {
-   "id": "b0b69dd3e89a",
-   "t": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-   "ko": "마르코 루비오(Marco Rubio)와 피트 헤그세스(Pete Hegseth)는 미국의 쿠바 공격에서 어떤 역할을 했습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-   "at": "2026-12-29T23:44:52.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "bf9daa73e89e",
-   "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-   "ko": "Zelenskyy는 러시아가 새해 전야에 대규모 미사일 공격을 계획하고 있다고 경고했습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-   "at": "2026-12-29T23:24:49.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
    ]
   }
  ]
