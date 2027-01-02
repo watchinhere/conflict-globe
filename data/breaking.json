@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-02T00:30:56.145Z",
+ "updated": "2027-01-02T07:06:57.505Z",
  "sources": {
   "BBC": {
    "ok": true,
-   "n": 20
+   "n": 18
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 15
+   "n": 17
   },
   "The Guardian": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "France 24": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "UN News": {
    "ok": true,
@@ -32,9 +32,291 @@
  },
  "items": [
   {
+   "id": "cbe005a54c54",
+   "t": "Trump wants all of Latin America to do as he says",
+   "ko": "트럼프는 라틴 아메리카 전체가 자신이 말한 대로 하기를 원합니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+   "at": "2027-01-02T06:55:13.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "91b8f3ffdcd5",
+   "t": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "ko": "시청: 이란을 강타한 순간의 공습으로 연기 구름이 하늘로 솟아올랐습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T06:53:12.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "2ddba383f444",
+   "t": "What we know about US and Israel's latest strikes on Iran",
+   "ko": "미국과 이스라엘의 최근 이란 공격에 대해 우리가 알고 있는 것",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T06:21:36.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "9d33709549fe",
+   "t": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "ko": "데이비드 밀리반드(David Miliband)는 2027년이 '위험하게 사는 해가 될 것'이라고 말했다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T06:01:22.000Z",
+   "ev": [
+    "ukraine"
+   ],
+   "cc": [
+    "United Kingdom",
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "c33b9f848408",
+   "t": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "ko": "민주당, 이란에 대한 미국-이스라엘의 새로운 공격에 대해 의회가 압박할 것을 약속",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "at": "2027-01-02T06:01:19.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "c41eb783e8ac",
+   "t": "Why did Trump attack Iran now?",
+   "ko": "트럼프는 왜 지금 이란을 공격했나?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "at": "2027-01-02T05:47:36.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "25f1b77d75fb",
+   "t": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+   "ko": "라이브: 미국과 이스라엘이 '모든 폭탄의 어머니'로 이란을 공격했다고 테헤란이 응답했습니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+   "at": "2027-01-02T04:41:36.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "802fda94a895",
+   "t": "US and Israel attack Iran again: What we know so far",
+   "ko": "미국과 이스라엘이 이란을 다시 공격한다: 지금까지 우리가 알고 있는 것",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "at": "2027-01-02T04:35:53.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "2f426653ef51",
+   "t": "Eyewitness captures moment US-Israel strike hits Iran",
+   "ko": "목격자, 미국-이스라엘이 이란을 공격하는 순간 포착",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "at": "2027-01-02T04:03:12.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "e4f9e28fcd30",
+   "t": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "ko": "미국-이스라엘, 이란 최고지도자와 기타 관리들을 공격",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "at": "2027-01-02T03:52:07.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "7a713a9cca0c",
+   "t": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "ko": "미국 정보기관이 신중한 평가를 내자 쿠바는 공습 피해를 드러냈다.",
+   "src": "NPR",
+   "u": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+   "at": "2027-01-02T03:38:24.000Z",
+   "ev": [],
+   "cc": [
+    "Cuba",
+    "United States"
+   ]
+  },
+  {
+   "id": "f3dafb2ebbda",
+   "t": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "ko": "분석: 트럼프는 이란 전쟁을 다시 시작하고 의회와의 싸움을 준비하고 있습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T03:28:53.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "ddc9c12f34a4",
+   "t": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "ko": "PMF 본부에 대한 공격 후 폭발로 바그다드의 그린존이 흔들림",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "at": "2027-01-02T02:47:19.000Z",
+   "ev": [],
+   "cc": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "584dd51faa47",
+   "t": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "ko": "미얀마는 쿠데타 이후 최대 규모의 K팝 가수 비와 함께 새해를 맞이합니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T02:33:52.000Z",
+   "ev": [
+    "myanmar"
+   ],
+   "cc": [
+    "Myanmar"
+   ]
+  },
+  {
+   "id": "ccaa2b421828",
+   "t": "US and Israel launch strikes on Iran",
+   "ko": "미국과 이스라엘이 이란에 대한 공격을 개시했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+   "at": "2027-01-02T02:29:23.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "4f0cbd8da143",
+   "t": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+   "ko": "미국·이스라엘, 이란 공습 개시, 테헤란은 미사일로 대응",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+   "at": "2027-01-02T02:04:40.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "28e9294cff50",
+   "t": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "ko": "미국 언론은 이스라엘이 이란 최고 지도자를 암살하려 했다고 보도했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "at": "2027-01-02T01:30:16.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "b26c846dca4d",
+   "t": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "ko": "이란, 미국-이스라엘 공습에 대한 보복으로 이스라엘에 미사일 발사",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "at": "2027-01-02T01:29:08.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "Israel"
+   ]
+  },
+  {
+   "id": "258c9fcee13c",
+   "t": "Explosions reported in Tel Aviv and Jerusalem",
+   "ko": "텔아비브와 예루살렘에서 폭발 보고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "at": "2027-01-02T00:24:43.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
    "id": "b66063ef195f",
-   "t": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-   "ko": "이란 전쟁 생중계: 이란을 뒤흔드는 폭발로 미국과 이스라엘이 새로운 공습을 시작했습니다.",
+   "t": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+   "ko": "이란 전쟁 라이브: 트럼프의 미국, 이스라엘이 이란에 대한 공격을 시작했습니다. IRGC가 반격하다",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
    "at": "2027-01-02T00:00:00.000Z",
@@ -124,8 +406,8 @@
   },
   {
    "id": "0e73b417719d",
-   "t": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
-   "ko": "미국-이스라엘, 이란에 공동 공격 개시, 테헤란은 미사일로 보복",
+   "t": "Iran fires missiles in response to new joint US-Israeli attack",
+   "ko": "이란, 미국-이스라엘 합동 공격에 대응해 미사일 발사",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
    "at": "2027-01-01T23:14:56.000Z",
@@ -133,9 +415,9 @@
     "iran"
    ],
    "cc": [
-    "United States",
+    "Iran",
     "Israel",
-    "Iran"
+    "United States"
    ]
   },
   {
@@ -1794,178 +2076,6 @@
    ],
    "cc": [
     "Sudan"
-   ]
-  },
-  {
-   "id": "c5f17a58665f",
-   "t": "Former Liberia vice-president ordered back to prison over drug charges",
-   "ko": "라이베리아 전 부통령, 마약혐의로 다시 교도소로 송환 명령",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T06:48:52.000Z",
-   "ev": [],
-   "cc": [
-    "Liberia"
-   ]
-  },
-  {
-   "id": "9e7193202d97",
-   "t": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-   "ko": "이스라엘은 2026년에 6시간마다 한 명의 팔레스타인인을 죽였다고 B'Tselem은 말합니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-   "at": "2026-12-31T06:48:30.000Z",
-   "ev": [
-    "westbank"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "01c23240da13",
-   "t": "I study war for a living. Here’s why I’m hopeful about 2027",
-   "ko": "나는 생계를 위해 전쟁을 공부합니다. 2027년이 기대되는 이유",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-   "at": "2026-12-31T06:35:08.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "2af29ef7fb5c",
-   "t": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
-   "ko": "라이브: 미국이 감시하는 우크라이나와 러시아 간의 휴전 발효",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-   "at": "2026-12-31T06:31:38.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Ukraine",
-    "Russia",
-    "United States"
-   ]
-  },
-  {
-   "id": "c74071aca5d6",
-   "t": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-   "ko": "브라질 대통령, 쿠바 드론 프로그램에 대한 미국 주장 일축",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
-   "at": "2026-12-31T06:24:18.000Z",
-   "ev": [],
-   "cc": [
-    "Brazil",
-    "United States",
-    "Cuba"
-   ]
-  },
-  {
-   "id": "d6e45ab42898",
-   "t": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-   "ko": "무에서 시작하기: 예멘 난민들이 삶을 재건하는 방법",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-   "at": "2026-12-31T04:28:35.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "f67b1456b783",
-   "t": "Israeli president condemns racist attacks against Arab minority",
-   "ko": "이스라엘 대통령, 아랍 소수민족에 대한 인종차별 공격 규탄",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-   "at": "2026-12-31T03:05:58.000Z",
-   "ev": [],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "686b23e7f8dc",
-   "t": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-   "ko": "네덜란드 통치 수십년 후 인도네시아 파푸아, '폭력의 소용돌이에 갇혔다'",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-   "at": "2026-12-31T02:33:12.000Z",
-   "ev": [],
-   "cc": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "84dd989fa8a5",
-   "t": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-   "ko": "러시아-우크라이나, 포로 교환 후 잠시 휴전 발효",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-   "at": "2026-12-31T02:25:41.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": []
-  },
-  {
-   "id": "b8248b618db0",
-   "t": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "ko": "Woolworths는 사이버 공격으로 인해 호주 슈퍼마켓 거대 기업이 6억 4700만 달러의 손실을 입었다고 밝혔습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T01:52:39.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "b8fff77c40aa",
-   "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-   "ko": "유엔, 쿠바 야당 지도자 구금에 '긴급 조치' 촉구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-   "at": "2026-12-31T01:25:51.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "18877b4eeb80",
-   "t": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "ko": "비숍은 모잠비크에서 30명 이상의 기독교인이 참수됐다고 말했습니다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T01:16:09.000Z",
-   "ev": [
-    "mozambique"
-   ],
-   "cc": [
-    "Mozambique"
-   ]
-  },
-  {
-   "id": "dffe61157d4a",
-   "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-   "ko": "이스라엘 드론, 레바논 북부 시리아 여객버스 공격",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "at": "2026-12-31T00:45:45.000Z",
-   "ev": [
-    "lebanon",
-    "syria"
-   ],
-   "cc": [
-    "Israel",
-    "Syria",
-    "Lebanon"
    ]
   }
  ]
