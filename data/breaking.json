@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:06:57.505Z",
+ "updated": "2027-01-02T14:40:19.377Z",
  "sources": {
   "BBC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Al Jazeera": {
    "ok": true,
-   "n": 17
+   "n": 19
   },
   "The Guardian": {
    "ok": false,
@@ -19,18 +19,626 @@
   },
   "France 24": {
    "ok": true,
-   "n": 15
+   "n": 23
   },
   "UN News": {
    "ok": true,
-   "n": 4
+   "n": 1
   },
   "NPR": {
    "ok": true,
-   "n": 4
+   "n": 5
   }
  },
  "items": [
+  {
+   "id": "ecd63b4b4d43",
+   "t": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "ko": "'모든 폭탄의 어머니'는 무엇이며 이 미국 무기는 얼마나 강력한가?",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T14:34:29.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "2d7c4e6b2954",
+   "t": "Middle East: Airspace over Iran empties out after US-Israeli strikes",
+   "ko": "중동: 미국-이스라엘의 공습으로 이란 영공이 텅 비었습니다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+   "at": "2027-01-02T14:11:47.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "2ddba383f444",
+   "t": "What we know about US and Israel's latest strikes on Iran",
+   "ko": "미국과 이스라엘의 최근 이란 공격에 대해 우리가 알고 있는 것",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T14:05:09.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "86d597e823c7",
+   "t": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+   "ko": "사우디아라비아·카타르·이라크 주재 미국 대사관, 이란 공격 목표",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+   "at": "2027-01-02T14:03:11.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Saudi Arabia",
+    "Qatar"
+   ]
+  },
+  {
+   "id": "7b82fd1188c9",
+   "t": "Iranians brace for wider war as US, Israel strike",
+   "ko": "이란, 미국·이스라엘 공습으로 전쟁 확대 준비",
+   "src": "DW",
+   "u": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf",
+   "at": "2027-01-02T14:03:00.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "aaf6cd1c4a3b",
+   "t": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+   "ko": "오랜 적과 새로운 전쟁: 이스라엘은 이란과의 수십 년 간의 싸움으로 복귀했습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+   "at": "2027-01-02T14:01:19.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "98c417836c01",
+   "t": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "ko": "제레미 보웬: 성공적인 전쟁에는 명확한 전략적 목표가 있지만 이번 전쟁에서는 그렇지 않았습니다.",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T13:33:15.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "7ad5deddf8e7",
+   "t": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+   "ko": "이란, 미국-이스라엘 공습에 대한 보복으로 서안 지구 점령에 미사일 발사",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+   "at": "2027-01-02T13:24:32.000Z",
+   "ev": [
+    "iran",
+    "westbank"
+   ],
+   "cc": [
+    "Palestine",
+    "Iran"
+   ]
+  },
+  {
+   "id": "02dc2ef2f0f2",
+   "t": "How Trump calculated it was time to launch strikes against Iran again",
+   "ko": "트럼프가 이란에 대한 공격을 다시 시작해야 할 때라고 계산한 방법",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+   "at": "2027-01-02T13:10:36.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "758cab9402de",
+   "t": "Trump holds news conference on renewed attacks on Iran",
+   "ko": "트럼프, 이란 공격 재개 관련 기자회견",
+   "src": "NPR",
+   "u": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+   "at": "2027-01-02T13:06:16.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "2bc70d71e52e",
+   "t": "Iran: US and Israel escalate war with major new strikes",
+   "ko": "이란: 미국과 이스라엘, 대규모 공습으로 전쟁 격화",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+   "at": "2027-01-02T12:57:10.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "94dff533110f",
+   "t": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+   "ko": "이란 보건부 \"미·이스라엘 공습으로 97명 사망, 수백명 부상\"",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+   "at": "2027-01-02T12:34:56.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "0c570504bf15",
+   "t": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+   "ko": "미국과 이스라엘의 이란 공습으로 100명 가까이 사망",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
+   "at": "2027-01-02T12:32:21.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "f645c2b198da",
+   "t": "Photos: Aftermath of US-Israeli strikes on Iran",
+   "ko": "사진: 미국-이스라엘의 이란 공격 여파",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+   "at": "2027-01-02T12:08:01.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "4866fa4e9487",
+   "t": "Iran’s top security official vows retaliation",
+   "ko": "이란 최고 보안관리, 보복 다짐",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "at": "2027-01-02T11:38:43.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "5f489fd89c00",
+   "t": "World reacts to renewed US-Israeli attacks on Iran",
+   "ko": "미국-이스라엘의 이란 공격 재개에 세계 반응",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "at": "2027-01-02T11:19:59.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "74c69e453201",
+   "t": "How fresh attacks on Iran by US and Israel have unfolded",
+   "ko": "미국과 이스라엘의 이란에 대한 새로운 공격이 어떻게 전개됐는가",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T11:15:04.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "66cb3f01041c",
+   "t": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+   "ko": "GBU-43: 이란에서 사용되는 '모든 폭탄의 어머니'는 무엇입니까?",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+   "at": "2027-01-02T11:05:05.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "0eddcf3488bc",
+   "t": "The war in Iran reignites with \"very intensive strikes\" by the US and Israel",
+   "ko": "미국과 이스라엘의 '강력한 공격'으로 이란 전쟁이 다시 불붙고 있다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel",
+   "at": "2027-01-02T11:03:28.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "5e273736c901",
+   "t": "America’s military supremacy is exposing the limits of its power",
+   "ko": "미국의 군사적 패권이 군사력의 한계를 드러내고 있다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+   "at": "2027-01-02T11:02:26.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Cuba",
+    "Iran"
+   ]
+  },
+  {
+   "id": "f96890b09a6d",
+   "t": "Israel and the United States launched joint strikes against Iran",
+   "ko": "이스라엘과 미국이 이란에 대한 공동 공격을 개시했다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
+   "at": "2027-01-02T10:59:19.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Israel",
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "e933cc84edc5",
+   "t": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "ko": "미국-이란의 새로운 파업으로 중동 전역의 항공 여행이 중단되었습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+   "at": "2027-01-02T10:43:57.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": []
+  },
+  {
+   "id": "9380828193d2",
+   "t": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
+   "ko": "미국, 이스라엘의 대규모 공습, 이란의 보복으로 중동 전쟁이 다시 시작됩니다.",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
+   "at": "2027-01-02T10:42:26.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "e461e92071f8",
+   "t": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+   "ko": "UAE, 미사일 잔해로 1명 사망 후 '이란의 이유 없는 공격' 규탄",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+   "at": "2027-01-02T10:36:45.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United Arab Emirates",
+    "Iran"
+   ]
+  },
+  {
+   "id": "dbe01772502d",
+   "t": "Middle East: US and Israel target Iran's leadership in overnight strikes",
+   "ko": "중동: 미국과 이스라엘, 밤새 공격으로 이란 지도부 표적으로 삼아",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
+   "at": "2027-01-02T10:32:58.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "67719de219b0",
+   "t": "Iran war reignited with new strikes from US and Israel",
+   "ko": "미국과 이스라엘의 새로운 공습으로 이란 전쟁이 다시 불붙었다",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel",
+   "at": "2027-01-02T10:19:49.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "d318ff880ace",
+   "t": "US and Israel target Iran's leadership in overnight strikes relaunching war",
+   "ko": "미국과 이스라엘, 밤새 공습으로 이란 지도부 표적으로 삼아 전쟁 재개",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes-relaunching-war",
+   "at": "2027-01-02T10:16:56.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "dae4ed87e221",
+   "t": "As US, Israel resume strikes on Iran, what happens next?",
+   "ko": "미국과 이스라엘이 이란에 대한 공격을 재개하면, 다음에는 어떻게 될까요?",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+   "at": "2027-01-02T10:00:45.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "bc3e4108a998",
+   "t": "Colombia’s president says strike on drug trafficking group kills 31",
+   "ko": "콜롬비아 대통령 \"마약 밀매 단체 공격으로 31명 사망\"",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+   "at": "2027-01-02T09:48:13.000Z",
+   "ev": [
+    "colombia"
+   ],
+   "cc": [
+    "Colombia"
+   ]
+  },
+  {
+   "id": "6bb412753395",
+   "t": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "ko": "레바논 대통령, 국가가 새로운 '대결'에 빠질 수 없다고 경고",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "at": "2027-01-02T09:43:48.000Z",
+   "ev": [
+    "iran",
+    "lebanon"
+   ],
+   "cc": [
+    "Lebanon",
+    "United States",
+    "Israel"
+   ]
+  },
+  {
+   "id": "28a4dd49635a",
+   "t": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+   "ko": "미국과 이스라엘,이란에 대한 캠페인 재개 : 예루살렘에서 두 사람 부상",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem",
+   "at": "2027-01-02T09:41:07.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "9b600d454418",
+   "t": "Iran pledges military response after new US-Israel attacks on key officials",
+   "ko": "이란, 미국-이스라엘의 주요 관리들에 대한 새로운 공격 이후 군사적 대응 약속",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "at": "2027-01-02T09:03:12.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "5d1769c5b1cf",
+   "t": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "ko": "사진: 미국과 이스라엘의 새로운 공격에 맞서 이란인들이 집회를 열고 있습니다.",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "at": "2027-01-02T08:57:50.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "8eecc4f2ea45",
+   "t": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "ko": "미국이 이란에 '모든 폭탄의 어머니'라는 표현을 쓴 세 가지 이유",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "at": "2027-01-02T08:48:47.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran"
+   ]
+  },
+  {
+   "id": "c4143cef37b4",
+   "t": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "ko": "미국과 이스라엘의 공습에 대응해 이란이 걸프 지역을 공격하자 경고 발령",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "at": "2027-01-02T08:42:48.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "76000b05913e",
+   "t": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "ko": "이란, 미국-이스라엘 공습에 저항하며 거리로 나선다",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+   "at": "2027-01-02T08:37:02.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": []
+  },
+  {
+   "id": "4fd48955696e",
+   "t": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "ko": "압둘 엘 사예드(Abdul El-Sayed), 트럼프의 이란 공격 비판, 전쟁 종식 촉구",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+   "at": "2027-01-02T08:32:40.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "3593836693b4",
+   "t": "US-Israeli strikes hit cities across Iran as casualties mount",
+   "ko": "미국-이스라엘, 이란 전역 도시 공습, 사상자 증가",
+   "src": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+   "at": "2027-01-02T08:13:06.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "5869c52c0b3a",
+   "t": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+   "ko": "미국 민주당, 도널드 트럼프의 '이란 선택 전쟁' 중단 다짐",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+   "at": "2027-01-02T07:48:09.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Iran",
+    "Israel"
+   ]
+  },
+  {
+   "id": "1a514a04eb28",
+   "t": "Air raid sirens sound amid sense of 'massive attack' across Israel",
+   "ko": "이스라엘 전역에 '대규모 공격' 감지된 가운데 공습 사이렌 울려",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/air-raid-sirens-sound-amid-sense-of-massive-attack-across-israel",
+   "at": "2027-01-02T07:01:22.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "Israel",
+    "Iran"
+   ]
+  },
   {
    "id": "cbe005a54c54",
    "t": "Trump wants all of Latin America to do as he says",
@@ -61,25 +669,9 @@
    ]
   },
   {
-   "id": "2ddba383f444",
-   "t": "What we know about US and Israel's latest strikes on Iran",
-   "ko": "미국과 이스라엘의 최근 이란 공격에 대해 우리가 알고 있는 것",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-02T06:21:36.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "United States",
-    "Israel",
-    "Iran"
-   ]
-  },
-  {
    "id": "9d33709549fe",
-   "t": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-   "ko": "데이비드 밀리반드(David Miliband)는 2027년이 '위험하게 사는 해가 될 것'이라고 말했다.",
+   "t": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "ko": "데이비드 밀리반드(David Miliband)는 '정말 책임지는 사람이 아무도 없는' 세계에 '위험한' 2027년을 경고합니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
    "at": "2027-01-02T06:01:22.000Z",
@@ -87,9 +679,9 @@
     "ukraine"
    ],
    "cc": [
-    "United Kingdom",
     "United States",
-    "Cuba"
+    "Cuba",
+    "Russia"
    ]
   },
   {
@@ -122,8 +714,8 @@
   },
   {
    "id": "25f1b77d75fb",
-   "t": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
-   "ko": "라이브: 미국과 이스라엘이 '모든 폭탄의 어머니'로 이란을 공격했다고 테헤란이 응답했습니다.",
+   "t": "Live: More than 160 killed, hundreds wounded in massive US-Israeli strikes, Iran says",
+   "ko": "라이브: 미국-이스라엘의 대규모 공습으로 160명 이상이 사망하고 수백 명이 부상했다고 이란이 밝혔습니다.",
    "src": "France 24",
    "u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
    "at": "2027-01-02T04:41:36.000Z",
@@ -131,9 +723,9 @@
     "iran"
    ],
    "cc": [
+    "Iran",
     "United States",
-    "Israel",
-    "Iran"
+    "Israel"
    ]
   },
   {
@@ -236,8 +828,8 @@
   },
   {
    "id": "ccaa2b421828",
-   "t": "US and Israel launch strikes on Iran",
-   "ko": "미국과 이스라엘이 이란에 대한 공격을 개시했다.",
+   "t": "US and Israel relaunch campaign against Iran and target key leaders",
+   "ko": "미국과 이스라엘,이란에 대한 캠페인을 재개하고 주요 지도자를 표적으로 삼음",
    "src": "France 24",
    "u": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
    "at": "2027-01-02T02:29:23.000Z",
@@ -298,12 +890,38 @@
    ]
   },
   {
+   "id": "1b0e3b74f3d7",
+   "t": "How Pepsi lost its fizz in the soda wars",
+   "ko": "펩시는 탄산음료 전쟁에서 어떻게 활기를 잃었는가",
+   "src": "BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-02T01:07:52.000Z",
+   "ev": [],
+   "cc": []
+  },
+  {
    "id": "258c9fcee13c",
    "t": "Explosions reported in Tel Aviv and Jerusalem",
    "ko": "텔아비브와 예루살렘에서 폭발 보고",
    "src": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
    "at": "2027-01-02T00:24:43.000Z",
+   "ev": [
+    "iran"
+   ],
+   "cc": [
+    "United States",
+    "Israel",
+    "Iran"
+   ]
+  },
+  {
+   "id": "2e574eed8b94",
+   "t": "US and Israel launch new strikes on Iran as Tehran fires back",
+   "ko": "테헤란의 반격에 미국과 이스라엘이 이란에 대한 새로운 공격을 개시",
+   "src": "France 24",
+   "u": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back",
+   "at": "2027-01-02T00:14:13.000Z",
    "ev": [
     "iran"
    ],
@@ -595,8 +1213,8 @@
   },
   {
    "id": "85e3859ab4d1",
-   "t": "Cuba says drones targeted in US strikes were for 'defensive' use",
-   "ko": "쿠바는 미국의 공격을 목표로 한 드론이 '방어용'이었다고 밝혔습니다.",
+   "t": "Cuba says drones targeted in US strikes were for defensive use",
+   "ko": "쿠바는 미국의 공습을 목표로 한 드론이 방어용이었다고 밝혔습니다.",
    "src": "BBC",
    "u": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "at": "2027-01-01T18:18:02.000Z",
@@ -876,6 +1494,20 @@
    "cc": [
     "Iran",
     "United States"
+   ]
+  },
+  {
+   "id": "3a418b03e363",
+   "t": "DR Congo: UN chief urges all sides to honour one-month ‘humanitarian pause’",
+   "ko": "DR 콩고: 유엔 사무총장, 모든 측에 한 달 간의 '인도주의적 일시 중지'를 존중할 것을 촉구",
+   "src": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2027/01/1169099",
+   "at": "2027-01-01T12:00:00.000Z",
+   "ev": [
+    "drc"
+   ],
+   "cc": [
+    "Democratic Republic of the Congo"
    ]
   },
   {
@@ -1674,408 +2306,6 @@
    "cc": [
     "Iran",
     "United States"
-   ]
-  },
-  {
-   "id": "6c56d0cc9b41",
-   "t": "Bus crash on highway in northeast Turkey kills 23 people",
-   "ko": "터키 북동부 고속도로서 버스 충돌해 23명 사망",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
-   "at": "2026-12-31T13:54:58.000Z",
-   "ev": [],
-   "cc": [
-    "Turkey",
-    "Georgia"
-   ]
-  },
-  {
-   "id": "0fe143c7181e",
-   "t": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-   "ko": "이라크-수단: 1996년 이후 알자지라 기자 27명 사망",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-   "at": "2026-12-31T13:48:53.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Iraq",
-    "Sudan"
-   ]
-  },
-  {
-   "id": "a794d30b137d",
-   "t": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-   "ko": "트럼프가 쿠바 공격을 발표했을 때 JD Vance가 누락된 이유는 무엇입니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-   "at": "2026-12-31T13:42:20.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba"
-   ]
-  },
-  {
-   "id": "2e86033ab1c8",
-   "t": "Protests rock Indian city over ‘AI-generated exam paper’",
-   "ko": "'AI가 만든 시험지' 반대 시위가 인도 도시를 뒤흔들었다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-   "at": "2026-12-31T13:28:29.000Z",
-   "ev": [],
-   "cc": [
-    "India"
-   ]
-  },
-  {
-   "id": "28858f802e79",
-   "t": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-   "ko": "'나는 단지 그것이 끝나기를 원한다': 쿠바인들은 하바나에서 미국의 공격을 반성한다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-   "at": "2026-12-31T13:19:06.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "8a2a7ea26570",
-   "t": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-   "ko": "예멘 정당, 타이즈에서 후티 반군 공격으로 2명 사망 후 유엔 조치 요구",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-   "at": "2026-12-31T12:59:41.000Z",
-   "ev": [
-    "yemen"
-   ],
-   "cc": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "fea2c35370b9",
-   "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "ko": "이란은 트럼프가 미국의 대규모 공격에 무게를 두는 것으로 알려지면서 '잠겨 있고 장전됐다'고 경고했다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T12:33:17.000Z",
-   "ev": [
-    "iran"
-   ],
-   "cc": [
-    "Iran",
-    "United States"
-   ]
-  },
-  {
-   "id": "5565a493b7fd",
-   "t": "US strikes on Cuba: Trump sets his sights on regime change",
-   "ko": "미국, 쿠바 공습: 트럼프는 정권교체를 노리고 있다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
-   "at": "2026-12-31T12:30:54.000Z",
-   "ev": [],
-   "cc": [
-    "United States",
-    "Cuba",
-    "Venezuela"
-   ]
-  },
-  {
-   "id": "ed8ef14c5c2e",
-   "t": "'I escaped': Americans arrive in Miami on charter flights from Cuba",
-   "ko": "'나는 탈출했다': 미국인들이 쿠바에서 전세기로 마이애미에 도착",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba",
-   "at": "2026-12-31T12:29:47.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "5a1c95b34d8a",
-   "t": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
-   "ko": "우크라이나인들은 48시간의 새해 휴전을 환영하지만 다음에 무엇이 올지 두려워한다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
-   "at": "2026-12-31T12:03:23.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "ed45acccc3dd",
-   "t": "Gaza farmers slowly return to damaged fields",
-   "ko": "가자 농부들은 천천히 피해를 입은 들판으로 돌아갑니다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169094",
-   "at": "2026-12-31T12:00:00.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "1e55cb7ff3b3",
-   "t": "Refugee and migrant deaths at sea rise despite fewer crossings",
-   "ko": "항해 횟수 감소에도 불구하고 해상 난민 및 이주민 사망자 증가",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169092",
-   "at": "2026-12-31T12:00:00.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "08f23fb1fd72",
-   "t": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
-   "ko": "세계 뉴스 요약: 수단 게다레프 주에서 폭력 사태가 확대되고, 모잠비크에서 '끔찍한 살인'이 일어나 레바논의 유엔 평화유지군이 철수를 시작했습니다.",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169098",
-   "at": "2026-12-31T12:00:00.000Z",
-   "ev": [
-    "sudan",
-    "lebanon",
-    "mozambique"
-   ],
-   "cc": [
-    "Sudan",
-    "Mozambique",
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "f3bb4e4f91b9",
-   "t": "Gaza and West Bank: Palestinians still facing death and violence",
-   "ko": "가자지구와 서안지구: 팔레스타인인들은 여전히 ​​죽음과 폭력에 직면해 있습니다",
-   "src": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169096",
-   "at": "2026-12-31T12:00:00.000Z",
-   "ev": [
-    "gaza",
-    "westbank"
-   ],
-   "cc": [
-    "Palestine"
-   ]
-  },
-  {
-   "id": "8848fab73ab3",
-   "t": "Crans-Montana fire: One year on, Switzerland remembers the victims",
-   "ko": "크란-몬타나 화재: 1년이 지난 지금, 스위스는 희생자들을 기억합니다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-crans-montana-fire-one-year-on-switzerland-remembers-the-victims",
-   "at": "2026-12-31T11:53:05.000Z",
-   "ev": [],
-   "cc": [
-    "Switzerland"
-   ]
-  },
-  {
-   "id": "42101da6edf4",
-   "t": "Russia-Ukraine New Year's truce appears to hold",
-   "ko": "러시아-우크라이나 새해 휴전이 유지될 것으로 보인다",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
-   "at": "2026-12-31T11:51:23.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "cd6612c0db7e",
-   "t": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-   "ko": "헝가리에서 인종차별 위협으로 9세 로마 소녀 살해한 남자",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-   "at": "2026-12-31T11:28:13.000Z",
-   "ev": [],
-   "cc": [
-    "Hungary"
-   ]
-  },
-  {
-   "id": "9a6fa192484f",
-   "t": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "ko": "터키에서 관광버스가 추락해 23명이 사망하고 25명이 부상당했다.",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T11:08:35.000Z",
-   "ev": [],
-   "cc": [
-    "Turkey",
-    "Georgia"
-   ]
-  },
-  {
-   "id": "798d89d9370d",
-   "t": "What happened to the year of peacemaking?",
-   "ko": "평화의 해에 무슨 일이 일어났나요?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-   "at": "2026-12-31T11:01:45.000Z",
-   "ev": [],
-   "cc": []
-  },
-  {
-   "id": "1e6b3f29fffb",
-   "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "ko": "알자지라 카메라맨, 수단 호텔 드론 공격으로 사망",
-   "src": "BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T10:52:37.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "a01619abe43b",
-   "t": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-   "ko": "수단에서 살해된 알자지라 기자: 전사한 동료 25명을 추모합니다",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-   "at": "2026-12-31T10:37:01.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
-   ]
-  },
-  {
-   "id": "075afbf42ffb",
-   "t": "Cuba vows never to 'kneel' before US in wake of airstrike",
-   "ko": "쿠바, 공습 이후 미국 앞에 '무릎 꿇지 않을 것' 다짐",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
-   "at": "2026-12-31T10:25:17.000Z",
-   "ev": [],
-   "cc": [
-    "Cuba",
-    "United States"
-   ]
-  },
-  {
-   "id": "d5cfdb63d086",
-   "t": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
-   "ko": "러시아, 우크라이나는 미국 중개 교환에서 각각 350명의 포로를 교환합니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
-   "at": "2026-12-31T10:25:08.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "9ef3835bb9c0",
-   "t": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "ko": "러시아와 우크라이나, 이틀 간의 새해 휴전을 시작하고 더 많은 포로를 교환할 예정",
-   "src": "NPR",
-   "u": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "at": "2026-12-31T09:56:52.000Z",
-   "ev": [
-    "ukraine"
-   ],
-   "cc": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "77b0856d9e2f",
-   "t": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-   "ko": "팔레스타인인들은 수년간의 이스라엘 전쟁 끝에 2027년이 마침내 평화를 가져오길 바라고 있습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-   "at": "2026-12-31T09:51:41.000Z",
-   "ev": [
-    "gaza"
-   ],
-   "cc": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "d6ecaac5e996",
-   "t": "Ban on Czech beer? Government looks to restrict alcohol sales",
-   "ko": "체코 맥주 금지? 정부, 주류 판매 제한할 듯",
-   "src": "DW",
-   "u": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
-   "at": "2026-12-31T09:48:00.000Z",
-   "ev": [],
-   "cc": [
-    "Czech Republic"
-   ]
-  },
-  {
-   "id": "705ee249d879",
-   "t": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-   "ko": "크란스 몬타나 생존자와 사랑하는 사람들이 화재 참사 1주년을 맞이합니다.",
-   "src": "France 24",
-   "u": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
-   "at": "2026-12-31T07:26:37.000Z",
-   "ev": [],
-   "cc": [
-    "Switzerland"
-   ]
-  },
-  {
-   "id": "d2276d4b9455",
-   "t": "Who can hold the US accountable for the Havana strike?",
-   "ko": "하바나 파업에 대해 누가 미국에 책임을 물을 수 있습니까?",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-   "at": "2026-12-31T07:24:23.000Z",
-   "ev": [],
-   "cc": [
-    "United States"
-   ]
-  },
-  {
-   "id": "82a69608fc22",
-   "t": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-   "ko": "투르키예 동부에서 버스 충돌로 최소 23명이 사망하고 25명이 부상당했다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-   "at": "2026-12-31T07:17:31.000Z",
-   "ev": [],
-   "cc": [
-    "Turkey"
-   ]
-  },
-  {
-   "id": "9a70c5bfbe67",
-   "t": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-   "ko": "2027년 전쟁이 시작되면서 수단 거리에서는 단결의 희망이 희미해졌습니다.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-   "at": "2026-12-31T07:14:10.000Z",
-   "ev": [
-    "sudan"
-   ],
-   "cc": [
-    "Sudan"
    ]
   }
  ]
